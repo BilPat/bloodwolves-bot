@@ -28752,11 +28752,11 @@
       },
       "avatar": "https://render.worldofwarcraft.com/forever-us/character/49/20858161-avatar.jpg",
       "best_item": {
-        "id": 273804,
+        "id": 9624,
         "ilvl": null,
-        "name": "Executioner Mantle",
+        "name": "Triprunner Dungarees",
         "quality": "RARE",
-        "slot": "Shoulders"
+        "slot": "Legs"
       },
       "boss_kills": {
         "1092": {
@@ -28872,7 +28872,7 @@
       },
       "ilvl": 28,
       "last_explored": "Wetlands",
-      "last_login": 1795884379000,
+      "last_login": 1795905097000,
       "level": 35,
       "level_at": {
         "26": 1794965196,
@@ -28889,14 +28889,18 @@
       "professions": {
         "Alchemy": 220,
         "Cooking": 190,
-        "First Aid": 180,
+        "First Aid": 185,
         "Fishing": 115,
-        "Herbalism": 227
+        "Herbalism": 232
       },
       "race": "Night Elf",
       "raids": {},
       "recipes": {
         "Alchemy": [
+          {
+            "id": 12322,
+            "name": "Draught of Greater Water Breathing"
+          },
           {
             "id": 1814,
             "name": "Elixir of Wisdom"
@@ -28956,6 +28960,22 @@
           {
             "id": 5997,
             "name": "Elixir of Agility"
+          },
+          {
+            "id": 5998,
+            "name": "Elixir of Defense"
+          },
+          {
+            "id": 5999,
+            "name": "Oil of Immolation"
+          },
+          {
+            "id": 6000,
+            "name": "Greater Mana Potion"
+          },
+          {
+            "id": 6848,
+            "name": "Catseye Draught"
           },
           {
             "id": 4393,
@@ -29174,6 +29194,10 @@
             "name": "Silk Bandage"
           },
           {
+            "id": 4415,
+            "name": "Heavy Silk Bandage"
+          },
+          {
             "id": 4417,
             "name": "Anti-Venom"
           },
@@ -29279,7 +29303,7 @@
         },
         "Darnassus": {
           "name": "Honored",
-          "raw": 16375,
+          "raw": 16450,
           "tier": 5
         },
         "Everlook": {
@@ -29294,12 +29318,12 @@
         },
         "Gnomeregan Exiles": {
           "name": "Friendly",
-          "raw": 8088,
+          "raw": 8163,
           "tier": 4
         },
         "Ironforge": {
           "name": "Friendly",
-          "raw": 7737,
+          "raw": 7812,
           "tier": 4
         },
         "Kirin Tor": {
@@ -29317,28 +29341,38 @@
           "raw": 700,
           "tier": 3
         },
+        "Shen'dralar": {
+          "name": "Neutral",
+          "raw": 0,
+          "tier": 3
+        },
         "Stormwind": {
           "name": "Honored",
-          "raw": 10432,
+          "raw": 10732,
           "tier": 5
+        },
+        "The League of Arathor": {
+          "name": "Neutral",
+          "raw": 0,
+          "tier": 3
         }
       },
       "spec": "Feral Combat",
       "stats": {
-        "critters": 67,
-        "deaths": 49,
-        "drinks": 126,
-        "flights": 73,
-        "food": 68,
-        "health_potions": 69,
-        "hearths": 31,
-        "honorable_kills": 1,
-        "killing_blows": 1276,
+        "critters": 69,
+        "deaths": 50,
+        "drinks": 128,
+        "flights": 78,
+        "food": 70,
+        "health_potions": 70,
+        "hearths": 32,
+        "honorable_kills": 5,
+        "killing_blows": 1311,
         "mana_potions": 61,
-        "mobs": 4212,
-        "quests": 322
+        "mobs": 4337,
+        "quests": 329
       },
-      "xp": 3120
+      "xp": 51317
     },
     "us:steel-appeal": {
       "achievements": {
@@ -31034,6 +31068,7 @@
     "Aquadynamic Fish Lens": "Aquadynamische Fischlinse",
     "Aquarius Belt": "Wassermann-Gürtel",
     "Arachnid Gloves of the Champion": "Arachnidenhandschuhe des Champions",
+    "Arathi Armbands": "Armbänder der Arathi",
     "Arcane": "Arkan",
     "Arcane Blast": "Arkanschlag",
     "Arcane Concentration": "Arkane Konzentration",
@@ -31735,6 +31770,7 @@
     "Glowing Copper Boots": "Leuchtende Kupferstiefel",
     "Glowing Green Talisman": "Leuchtender grüner Talisman",
     "Glowing Lizardscale Cloak": "Leuchtender Echsenschuppenumhang",
+    "Glyphed Belt": "Glyphenverzierter Gürtel",
     "Gnarled Necromancer's Staff": "Knorriger Stab des Totenbeschwörers",
     "Gnoll Shackles": "Gnollfesseln",
     "Gnollhide Pants": "Gnollfellhose",
@@ -32165,6 +32201,7 @@
     "Officer's Belt": "Gürtel des Offiziers",
     "Ogre Grips": "Ogerhandschutz",
     "Ogre Horn Ring": "Ogerhornring",
+    "Old Leather Jacket": "Alte Lederjacke",
     "One-Hand": "Einhändig",
     "Opaque Wand": "Undurchsichtiger Zauberstab",
     "Operator's Gloves": "Handschuhe des Betreibers",
@@ -34178,7 +34215,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1795904004,
+  "saved_at": 1795905606,
   "weekly": {
     "baseline": {
       "eu:aldric-crowood": {
