@@ -2397,7 +2397,7 @@
       },
       "ilvl": 22,
       "last_explored": "Durotar",
-      "last_login": 1795874833000,
+      "last_login": 1795897068000,
       "level": 29,
       "level_at": {
         "23": 1794866470,
@@ -2410,7 +2410,7 @@
       "professions": {
         "Alchemy": 165,
         "Fishing": 18,
-        "Herbalism": 133
+        "Herbalism": 134
       },
       "race": "Orc",
       "raids": {},
@@ -2523,12 +2523,12 @@
         },
         "Darkspear Trolls": {
           "name": "Friendly",
-          "raw": 7735,
+          "raw": 7997,
           "tier": 4
         },
         "Earthen Ring": {
           "name": "Neutral",
-          "raw": 300,
+          "raw": 750,
           "tier": 3
         },
         "Everlook": {
@@ -2543,7 +2543,7 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 9997,
+          "raw": 10260,
           "tier": 5
         },
         "Powderfuse": {
@@ -2558,30 +2558,35 @@
         },
         "Thunder Bluff": {
           "name": "Friendly",
-          "raw": 7256,
+          "raw": 7781,
           "tier": 4
         },
         "Undercity": {
           "name": "Friendly",
-          "raw": 5847,
+          "raw": 6110,
           "tier": 4
+        },
+        "Windshapers": {
+          "name": "Neutral",
+          "raw": 0,
+          "tier": 3
         }
       },
       "spec": "Enhancement",
       "stats": {
         "critters": 33,
-        "deaths": 23,
+        "deaths": 25,
         "drinks": 18,
-        "flights": 55,
-        "food": 10,
+        "flights": 56,
+        "food": 11,
         "health_potions": 8,
-        "hearths": 24,
-        "killing_blows": 1404,
+        "hearths": 25,
+        "killing_blows": 1455,
         "mana_potions": 30,
-        "mobs": 2669,
-        "quests": 179
+        "mobs": 2720,
+        "quests": 186
       },
-      "xp": 6840
+      "xp": 31442
     },
     "eu:barbariana-hunter": {
       "achievements": {
@@ -3005,6 +3010,11 @@
           "boss": "Emperor Dagran Thaurissan",
           "count": 2,
           "instance": "Blackrock Depths"
+        },
+        "1096": {
+          "boss": "General Drakkisath",
+          "count": 1,
+          "instance": "Upper Blackrock Spire"
         },
         "15027": {
           "boss": "Bazzalan",
@@ -3836,7 +3846,7 @@
       "reputations": {
         "Argent Dawn": {
           "name": "Neutral",
-          "raw": 1635,
+          "raw": 2877,
           "tier": 3
         },
         "Barkskin Burrow": {
@@ -3937,17 +3947,17 @@
       },
       "spec": "Restoration",
       "stats": {
-        "critters": 288,
-        "deaths": 69,
-        "drinks": 892,
-        "flights": 124,
-        "food": 207,
+        "critters": 366,
+        "deaths": 77,
+        "drinks": 943,
+        "flights": 127,
+        "food": 211,
         "health_potions": 59,
-        "hearths": 43,
-        "killing_blows": 3712,
+        "hearths": 44,
+        "killing_blows": 3750,
         "mana_potions": 39,
-        "mobs": 17601,
-        "quests": 573
+        "mobs": 18126,
+        "quests": 574
       },
       "xp": 152470
     },
@@ -21551,11 +21561,11 @@
       },
       "avatar": "https://render.worldofwarcraft.com/forever-eu/character/45/77427501-avatar.jpg",
       "best_item": {
-        "id": 2961,
+        "id": 10412,
         "ilvl": null,
-        "name": "Burnt Leather Vest",
-        "quality": "UNCOMMON",
-        "slot": "Chest"
+        "name": "Belt of the Fang",
+        "quality": "RARE",
+        "slot": "Waist"
       },
       "boss_kills": {
         "15028": {
@@ -21567,10 +21577,15 @@
       "class": "Shaman",
       "dungeons": {},
       "first_seen": 1795763831,
-      "gear": {},
+      "gear": {
+        "10412": {
+          "name": "Belt of the Fang",
+          "quality": "RARE"
+        }
+      },
       "ilvl": null,
       "last_explored": "Durotar",
-      "last_login": 1795830110000,
+      "last_login": 1795897266000,
       "level": 17,
       "level_at": {
         "16": 1795763831,
@@ -21639,12 +21654,20 @@
             "name": "Embossed Leather Vest"
           },
           {
+            "id": 1364,
+            "name": "Embossed Leather Cloak"
+          },
+          {
             "id": 1708,
             "name": "Light Leather"
           },
           {
             "id": 2162,
             "name": "Handstitched Leather Belt"
+          },
+          {
+            "id": 2164,
+            "name": "Embossed Leather Gloves"
           },
           {
             "id": 4987,
@@ -21689,6 +21712,10 @@
           {
             "id": 55207,
             "name": "Black Whelp Slippers"
+          },
+          {
+            "id": 58812,
+            "name": "Light Leather Reagent Bag"
           }
         ],
         "Skinning": [
@@ -21715,7 +21742,7 @@
         },
         "Darkspear Trolls": {
           "name": "Friendly",
-          "raw": 8020,
+          "raw": 8107,
           "tier": 4
         },
         "Everlook": {
@@ -21730,7 +21757,7 @@
         },
         "Orgrimmar": {
           "name": "Friendly",
-          "raw": 7782,
+          "raw": 8057,
           "tier": 4
         },
         "Powderfuse": {
@@ -21745,12 +21772,12 @@
         },
         "Thunder Bluff": {
           "name": "Friendly",
-          "raw": 3556,
+          "raw": 3593,
           "tier": 4
         },
         "Undercity": {
           "name": "Neutral",
-          "raw": 2281,
+          "raw": 2318,
           "tier": 3
         }
       },
@@ -21763,9 +21790,9 @@
         "hearths": 2,
         "killing_blows": 804,
         "mobs": 1541,
-        "quests": 86
+        "quests": 93
       },
-      "xp": 6934
+      "xp": 10274
     },
     "eu:quantino-pralino": {
       "achievements": {
@@ -30060,7 +30087,36 @@
     ]
   },
   "daily_digest": {
-    "items": {},
+    "items": {
+      "eu:baumora-axiom": {
+        "c": {
+          "name": "Baumora",
+          "region": "eu",
+          "surname": "Axiom"
+        },
+        "lines": [
+          "🗝️ **[Obere Schwarzfelsspitze](https://www.wowhead.com/forever/de/search?q=Obere%20Schwarzfelsspitze)** zum ersten Mal abgeschlossen"
+        ],
+        "snap": {
+          "class": "Druid",
+          "level": 57
+        }
+      },
+      "eu:pippilotta-viktualiah": {
+        "c": {
+          "name": "Pippilotta",
+          "region": "eu",
+          "surname": "Viktualiah"
+        },
+        "lines": [
+          "🔵 Erstes blaues Item: **[Gürtel des Giftzahns](https://www.wowhead.com/forever/de/item=10412)** (Waist)"
+        ],
+        "snap": {
+          "class": "Shaman",
+          "level": 17
+        }
+      }
+    },
     "last": "2026-11-28"
   },
   "de_names": {
@@ -30781,6 +30837,8 @@
     "Gelkis Clan Centaur": "Gelkisklan",
     "Gemmed Copper Boots": "Edelsteinbesetzte Kupferstiefel",
     "Gemmed Gloves": "Edelsteinbesetzte Handschuhe",
+    "General Drakkisath": "General Drakkisath",
+    "General Drakkisath kills (Upper Blackrock Spire)": "Siege über General Drakkisath (Obere Schwarzfelsspitze)",
     "Ghastly Trousers": "Garstige Beinkleider",
     "Ghostly Mantle": "Geisterhafter Mantel",
     "Giantstone Medallion": "Riesensteinmedallion",
@@ -31136,6 +31194,7 @@
     "Materials produced from disenchanting": "Durch Entzaubern produzierte Materialien",
     "Maw of Min'loth": "Schlund von Min'loth",
     "Meathook Slicer": "Fleischhakenschlitzer",
+    "Medicine Staff of Magic": "Medizinstab der Magie",
     "Medium Armor Kit": "Mittleres Rüstungsset",
     "Mekgineer Thermaplugg": "Robogenieur Thermadraht",
     "Mekgineer Thermaplugg kills (Gnomeregan)": "Siege über Robogenieur Thermadraht (Gnomeregan)",
@@ -31805,6 +31864,7 @@
     "Unsealed Wrath": "Entfesselter Zorn",
     "Unstable Crystalline Shoulderpads": "Instabile kristalline Schulterpolster",
     "Unstable Power Core": "Instabiler Energiekern",
+    "Upper Blackrock Spire": "Obere Schwarzfelsspitze",
     "Vagabond Leggings": "Vagabunden-Gamaschen",
     "Vanguard": "Frontkämpfer",
     "Vanity pets owned": "Anzahl der besessenen Haustiere",
@@ -31998,6 +32058,9 @@
           "eu:krakmor-ci%C3%B3rdan",
           "eu:baumora-axiom"
         ],
+        "Upper Blackrock Spire": [
+          "eu:baumora-axiom"
+        ],
         "Wailing Caverns": "eu:krakmor-ci%C3%B3rdan",
         "Zul'Farrak": [
           "eu:baumora-axiom"
@@ -32005,7 +32068,16 @@
       },
       "raid": {}
     },
-    "firsts_pending": {},
+    "firsts_pending": {
+      "dungeon|Upper Blackrock Spire": {
+        "keys": [
+          "eu:baumora-axiom"
+        ],
+        "kind": "dungeon",
+        "since": 1795897547,
+        "what": "Upper Blackrock Spire"
+      }
+    },
     "firsts_reposted": [],
     "milestone_order": {
       "20": [
@@ -33160,7 +33232,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1795896898,
+  "saved_at": 1795897548,
   "weekly": {
     "baseline": {
       "eu:aldric-crowood": {
