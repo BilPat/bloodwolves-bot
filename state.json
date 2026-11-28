@@ -9712,21 +9712,22 @@
       "achievements": {
         "62006": "Novice Shaman",
         "62012": "Journeyman Alchemist",
+        "62024": "Journeyman Leatherworker",
         "728": "Explore Durotar",
         "847": "Explore Stonetalon Mountains"
       },
       "avatar": "https://render.worldofwarcraft.com/forever-eu/character/210/15452114-avatar.jpg",
       "best_item": {
-        "id": 279876,
-        "ilvl": 24,
-        "name": "Plaguefang",
-        "quality": "UNCOMMON",
-        "slot": "Main Hand"
+        "id": 271205,
+        "ilvl": null,
+        "name": "Abomination Bones",
+        "quality": "RARE",
+        "slot": "Chest"
       },
       "boss_kills": {
         "63571": {
           "boss": "Rath'mael",
-          "count": 1,
+          "count": 3,
           "instance": "Ruins of Lordaeron"
         }
       },
@@ -9734,8 +9735,16 @@
       "dungeons": {},
       "first_seen": 1795904001,
       "gear": {
+        "271201": {
+          "name": "Atrophic Girdle",
+          "quality": "RARE"
+        },
         "271205": {
           "name": "Abomination Bones",
+          "quality": "RARE"
+        },
+        "271209": {
+          "name": "Bonerust Leggings",
           "quality": "RARE"
         },
         "271211": {
@@ -9745,57 +9754,30 @@
       },
       "ilvl": 11,
       "last_explored": "Stonetalon Mountains",
-      "last_login": 1795539719000,
-      "level": 19,
+      "last_login": 1795906293000,
+      "level": 21,
       "level_at": {
-        "19": 1795904001
+        "19": 1795904001,
+        "21": 1795906481
       },
       "professions": {
         "Blacksmithing": 35,
         "Cooking": 41,
         "First Aid": 14,
         "Fishing": 1,
-        "Mining": 65
+        "Mining": 72
       },
       "race": "Undead",
       "raids": {},
       "recipes": {
         "Blacksmithing": [
           {
-            "id": 1632,
-            "name": "Copper Chain Belt"
-          },
-          {
-            "id": 54692,
-            "name": "Gemmed Copper Boots"
-          },
-          {
-            "id": 52645,
-            "name": "Sharpening Wheel"
-          },
-          {
             "id": 1798,
             "name": "Rough Weightstone"
           },
           {
-            "id": 54694,
-            "name": "Glowing Copper Boots"
-          },
-          {
-            "id": 1633,
-            "name": "Copper Chain Pants"
-          },
-          {
-            "id": 6636,
-            "name": "Rough Copper Vest"
-          },
-          {
-            "id": 1652,
-            "name": "Copper Shortsword"
-          },
-          {
-            "id": 1631,
-            "name": "Rough Sharpening Stone"
+            "id": 1850,
+            "name": "Copper Battle Axe"
           },
           {
             "id": 1855,
@@ -9806,44 +9788,72 @@
             "name": "Rough Grinding Stone"
           },
           {
-            "id": 4910,
-            "name": "Copper Dagger"
-          },
-          {
-            "id": 1634,
-            "name": "Copper Bracers"
-          },
-          {
-            "id": 54693,
-            "name": "Strange Copper Boots"
-          },
-          {
             "id": 1858,
             "name": "Runed Copper Gauntlets"
-          },
-          {
-            "id": 5338,
-            "name": "Copper Claymore"
-          },
-          {
-            "id": 1850,
-            "name": "Copper Battle Axe"
-          },
-          {
-            "id": 1646,
-            "name": "Copper Mace"
-          },
-          {
-            "id": 54212,
-            "name": "Copper Rod"
           },
           {
             "id": 1859,
             "name": "Runed Copper Pants"
           },
           {
+            "id": 6636,
+            "name": "Rough Copper Vest"
+          },
+          {
+            "id": 1631,
+            "name": "Rough Sharpening Stone"
+          },
+          {
+            "id": 1632,
+            "name": "Copper Chain Belt"
+          },
+          {
+            "id": 1633,
+            "name": "Copper Chain Pants"
+          },
+          {
+            "id": 1634,
+            "name": "Copper Bracers"
+          },
+          {
+            "id": 1646,
+            "name": "Copper Mace"
+          },
+          {
             "id": 1651,
             "name": "Copper Axe"
+          },
+          {
+            "id": 1652,
+            "name": "Copper Shortsword"
+          },
+          {
+            "id": 4910,
+            "name": "Copper Dagger"
+          },
+          {
+            "id": 5338,
+            "name": "Copper Claymore"
+          },
+          {
+            "id": 52645,
+            "name": "Sharpening Wheel"
+          },
+          {
+            "id": 54692,
+            "name": "Gemmed Copper Boots"
+          },
+          {
+            "id": 54693,
+            "name": "Strange Copper Boots"
+          },
+          {
+            "id": 54694,
+            "name": "Glowing Copper Boots"
+          },
+          {
+            "id": 54212,
+            "name": "Copper Rod"
           }
         ],
         "Cooking": [
@@ -9852,16 +9862,8 @@
             "name": "Crispy Bat Wing"
           },
           {
-            "id": 4786,
-            "name": "Herb Baked Egg"
-          },
-          {
-            "id": 52640,
-            "name": "Basic Campfire"
-          },
-          {
-            "id": 4787,
-            "name": "Smoked Bear Meat"
+            "id": 1535,
+            "name": "Charred Wolf Meat"
           },
           {
             "id": 1536,
@@ -9872,18 +9874,26 @@
             "name": "Roasted Boar Meat"
           },
           {
-            "id": 1535,
-            "name": "Charred Wolf Meat"
+            "id": 4786,
+            "name": "Herb Baked Egg"
+          },
+          {
+            "id": 4787,
+            "name": "Smoked Bear Meat"
+          },
+          {
+            "id": 52640,
+            "name": "Basic Campfire"
           }
         ],
         "First Aid": [
           {
-            "id": 54191,
-            "name": "Minor Healing Potion"
-          },
-          {
             "id": 1838,
             "name": "Linen Bandage"
+          },
+          {
+            "id": 54191,
+            "name": "Minor Healing Potion"
           }
         ],
         "Fishing": [
@@ -9894,12 +9904,12 @@
         ],
         "Mining": [
           {
-            "id": 3324,
-            "name": "Smelt Copper"
-          },
-          {
             "id": 1569,
             "name": "Mining"
+          },
+          {
+            "id": 3324,
+            "name": "Smelt Copper"
           },
           {
             "id": 52643,
@@ -9915,38 +9925,38 @@
         },
         "Darkspear Trolls": {
           "name": "Neutral",
-          "raw": 2622,
+          "raw": 2772,
           "tier": 3
         },
         "Orgrimmar": {
           "name": "Neutral",
-          "raw": 2622,
+          "raw": 2772,
           "tier": 3
         },
         "Thunder Bluff": {
           "name": "Neutral",
-          "raw": 1122,
+          "raw": 1272,
           "tier": 3
         },
         "Undercity": {
           "name": "Honored",
-          "raw": 11700,
+          "raw": 12450,
           "tier": 5
         }
       },
       "spec": "Protection",
       "stats": {
         "critters": 2,
-        "deaths": 4,
-        "flights": 2,
+        "deaths": 5,
+        "flights": 3,
         "food": 7,
-        "health_potions": 5,
-        "hearths": 6,
-        "killing_blows": 788,
-        "mobs": 1309,
-        "quests": 115
+        "health_potions": 7,
+        "hearths": 8,
+        "killing_blows": 920,
+        "mobs": 1790,
+        "quests": 126
       },
-      "xp": 11831
+      "xp": 18868
     },
     "eu:fred-feuersturm": {
       "achievements": {
@@ -10097,8 +10107,8 @@
       },
       "ilvl": 32,
       "last_explored": "Tirisfal Glades",
-      "last_login": 1795863933000,
-      "level": 41,
+      "last_login": 1795905949000,
+      "level": 42,
       "level_at": {
         "28": 1794866470,
         "29": 1794907721,
@@ -10113,7 +10123,8 @@
         "38": 1795618505,
         "39": 1795646414,
         "40": 1795702612,
-        "41": 1795814775
+        "41": 1795814775,
+        "42": 1795906481
       },
       "professions": {
         "Cooking": 225,
@@ -10657,7 +10668,7 @@
         },
         "Bloodsail Buccaneers": {
           "name": "Hated",
-          "raw": -11550,
+          "raw": -14950,
           "tier": 0
         },
         "Bolder'ok Clan": {
@@ -10666,13 +10677,13 @@
           "tier": 3
         },
         "Booty Bay": {
-          "name": "Neutral",
-          "raw": 2590,
-          "tier": 3
+          "name": "Friendly",
+          "raw": 3370,
+          "tier": 4
         },
         "Darkspear Trolls": {
           "name": "Friendly",
-          "raw": 5988,
+          "raw": 6001,
           "tier": 4
         },
         "Durotar Supply and Logistics": {
@@ -10687,37 +10698,37 @@
         },
         "Everlook": {
           "name": "Neutral",
-          "raw": 1972,
+          "raw": 2362,
           "tier": 3
         },
         "Gadgetzan": {
           "name": "Neutral",
-          "raw": 1972,
+          "raw": 2362,
           "tier": 3
         },
         "Orgrimmar": {
           "name": "Friendly",
-          "raw": 5958,
+          "raw": 5971,
           "tier": 4
         },
         "Powderfuse": {
           "name": "Neutral",
-          "raw": 2302,
+          "raw": 2692,
           "tier": 3
         },
         "Ratchet": {
           "name": "Neutral",
-          "raw": 2197,
+          "raw": 2587,
           "tier": 3
         },
         "Thunder Bluff": {
           "name": "Friendly",
-          "raw": 5051,
+          "raw": 5063,
           "tier": 4
         },
         "Undercity": {
           "name": "Honored",
-          "raw": 17626,
+          "raw": 17676,
           "tier": 5
         }
       },
@@ -10725,18 +10736,18 @@
       "stats": {
         "critters": 108,
         "deaths": 25,
-        "drinks": 948,
+        "drinks": 964,
         "flights": 59,
-        "food": 349,
-        "health_potions": 30,
+        "food": 367,
+        "health_potions": 32,
         "hearths": 27,
         "honorable_kills": 4,
-        "killing_blows": 2809,
+        "killing_blows": 2919,
         "mana_potions": 15,
-        "mobs": 6313,
-        "quests": 338
+        "mobs": 6429,
+        "quests": 346
       },
-      "xp": 74849
+      "xp": 29114
     },
     "eu:freya-graufuss": {
       "achievements": {
@@ -13009,17 +13020,18 @@
       "gear": {},
       "ilvl": null,
       "last_explored": null,
-      "last_login": 1795817172000,
-      "level": 14,
+      "last_login": 1795906014000,
+      "level": 15,
       "level_at": {
-        "14": 1795904001
+        "14": 1795904001,
+        "15": 1795906481
       },
       "professions": {
-        "Blacksmithing": 66,
-        "Cooking": 18,
+        "Blacksmithing": 73,
+        "Cooking": 21,
         "First Aid": 50,
         "Fishing": 1,
-        "Mining": 49
+        "Mining": 61
       },
       "race": "Undead",
       "raids": {},
@@ -13094,7 +13106,7 @@
         ],
         "Mining": [
           {
-            "id": 1569,
+            "id": 1570,
             "name": "Mining"
           },
           {
@@ -13115,22 +13127,22 @@
         },
         "Darkspear Trolls": {
           "name": "Neutral",
-          "raw": 2267,
+          "raw": 2472,
           "tier": 3
         },
         "Orgrimmar": {
           "name": "Neutral",
-          "raw": 2267,
+          "raw": 2472,
           "tier": 3
         },
         "Thunder Bluff": {
           "name": "Neutral",
-          "raw": 767,
+          "raw": 972,
           "tier": 3
         },
         "Undercity": {
           "name": "Honored",
-          "raw": 9880,
+          "raw": 10850,
           "tier": 5
         }
       },
@@ -13138,16 +13150,16 @@
       "stats": {
         "critters": 1,
         "deaths": 4,
-        "drinks": 3,
+        "drinks": 6,
         "flights": 1,
         "food": 2,
-        "health_potions": 1,
-        "hearths": 5,
-        "killing_blows": 409,
-        "mobs": 443,
-        "quests": 92
+        "health_potions": 3,
+        "hearths": 6,
+        "killing_blows": 491,
+        "mobs": 524,
+        "quests": 105
       },
-      "xp": 8171
+      "xp": 11960
     },
     "eu:h%C3%A4uptling-blutmacht": {
       "achievements": {
@@ -22813,6 +22825,7 @@
         "728": "Explore Durotar",
         "736": "Explore Mulgore",
         "750": "Explore The Barrens",
+        "846": "Explore Thousand Needles",
         "847": "Explore Stonetalon Mountains"
       },
       "avatar": "https://render.worldofwarcraft.com/forever-eu/character/242/19276786-avatar.jpg",
@@ -22829,16 +22842,18 @@
       "first_seen": 1795904001,
       "gear": {},
       "ilvl": null,
-      "last_explored": "The Barrens",
-      "last_login": 1795640237000,
-      "level": 14,
+      "last_explored": "Thousand Needles",
+      "last_login": 1795906327000,
+      "level": 15,
       "level_at": {
-        "14": 1795904001
+        "14": 1795904001,
+        "15": 1795906481
       },
       "professions": {
-        "Alchemy": 35,
-        "Cooking": 20,
-        "Herbalism": 61
+        "Alchemy": 37,
+        "Cooking": 22,
+        "First Aid": 15,
+        "Herbalism": 71
       },
       "race": "Undead",
       "raids": {},
@@ -22887,6 +22902,16 @@
             "name": "Basic Campfire"
           }
         ],
+        "First Aid": [
+          {
+            "id": 1838,
+            "name": "Linen Bandage"
+          },
+          {
+            "id": 54191,
+            "name": "Minor Healing Potion"
+          }
+        ],
         "Herbalism": [
           {
             "id": 54114,
@@ -22910,38 +22935,38 @@
         },
         "Darkspear Trolls": {
           "name": "Neutral",
-          "raw": 2212,
+          "raw": 2300,
           "tier": 3
         },
         "Orgrimmar": {
           "name": "Neutral",
-          "raw": 2212,
+          "raw": 2300,
           "tier": 3
         },
         "Thunder Bluff": {
           "name": "Neutral",
-          "raw": 712,
+          "raw": 800,
           "tier": 3
         },
         "Undercity": {
           "name": "Honored",
-          "raw": 9285,
+          "raw": 10085,
           "tier": 5
         }
       },
       "spec": "Demonology",
       "stats": {
         "critters": 2,
-        "deaths": 3,
+        "deaths": 4,
         "drinks": 2,
-        "flights": 1,
+        "flights": 2,
         "food": 1,
         "hearths": 4,
-        "killing_blows": 344,
-        "mobs": 684,
-        "quests": 80
+        "killing_blows": 419,
+        "mobs": 831,
+        "quests": 88
       },
-      "xp": 8800
+      "xp": 11393
     },
     "eu:ragnar-lodhoof": {
       "achievements": {
@@ -24463,7 +24488,9 @@
     "eu:satarion-zed": {
       "achievements": {
         "62006": "Novice Shaman",
-        "728": "Explore Durotar"
+        "728": "Explore Durotar",
+        "736": "Explore Mulgore",
+        "847": "Explore Stonetalon Mountains"
       },
       "avatar": "https://render.worldofwarcraft.com/forever-eu/character/7/18421255-avatar.jpg",
       "best_item": {
@@ -24484,16 +24511,17 @@
         }
       },
       "ilvl": null,
-      "last_explored": "Durotar",
-      "last_login": 1795673060000,
-      "level": 14,
+      "last_explored": "Stonetalon Mountains",
+      "last_login": 1795906310000,
+      "level": 15,
       "level_at": {
-        "14": 1795904001
+        "14": 1795904001,
+        "15": 1795906481
       },
       "professions": {
-        "Cooking": 43,
-        "Enchanting": 25,
-        "Tailoring": 63
+        "Cooking": 44,
+        "Enchanting": 28,
+        "Tailoring": 82
       },
       "race": "Undead",
       "raids": {},
@@ -24656,6 +24684,10 @@
             "name": "Soft-soled Linen Boots"
           },
           {
+            "id": 4000,
+            "name": "Green Woolen Bag"
+          },
+          {
             "id": 4001,
             "name": "Linen Bag"
           },
@@ -24689,22 +24721,22 @@
         },
         "Darkspear Trolls": {
           "name": "Neutral",
-          "raw": 2175,
+          "raw": 2262,
           "tier": 3
         },
         "Orgrimmar": {
           "name": "Neutral",
-          "raw": 2175,
+          "raw": 2262,
           "tier": 3
         },
         "Thunder Bluff": {
           "name": "Neutral",
-          "raw": 675,
+          "raw": 762,
           "tier": 3
         },
         "Undercity": {
           "name": "Honored",
-          "raw": 9035,
+          "raw": 9860,
           "tier": 5
         }
       },
@@ -24712,16 +24744,16 @@
       "stats": {
         "critters": 2,
         "deaths": 2,
-        "drinks": 27,
-        "flights": 1,
-        "food": 9,
+        "drinks": 29,
+        "flights": 2,
+        "food": 11,
         "health_potions": 1,
         "hearths": 4,
-        "killing_blows": 340,
-        "mobs": 683,
-        "quests": 76
+        "killing_blows": 412,
+        "mobs": 830,
+        "quests": 87
       },
-      "xp": 7381
+      "xp": 11581
     },
     "eu:senor-nefando": {
       "achievements": {
@@ -30997,6 +31029,34 @@
           "level": 57
         }
       },
+      "eu:finneck-bonewarden": {
+        "c": {
+          "name": "Finneck",
+          "region": "eu",
+          "surname": "Bonewarden"
+        },
+        "lines": [
+          "🎖️ [Journeyman Leatherworker](https://www.wowhead.com/forever/de/achievement=62024)"
+        ],
+        "snap": {
+          "class": "Warrior",
+          "level": 21
+        }
+      },
+      "eu:fred-feuersturm": {
+        "c": {
+          "name": "Fred",
+          "region": "eu",
+          "surname": "Feuersturm"
+        },
+        "lines": [
+          "Neues Reittier: **[Schwarzes Skelettpferd](https://www.wowhead.com/forever/de/search?q=Schwarzes%20Skelettpferd)**"
+        ],
+        "snap": {
+          "class": "Mage",
+          "level": 42
+        }
+      },
       "eu:garm-winterhoof": {
         "c": {
           "name": "Garm",
@@ -31023,6 +31083,37 @@
         "snap": {
           "class": "Shaman",
           "level": 17
+        }
+      },
+      "eu:radiesschen-z%C3%A4hler": {
+        "c": {
+          "name": "Radiesschen",
+          "region": "eu",
+          "surname": "Zähler"
+        },
+        "lines": [
+          "📜 Neuer Beruf: **Erste Hilfe**",
+          "🎖️ [Erkundet Tausend Nadeln](https://www.wowhead.com/forever/de/achievement=846)"
+        ],
+        "snap": {
+          "class": "Warlock",
+          "level": 15
+        }
+      },
+      "eu:satarion-zed": {
+        "c": {
+          "name": "Satarion",
+          "region": "eu",
+          "surname": "Zed"
+        },
+        "lines": [
+          "🛠️ **Schneiderei** auf 75",
+          "🎖️ [Erkundet Mulgore](https://www.wowhead.com/forever/de/achievement=736)",
+          "🎖️ [Erkundet Steinkrallengebirge](https://www.wowhead.com/forever/de/achievement=847)"
+        ],
+        "snap": {
+          "class": "Mage",
+          "level": 15
         }
       }
     },
@@ -31099,6 +31190,7 @@
     "Arrow": "Pfeil",
     "Assassination": "Meucheln",
     "Astoria Robes": "Astoria-Roben",
+    "Atrophic Girdle": "Atrophischer Gurt",
     "Attack Power": "Angriffskraft",
     "Attack Power Vs Beasts": "Angriffskraft gegen Wildtiere",
     "Attack Power Vs Elementals": "Angriffskraft gegen Elementare",
@@ -31356,6 +31448,7 @@
     "Cold Blood": "Kaltblütigkeit",
     "Cold Steel Gauntlets": "Kaltstahlstulpen",
     "Combat": "Kampf",
+    "Combustion": "Verbrennung",
     "Commander's Crest": "Wappen des Kommandanten",
     "Common": "Verbreitet",
     "Compact Fighting Knife": "Kompaktes Streitmesser",
@@ -32047,6 +32140,7 @@
     "Light Armor Kit": "Leichtes Rüstungsset",
     "Light Bow": "Leichter Bogen",
     "Light Chain Bracers": "Leichte Kettenarmschienen",
+    "Light Crossbow": "Leichte Armbrust",
     "Light Leather Bracers": "Leichte Lederarmschienen",
     "Light Leather Pants": "Leichte Lederhose",
     "Light Shot": "Leichtes Geschoss",
@@ -32235,6 +32329,7 @@
     "Pathfinding": "Orientierung",
     "Patterned Bronze Bracers": "Gemusterte bronzene Armschienen",
     "Pendant of Myzrael": "Anhänger von Myzrael",
+    "Permafrost": "Dauerfrost",
     "Phalanx Cloak of the Hierophant": "Phalanx-Umhang des Hierophanten",
     "Physical": "Körperlich",
     "Phytoskin Spaulders": "Phytohaut-Schiftung",
@@ -32456,6 +32551,7 @@
     "Scarlet Monastery": "Scharlachrotes Kloster",
     "Scarlet Retribution": "Scharlachrote Vergeltung",
     "Scarlet Wristguards": "Scharlachroter Handgelenksschutz",
+    "Scorching Sash": "Versengerschärpe",
     "Scorching Wand": "Zauberstab des Versengens",
     "Scouting Gloves of the Monkey": "Späherhandschuhe des Affen",
     "Scouting Gloves of the Tiger": "Späherhandschuhe des Tigers",
@@ -32586,6 +32682,7 @@
     "Soft Wool Vest": "Weiche Wollweste",
     "Soft-soled Linen Boots": "Leinenschuhe mit weichen Sohlen",
     "Soldier's Armor": "Soldatenrüstung",
+    "Soldier's Gauntlets of Stamina": "Soldatenstulpen der Ausdauer",
     "Soldier's Girdle of Holy Wrath": "Soldatengurt des heiligen Zorns",
     "Solid Gold Band": "Solides Goldband",
     "Solid Sharpening Stone": "Robuster Wetzstein",
@@ -32654,6 +32751,7 @@
     "Strong Fishing Pole": "Starke Angel",
     "Strongly Scented Hood": "Intensiv duftende Kapuze",
     "Sturdy Quarterstaff of Intellect": "Stabiler Bauernstecken der Intelligenz",
+    "Sturdy Quarterstaff of the Wolf": "Stabiler Bauernstecken des Wolfs",
     "Stygian Bone Amulet": "Stygisches Knochenamulett",
     "Stylish Red Shirt": "Modisches rotes Hemd",
     "Subterranean Cape": "Unterirdisches Cape",
@@ -33016,7 +33114,8 @@
         "eu:maniac-menacepuppy",
         "eu:ogmar-donnerhammer",
         "eu:barbariana-hunter",
-        "eu:zugzug-graufuss"
+        "eu:zugzug-graufuss",
+        "eu:finneck-bonewarden"
       ],
       "30": [
         "eu:fred-feuersturm",
@@ -33180,6 +33279,7 @@
     },
     "eu:fred-feuersturm": {
       "mounts": {
+        "3038": "Black Skeletal Horse",
         "3111": "Cerulean Prideclaw",
         "3130": "Veteran Adventurer's Loyal Companion"
       }
@@ -34215,7 +34315,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1795905606,
+  "saved_at": 1795906482,
   "weekly": {
     "baseline": {
       "eu:aldric-crowood": {
