@@ -11625,7 +11625,9 @@
         "62012": "Journeyman Alchemist",
         "62015": "Journeyman Blacksmith",
         "62016": "Expert Blacksmith",
+        "62018": "Journeyman Enchanter",
         "62024": "Journeyman Leatherworker",
+        "62028": "Journeyman Tailor",
         "62031": "Novice Spelunker",
         "846": "Explore Thousand Needles",
         "855": "Explore Moonglade"
@@ -11762,7 +11764,7 @@
       },
       "ilvl": 43,
       "last_explored": "Moonglade",
-      "last_login": 1795868052000,
+      "last_login": 1795882103000,
       "level": 48,
       "level_at": {
         "40": 1794866470,
@@ -18035,7 +18037,7 @@
       "avatar": "https://render.worldofwarcraft.com/forever-eu/character/212/4846292-avatar.jpg",
       "best_item": {
         "id": 253887,
-        "ilvl": 15,
+        "ilvl": null,
         "name": "Novice Ardent's Sash",
         "quality": "RARE",
         "slot": "Waist"
@@ -18052,7 +18054,7 @@
       },
       "ilvl": 5,
       "last_explored": "Thousand Needles",
-      "last_login": 1795383094000,
+      "last_login": 1795882272000,
       "level": 10,
       "level_at": {
         "10": 1795316059
@@ -18067,82 +18069,30 @@
       "recipes": {
         "Cooking": [
           {
-            "id": 4786,
-            "name": "Herb Baked Egg"
-          },
-          {
-            "id": 52640,
-            "name": "Basic Campfire"
+            "id": 1535,
+            "name": "Charred Wolf Meat"
           },
           {
             "id": 1537,
             "name": "Roasted Boar Meat"
           },
           {
-            "id": 1535,
-            "name": "Charred Wolf Meat"
+            "id": 4786,
+            "name": "Herb Baked Egg"
+          },
+          {
+            "id": 52640,
+            "name": "Basic Campfire"
           }
         ],
         "Enchanting": [
-          {
-            "id": 4368,
-            "name": "Enchant 2H Weapon - Minor Impact"
-          },
-          {
-            "id": 4290,
-            "name": "Enchant Chest - Inferior Stamina"
-          },
-          {
-            "id": 52649,
-            "name": "Enchanted Lute"
-          },
-          {
-            "id": 7316,
-            "name": "Disenchant"
-          },
-          {
-            "id": 4289,
-            "name": "Enchant Bracer - Inferior Stamina"
-          },
-          {
-            "id": 4291,
-            "name": "Runed Copper Rod"
-          },
-          {
-            "id": 4297,
-            "name": "Enchant Chest - Minor Intellect"
-          },
-          {
-            "id": 4300,
-            "name": "Enchant Cloak - Minor Resistance"
-          },
-          {
-            "id": 4292,
-            "name": "Enchant Chest - Minor Absorption"
-          },
           {
             "id": 7999,
             "name": "Lesser Magic Wand"
           },
           {
-            "id": 4370,
-            "name": "Runed Silver Rod"
-          },
-          {
-            "id": 54214,
-            "name": "Novice's Practice Wand"
-          },
-          {
-            "id": 7357,
-            "name": "Enchant 2H Weapon - Lesser Spirit"
-          },
-          {
-            "id": 4399,
-            "name": "Enchant Chest - Stamina"
-          },
-          {
-            "id": 4301,
-            "name": "Enchant Bracer - Minor Stamina"
+            "id": 13137,
+            "name": "Minor Wizard Oil"
           },
           {
             "id": 4352,
@@ -18153,110 +18103,162 @@
             "name": "Enchant Cloak - Minor Protection"
           },
           {
-            "id": 54213,
-            "name": "Dust to Motes"
+            "id": 4368,
+            "name": "Enchant 2H Weapon - Minor Impact"
+          },
+          {
+            "id": 4369,
+            "name": "Enchant 2H Weapon - Lesser Intellect"
+          },
+          {
+            "id": 4370,
+            "name": "Runed Silver Rod"
+          },
+          {
+            "id": 4399,
+            "name": "Enchant Chest - Stamina"
+          },
+          {
+            "id": 7316,
+            "name": "Disenchant"
+          },
+          {
+            "id": 7357,
+            "name": "Enchant 2H Weapon - Lesser Spirit"
+          },
+          {
+            "id": 4289,
+            "name": "Enchant Bracer - Inferior Stamina"
+          },
+          {
+            "id": 4290,
+            "name": "Enchant Chest - Inferior Stamina"
+          },
+          {
+            "id": 4291,
+            "name": "Runed Copper Rod"
+          },
+          {
+            "id": 4292,
+            "name": "Enchant Chest - Minor Absorption"
           },
           {
             "id": 4293,
             "name": "Enchant Bracer - Minor Deflect"
           },
           {
-            "id": 13137,
-            "name": "Minor Wizard Oil"
+            "id": 4297,
+            "name": "Enchant Chest - Minor Intellect"
           },
           {
-            "id": 4369,
-            "name": "Enchant 2H Weapon - Lesser Intellect"
+            "id": 4300,
+            "name": "Enchant Cloak - Minor Resistance"
+          },
+          {
+            "id": 4301,
+            "name": "Enchant Bracer - Minor Stamina"
+          },
+          {
+            "id": 52649,
+            "name": "Enchanted Lute"
+          },
+          {
+            "id": 54213,
+            "name": "Dust to Motes"
+          },
+          {
+            "id": 54214,
+            "name": "Novice's Practice Wand"
           }
         ],
         "Tailoring": [
           {
-            "id": 2359,
-            "name": "Bolt of Linen Cloth"
+            "id": 6576,
+            "name": "Simple Linen Pants"
           },
           {
             "id": 2408,
             "name": "Brown Linen Pants"
           },
           {
-            "id": 2376,
-            "name": "Bolt of Silk Cloth"
-          },
-          {
-            "id": 2381,
-            "name": "Heavy Woolen Gloves"
-          },
-          {
             "id": 2409,
             "name": "Brown Linen Shirt"
-          },
-          {
-            "id": 2367,
-            "name": "Reinforced Linen Cape"
-          },
-          {
-            "id": 2360,
-            "name": "Linen Cloak"
-          },
-          {
-            "id": 2373,
-            "name": "Woolen Boots"
-          },
-          {
-            "id": 2370,
-            "name": "Bolt of Woolen Cloth"
-          },
-          {
-            "id": 4001,
-            "name": "Linen Bag"
           },
           {
             "id": 4850,
             "name": "Azure Silk Hood"
           },
           {
-            "id": 4020,
-            "name": "Red Woolen Bag"
+            "id": 2359,
+            "name": "Bolt of Linen Cloth"
           },
           {
-            "id": 55367,
-            "name": "Woolen Reagent Bag"
+            "id": 2360,
+            "name": "Linen Cloak"
           },
           {
-            "id": 4021,
-            "name": "Lesser Wizard's Robe"
+            "id": 2367,
+            "name": "Reinforced Linen Cape"
           },
           {
-            "id": 4003,
-            "name": "Small Silk Pack"
+            "id": 2370,
+            "name": "Bolt of Woolen Cloth"
           },
           {
-            "id": 55483,
-            "name": "Fiery Slippers"
+            "id": 2373,
+            "name": "Woolen Boots"
           },
           {
-            "id": 2385,
-            "name": "Double-stitched Woolen Shoulders"
-          },
-          {
-            "id": 55424,
-            "name": "Novice Ardent's Sash"
-          },
-          {
-            "id": 52648,
-            "name": "Faction Banner"
+            "id": 2376,
+            "name": "Bolt of Silk Cloth"
           },
           {
             "id": 2378,
             "name": "Heavy Linen Gloves"
           },
           {
+            "id": 2381,
+            "name": "Heavy Woolen Gloves"
+          },
+          {
+            "id": 2385,
+            "name": "Double-stitched Woolen Shoulders"
+          },
+          {
+            "id": 4001,
+            "name": "Linen Bag"
+          },
+          {
             "id": 4002,
             "name": "Woolen Bag"
           },
           {
-            "id": 6576,
-            "name": "Simple Linen Pants"
+            "id": 4003,
+            "name": "Small Silk Pack"
+          },
+          {
+            "id": 4020,
+            "name": "Red Woolen Bag"
+          },
+          {
+            "id": 4021,
+            "name": "Lesser Wizard's Robe"
+          },
+          {
+            "id": 52648,
+            "name": "Faction Banner"
+          },
+          {
+            "id": 55424,
+            "name": "Novice Ardent's Sash"
+          },
+          {
+            "id": 55483,
+            "name": "Fiery Slippers"
+          },
+          {
+            "id": 55367,
+            "name": "Woolen Reagent Bag"
           }
         ]
       },
@@ -29932,7 +29934,9 @@
           "🗝️ **[The Deadmines](https://www.wowhead.com/forever/de/search?q=The%20Deadmines)** zum ersten Mal abgeschlossen",
           "🎖️ [Journeyman Alchemist](https://www.wowhead.com/forever/de/achievement=62012)",
           "🎖️ [Novice Spelunker](https://www.wowhead.com/forever/de/achievement=62031)",
-          "🎖️ [Journeyman Leatherworker](https://www.wowhead.com/forever/de/achievement=62024)"
+          "🎖️ [Journeyman Leatherworker](https://www.wowhead.com/forever/de/achievement=62024)",
+          "🎖️ [Journeyman Enchanter](https://www.wowhead.com/forever/de/achievement=62018)",
+          "🎖️ [Journeyman Tailor](https://www.wowhead.com/forever/de/achievement=62028)"
         ],
         "snap": {
           "class": "Paladin",
@@ -33120,7 +33124,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1795881270,
+  "saved_at": 1795882506,
   "weekly": {
     "baseline": {
       "eu:aldric-crowood": {
