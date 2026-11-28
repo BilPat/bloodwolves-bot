@@ -6226,7 +6226,7 @@
       },
       "ilvl": 19,
       "last_explored": "Stonetalon Mountains",
-      "last_login": 1795884099000,
+      "last_login": 1795884973000,
       "level": 29,
       "level_at": {
         "21": 1794866470,
@@ -6308,6 +6308,10 @@
           }
         ],
         "First Aid": [
+          {
+            "id": 4414,
+            "name": "Silk Bandage"
+          },
           {
             "id": 4417,
             "name": "Anti-Venom"
@@ -6642,6 +6646,11 @@
           "raw": 4504,
           "tier": 4
         },
+        "The Defilers": {
+          "name": "Neutral",
+          "raw": 0,
+          "tier": 3
+        },
         "Thunder Bluff": {
           "name": "Honored",
           "raw": 13985,
@@ -6658,7 +6667,7 @@
         "critters": 20,
         "deaths": 10,
         "drinks": 98,
-        "flights": 50,
+        "flights": 51,
         "food": 133,
         "health_potions": 32,
         "hearths": 37,
@@ -27273,7 +27282,7 @@
       },
       "ilvl": 23,
       "last_explored": "Dun Morogh",
-      "last_login": 1795835223000,
+      "last_login": 1795885604000,
       "level": 33,
       "level_at": {
         "18": 1795149590,
@@ -27657,7 +27666,7 @@
         },
         "Darnassus": {
           "name": "Honored",
-          "raw": 15853,
+          "raw": 15881,
           "tier": 5
         },
         "Gadgetzan": {
@@ -27667,12 +27676,12 @@
         },
         "Gnomeregan Exiles": {
           "name": "Friendly",
-          "raw": 7162,
+          "raw": 7272,
           "tier": 4
         },
         "Ironforge": {
           "name": "Friendly",
-          "raw": 8101,
+          "raw": 8128,
           "tier": 4
         },
         "Kirin Tor": {
@@ -27686,27 +27695,27 @@
           "tier": 3
         },
         "Stormwind": {
-          "name": "Friendly",
-          "raw": 8995,
-          "tier": 4
+          "name": "Honored",
+          "raw": 9022,
+          "tier": 5
         }
       },
       "spec": "Beast Mastery",
       "stats": {
-        "critters": 129,
-        "deaths": 37,
+        "critters": 132,
+        "deaths": 38,
         "drinks": 34,
-        "flights": 32,
-        "food": 54,
+        "flights": 33,
+        "food": 55,
         "health_potions": 14,
-        "hearths": 15,
-        "honorable_kills": 108,
-        "killing_blows": 2671,
+        "hearths": 16,
+        "honorable_kills": 110,
+        "killing_blows": 2720,
         "mana_potions": 1,
-        "mobs": 4411,
-        "quests": 251
+        "mobs": 4477,
+        "quests": 253
       },
-      "xp": 22169
+      "xp": 27876
     },
     "us:pwanage-ownage": {
       "achievements": {
@@ -28541,7 +28550,7 @@
       },
       "ilvl": 29,
       "last_explored": "Arathi Highlands",
-      "last_login": 1795877247000,
+      "last_login": 1795885595000,
       "level": 39,
       "level_at": {
         "31": 1794965196,
@@ -29079,7 +29088,7 @@
         },
         "Azeroth Commerce Authority": {
           "name": "Neutral",
-          "raw": 2350,
+          "raw": 2475,
           "tier": 3
         },
         "Bloodsail Buccaneers": {
@@ -29094,7 +29103,7 @@
         },
         "Darnassus": {
           "name": "Honored",
-          "raw": 17668,
+          "raw": 17756,
           "tier": 5
         },
         "Everlook": {
@@ -29114,12 +29123,12 @@
         },
         "Gnomeregan Exiles": {
           "name": "Friendly",
-          "raw": 8103,
+          "raw": 8135,
           "tier": 4
         },
         "Ironforge": {
           "name": "Honored",
-          "raw": 9102,
+          "raw": 9171,
           "tier": 5
         },
         "Kirin Tor": {
@@ -29144,25 +29153,25 @@
         },
         "Stormwind": {
           "name": "Honored",
-          "raw": 10930,
+          "raw": 10961,
           "tier": 5
         }
       },
       "spec": "Protection",
       "stats": {
-        "critters": 206,
-        "deaths": 32,
+        "critters": 210,
+        "deaths": 34,
         "drinks": 6,
-        "flights": 162,
-        "food": 228,
-        "health_potions": 50,
-        "hearths": 95,
-        "honorable_kills": 2,
-        "killing_blows": 3456,
-        "mobs": 8380,
-        "quests": 358
+        "flights": 164,
+        "food": 230,
+        "health_potions": 51,
+        "hearths": 97,
+        "honorable_kills": 4,
+        "killing_blows": 3499,
+        "mobs": 8464,
+        "quests": 361
       },
-      "xp": 15770
+      "xp": 20373
     },
     "us:whizz-aard": {
       "achievements": {
@@ -30075,6 +30084,20 @@
         "snap": {
           "class": "Rogue",
           "level": 22
+        }
+      },
+      "us:devil-latterday": {
+        "c": {
+          "name": "devil",
+          "region": "us",
+          "surname": "latterday"
+        },
+        "lines": [
+          "🤝 **Wohlwollend** bei Stormwind"
+        ],
+        "snap": {
+          "class": "Hunter",
+          "level": 33
         }
       },
       "us:steel-appeal": {
@@ -32095,8 +32118,8 @@
     }
   },
   "group_board": {
-    "last": "2026-11-27",
-    "message_id": "1575922809753051201"
+    "last": "2026-11-28",
+    "message_id": "1576284834454569182"
   },
   "officer_board": {
     "message_ids": [
@@ -33184,7 +33207,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1795884887,
+  "saved_at": 1795885990,
   "weekly": {
     "baseline": {
       "eu:aldric-crowood": {
