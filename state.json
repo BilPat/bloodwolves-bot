@@ -1835,7 +1835,13 @@
         "quality": "RARE",
         "slot": "Head"
       },
-      "boss_kills": {},
+      "boss_kills": {
+        "1092": {
+          "boss": "Archmage Arugal",
+          "count": 2,
+          "instance": "Shadowfang Keep"
+        }
+      },
       "class": "Paladin",
       "dungeons": {},
       "first_seen": 1795383606,
@@ -1871,23 +1877,32 @@
         "2870": {
           "name": "Shining Silver Breastplate",
           "quality": "RARE"
+        },
+        "6414": {
+          "name": "Seal of Sylvanas",
+          "quality": "RARE"
+        },
+        "872": {
+          "name": "Rockslicer",
+          "quality": "RARE"
         }
       },
       "ilvl": 22,
       "last_explored": "Teldrassil",
-      "last_login": 1795876038000,
-      "level": 26,
+      "last_login": 1795909618000,
+      "level": 27,
       "level_at": {
         "23": 1795383606,
         "25": 1795394361,
-        "26": 1795539292
+        "26": 1795539292,
+        "27": 1795910116
       },
       "professions": {
         "Blacksmithing": 139,
         "Cooking": 3,
         "First Aid": 120,
         "Fishing": 1,
-        "Mining": 143
+        "Mining": 145
       },
       "race": "Undead",
       "raids": {},
@@ -2110,6 +2125,14 @@
             "name": "Glowing Copper Boots"
           },
           {
+            "id": 54704,
+            "name": "Crusader's Chain Shirt"
+          },
+          {
+            "id": 54708,
+            "name": "Acolyte's Chain Leggings"
+          },
+          {
             "id": 54739,
             "name": "Crusader's Silvered Chain Leggings"
           },
@@ -2240,7 +2263,7 @@
         },
         "Darkspear Trolls": {
           "name": "Friendly",
-          "raw": 4806,
+          "raw": 4906,
           "tier": 4
         },
         "Durotar Supply and Logistics": {
@@ -2265,7 +2288,7 @@
         },
         "Orgrimmar": {
           "name": "Friendly",
-          "raw": 6887,
+          "raw": 6987,
           "tier": 4
         },
         "Powderfuse": {
@@ -2280,30 +2303,30 @@
         },
         "Thunder Bluff": {
           "name": "Friendly",
-          "raw": 4288,
+          "raw": 4388,
           "tier": 4
         },
         "Undercity": {
           "name": "Honored",
-          "raw": 15021,
+          "raw": 15421,
           "tier": 5
         }
       },
       "spec": "Retribution",
       "stats": {
-        "critters": 2,
-        "deaths": 11,
-        "drinks": 10,
-        "flights": 36,
-        "food": 12,
-        "health_potions": 11,
-        "hearths": 22,
-        "killing_blows": 1880,
-        "mana_potions": 1,
-        "mobs": 2040,
-        "quests": 218
+        "critters": 22,
+        "deaths": 16,
+        "drinks": 20,
+        "flights": 38,
+        "food": 15,
+        "health_potions": 15,
+        "hearths": 24,
+        "killing_blows": 2006,
+        "mana_potions": 4,
+        "mobs": 2340,
+        "quests": 221
       },
-      "xp": 16243
+      "xp": 18153
     },
     "eu:aru-tai": {
       "achievements": {
@@ -18534,6 +18557,7 @@
         "62015": "Journeyman Blacksmith",
         "62018": "Journeyman Enchanter",
         "62024": "Journeyman Leatherworker",
+        "62025": "Expert Leatherworker",
         "62028": "Journeyman Tailor",
         "728": "Explore Durotar",
         "846": "Explore Thousand Needles"
@@ -18558,7 +18582,7 @@
       },
       "ilvl": 5,
       "last_explored": "Thousand Needles",
-      "last_login": 1795890038000,
+      "last_login": 1795909425000,
       "level": 10,
       "level_at": {
         "10": 1795316059
@@ -22423,7 +22447,7 @@
       },
       "ilvl": 29,
       "last_explored": "Thousand Needles",
-      "last_login": 1795883713000,
+      "last_login": 1795909518000,
       "level": 40,
       "level_at": {
         "28": 1795369205,
@@ -22440,7 +22464,7 @@
         "Cooking": 4,
         "Fishing": 9,
         "Leatherworking": 166,
-        "Skinning": 250
+        "Skinning": 253
       },
       "race": "Tauren",
       "raids": {},
@@ -22766,13 +22790,13 @@
         },
         "Bloodsail Buccaneers": {
           "name": "Hated",
-          "raw": -7400,
+          "raw": -8900,
           "tier": 0
         },
         "Booty Bay": {
-          "name": "Neutral",
-          "raw": 2745,
-          "tier": 3
+          "name": "Friendly",
+          "raw": 3045,
+          "tier": 4
         },
         "Cenarion Circle": {
           "name": "Neutral",
@@ -22781,7 +22805,7 @@
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 9512,
+          "raw": 9768,
           "tier": 5
         },
         "Durotar Supply and Logistics": {
@@ -22796,12 +22820,12 @@
         },
         "Everlook": {
           "name": "Neutral",
-          "raw": 2545,
+          "raw": 2695,
           "tier": 3
         },
         "Gadgetzan": {
           "name": "Neutral",
-          "raw": 2545,
+          "raw": 2695,
           "tier": 3
         },
         "Gelkis Clan Centaur": {
@@ -22816,28 +22840,28 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 12576,
+          "raw": 12851,
           "tier": 5
         },
         "Powderfuse": {
           "name": "Neutral",
-          "raw": 2520,
+          "raw": 2670,
           "tier": 3
         },
         "Ratchet": {
           "name": "Friendly",
-          "raw": 4266,
+          "raw": 4416,
           "tier": 4
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 18630,
+          "raw": 18736,
           "tier": 5
         },
         "Undercity": {
-          "name": "Friendly",
-          "raw": 8937,
-          "tier": 4
+          "name": "Honored",
+          "raw": 9068,
+          "tier": 5
         }
       },
       "spec": "Feral Combat",
@@ -22845,17 +22869,17 @@
         "critters": 85,
         "deaths": 25,
         "drinks": 9,
-        "flights": 80,
+        "flights": 83,
         "food": 5,
         "health_potions": 22,
-        "hearths": 19,
+        "hearths": 20,
         "honorable_kills": 1,
-        "killing_blows": 3176,
+        "killing_blows": 3303,
         "mana_potions": 3,
-        "mobs": 4947,
-        "quests": 382
+        "mobs": 5074,
+        "quests": 397
       },
-      "xp": 327
+      "xp": 65668
     },
     "eu:radiesschen-z%C3%A4hler": {
       "achievements": {
@@ -27548,7 +27572,7 @@
       },
       "ilvl": null,
       "last_explored": "Durotar",
-      "last_login": 1795906557000,
+      "last_login": 1795909568000,
       "level": 24,
       "level_at": {
         "13": 1795719303,
@@ -27695,7 +27719,7 @@
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 9518,
+          "raw": 9562,
           "tier": 5
         },
         "Everlook": {
@@ -27710,7 +27734,7 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 13457,
+          "raw": 13501,
           "tier": 5
         },
         "Powderfuse": {
@@ -27725,12 +27749,12 @@
         },
         "Thunder Bluff": {
           "name": "Friendly",
-          "raw": 6357,
+          "raw": 6532,
           "tier": 4
         },
         "Undercity": {
           "name": "Neutral",
-          "raw": 2842,
+          "raw": 2886,
           "tier": 3
         }
       },
@@ -27739,15 +27763,15 @@
         "critters": 1,
         "deaths": 2,
         "drinks": 3,
-        "flights": 30,
+        "flights": 32,
         "food": 22,
         "health_potions": 11,
         "hearths": 12,
         "killing_blows": 1101,
         "mobs": 1631,
-        "quests": 178
+        "quests": 181
       },
-      "xp": 6266
+      "xp": 11266
     },
     "eu:zulka-seelenfluch": {
       "achievements": {
@@ -31163,6 +31187,20 @@
           "level": 39
         }
       },
+      "eu:lockendotter-bonechrusher": {
+        "c": {
+          "name": "Lockendotter",
+          "region": "eu",
+          "surname": "Bonechrusher"
+        },
+        "lines": [
+          "🎖️ [Expert Leatherworker](https://www.wowhead.com/forever/de/achievement=62025)"
+        ],
+        "snap": {
+          "class": "Warlock",
+          "level": 10
+        }
+      },
       "eu:mimisiku-meatshield": {
         "c": {
           "name": "Mimisiku",
@@ -31189,6 +31227,20 @@
         "snap": {
           "class": "Shaman",
           "level": 17
+        }
+      },
+      "eu:quantino-pralino": {
+        "c": {
+          "name": "Quantino",
+          "region": "eu",
+          "surname": "Pralino"
+        },
+        "lines": [
+          "🤝 **Wohlwollend** bei Unterstadt"
+        ],
+        "snap": {
+          "class": "Druid",
+          "level": 40
         }
       },
       "eu:radiesschen-z%C3%A4hler": {
@@ -32604,6 +32656,7 @@
     "Robes of the Disgraced Thane": "Robe des in Ungnade gefallenen Thans",
     "Robust Cloak of Strength": "Robuster Umhang der Stärke",
     "Robust Leggings of the Physician": "Robuste Gamaschen des Heilers",
+    "Rockslicer": "Steinschneider",
     "Rod of Molten Fire": "Rute des flüssigen Feuers",
     "Rogue": "Schurke",
     "Rotgrip Mantle": "Faulschnappers Mantel",
@@ -32792,6 +32845,7 @@
     "Slammed": "Zerschmettert",
     "Slayer's Cape": "Tötercape",
     "Slayer's Shoulder Pads": "Töterschulterpolster",
+    "Slicing": "Schneiden",
     "Slick Deviate Leggings": "Clevere Deviatgamaschen",
     "Slime-encrusted Pads": "Schleimüberzogene Polster",
     "Slitherwrap Girdle": "Schlitterwickelgurt",
@@ -34441,7 +34495,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1795909235,
+  "saved_at": 1795910120,
   "weekly": {
     "baseline": {
       "eu:aldric-crowood": {
