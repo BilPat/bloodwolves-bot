@@ -20414,6 +20414,11 @@
         "slot": "Chest"
       },
       "boss_kills": {
+        "1092": {
+          "boss": "Archmage Arugal",
+          "count": 1,
+          "instance": "Shadowfang Keep"
+        },
         "15027": {
           "boss": "Bazzalan",
           "count": 2,
@@ -20458,6 +20463,18 @@
           "name": "Mirror of Rath'mael",
           "quality": "RARE"
         },
+        "6320": {
+          "name": "Commander's Crest",
+          "quality": "RARE"
+        },
+        "6323": {
+          "name": "Baron's Scepter",
+          "quality": "RARE"
+        },
+        "6414": {
+          "name": "Seal of Sylvanas",
+          "quality": "RARE"
+        },
         "6459": {
           "name": "Savage Trodders",
           "quality": "RARE"
@@ -20465,8 +20482,8 @@
       },
       "ilvl": 17,
       "last_explored": null,
-      "last_login": 1795869650000,
-      "level": 28,
+      "last_login": 1795906990000,
+      "level": 29,
       "level_at": {
         "20": 1794866470,
         "21": 1794938124,
@@ -20475,14 +20492,15 @@
         "24": 1795214368,
         "25": 1795301667,
         "27": 1795822782,
-        "28": 1795869708
+        "28": 1795869708,
+        "29": 1795907657
       },
       "professions": {
         "Blacksmithing": 87,
-        "Cooking": 19,
+        "Cooking": 75,
         "First Aid": 157,
         "Fishing": 3,
-        "Mining": 109
+        "Mining": 111
       },
       "race": "Tauren",
       "raids": {},
@@ -20659,6 +20677,18 @@
             "name": "Roasted Boar Meat"
           },
           {
+            "id": 1538,
+            "name": "Coyote Steak"
+          },
+          {
+            "id": 1543,
+            "name": "Crab Cake"
+          },
+          {
+            "id": 3964,
+            "name": "Boiled Clams"
+          },
+          {
             "id": 4786,
             "name": "Herb Baked Egg"
           },
@@ -20763,7 +20793,7 @@
         },
         "Darkspear Trolls": {
           "name": "Friendly",
-          "raw": 5335,
+          "raw": 5491,
           "tier": 4
         },
         "Earthen Ring": {
@@ -20783,7 +20813,7 @@
         },
         "Orgrimmar": {
           "name": "Friendly",
-          "raw": 6666,
+          "raw": 6822,
           "tier": 4
         },
         "Powderfuse": {
@@ -20798,28 +20828,28 @@
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 10661,
+          "raw": 10980,
           "tier": 5
         },
         "Undercity": {
           "name": "Friendly",
-          "raw": 3691,
+          "raw": 4203,
           "tier": 4
         }
       },
-      "spec": "Fury",
+      "spec": "Protection",
       "stats": {
-        "critters": 35,
-        "deaths": 43,
-        "flights": 44,
-        "food": 40,
-        "health_potions": 41,
-        "hearths": 22,
-        "killing_blows": 1518,
-        "mobs": 2325,
-        "quests": 200
+        "critters": 43,
+        "deaths": 44,
+        "flights": 52,
+        "food": 45,
+        "health_potions": 45,
+        "hearths": 24,
+        "killing_blows": 1557,
+        "mobs": 2482,
+        "quests": 208
       },
-      "xp": 15038
+      "xp": 7778
     },
     "eu:nekrion-grabw%C3%A4chter": {
       "achievements": {},
@@ -27510,8 +27540,8 @@
       },
       "ilvl": null,
       "last_explored": "Durotar",
-      "last_login": 1795888117000,
-      "level": 23,
+      "last_login": 1795906557000,
+      "level": 24,
       "level_at": {
         "13": 1795719303,
         "14": 1795725596,
@@ -27520,12 +27550,13 @@
         "18": 1795808394,
         "21": 1795838124,
         "22": 1795860898,
-        "23": 1795888499
+        "23": 1795888499,
+        "24": 1795907657
       },
       "professions": {
-        "Cooking": 1,
-        "First Aid": 73,
-        "Mining": 28,
+        "Cooking": 80,
+        "First Aid": 137,
+        "Mining": 33,
         "Skinning": 150
       },
       "race": "Orc",
@@ -27537,19 +27568,51 @@
             "name": "Charred Wolf Meat"
           },
           {
+            "id": 1536,
+            "name": "Spiced Wolf Meat"
+          },
+          {
             "id": 1537,
             "name": "Roasted Boar Meat"
+          },
+          {
+            "id": 1538,
+            "name": "Coyote Steak"
+          },
+          {
+            "id": 1543,
+            "name": "Crab Cake"
+          },
+          {
+            "id": 1545,
+            "name": "Dry Pork Ribs"
+          },
+          {
+            "id": 3964,
+            "name": "Boiled Clams"
           },
           {
             "id": 4786,
             "name": "Herb Baked Egg"
           },
           {
+            "id": 5149,
+            "name": "Thistle Tea"
+          },
+          {
             "id": 52640,
             "name": "Basic Campfire"
+          },
+          {
+            "id": 54504,
+            "name": "Tasty Raptor Bites"
           }
         ],
         "First Aid": [
+          {
+            "id": 4417,
+            "name": "Anti-Venom"
+          },
           {
             "id": 1838,
             "name": "Linen Bandage"
@@ -27557,6 +27620,14 @@
           {
             "id": 1839,
             "name": "Heavy Linen Bandage"
+          },
+          {
+            "id": 1840,
+            "name": "Wool Bandage"
+          },
+          {
+            "id": 1841,
+            "name": "Heavy Wool Bandage"
           },
           {
             "id": 52641,
@@ -27569,6 +27640,18 @@
           {
             "id": 54192,
             "name": "Lesser Healing Potion"
+          },
+          {
+            "id": 54193,
+            "name": "Healing Potion"
+          },
+          {
+            "id": 55743,
+            "name": "Woolen Tourniquet"
+          },
+          {
+            "id": 55747,
+            "name": "Simple Poultice"
           }
         ],
         "Mining": [
@@ -27599,47 +27682,47 @@
       "reputations": {
         "Booty Bay": {
           "name": "Neutral",
-          "raw": 2112,
+          "raw": 2287,
           "tier": 3
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 9412,
+          "raw": 9518,
           "tier": 5
         },
         "Everlook": {
           "name": "Neutral",
-          "raw": 2112,
+          "raw": 2287,
           "tier": 3
         },
         "Gadgetzan": {
           "name": "Neutral",
-          "raw": 2112,
+          "raw": 2287,
           "tier": 3
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 13426,
+          "raw": 13457,
           "tier": 5
         },
         "Powderfuse": {
           "name": "Neutral",
-          "raw": 2112,
+          "raw": 2287,
           "tier": 3
         },
         "Ratchet": {
           "name": "Friendly",
-          "raw": 4125,
+          "raw": 4475,
           "tier": 4
         },
         "Thunder Bluff": {
           "name": "Friendly",
-          "raw": 6307,
+          "raw": 6357,
           "tier": 4
         },
         "Undercity": {
           "name": "Neutral",
-          "raw": 2811,
+          "raw": 2842,
           "tier": 3
         }
       },
@@ -27647,15 +27730,16 @@
       "stats": {
         "critters": 1,
         "deaths": 2,
-        "flights": 27,
-        "food": 14,
-        "health_potions": 8,
-        "hearths": 10,
-        "killing_blows": 1031,
-        "mobs": 1541,
-        "quests": 170
+        "drinks": 3,
+        "flights": 30,
+        "food": 22,
+        "health_potions": 11,
+        "hearths": 12,
+        "killing_blows": 1101,
+        "mobs": 1631,
+        "quests": 178
       },
-      "xp": 15178
+      "xp": 6266
     },
     "eu:zulka-seelenfluch": {
       "achievements": {
@@ -31071,6 +31155,20 @@
           "level": 39
         }
       },
+      "eu:mimisiku-meatshield": {
+        "c": {
+          "name": "Mimisiku",
+          "region": "eu",
+          "surname": "Meatshield"
+        },
+        "lines": [
+          "🛠️ **Kochkunst** auf 75"
+        ],
+        "snap": {
+          "class": "Warrior",
+          "level": 29
+        }
+      },
       "eu:pippilotta-viktualiah": {
         "c": {
           "name": "Pippilotta",
@@ -31114,6 +31212,22 @@
         "snap": {
           "class": "Mage",
           "level": 15
+        }
+      },
+      "eu:zugzug-graufuss": {
+        "c": {
+          "name": "Zugzug",
+          "rank_name": "Offizier",
+          "region": "eu",
+          "surname": "Graufuss"
+        },
+        "lines": [
+          "🛠️ **Kochkunst** auf 75",
+          "🛠️ **Erste Hilfe** auf 75"
+        ],
+        "snap": {
+          "class": "Rogue",
+          "level": 24
         }
       }
     },
@@ -31235,6 +31349,7 @@
     "Barkeeper's Cloak": "Barkeeper-Umhang",
     "Barkshell Tunic": "Rindenhüllentunika",
     "Barkskin Burrow": "Bau der Baumrindenfurbolgs",
+    "Baron's Scepter": "Szepter des Barons",
     "Battered Cloak": "Ramponierter Umhang",
     "Battered Leather Pants": "Ramponierte Lederhose",
     "Battering Hammer of the Owl": "Beulenhammer der Eule",
@@ -31264,6 +31379,7 @@
     "Belt of the Fang": "Gürtel des Giftzahns",
     "Belt of the People's Militia": "Gürtel der Volksmiliz",
     "Benediction": "Segnung",
+    "Benevolence": "Güte",
     "Bent Large Shield": "Gebogener großer Schild",
     "Berylline Pads": "Beryllpolster",
     "Bestial Swiftness": "Erhöhte Tiergeschwindigkeit",
@@ -32534,6 +32650,7 @@
     "Savage Fury": "Ungezähmte Wut",
     "Savage Trodders": "Wilde Treter",
     "Savannah Bracers": "Savannenarmschienen",
+    "Savannah Ring of the Bandit": "Savannenring des Banditen",
     "Scaled Cloak of Power": "Schuppenumhang der Macht",
     "Scaled Cloak of the Bandit": "Schuppenumhang des Banditen",
     "Scaled Leather Belt of the Boar": "Lederschuppengürtel des Ebers",
@@ -32731,6 +32848,7 @@
     "Staff": "Stab",
     "Staff of Orgrimmar": "Stab von Orgrimmar",
     "Staff of Westfall": "Stab von Westfall",
+    "Stalking Pants": "Pirsch-Hose",
     "Stamina": "Ausdauer",
     "Stamped Trousers": "Bedruckte Beinkleider",
     "Starlight Wrath": "Zorn des Sternenlichts",
@@ -34315,7 +34433,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1795906482,
+  "saved_at": 1795907658,
   "weekly": {
     "baseline": {
       "eu:aldric-crowood": {
