@@ -22807,6 +22807,142 @@
       },
       "xp": 5745
     },
+    "eu:rama-dingdong": {
+      "achievements": {},
+      "avatar": "https://render.worldofwarcraft.com/forever-eu/character/60/135507516-avatar.jpg",
+      "best_item": {
+        "id": 15932,
+        "ilvl": null,
+        "name": "Disciple's Stein of Frost Protection",
+        "quality": "UNCOMMON",
+        "slot": "Off Hand"
+      },
+      "boss_kills": {},
+      "class": "Warlock",
+      "dungeons": {},
+      "first_seen": 1795894772,
+      "gear": {},
+      "ilvl": null,
+      "last_explored": null,
+      "last_login": 1795894597000,
+      "level": 10,
+      "level_at": {
+        "10": 1795894772
+      },
+      "professions": {
+        "Alchemy": 9,
+        "Cooking": 1,
+        "First Aid": 48,
+        "Fishing": 1,
+        "Herbalism": 15
+      },
+      "race": "Undead",
+      "raids": {},
+      "recipes": {
+        "Alchemy": [
+          {
+            "id": 4178,
+            "name": "Elixir of Minor Defense"
+          },
+          {
+            "id": 54210,
+            "name": "Minor Arcane Elixir"
+          },
+          {
+            "id": 54211,
+            "name": "Elixir of Minor Force"
+          }
+        ],
+        "Cooking": [
+          {
+            "id": 1535,
+            "name": "Charred Wolf Meat"
+          },
+          {
+            "id": 1537,
+            "name": "Roasted Boar Meat"
+          },
+          {
+            "id": 4353,
+            "name": "Brilliant Smallfish"
+          },
+          {
+            "id": 4786,
+            "name": "Herb Baked Egg"
+          },
+          {
+            "id": 52640,
+            "name": "Basic Campfire"
+          }
+        ],
+        "First Aid": [
+          {
+            "id": 1838,
+            "name": "Linen Bandage"
+          },
+          {
+            "id": 52641,
+            "name": "First Aid Kit"
+          }
+        ],
+        "Fishing": [
+          {
+            "id": 4344,
+            "name": "Fishing"
+          }
+        ],
+        "Herbalism": [
+          {
+            "id": 54114,
+            "name": "Herbalism"
+          },
+          {
+            "id": 56960,
+            "name": "Herbalism"
+          }
+        ]
+      },
+      "reputations": {
+        "Argent Dawn": {
+          "name": "Neutral",
+          "raw": 350,
+          "tier": 3
+        },
+        "Darkspear Trolls": {
+          "name": "Neutral",
+          "raw": 2050,
+          "tier": 3
+        },
+        "Orgrimmar": {
+          "name": "Neutral",
+          "raw": 2050,
+          "tier": 3
+        },
+        "Thunder Bluff": {
+          "name": "Neutral",
+          "raw": 550,
+          "tier": 3
+        },
+        "Undercity": {
+          "name": "Friendly",
+          "raw": 6725,
+          "tier": 4
+        }
+      },
+      "spec": null,
+      "stats": {
+        "critters": 1,
+        "deaths": 11,
+        "drinks": 7,
+        "food": 8,
+        "health_potions": 2,
+        "hearths": 7,
+        "killing_blows": 248,
+        "mobs": 247,
+        "quests": 41
+      },
+      "xp": 4932
+    },
     "eu:rausmit-deviechers": {
       "achievements": {
         "61989": "Novice Hunter",
@@ -23261,6 +23397,7 @@
       "achievements": {
         "61502": "Novice Druid",
         "62012": "Journeyman Alchemist",
+        "728": "Explore Durotar",
         "847": "Explore Stonetalon Mountains",
         "855": "Explore Moonglade"
       },
@@ -23287,6 +23424,11 @@
           "boss": "Aku'mai",
           "count": 2,
           "instance": "Blackfathom Deeps"
+        },
+        "6139": {
+          "boss": "Charlga Razorflank",
+          "count": 1,
+          "instance": "Razorfen Kraul"
         },
         "63572": {
           "boss": "Shade of the Archmage",
@@ -23340,9 +23482,9 @@
         }
       },
       "ilvl": 23,
-      "last_explored": "Stonetalon Mountains",
-      "last_login": 1795630063000,
-      "level": 33,
+      "last_explored": "Durotar",
+      "last_login": 1795894449000,
+      "level": 34,
       "level_at": {
         "25": 1794866470,
         "26": 1794994743,
@@ -23352,7 +23494,8 @@
         "30": 1795351260,
         "31": 1795364128,
         "32": 1795459262,
-        "33": 1795630689
+        "33": 1795630689,
+        "34": 1795894772
       },
       "professions": {
         "Alchemy": 186,
@@ -23625,7 +23768,7 @@
         },
         "Darkspear Trolls": {
           "name": "Friendly",
-          "raw": 7345,
+          "raw": 7688,
           "tier": 4
         },
         "Durotar Supply and Logistics": {
@@ -23650,7 +23793,7 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 9370,
+          "raw": 9713,
           "tier": 5
         },
         "Powderfuse": {
@@ -23665,12 +23808,12 @@
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 14968,
+          "raw": 15462,
           "tier": 5
         },
         "Undercity": {
           "name": "Friendly",
-          "raw": 5663,
+          "raw": 6888,
           "tier": 4
         }
       },
@@ -23679,16 +23822,16 @@
         "critters": 20,
         "deaths": 27,
         "drinks": 15,
-        "flights": 56,
-        "food": 39,
+        "flights": 61,
+        "food": 42,
         "health_potions": 9,
-        "hearths": 34,
-        "killing_blows": 1686,
+        "hearths": 36,
+        "killing_blows": 1775,
         "mana_potions": 1,
-        "mobs": 2924,
-        "quests": 249
+        "mobs": 3277,
+        "quests": 263
       },
-      "xp": 10743
+      "xp": 35579
     },
     "eu:senor-nefando": {
       "achievements": {
@@ -26956,7 +27099,7 @@
       },
       "ilvl": 31,
       "last_explored": "Wetlands",
-      "last_login": 1795812204000,
+      "last_login": 1795894486000,
       "level": 36,
       "level_at": {
         "29": 1795218860,
@@ -27057,11 +27200,6 @@
         "Booty Bay": {
           "name": "Neutral",
           "raw": 500,
-          "tier": 3
-        },
-        "Brotherhood of the Horse": {
-          "name": "Neutral",
-          "raw": 1,
           "tier": 3
         },
         "Cenarion Circle": {
@@ -30065,6 +30203,22 @@
           "level": 16
         }
       },
+      "eu:redbully-badbully": {
+        "c": {
+          "name": "Redbully",
+          "rank_name": "Gildenmitglied",
+          "region": "eu",
+          "surname": "Badbully"
+        },
+        "lines": [
+          "🗝️ **[Kral von Razorfen](https://www.wowhead.com/forever/de/search?q=Kral%20von%20Razorfen)** zum ersten Mal abgeschlossen",
+          "🎖️ [Erkundet Durotar](https://www.wowhead.com/forever/de/achievement=728)"
+        ],
+        "snap": {
+          "class": "Druid",
+          "level": 34
+        }
+      },
       "eu:zugzug-graufuss": {
         "c": {
           "name": "Zugzug",
@@ -30135,6 +30289,7 @@
     "Accelerant": "Beschleuniger",
     "Acidproof Cloak": "Säurefester Umhang",
     "Acolyte's Robe": "Akolythenrobe",
+    "Acolyte's Shoes": "Akolythenschuhe",
     "Adept's Cloak": "Adepten-Umhang",
     "Aegis of the Scarlet Commander": "Aegis des Scharlachroten Kommandanten",
     "Affliction": "Gebrechen",
@@ -30581,6 +30736,7 @@
     "Disciple's Boots": "Jüngerstiefel",
     "Disciple's Bracers": "Jüngerarmschienen",
     "Disciple's Gloves": "Jüngerhandschuhe",
+    "Disciple's Stein of Frost Protection": "Jüngerbierkrug des Frostschutzes",
     "Discipline": "Disziplin",
     "Divine Favor": "Göttliche Gunst",
     "Divine Fury": "Göttlicher Furor",
@@ -30764,6 +30920,7 @@
     "Fire Hardened Hauberk": "Feuergehärtete Halsberge",
     "Fire Power": "Feuermacht",
     "Fire Resistance": "Feuerwiderstand",
+    "Fire Wand": "Feuerzauberstab",
     "Fireball": "Feuerball",
     "Firebelch": "Feuerrülps",
     "Firebelcher": "Feuerrülpser",
@@ -30820,6 +30977,8 @@
     "Foulfur Gloves": "Faulfellhandschuhe",
     "Frayed Bracers": "Ausgefranste Armschienen",
     "Frayed Gloves": "Ausgefranste Handschuhe",
+    "Frayed Pants": "Ausgefranste Hose",
+    "Frayed Robe": "Ausgefranste Robe",
     "Friendly": "Freundlich",
     "Frost Damage": "Frostschaden",
     "Frost Resistance": "Frostwiderstand",
@@ -31984,6 +32143,7 @@
     "World": "Welt",
     "World Honorable Kills": "Weltweite ehrenhafte Siege",
     "World Killing Blows": "Todesstöße weltweit",
+    "Worn Dagger": "Abgenutzter Dolch",
     "Worn Greatsword": "Abgenutztes Großschwert",
     "Worn Heater Shield": "Abgenutzter Langschild",
     "Worn Hide Cloak": "Abgenutzter Balgumhang",
@@ -32399,6 +32559,12 @@
       }
     },
     "eu:ragnar-lodhoof": {
+      "mounts": {
+        "3111": "Cerulean Prideclaw",
+        "3130": "Veteran Adventurer's Loyal Companion"
+      }
+    },
+    "eu:rama-dingdong": {
       "mounts": {
         "3111": "Cerulean Prideclaw",
         "3130": "Veteran Adventurer's Loyal Companion"
@@ -33212,7 +33378,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1795893939,
+  "saved_at": 1795894774,
   "weekly": {
     "baseline": {
       "eu:aldric-crowood": {
@@ -35364,6 +35530,16 @@
           "quests": 240
         },
         "xp": 5238
+      },
+      "eu:rama-dingdong": {
+        "achievements": 0,
+        "clears": {},
+        "epics": [],
+        "level": 1,
+        "professions": {},
+        "rep": {},
+        "stats": {},
+        "xp": 0
       },
       "eu:rausmit-deviechers": {
         "achievements": 3,
