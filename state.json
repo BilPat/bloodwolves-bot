@@ -4045,6 +4045,7 @@
         "61989": "Novice Hunter",
         "62003": "Novice Rogue",
         "62009": "Novice Warlock",
+        "62018": "Journeyman Enchanter",
         "62024": "Journeyman Leatherworker",
         "62031": "Novice Spelunker",
         "728": "Explore Durotar",
@@ -4076,6 +4077,11 @@
           "count": 1,
           "instance": "Wailing Caverns"
         },
+        "6137": {
+          "boss": "Aku'mai",
+          "count": 1,
+          "instance": "Blackfathom Deeps"
+        },
         "63571": {
           "boss": "Rath'mael",
           "count": 1,
@@ -4098,6 +4104,14 @@
           "name": "Staff of Orgrimmar",
           "quality": "RARE"
         },
+        "270032": {
+          "name": "Cultist's Armguards",
+          "quality": "RARE"
+        },
+        "273843": {
+          "name": "Fallenroot Longbow",
+          "quality": "RARE"
+        },
         "5404": {
           "name": "Serpent's Shoulders",
           "quality": "RARE"
@@ -4117,24 +4131,29 @@
       },
       "ilvl": null,
       "last_explored": "Durotar",
-      "last_login": 1795872799000,
-      "level": 26,
+      "last_login": 1795957785000,
+      "level": 27,
       "level_at": {
         "21": 1795806742,
         "24": 1795818303,
         "25": 1795858819,
-        "26": 1795873199
+        "26": 1795873199,
+        "27": 1795958043
       },
       "professions": {
-        "Cooking": 19,
-        "Enchanting": 60,
-        "First Aid": 75,
+        "Cooking": 109,
+        "Enchanting": 150,
+        "First Aid": 150,
         "Herbalism": 84
       },
       "race": "Orc",
       "raids": {},
       "recipes": {
         "Cooking": [
+          {
+            "id": 13344,
+            "name": "Smoked Sagefish"
+          },
           {
             "id": 1535,
             "name": "Charred Wolf Meat"
@@ -4148,18 +4167,78 @@
             "name": "Roasted Boar Meat"
           },
           {
+            "id": 1538,
+            "name": "Coyote Steak"
+          },
+          {
+            "id": 1543,
+            "name": "Crab Cake"
+          },
+          {
+            "id": 1545,
+            "name": "Dry Pork Ribs"
+          },
+          {
+            "id": 3931,
+            "name": "Dig Rat Stew"
+          },
+          {
+            "id": 4355,
+            "name": "Longjaw Mud Snapper"
+          },
+          {
+            "id": 4359,
+            "name": "Bristle Whisker Catfish"
+          },
+          {
+            "id": 3964,
+            "name": "Boiled Clams"
+          },
+          {
             "id": 4786,
             "name": "Herb Baked Egg"
           },
           {
             "id": 52640,
             "name": "Basic Campfire"
+          },
+          {
+            "id": 54504,
+            "name": "Tasty Raptor Bites"
           }
         ],
         "Enchanting": [
           {
+            "id": 4402,
+            "name": "Enchant Boots - Minor Stamina"
+          },
+          {
+            "id": 4404,
+            "name": "Enchant Boots - Minor Agility"
+          },
+          {
+            "id": 7422,
+            "name": "Enchant Shield - Lesser Spirit"
+          },
+          {
+            "id": 7425,
+            "name": "Enchant Bracer - Lesser Stamina"
+          },
+          {
+            "id": 7457,
+            "name": "Enchant Chest - Lesser Absorption"
+          },
+          {
+            "id": 7426,
+            "name": "Enchant Weapon - Lesser Striking"
+          },
+          {
             "id": 7999,
             "name": "Lesser Magic Wand"
+          },
+          {
+            "id": 8000,
+            "name": "Greater Magic Wand"
           },
           {
             "id": 13137,
@@ -4170,8 +4249,52 @@
             "name": "Enchant Chest - Lesser Stamina"
           },
           {
+            "id": 4362,
+            "name": "Enchant Cloak - Minor Protection"
+          },
+          {
+            "id": 4364,
+            "name": "Enchant Bracer - Minor Agility"
+          },
+          {
+            "id": 4367,
+            "name": "Enchant Weapon - Minor Striking"
+          },
+          {
+            "id": 4368,
+            "name": "Enchant 2H Weapon - Minor Impact"
+          },
+          {
+            "id": 4369,
+            "name": "Enchant 2H Weapon - Lesser Intellect"
+          },
+          {
+            "id": 4370,
+            "name": "Runed Silver Rod"
+          },
+          {
+            "id": 4399,
+            "name": "Enchant Chest - Stamina"
+          },
+          {
+            "id": 4401,
+            "name": "Enchant Cloak - Lesser Fire Resistance"
+          },
+          {
             "id": 7316,
             "name": "Disenchant"
+          },
+          {
+            "id": 7356,
+            "name": "Enchant Shield - Minor Stamina"
+          },
+          {
+            "id": 7357,
+            "name": "Enchant 2H Weapon - Lesser Spirit"
+          },
+          {
+            "id": 7377,
+            "name": "Enchant Cloak - Lesser Protection"
           },
           {
             "id": 4289,
@@ -4220,12 +4343,28 @@
         ],
         "First Aid": [
           {
+            "id": 4414,
+            "name": "Silk Bandage"
+          },
+          {
+            "id": 4417,
+            "name": "Anti-Venom"
+          },
+          {
             "id": 1838,
             "name": "Linen Bandage"
           },
           {
             "id": 1839,
             "name": "Heavy Linen Bandage"
+          },
+          {
+            "id": 1840,
+            "name": "Wool Bandage"
+          },
+          {
+            "id": 1841,
+            "name": "Heavy Wool Bandage"
           },
           {
             "id": 52641,
@@ -4238,6 +4377,18 @@
           {
             "id": 54192,
             "name": "Lesser Healing Potion"
+          },
+          {
+            "id": 54193,
+            "name": "Healing Potion"
+          },
+          {
+            "id": 55743,
+            "name": "Woolen Tourniquet"
+          },
+          {
+            "id": 55747,
+            "name": "Simple Poultice"
           }
         ],
         "Herbalism": [
@@ -4256,19 +4407,24 @@
         ]
       },
       "reputations": {
+        "Argent Dawn": {
+          "name": "Neutral",
+          "raw": 400,
+          "tier": 3
+        },
         "Booty Bay": {
           "name": "Neutral",
           "raw": 1183,
           "tier": 3
         },
         "Darkspear Trolls": {
-          "name": "Friendly",
-          "raw": 8832,
-          "tier": 4
+          "name": "Honored",
+          "raw": 9495,
+          "tier": 5
         },
         "Earthen Ring": {
           "name": "Neutral",
-          "raw": 0,
+          "raw": 300,
           "tier": 3
         },
         "Everlook": {
@@ -4283,7 +4439,7 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 12358,
+          "raw": 12758,
           "tier": 5
         },
         "Powderfuse": {
@@ -4298,13 +4454,13 @@
         },
         "Thunder Bluff": {
           "name": "Friendly",
-          "raw": 5567,
+          "raw": 5980,
           "tier": 4
         },
         "Undercity": {
-          "name": "Neutral",
-          "raw": 2918,
-          "tier": 3
+          "name": "Friendly",
+          "raw": 3131,
+          "tier": 4
         },
         "Warsong Outriders": {
           "name": "Neutral",
@@ -4316,18 +4472,18 @@
       "stats": {
         "critters": 42,
         "deaths": 20,
-        "drinks": 83,
-        "flights": 21,
-        "food": 57,
+        "drinks": 90,
+        "flights": 24,
+        "food": 62,
         "health_potions": 9,
         "hearths": 6,
         "honorable_kills": 94,
-        "killing_blows": 1545,
+        "killing_blows": 1632,
         "mana_potions": 1,
-        "mobs": 2092,
-        "quests": 148
+        "mobs": 2287,
+        "quests": 158
       },
-      "xp": 2729
+      "xp": 12238
     },
     "eu:blck-jck": {
       "achievements": {
@@ -21251,7 +21407,7 @@
       },
       "ilvl": 17,
       "last_explored": null,
-      "last_login": 1795906990000,
+      "last_login": 1795956857000,
       "level": 29,
       "level_at": {
         "20": 1794866470,
@@ -21626,7 +21782,7 @@
         "mobs": 2539,
         "quests": 212
       },
-      "xp": 7778
+      "xp": 24612
     },
     "eu:nekrion-grabw%C3%A4chter": {
       "achievements": {},
@@ -29687,6 +29843,7 @@
         "62012": "Journeyman Alchemist",
         "62013": "Expert Alchemist",
         "62031": "Novice Spelunker",
+        "761": "Explore Arathi Highlands",
         "780": "Explore Redridge Mountains",
         "841": "Explore Wetlands",
         "842": "Explore Teldrassil",
@@ -29814,8 +29971,8 @@
         }
       },
       "ilvl": 28,
-      "last_explored": "Wetlands",
-      "last_login": 1795922428000,
+      "last_explored": "Arathi Highlands",
+      "last_login": 1795957058000,
       "level": 36,
       "level_at": {
         "26": 1794965196,
@@ -29831,11 +29988,11 @@
         "36": 1795923142
       },
       "professions": {
-        "Alchemy": 227,
+        "Alchemy": 241,
         "Cooking": 190,
-        "First Aid": 202,
+        "First Aid": 219,
         "Fishing": 115,
-        "Herbalism": 239
+        "Herbalism": 248
       },
       "race": "Night Elf",
       "raids": {},
@@ -30166,6 +30323,10 @@
             "name": "Heavy Wool Bandage"
           },
           {
+            "id": 5767,
+            "name": "Mageweave Bandage"
+          },
+          {
             "id": 52641,
             "name": "First Aid Kit"
           },
@@ -30232,12 +30393,12 @@
         },
         "Bloodsail Buccaneers": {
           "name": "Hated",
-          "raw": -8525,
+          "raw": -8650,
           "tier": 0
         },
         "Booty Bay": {
           "name": "Neutral",
-          "raw": 900,
+          "raw": 925,
           "tier": 3
         },
         "Cenarion Circle": {
@@ -30247,27 +30408,27 @@
         },
         "Darnassus": {
           "name": "Honored",
-          "raw": 16475,
+          "raw": 16550,
           "tier": 5
         },
         "Everlook": {
           "name": "Neutral",
-          "raw": 700,
+          "raw": 712,
           "tier": 3
         },
         "Gadgetzan": {
           "name": "Neutral",
-          "raw": 800,
+          "raw": 812,
           "tier": 3
         },
         "Gnomeregan Exiles": {
           "name": "Friendly",
-          "raw": 8188,
+          "raw": 8263,
           "tier": 4
         },
         "Ironforge": {
           "name": "Friendly",
-          "raw": 7837,
+          "raw": 7912,
           "tier": 4
         },
         "Kirin Tor": {
@@ -30277,36 +30438,36 @@
         },
         "Powderfuse": {
           "name": "Neutral",
-          "raw": 700,
+          "raw": 712,
           "tier": 3
         },
         "Ratchet": {
           "name": "Neutral",
-          "raw": 700,
+          "raw": 712,
           "tier": 3
         },
         "Stormwind": {
           "name": "Honored",
-          "raw": 10832,
+          "raw": 11132,
           "tier": 5
         }
       },
       "spec": "Feral Combat",
       "stats": {
-        "critters": 69,
-        "deaths": 51,
-        "drinks": 131,
+        "critters": 71,
+        "deaths": 54,
+        "drinks": 133,
         "flights": 79,
-        "food": 76,
+        "food": 79,
         "health_potions": 73,
         "hearths": 32,
         "honorable_kills": 5,
-        "killing_blows": 1374,
+        "killing_blows": 1421,
         "mana_potions": 62,
-        "mobs": 4428,
-        "quests": 332
+        "mobs": 4517,
+        "quests": 339
       },
-      "xp": 3297
+      "xp": 37230
     },
     "us:steel-appeal": {
       "achievements": {
@@ -31968,6 +32129,24 @@
           "level": 57
         }
       },
+      "eu:beast-eye": {
+        "c": {
+          "name": "Beast",
+          "region": "eu",
+          "surname": "Eye"
+        },
+        "lines": [
+          "🛠️ **Kochkunst** auf 75",
+          "🛠️ **Verzauberkunst** auf 150",
+          "🛠️ **Erste Hilfe** auf 150",
+          "🤝 **Wohlwollend** bei Darkspear",
+          "🎖️ [Journeyman Enchanter](https://www.wowhead.com/forever/de/achievement=62018)"
+        ],
+        "snap": {
+          "class": "Hunter",
+          "level": 27
+        }
+      },
       "eu:blck-jck": {
         "c": {
           "name": "Blck",
@@ -32244,11 +32423,12 @@
         },
         "lines": [
           "🛠️ **Alchemie** auf 225",
-          "🎖️ [Expert Alchemist](https://www.wowhead.com/forever/de/achievement=62013)"
+          "🎖️ [Expert Alchemist](https://www.wowhead.com/forever/de/achievement=62013)",
+          "🎖️ [Erkundet Arathihochland](https://www.wowhead.com/forever/de/achievement=761)"
         ],
         "snap": {
           "class": "Druid",
-          "level": 35
+          "level": 36
         }
       }
     },
@@ -35478,7 +35658,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1795956939,
+  "saved_at": 1795958045,
   "weekly": {
     "baseline": {
       "eu:aldric-crowood": {
