@@ -14834,6 +14834,11 @@
         "slot": "Head"
       },
       "boss_kills": {
+        "1092": {
+          "boss": "Archmage Arugal",
+          "count": 1,
+          "instance": "Shadowfang Keep"
+        },
         "15027": {
           "boss": "Bazzalan",
           "count": 1,
@@ -14886,6 +14891,10 @@
           "name": "Serpent's Shoulders",
           "quality": "RARE"
         },
+        "6340": {
+          "name": "Fenrus' Hide",
+          "quality": "RARE"
+        },
         "6449": {
           "name": "Glowing Lizardscale Cloak",
           "quality": "RARE"
@@ -14897,18 +14906,19 @@
       },
       "ilvl": null,
       "last_explored": "Mulgore",
-      "last_login": 1795951934000,
-      "level": 22,
+      "last_login": 1795956315000,
+      "level": 23,
       "level_at": {
         "20": 1795912769,
-        "22": 1795952373
+        "22": 1795952373,
+        "23": 1795956938
       },
       "professions": {
         "Cooking": 72,
         "First Aid": 80,
         "Fishing": 16,
         "Leatherworking": 120,
-        "Skinning": 164
+        "Skinning": 171
       },
       "race": "Tauren",
       "raids": {},
@@ -15161,12 +15171,20 @@
             "name": "Totemic Leather Hood"
           },
           {
+            "id": 55174,
+            "name": "Defender's Leather Pants"
+          },
+          {
             "id": 55184,
             "name": "Forceful Medium Armor Kit"
           },
           {
             "id": 55185,
             "name": "Mystic Medium Armor Kit"
+          },
+          {
+            "id": 55194,
+            "name": "Totemic Leather Armor"
           },
           {
             "id": 55204,
@@ -15204,7 +15222,7 @@
         },
         "Darkspear Trolls": {
           "name": "Friendly",
-          "raw": 3932,
+          "raw": 3957,
           "tier": 4
         },
         "Durotar Supply and Logistics": {
@@ -15224,7 +15242,7 @@
         },
         "Orgrimmar": {
           "name": "Friendly",
-          "raw": 4945,
+          "raw": 4970,
           "tier": 4
         },
         "Powderfuse": {
@@ -15239,29 +15257,29 @@
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 10155,
+          "raw": 10180,
           "tier": 5
         },
         "Undercity": {
           "name": "Neutral",
-          "raw": 2295,
+          "raw": 2395,
           "tier": 3
         }
       },
       "spec": "Enhancement",
       "stats": {
-        "critters": 17,
+        "critters": 23,
         "deaths": 2,
-        "drinks": 19,
+        "drinks": 21,
         "flights": 16,
-        "food": 40,
+        "food": 41,
         "health_potions": 17,
-        "hearths": 9,
-        "killing_blows": 1062,
-        "mobs": 1448,
-        "quests": 131
+        "hearths": 10,
+        "killing_blows": 1112,
+        "mobs": 1579,
+        "quests": 132
       },
-      "xp": 18232
+      "xp": 3706
     },
     "eu:keta-f%C3%A4se": {
       "achievements": {
@@ -21247,11 +21265,11 @@
         "29": 1795907657
       },
       "professions": {
-        "Blacksmithing": 87,
+        "Blacksmithing": 90,
         "Cooking": 75,
-        "First Aid": 157,
-        "Fishing": 3,
-        "Mining": 111
+        "First Aid": 167,
+        "Fishing": 6,
+        "Mining": 116
       },
       "race": "Tauren",
       "raids": {},
@@ -21354,6 +21372,10 @@
             "name": "Bronze Mace"
           },
           {
+            "id": 1650,
+            "name": "Bronze Axe"
+          },
+          {
             "id": 1651,
             "name": "Copper Axe"
           },
@@ -21434,6 +21456,10 @@
           {
             "id": 1543,
             "name": "Crab Cake"
+          },
+          {
+            "id": 4353,
+            "name": "Brilliant Smallfish"
           },
           {
             "id": 3964,
@@ -21544,7 +21570,7 @@
         },
         "Darkspear Trolls": {
           "name": "Friendly",
-          "raw": 5491,
+          "raw": 5591,
           "tier": 4
         },
         "Earthen Ring": {
@@ -21564,7 +21590,7 @@
         },
         "Orgrimmar": {
           "name": "Friendly",
-          "raw": 6822,
+          "raw": 6922,
           "tier": 4
         },
         "Powderfuse": {
@@ -21579,12 +21605,12 @@
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 10980,
+          "raw": 11380,
           "tier": 5
         },
         "Undercity": {
           "name": "Friendly",
-          "raw": 4203,
+          "raw": 4303,
           "tier": 4
         }
       },
@@ -21592,13 +21618,13 @@
       "stats": {
         "critters": 43,
         "deaths": 44,
-        "flights": 52,
+        "flights": 53,
         "food": 45,
         "health_potions": 45,
         "hearths": 24,
-        "killing_blows": 1557,
-        "mobs": 2482,
-        "quests": 208
+        "killing_blows": 1592,
+        "mobs": 2539,
+        "quests": 212
       },
       "xp": 7778
     },
@@ -33773,6 +33799,7 @@
     "Shining Mithril Gauntlet": "Glänzende Mithrilstulpen",
     "Shining Silver Breastplate": "Leuchtende silberne Brustplatte",
     "Shinkicker Boots": "Schienbeintreter-Stiefel",
+    "Shiny Bauble": "Glänzendes Schmuckstück",
     "Shirt": "Hemd",
     "Shoulder": "Schulter",
     "Shoulders": "Schultern",
@@ -35451,7 +35478,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1795956164,
+  "saved_at": 1795956939,
   "weekly": {
     "baseline": {
       "eu:aldric-crowood": {
