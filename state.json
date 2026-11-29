@@ -13902,18 +13902,19 @@
       "gear": {},
       "ilvl": null,
       "last_explored": null,
-      "last_login": 1795906014000,
-      "level": 15,
+      "last_login": 1795992264000,
+      "level": 16,
       "level_at": {
         "14": 1795904001,
-        "15": 1795906481
+        "15": 1795906481,
+        "16": 1795992910
       },
       "professions": {
         "Blacksmithing": 73,
         "Cooking": 21,
         "First Aid": 50,
         "Fishing": 1,
-        "Mining": 61
+        "Mining": 63
       },
       "race": "Undead",
       "raids": {},
@@ -14009,22 +14010,22 @@
         },
         "Darkspear Trolls": {
           "name": "Neutral",
-          "raw": 2472,
+          "raw": 2660,
           "tier": 3
         },
         "Orgrimmar": {
           "name": "Neutral",
-          "raw": 2472,
+          "raw": 2810,
           "tier": 3
         },
         "Thunder Bluff": {
           "name": "Neutral",
-          "raw": 972,
+          "raw": 1085,
           "tier": 3
         },
         "Undercity": {
           "name": "Honored",
-          "raw": 10850,
+          "raw": 11150,
           "tier": 5
         }
       },
@@ -14037,11 +14038,11 @@
         "food": 2,
         "health_potions": 3,
         "hearths": 6,
-        "killing_blows": 491,
-        "mobs": 524,
-        "quests": 105
+        "killing_blows": 565,
+        "mobs": 656,
+        "quests": 117
       },
-      "xp": 11960
+      "xp": 6554
     },
     "eu:h%C3%A4uptling-blutmacht": {
       "achievements": {
@@ -33566,7 +33567,7 @@
       },
       "ilvl": 29,
       "last_explored": "Arathi Highlands",
-      "last_login": 1795978660000,
+      "last_login": 1795992082000,
       "level": 40,
       "level_at": {
         "31": 1794965196,
@@ -33584,8 +33585,8 @@
         "Blacksmithing": 169,
         "Cooking": 300,
         "First Aid": 225,
-        "Fishing": 232,
-        "Mining": 243
+        "Fishing": 234,
+        "Mining": 244
       },
       "race": "Night Elf",
       "raids": {},
@@ -34144,7 +34145,7 @@
         },
         "Darnassus": {
           "name": "Honored",
-          "raw": 17806,
+          "raw": 17950,
           "tier": 5
         },
         "Everlook": {
@@ -34164,12 +34165,12 @@
         },
         "Gnomeregan Exiles": {
           "name": "Friendly",
-          "raw": 8185,
+          "raw": 8310,
           "tier": 4
         },
         "Ironforge": {
           "name": "Honored",
-          "raw": 9221,
+          "raw": 9365,
           "tier": 5
         },
         "Kirin Tor": {
@@ -34194,25 +34195,25 @@
         },
         "Stormwind": {
           "name": "Honored",
-          "raw": 11161,
+          "raw": 11623,
           "tier": 5
         }
       },
       "spec": "Protection",
       "stats": {
-        "critters": 216,
+        "critters": 222,
         "deaths": 34,
-        "drinks": 10,
-        "flights": 171,
-        "food": 238,
-        "health_potions": 51,
-        "hearths": 101,
+        "drinks": 12,
+        "flights": 175,
+        "food": 244,
+        "health_potions": 52,
+        "hearths": 103,
         "honorable_kills": 4,
-        "killing_blows": 3608,
-        "mobs": 8808,
-        "quests": 366
+        "killing_blows": 3690,
+        "mobs": 9084,
+        "quests": 373
       },
-      "xp": 4379
+      "xp": 47929
     },
     "us:whizz-aard": {
       "achievements": {
@@ -35055,6 +35056,20 @@
           "class": "Paladin",
           "level": 51
         }
+      },
+      "us:steel-appeal": {
+        "c": {
+          "name": "steel",
+          "region": "us",
+          "surname": "appeal"
+        },
+        "lines": [
+          "Neues Reittier: **[Gestreifter Frostsäbler](https://www.wowhead.com/forever/de/search?q=Gestreifter%20Frosts%C3%A4bler)**"
+        ],
+        "snap": {
+          "class": "Warrior",
+          "level": 40
+        }
       }
     },
     "last": "2026-11-29"
@@ -35878,6 +35893,7 @@
     "Greenstone Talisman of Agility": "Grünsteintalisman der Beweglichkeit",
     "Greenweave Bracers of the Owl": "Grünzwirnarmschienen der Eule",
     "Greenweave Bracers of the Whale": "Grünzwirnarmschienen des Wals",
+    "Greenweave Cloak of Strength": "Grünzwirnumhang der Stärke",
     "Greenweave Leggings of the Sorcerer": "Grünzwirngamaschen des Zauberers",
     "Greenweave Robe of the Whale": "Grünzwirnrobe des Wals",
     "Grimlok's Charge": "Grimloks Attacke",
@@ -35890,7 +35906,9 @@
     "Grizzly Gloves": "Grizzly-Handschuhe",
     "Grizzly Pants of Intellect": "Grizzly-Hose der Intelligenz",
     "Grove Scoundrel's Shirt": "Hemd des Hainschufts",
+    "Grunt's Belt of Strength": "Grunzergürtel der Stärke",
     "Grunt's Belt of the Boar": "Grunzergürtel des Ebers",
+    "Grunt's Bracers of the Gorilla": "Grunzerarmschienen des Gorillas",
     "Grunt's Handwraps of the Boar": "Grunzerhandlappen des Ebers",
     "Grunt's Legguards of Stamina": "Grunzerbeinschützer der Ausdauer",
     "Grunt's Pauldrons of Stamina": "Grunzerschulterstücke der Ausdauer",
@@ -36310,6 +36328,7 @@
     "Outrunner's Cloak of the Whale": "Kundschafter-Umhang des Wals",
     "Outrunner's Gloves of the Gorilla": "Kundschafter-Handschuhe des Gorillas",
     "Outrunner's Legguards of the Eagle": "Kundschafter-Beinschützer des Adlers",
+    "Outrunner's Slippers of Strength": "Kundschafter-Schuhe der Stärke",
     "Overlord Wyrmthalak": "Oberanführer Wyrmthalak",
     "Overlord Wyrmthalak kills (Lower Blackrock Spire)": "Siege über Oberanführer Wyrmthalak (Untere Schwarzfelsspitze)",
     "Overlord's Vambraces of Stamina": "Oberherrenunterarmschienen der Ausdauer",
@@ -36778,6 +36797,7 @@
     "Strength": "Stärke",
     "Stretched Leather Trousers": "Gedehnte Lederbeinkleider",
     "Striking Staff": "Schlagstab",
+    "Striped Frostsaber": "Gestreifter Frostsäbler",
     "Stromgarde Cuffs": "Manschetten von Stromgarde",
     "Strong Fishing Pole": "Starke Angel",
     "Strongly Scented Hood": "Intensiv duftende Kapuze",
@@ -37612,6 +37632,7 @@
     },
     "us:steel-appeal": {
       "mounts": {
+        "26": "Striped Frostsaber",
         "3111": "Cerulean Prideclaw",
         "3130": "Veteran Adventurer's Loyal Companion"
       }
@@ -38434,7 +38455,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1795991971,
+  "saved_at": 1795992912,
   "weekly": {
     "baseline": {
       "eu:aldric-crowood": {
