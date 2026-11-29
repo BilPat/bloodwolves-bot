@@ -4049,6 +4049,7 @@
         "62003": "Novice Rogue",
         "62009": "Novice Warlock",
         "62018": "Journeyman Enchanter",
+        "62019": "Expert Enchanter",
         "62021": "Journeyman Engineer",
         "62024": "Journeyman Leatherworker",
         "62031": "Novice Spelunker",
@@ -4139,7 +4140,7 @@
       },
       "ilvl": null,
       "last_explored": "Durotar",
-      "last_login": 1795984341000,
+      "last_login": 1795988256000,
       "level": 28,
       "level_at": {
         "21": 1795806742,
@@ -4151,7 +4152,7 @@
       },
       "professions": {
         "Cooking": 109,
-        "Enchanting": 170,
+        "Enchanting": 225,
         "First Aid": 150,
         "Herbalism": 85
       },
@@ -4226,6 +4227,14 @@
             "name": "Enchant Boots - Minor Agility"
           },
           {
+            "id": 7522,
+            "name": "Enchant Bracer - Strength"
+          },
+          {
+            "id": 7523,
+            "name": "Enchant Chest - Greater Intellect"
+          },
+          {
             "id": 7422,
             "name": "Enchant Shield - Lesser Spirit"
           },
@@ -4256,6 +4265,10 @@
           {
             "id": 7502,
             "name": "Runed Golden Rod"
+          },
+          {
+            "id": 7508,
+            "name": "Enchant Boots - Lesser Stamina"
           },
           {
             "id": 7426,
@@ -4495,7 +4508,7 @@
         },
         "The Defilers": {
           "name": "Neutral",
-          "raw": 370,
+          "raw": 500,
           "tier": 3
         },
         "Thunder Bluff": {
@@ -4512,26 +4525,21 @@
           "name": "Neutral",
           "raw": 360,
           "tier": 3
-        },
-        "Windshapers": {
-          "name": "Neutral",
-          "raw": 0,
-          "tier": 3
         }
       },
       "spec": "Marksmanship",
       "stats": {
         "critters": 46,
         "deaths": 38,
-        "drinks": 103,
-        "flights": 24,
-        "food": 80,
-        "health_potions": 15,
-        "hearths": 7,
-        "honorable_kills": 213,
-        "killing_blows": 1769,
+        "drinks": 105,
+        "flights": 25,
+        "food": 83,
+        "health_potions": 16,
+        "hearths": 8,
+        "honorable_kills": 277,
+        "killing_blows": 1779,
         "mana_potions": 2,
-        "mobs": 2403,
+        "mobs": 2411,
         "quests": 167
       },
       "xp": 8592
@@ -16953,7 +16961,7 @@
       },
       "ilvl": 35,
       "last_explored": "Durotar",
-      "last_login": 1795985121000,
+      "last_login": 1795987687000,
       "level": 42,
       "level_at": {
         "25": 1794866470,
@@ -30120,7 +30128,7 @@
       },
       "ilvl": null,
       "last_explored": "Durotar",
-      "last_login": 1795975929000,
+      "last_login": 1795988076000,
       "level": 25,
       "level_at": {
         "25": 1795983333
@@ -30366,7 +30374,7 @@
         },
         "Darkspear Trolls": {
           "name": "Friendly",
-          "raw": 3846,
+          "raw": 3871,
           "tier": 4
         },
         "Durotar Supply and Logistics": {
@@ -30376,7 +30384,7 @@
         },
         "Earthen Ring": {
           "name": "Neutral",
-          "raw": 600,
+          "raw": 700,
           "tier": 3
         },
         "Everlook": {
@@ -30396,7 +30404,7 @@
         },
         "Orgrimmar": {
           "name": "Friendly",
-          "raw": 5972,
+          "raw": 5978,
           "tier": 4
         },
         "Powderfuse": {
@@ -30411,12 +30419,12 @@
         },
         "Thunder Bluff": {
           "name": "Friendly",
-          "raw": 5946,
+          "raw": 5952,
           "tier": 4
         },
         "Undercity": {
           "name": "Neutral",
-          "raw": 2208,
+          "raw": 2215,
           "tier": 3
         },
         "Windshapers": {
@@ -30430,15 +30438,15 @@
         "critters": 51,
         "deaths": 27,
         "drinks": 3,
-        "flights": 75,
+        "flights": 79,
         "food": 13,
         "health_potions": 12,
-        "hearths": 23,
-        "killing_blows": 1956,
-        "mobs": 2949,
-        "quests": 206
+        "hearths": 24,
+        "killing_blows": 1967,
+        "mobs": 2960,
+        "quests": 207
       },
-      "xp": 8776
+      "xp": 10472
     },
     "eu:vlad-impalar": {
       "achievements": {
@@ -31858,7 +31866,7 @@
       },
       "ilvl": 31,
       "last_explored": "Wetlands",
-      "last_login": 1795916254000,
+      "last_login": 1795988227000,
       "level": 36,
       "level_at": {
         "29": 1795218860,
@@ -31968,7 +31976,7 @@
         },
         "Darnassus": {
           "name": "Friendly",
-          "raw": 7802,
+          "raw": 7827,
           "tier": 4
         },
         "Everlook": {
@@ -31983,7 +31991,7 @@
         },
         "Gnomeregan Exiles": {
           "name": "Friendly",
-          "raw": 6157,
+          "raw": 6182,
           "tier": 4
         },
         "High Order": {
@@ -31993,7 +32001,7 @@
         },
         "Ironforge": {
           "name": "Friendly",
-          "raw": 7896,
+          "raw": 7921,
           "tier": 4
         },
         "Kirin Tor": {
@@ -32018,7 +32026,7 @@
         },
         "Stormwind": {
           "name": "Friendly",
-          "raw": 8771,
+          "raw": 8871,
           "tier": 4
         },
         "Wildhammer Clan": {
@@ -32039,9 +32047,9 @@
         "killing_blows": 2438,
         "mana_potions": 4,
         "mobs": 4209,
-        "quests": 340
+        "quests": 341
       },
-      "xp": 38603
+      "xp": 41753
     },
     "us:devil-latterday": {
       "achievements": {
@@ -34931,6 +34939,21 @@
   },
   "daily_digest": {
     "items": {
+      "eu:beast-eye": {
+        "c": {
+          "name": "Beast",
+          "region": "eu",
+          "surname": "Eye"
+        },
+        "lines": [
+          "🛠️ **Verzauberkunst** auf 225",
+          "🎖️ [Expert Enchanter](https://www.wowhead.com/forever/de/achievement=62019)"
+        ],
+        "snap": {
+          "class": "Hunter",
+          "level": 28
+        }
+      },
       "eu:freya-graufuss": {
         "c": {
           "name": "Freya",
@@ -36167,6 +36190,7 @@
     "Mutanus the Devourer kills (Wailing Caverns)": "Siege über Mutanus den Verschlinger (Höhlen des Wehklagens)",
     "Mutinous Cuffs": "Meuterermanschetten",
     "Mystic Heavy Armor Kit": "Mystisches schweres Rüstungsset",
+    "Mystic Medium Armor Kit": "Mystisches mittleres Rüstungsset",
     "Mystic Shawl": "Mystikerschal",
     "Mystic Thick Armor Kit": "Mystisches dickes Rüstungsset",
     "Mystic's Belt": "Mystikergürtel",
@@ -36484,6 +36508,7 @@
     "Scarlet Monastery": "Scharlachrotes Kloster",
     "Scarlet Retribution": "Scharlachrote Vergeltung",
     "Scarlet Wristguards": "Scharlachroter Handgelenksschutz",
+    "Scatter Shot": "Streuschuss",
     "Scorching Sash": "Versengerschärpe",
     "Scorching Wand": "Zauberstab des Versengens",
     "Scouting Gloves of the Monkey": "Späherhandschuhe des Affen",
@@ -38350,7 +38375,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1795987545,
+  "saved_at": 1795988421,
   "weekly": {
     "baseline": {
       "eu:aldric-crowood": {
