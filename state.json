@@ -1883,6 +1883,7 @@
       "achievements": {
         "61997": "Novice Paladin",
         "62000": "Novice Priest",
+        "62015": "Journeyman Blacksmith",
         "769": "Explore Silverpine Forest",
         "776": "Explore Elwynn Forest",
         "780": "Explore Redridge Mountains",
@@ -1912,6 +1913,10 @@
           "name": "Thorbia's Gauntlets",
           "quality": "RARE"
         },
+        "13124": {
+          "name": "Ravasaur Scale Boots",
+          "quality": "RARE"
+        },
         "13131": {
           "name": "Sparkleshell Mantle",
           "quality": "RARE"
@@ -1924,8 +1929,16 @@
           "name": "Veteran's Silvered Chain Helm",
           "quality": "RARE"
         },
+        "250556": {
+          "name": "Officer's Belt",
+          "quality": "RARE"
+        },
         "250620": {
           "name": "Gemmed Copper Boots",
+          "quality": "RARE"
+        },
+        "267369": {
+          "name": "Wolfsbane",
           "quality": "RARE"
         },
         "286977": {
@@ -1951,20 +1964,21 @@
       },
       "ilvl": 22,
       "last_explored": "Teldrassil",
-      "last_login": 1795909618000,
-      "level": 27,
+      "last_login": 1795994783000,
+      "level": 30,
       "level_at": {
         "23": 1795383606,
         "25": 1795394361,
         "26": 1795539292,
-        "27": 1795910116
+        "27": 1795910116,
+        "30": 1795995630
       },
       "professions": {
-        "Blacksmithing": 139,
+        "Blacksmithing": 151,
         "Cooking": 3,
         "First Aid": 120,
         "Fishing": 1,
-        "Mining": 145
+        "Mining": 156
       },
       "race": "Undead",
       "raids": {},
@@ -2147,6 +2161,10 @@
             "name": "Pearl-handled Dagger"
           },
           {
+            "id": 3975,
+            "name": "Silvered Bronze Breastplate"
+          },
+          {
             "id": 4910,
             "name": "Copper Dagger"
           },
@@ -2201,6 +2219,26 @@
           {
             "id": 54740,
             "name": "Veteran's Silvered Chain Helm"
+          },
+          {
+            "id": 54768,
+            "name": "Officer's Belt"
+          },
+          {
+            "id": 54769,
+            "name": "Sentinel's Belt"
+          },
+          {
+            "id": 54770,
+            "name": "Warder's Belt"
+          },
+          {
+            "id": 54771,
+            "name": "Prefect's Belt"
+          },
+          {
+            "id": 54772,
+            "name": "Justicar's Belt"
           },
           {
             "id": 54212,
@@ -2325,7 +2363,7 @@
         },
         "Darkspear Trolls": {
           "name": "Friendly",
-          "raw": 4906,
+          "raw": 5718,
           "tier": 4
         },
         "Durotar Supply and Logistics": {
@@ -2335,7 +2373,7 @@
         },
         "Earthen Ring": {
           "name": "Neutral",
-          "raw": 200,
+          "raw": 550,
           "tier": 3
         },
         "Everlook": {
@@ -2350,7 +2388,7 @@
         },
         "Orgrimmar": {
           "name": "Friendly",
-          "raw": 6987,
+          "raw": 8268,
           "tier": 4
         },
         "Powderfuse": {
@@ -2363,32 +2401,42 @@
           "raw": 1539,
           "tier": 3
         },
+        "The Defilers": {
+          "name": "Neutral",
+          "raw": 0,
+          "tier": 3
+        },
         "Thunder Bluff": {
           "name": "Friendly",
-          "raw": 4388,
+          "raw": 5888,
           "tier": 4
         },
         "Undercity": {
           "name": "Honored",
-          "raw": 15421,
+          "raw": 17433,
           "tier": 5
+        },
+        "Warsong Outriders": {
+          "name": "Neutral",
+          "raw": 0,
+          "tier": 3
         }
       },
       "spec": "Retribution",
       "stats": {
-        "critters": 22,
+        "critters": 27,
         "deaths": 16,
-        "drinks": 20,
-        "flights": 38,
-        "food": 15,
-        "health_potions": 15,
-        "hearths": 24,
-        "killing_blows": 2006,
-        "mana_potions": 4,
-        "mobs": 2340,
-        "quests": 221
+        "drinks": 27,
+        "flights": 60,
+        "food": 18,
+        "health_potions": 23,
+        "hearths": 31,
+        "killing_blows": 2526,
+        "mana_potions": 5,
+        "mobs": 3023,
+        "quests": 265
       },
-      "xp": 18153
+      "xp": 27239
     },
     "eu:aru-tai": {
       "achievements": {
@@ -34996,6 +35044,22 @@
   },
   "daily_digest": {
     "items": {
+      "eu:aristides-soulreaper": {
+        "c": {
+          "name": "Aristides",
+          "region": "eu",
+          "surname": "Soulreaper"
+        },
+        "lines": [
+          "🛠️ **Schmiedekunst** auf 150",
+          "🛠️ **Bergbau** auf 150",
+          "🎖️ [Journeyman Blacksmith](https://www.wowhead.com/forever/de/achievement=62015)"
+        ],
+        "snap": {
+          "class": "Paladin",
+          "level": 30
+        }
+      },
       "eu:beast-eye": {
         "c": {
           "name": "Beast",
@@ -35428,6 +35492,7 @@
     "Cerulean Ring of the Bandit": "Himmelblauer Ring des Banditen",
     "Cerulean Ring of the Sorcerer": "Himmelblauer Ring des Zauberers",
     "Cerulean Talisman of Agility": "Himmelblauer Talisman der Beweglichkeit",
+    "Cerulean Talisman of the Boar": "Himmelblauer Talisman des Ebers",
     "Chain of Binding": "Kette der Bindung",
     "Chain of the Scarlet Crusade": "Kettenrüstung des Scharlachroten Kreuzzugs",
     "Chained Essence of Eranikus": "Gebundene Essenz des Eranikus",
@@ -35472,6 +35537,7 @@
     "Concussion": "Erschütterung",
     "Concussion Blow": "Erschütternder Schlag",
     "Conjurer's Breeches of the Physician": "Herbeizauberer-Bundhosen des Heilers",
+    "Conjurer's Cloak of the Boar": "Herbeizauberer-Umhang des Ebers",
     "Conjurer's Cloak of the Monkey": "Herbeizauberer-Umhang des Affen",
     "Conjurer's Gloves of the Elder": "Herbeizauberer-Handschuhe des Ältesten",
     "Consecrated Ground": "Geweihter Boden",
@@ -36503,6 +36569,7 @@
     "Rath'mael": "Rath'mael",
     "Rath'mael Kills (Ruins of Lordaeron)": "Siege über Rath'mael (Ruinen von Lordaeron)",
     "Ravager": "Verheerer",
+    "Ravasaur Scale Boots": "Ravasaurusschuppenstiefel",
     "Ravasaur Trainers": "Ravasaurusausbilder",
     "Rawhide Boots": "Rohlederstiefel",
     "Razor Arrow": "Schneidenpfeil",
@@ -37255,7 +37322,8 @@
         "eu:efrye-frostheal",
         "us:devil-latterday",
         "eu:christopher-kuhlumbus",
-        "eu:aru-tai"
+        "eu:aru-tai",
+        "eu:aristides-soulreaper"
       ],
       "40": [
         "eu:baumora-axiom",
@@ -38513,7 +38581,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1795994708,
+  "saved_at": 1795995632,
   "weekly": {
     "baseline": {
       "eu:aldric-crowood": {
