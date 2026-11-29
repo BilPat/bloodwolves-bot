@@ -4139,20 +4139,21 @@
       },
       "ilvl": null,
       "last_explored": "Durotar",
-      "last_login": 1795963472000,
-      "level": 27,
+      "last_login": 1795984341000,
+      "level": 28,
       "level_at": {
         "21": 1795806742,
         "24": 1795818303,
         "25": 1795858819,
         "26": 1795873199,
-        "27": 1795958043
+        "27": 1795958043,
+        "28": 1795984864
       },
       "professions": {
         "Cooking": 109,
-        "Enchanting": 150,
+        "Enchanting": 170,
         "First Aid": 150,
-        "Herbalism": 84
+        "Herbalism": 85
       },
       "race": "Orc",
       "raids": {},
@@ -4233,8 +4234,28 @@
             "name": "Enchant Bracer - Lesser Stamina"
           },
           {
+            "id": 7437,
+            "name": "Enchant 2H Weapon - Lesser Impact"
+          },
+          {
             "id": 7457,
             "name": "Enchant Chest - Lesser Absorption"
+          },
+          {
+            "id": 7496,
+            "name": "Enchant Chest - Intellect"
+          },
+          {
+            "id": 7500,
+            "name": "Enchant Bracer - Lesser Intellect"
+          },
+          {
+            "id": 7501,
+            "name": "Enchant Chest - Minor Stats"
+          },
+          {
+            "id": 7502,
+            "name": "Runed Golden Rod"
           },
           {
             "id": 7426,
@@ -4251,6 +4272,10 @@
           {
             "id": 13137,
             "name": "Minor Wizard Oil"
+          },
+          {
+            "id": 13138,
+            "name": "Minor Mana Oil"
           },
           {
             "id": 4352,
@@ -4289,6 +4314,10 @@
             "name": "Enchant Cloak - Lesser Fire Resistance"
           },
           {
+            "id": 7456,
+            "name": "Enchant Bracer - Lesser Strength"
+          },
+          {
             "id": 7316,
             "name": "Disenchant"
           },
@@ -4299,6 +4328,10 @@
           {
             "id": 7357,
             "name": "Enchant 2H Weapon - Lesser Spirit"
+          },
+          {
+            "id": 7376,
+            "name": "Enchant Cloak - Minor Agility"
           },
           {
             "id": 7377,
@@ -4425,29 +4458,19 @@
           "raw": 1183,
           "tier": 3
         },
-        "Darkspear Raiders": {
-          "name": "Neutral",
-          "raw": 0,
-          "tier": 3
-        },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 9495,
+          "raw": 9720,
           "tier": 5
         },
         "Earthen Ring": {
           "name": "Neutral",
-          "raw": 300,
+          "raw": 750,
           "tier": 3
         },
         "Everlook": {
           "name": "Neutral",
           "raw": 1183,
-          "tier": 3
-        },
-        "Frostwolf Clan": {
-          "name": "Neutral",
-          "raw": 0,
           "tier": 3
         },
         "Gadgetzan": {
@@ -4457,7 +4480,7 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 12758,
+          "raw": 12983,
           "tier": 5
         },
         "Powderfuse": {
@@ -4472,41 +4495,46 @@
         },
         "The Defilers": {
           "name": "Neutral",
-          "raw": 220,
+          "raw": 370,
           "tier": 3
         },
         "Thunder Bluff": {
           "name": "Friendly",
-          "raw": 5980,
+          "raw": 6430,
           "tier": 4
         },
         "Undercity": {
           "name": "Friendly",
-          "raw": 3131,
+          "raw": 3281,
           "tier": 4
         },
         "Warsong Outriders": {
           "name": "Neutral",
           "raw": 360,
           "tier": 3
+        },
+        "Windshapers": {
+          "name": "Neutral",
+          "raw": 0,
+          "tier": 3
         }
       },
       "spec": "Marksmanship",
       "stats": {
         "critters": 46,
-        "deaths": 36,
-        "drinks": 92,
+        "deaths": 38,
+        "drinks": 103,
         "flights": 24,
-        "food": 64,
-        "health_potions": 12,
-        "hearths": 6,
+        "food": 80,
+        "health_potions": 15,
+        "hearths": 7,
         "honorable_kills": 213,
-        "killing_blows": 1664,
-        "mana_potions": 1,
-        "mobs": 2299,
-        "quests": 158
+        "killing_blows": 1769,
+        "mana_potions": 2,
+        "mobs": 2403,
+        "quests": 167
       },
-      "xp": 12238
+      "xp": 8592
     },
     "eu:blck-jck": {
       "achievements": {
@@ -36236,6 +36264,7 @@
     "Rambling Boots": "Stromer-Stiefel",
     "Ranged": "Distanzwaffe",
     "Rapid Killing": "Schneller Tod",
+    "Rapid Recuperation": "Rasche Erholung",
     "Raptor Hide Cloak": "Raptorbalgumhang",
     "Raptor Hunter Tunic": "Raptorjägertunika",
     "Raptorbane Armor": "Raptorbannrüstung",
@@ -38252,7 +38281,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1795983963,
+  "saved_at": 1795984865,
   "weekly": {
     "baseline": {
       "eu:aldric-crowood": {
