@@ -27272,11 +27272,11 @@
       },
       "avatar": "https://render.worldofwarcraft.com/forever-eu/character/131/18314115-avatar.jpg",
       "best_item": {
-        "id": 252425,
+        "id": 252504,
         "ilvl": null,
-        "name": "Dark Leather Boots",
+        "name": "Brawler's Leather Hood",
         "quality": "RARE",
-        "slot": "Feet"
+        "slot": "Head"
       },
       "boss_kills": {},
       "class": "Druid",
@@ -27286,21 +27286,26 @@
         "252425": {
           "name": "Dark Leather Boots",
           "quality": "RARE"
+        },
+        "252504": {
+          "name": "Brawler's Leather Hood",
+          "quality": "RARE"
         }
       },
       "ilvl": null,
       "last_explored": "Moonglade",
-      "last_login": 1795833976000,
-      "level": 22,
+      "last_login": 1795989033000,
+      "level": 24,
       "level_at": {
-        "22": 1795835818
+        "22": 1795835818,
+        "24": 1795989304
       },
       "professions": {
-        "Cooking": 10,
-        "First Aid": 60,
+        "Cooking": 22,
+        "First Aid": 88,
         "Fishing": 20,
-        "Leatherworking": 101,
-        "Skinning": 170
+        "Leatherworking": 105,
+        "Skinning": 172
       },
       "race": "Windshaper Skyborne",
       "raids": {},
@@ -27339,6 +27344,10 @@
           {
             "id": 1839,
             "name": "Heavy Linen Bandage"
+          },
+          {
+            "id": 1840,
+            "name": "Wool Bandage"
           },
           {
             "id": 52641,
@@ -27445,8 +27454,24 @@
             "name": "Handstitched Leather Vest"
           },
           {
+            "id": 4159,
+            "name": "Dark Leather Pants"
+          },
+          {
             "id": 52647,
             "name": "Camp Tent"
+          },
+          {
+            "id": 55170,
+            "name": "Brawler's Leather Hood"
+          },
+          {
+            "id": 55184,
+            "name": "Forceful Medium Armor Kit"
+          },
+          {
+            "id": 55185,
+            "name": "Mystic Medium Armor Kit"
           },
           {
             "id": 55204,
@@ -27471,7 +27496,7 @@
       "reputations": {
         "Booty Bay": {
           "name": "Neutral",
-          "raw": 1712,
+          "raw": 1849,
           "tier": 3
         },
         "Cenarion Circle": {
@@ -27481,7 +27506,7 @@
         },
         "Darkspear Trolls": {
           "name": "Friendly",
-          "raw": 3312,
+          "raw": 3858,
           "tier": 4
         },
         "Durotar Supply and Logistics": {
@@ -27496,12 +27521,12 @@
         },
         "Everlook": {
           "name": "Neutral",
-          "raw": 1712,
+          "raw": 1849,
           "tier": 3
         },
         "Gadgetzan": {
           "name": "Neutral",
-          "raw": 1712,
+          "raw": 1849,
           "tier": 3
         },
         "Nightclaw Druids": {
@@ -27511,27 +27536,27 @@
         },
         "Orgrimmar": {
           "name": "Friendly",
-          "raw": 4700,
+          "raw": 5508,
           "tier": 4
         },
         "Powderfuse": {
           "name": "Neutral",
-          "raw": 1712,
+          "raw": 1849,
           "tier": 3
         },
         "Ratchet": {
-          "name": "Neutral",
-          "raw": 2924,
-          "tier": 3
+          "name": "Friendly",
+          "raw": 3199,
+          "tier": 4
         },
         "Thunder Bluff": {
           "name": "Friendly",
-          "raw": 4851,
+          "raw": 5873,
           "tier": 4
         },
         "Undercity": {
           "name": "Neutral",
-          "raw": 1718,
+          "raw": 2115,
           "tier": 3
         },
         "Windshapers": {
@@ -27542,19 +27567,19 @@
       },
       "spec": "Feral Combat",
       "stats": {
-        "critters": 2,
-        "deaths": 3,
-        "drinks": 8,
-        "flights": 21,
+        "critters": 4,
+        "deaths": 6,
+        "drinks": 9,
+        "flights": 29,
         "food": 1,
         "health_potions": 6,
-        "hearths": 10,
-        "killing_blows": 1139,
+        "hearths": 12,
+        "killing_blows": 1379,
         "mana_potions": 1,
-        "mobs": 1341,
-        "quests": 172
+        "mobs": 1582,
+        "quests": 199
       },
-      "xp": 11222
+      "xp": 7405
     },
     "eu:shiela-bee": {
       "achievements": {
@@ -30518,6 +30543,11 @@
           "count": 3,
           "instance": "Uldaman"
         },
+        "6143": {
+          "boss": "Princess Theradras",
+          "count": 1,
+          "instance": "Maraudon"
+        },
         "63570": {
           "boss": "Edwin VanCleef",
           "count": 1,
@@ -30692,7 +30722,7 @@
       },
       "ilvl": 37,
       "last_explored": "Tirisfal Glades",
-      "last_login": 1795971602000,
+      "last_login": 1795988492000,
       "level": 51,
       "level_at": {
         "35": 1794866470,
@@ -31240,28 +31270,23 @@
           "name": "Revered",
           "raw": 22412,
           "tier": 6
-        },
-        "Windshapers": {
-          "name": "Neutral",
-          "raw": 0,
-          "tier": 3
         }
       },
       "spec": "Protection",
       "stats": {
-        "critters": 118,
-        "deaths": 68,
-        "drinks": 50,
+        "critters": 126,
+        "deaths": 70,
+        "drinks": 53,
         "flights": 134,
-        "food": 97,
-        "health_potions": 48,
-        "hearths": 57,
-        "killing_blows": 4332,
+        "food": 100,
+        "health_potions": 49,
+        "hearths": 58,
+        "killing_blows": 4503,
         "mana_potions": 4,
-        "mobs": 10265,
-        "quests": 571
+        "mobs": 10849,
+        "quests": 573
       },
-      "xp": 4936
+      "xp": 68823
     },
     "eu:zugzug-graufuss": {
       "achievements": {
@@ -34998,6 +35023,34 @@
           "class": "Rogue",
           "level": 42
         }
+      },
+      "eu:serena-veiford": {
+        "c": {
+          "name": "Serena",
+          "region": "eu",
+          "surname": "Veiford"
+        },
+        "lines": [
+          "🛠️ **Erste Hilfe** auf 75"
+        ],
+        "snap": {
+          "class": "Druid",
+          "level": 24
+        }
+      },
+      "eu:vlad-impalar": {
+        "c": {
+          "name": "Vlad",
+          "region": "eu",
+          "surname": "Impalar"
+        },
+        "lines": [
+          "🗝️ **[Maraudon](https://www.wowhead.com/forever/de/search?q=Maraudon)** zum ersten Mal abgeschlossen"
+        ],
+        "snap": {
+          "class": "Paladin",
+          "level": 51
+        }
       }
     },
     "last": "2026-11-29"
@@ -36338,6 +36391,7 @@
     "Quilboar Toothpick": "Stacheleberzahnstocher",
     "Quillord Mail Leggings": "Panzergamaschen des Stachelfürsten",
     "Quilrager Throwing Axe": "Wurfaxt des Stachelwüters",
+    "Quilted Cloak": "Gesteppter Umhang",
     "Radiant Silver Bracers": "Strahlende Silber-Armschienen",
     "Rage": "Wut",
     "Rage of Earth": "Zorn der Erde",
@@ -38375,7 +38429,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1795988421,
+  "saved_at": 1795989305,
   "weekly": {
     "baseline": {
       "eu:aldric-crowood": {
