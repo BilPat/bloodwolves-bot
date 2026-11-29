@@ -27208,6 +27208,7 @@
         "62031": "Novice Spelunker",
         "62032": "Experienced Spelunker",
         "63684": "Explore Shen'dralas",
+        "768": "Explore Tirisfal Glades",
         "846": "Explore Thousand Needles"
       },
       "avatar": "https://render.worldofwarcraft.com/forever-eu/character/189/9497021-avatar.jpg",
@@ -27228,6 +27229,11 @@
           "boss": "Scarlet Commander Mograine",
           "count": 2,
           "instance": "Scarlet Monastery"
+        },
+        "1094": {
+          "boss": "Chief Ukorz Sandscalp",
+          "count": 1,
+          "instance": "Zul'Farrak"
         },
         "15027": {
           "boss": "Bazzalan",
@@ -27281,7 +27287,7 @@
         },
         "63575": {
           "boss": "Blazeroar",
-          "count": 1,
+          "count": 2,
           "instance": "Alcaz Prison"
         },
         "63589": {
@@ -27383,6 +27389,10 @@
           "name": "Bloodmaster's Ring",
           "quality": "RARE"
         },
+        "276742": {
+          "name": "Girdle of Extracted Answers",
+          "quality": "RARE"
+        },
         "279842": {
           "name": "Battle Spaulders",
           "quality": "RARE"
@@ -27433,9 +27443,9 @@
         }
       },
       "ilvl": 37,
-      "last_explored": "Shen'dralas",
-      "last_login": 1795788211000,
-      "level": 49,
+      "last_explored": "Tirisfal Glades",
+      "last_login": 1795914888000,
+      "level": 51,
       "level_at": {
         "35": 1794866470,
         "36": 1794909306,
@@ -27450,7 +27460,8 @@
         "46": 1795593290,
         "47": 1795696960,
         "48": 1795735554,
-        "49": 1795774540
+        "49": 1795774540,
+        "51": 1795915030
       },
       "professions": {
         "Blacksmithing": 194,
@@ -27904,12 +27915,12 @@
       "reputations": {
         "Argent Dawn": {
           "name": "Neutral",
-          "raw": 1250,
+          "raw": 1395,
           "tier": 3
         },
         "Bloodsail Buccaneers": {
           "name": "Hated",
-          "raw": -10500,
+          "raw": -11000,
           "tier": 0
         },
         "Bolder'ok Clan": {
@@ -27919,12 +27930,12 @@
         },
         "Booty Bay": {
           "name": "Friendly",
-          "raw": 3310,
+          "raw": 3567,
           "tier": 4
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 9432,
+          "raw": 9585,
           "tier": 5
         },
         "Durotar Supply and Logistics": {
@@ -27934,18 +27945,18 @@
         },
         "Earthen Ring": {
           "name": "Neutral",
-          "raw": 1900,
+          "raw": 2200,
           "tier": 3
         },
         "Everlook": {
-          "name": "Neutral",
-          "raw": 2830,
-          "tier": 3
+          "name": "Friendly",
+          "raw": 3037,
+          "tier": 4
         },
         "Gadgetzan": {
-          "name": "Neutral",
-          "raw": 2842,
-          "tier": 3
+          "name": "Friendly",
+          "raw": 3207,
+          "tier": 4
         },
         "Gelkis Clan Centaur": {
           "name": "Neutral",
@@ -27959,45 +27970,45 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 10295,
+          "raw": 10335,
           "tier": 5
         },
         "Powderfuse": {
           "name": "Friendly",
-          "raw": 3892,
+          "raw": 4100,
           "tier": 4
         },
         "Ratchet": {
           "name": "Friendly",
-          "raw": 3305,
+          "raw": 3512,
           "tier": 4
         },
         "Thunder Bluff": {
           "name": "Friendly",
-          "raw": 8530,
+          "raw": 8570,
           "tier": 4
         },
         "Undercity": {
           "name": "Revered",
-          "raw": 22365,
+          "raw": 22412,
           "tier": 6
         }
       },
       "spec": "Protection",
       "stats": {
         "critters": 118,
-        "deaths": 65,
-        "drinks": 45,
-        "flights": 129,
-        "food": 83,
-        "health_potions": 46,
-        "hearths": 55,
-        "killing_blows": 4190,
-        "mana_potions": 3,
-        "mobs": 9596,
-        "quests": 559
+        "deaths": 68,
+        "drinks": 50,
+        "flights": 133,
+        "food": 97,
+        "health_potions": 48,
+        "hearths": 57,
+        "killing_blows": 4332,
+        "mana_potions": 4,
+        "mobs": 10265,
+        "quests": 571
       },
-      "xp": 123028
+      "xp": 4936
     },
     "eu:zugzug-graufuss": {
       "achievements": {
@@ -31746,6 +31757,21 @@
           "level": 15
         }
       },
+      "eu:vlad-impalar": {
+        "c": {
+          "name": "Vlad",
+          "region": "eu",
+          "surname": "Impalar"
+        },
+        "lines": [
+          "🗝️ **[Zul'Farrak](https://www.wowhead.com/forever/de/search?q=Zul%27Farrak)** zum ersten Mal abgeschlossen",
+          "🎖️ [Erkundet Tirisfal](https://www.wowhead.com/forever/de/achievement=768)"
+        ],
+        "snap": {
+          "class": "Paladin",
+          "level": 51
+        }
+      },
       "eu:zugzug-graufuss": {
         "c": {
           "name": "Zugzug",
@@ -33824,7 +33850,8 @@
       "50": [
         "eu:krakmor-ci%C3%B3rdan",
         "eu:baumora-axiom",
-        "eu:h%C3%A4uptling-blutmacht"
+        "eu:h%C3%A4uptling-blutmacht",
+        "eu:vlad-impalar"
       ],
       "60": [
         "eu:krakmor-ci%C3%B3rdan"
@@ -34996,7 +35023,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1795913980,
+  "saved_at": 1795915032,
   "weekly": {
     "baseline": {
       "eu:aldric-crowood": {
