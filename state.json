@@ -14814,17 +14814,22 @@
       },
       "avatar": "https://render.worldofwarcraft.com/forever-eu/character/1/156326145-avatar.jpg",
       "best_item": {
-        "id": 252426,
+        "id": 252448,
         "ilvl": null,
-        "name": "Murloc Scale Shoes",
+        "name": "Totemic Leather Hood",
         "quality": "RARE",
-        "slot": "Feet"
+        "slot": "Head"
       },
       "boss_kills": {
         "15027": {
           "boss": "Bazzalan",
           "count": 1,
           "instance": "Ragefire Chasm"
+        },
+        "15028": {
+          "boss": "Mutanus the Devourer",
+          "count": 1,
+          "instance": "Wailing Caverns"
         },
         "63571": {
           "boss": "Rath'mael",
@@ -14836,6 +14841,10 @@
       "dungeons": {},
       "first_seen": 1795912769,
       "gear": {
+        "10411": {
+          "name": "Footpads of the Fang",
+          "quality": "RARE"
+        },
         "251533": {
           "name": "Forsaken Greataxe",
           "quality": "RARE"
@@ -14844,24 +14853,49 @@
           "name": "Murloc Scale Shoes",
           "quality": "RARE"
         },
+        "252448": {
+          "name": "Totemic Leather Hood",
+          "quality": "RARE"
+        },
+        "252451": {
+          "name": "Totemic Leather Tunic",
+          "quality": "RARE"
+        },
+        "4253": {
+          "name": "Toughened Leather Gloves",
+          "quality": "RARE"
+        },
         "4768": {
           "name": "Adept's Gloves",
+          "quality": "RARE"
+        },
+        "5404": {
+          "name": "Serpent's Shoulders",
+          "quality": "RARE"
+        },
+        "6449": {
+          "name": "Glowing Lizardscale Cloak",
+          "quality": "RARE"
+        },
+        "6468": {
+          "name": "Deviate Scale Belt",
           "quality": "RARE"
         }
       },
       "ilvl": null,
       "last_explored": "Mulgore",
-      "last_login": 1795910103000,
-      "level": 20,
+      "last_login": 1795951934000,
+      "level": 22,
       "level_at": {
-        "20": 1795912769
+        "20": 1795912769,
+        "22": 1795952373
       },
       "professions": {
         "Cooking": 72,
         "First Aid": 80,
         "Fishing": 16,
-        "Leatherworking": 109,
-        "Skinning": 154
+        "Leatherworking": 120,
+        "Skinning": 164
       },
       "race": "Tauren",
       "raids": {},
@@ -14953,6 +14987,10 @@
           }
         ],
         "Leatherworking": [
+          {
+            "id": 4419,
+            "name": "Deviate Scale Belt"
+          },
           {
             "id": 1353,
             "name": "Handstitched Leather Boots"
@@ -15054,12 +15092,20 @@
             "name": "Fine Leather Belt"
           },
           {
+            "id": 2173,
+            "name": "Hillman's Leather Gloves"
+          },
+          {
             "id": 2175,
             "name": "Dark Leather Belt"
           },
           {
             "id": 2177,
             "name": "Hillman's Shoulders"
+          },
+          {
+            "id": 2179,
+            "name": "Toughened Leather Gloves"
           },
           {
             "id": 2195,
@@ -15092,6 +15138,10 @@
           {
             "id": 52647,
             "name": "Camp Tent"
+          },
+          {
+            "id": 55160,
+            "name": "Totemic Leather Tunic"
           },
           {
             "id": 55167,
@@ -15136,12 +15186,12 @@
       "reputations": {
         "Booty Bay": {
           "name": "Neutral",
-          "raw": 600,
+          "raw": 701,
           "tier": 3
         },
         "Darkspear Trolls": {
           "name": "Friendly",
-          "raw": 3832,
+          "raw": 3932,
           "tier": 4
         },
         "Durotar Supply and Logistics": {
@@ -15151,54 +15201,54 @@
         },
         "Everlook": {
           "name": "Neutral",
-          "raw": 600,
+          "raw": 701,
           "tier": 3
         },
         "Gadgetzan": {
           "name": "Neutral",
-          "raw": 600,
+          "raw": 701,
           "tier": 3
         },
         "Orgrimmar": {
           "name": "Friendly",
-          "raw": 4845,
+          "raw": 4945,
           "tier": 4
         },
         "Powderfuse": {
           "name": "Neutral",
-          "raw": 600,
+          "raw": 701,
           "tier": 3
         },
         "Ratchet": {
           "name": "Neutral",
-          "raw": 701,
+          "raw": 902,
           "tier": 3
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 9867,
+          "raw": 10155,
           "tier": 5
         },
         "Undercity": {
           "name": "Neutral",
-          "raw": 2082,
+          "raw": 2295,
           "tier": 3
         }
       },
       "spec": "Enhancement",
       "stats": {
-        "critters": 1,
-        "deaths": 1,
+        "critters": 17,
+        "deaths": 2,
         "drinks": 19,
-        "flights": 13,
-        "food": 37,
+        "flights": 16,
+        "food": 40,
         "health_potions": 17,
-        "hearths": 7,
-        "killing_blows": 936,
-        "mobs": 1143,
-        "quests": 119
+        "hearths": 9,
+        "killing_blows": 1062,
+        "mobs": 1448,
+        "quests": 131
       },
-      "xp": 19848
+      "xp": 18232
     },
     "eu:keta-f%C3%A4se": {
       "achievements": {
@@ -23814,7 +23864,7 @@
         }
       },
       "ilvl": 28,
-      "last_explored": null,
+      "last_explored": "Thousand Needles",
       "last_login": 1795898167000,
       "level": 36,
       "level_at": {
@@ -24409,7 +24459,7 @@
         }
       },
       "ilvl": 19,
-      "last_explored": null,
+      "last_explored": "Hillsbrad Foothills",
       "last_login": 1795738012000,
       "level": 26,
       "level_at": {
@@ -32569,6 +32619,7 @@
     "Desert Shoulders": "Wüsten-Schultern",
     "Desertwalker Cane": "Stock des Wüstenläufers",
     "Destruction": "Zerstörung",
+    "Deviate Scale Belt": "Deviatschuppengürtel",
     "Devout Belt": "Gürtel des Gläubigen",
     "Devout Bracers": "Armschienen des Gläubigen",
     "Devout Crown": "Krone des Gläubigen",
@@ -33867,6 +33918,8 @@
     "Total waves": "Anzahl /winken",
     "Totem of Charged Flames": "Totem der Geladenen Flammen",
     "Totemic Clan Ring": "Totemikerklanring",
+    "Totemic Leather Hood": "Totemikerlederkapuze",
+    "Totemic Leather Tunic": "Totemikerledertunika",
     "Tough Leather Shoulderpads": "Feste Lederschulterpolster",
     "Tough Love": "Harte Hand",
     "Toughened Leather Armor": "Gekräftigte Lederrüstung",
@@ -35332,7 +35385,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1795951523,
+  "saved_at": 1795952374,
   "weekly": {
     "baseline": {
       "eu:aldric-crowood": {
