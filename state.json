@@ -4335,6 +4335,7 @@
         "62000": "Novice Priest",
         "62031": "Novice Spelunker",
         "736": "Explore Mulgore",
+        "761": "Explore Arathi Highlands",
         "769": "Explore Silverpine Forest",
         "772": "Explore Hillsbrad Foothills"
       },
@@ -4455,8 +4456,8 @@
         }
       },
       "ilvl": 27,
-      "last_explored": "Hillsbrad Foothills",
-      "last_login": 1795925197000,
+      "last_explored": "Arathi Highlands",
+      "last_login": 1795953292000,
       "level": 36,
       "level_at": {
         "25": 1794884198,
@@ -4470,10 +4471,10 @@
         "36": 1795925859
       },
       "professions": {
-        "Cooking": 148,
-        "Enchanting": 90,
+        "Cooking": 150,
+        "Enchanting": 113,
         "First Aid": 39,
-        "Fishing": 75,
+        "Fishing": 90,
         "Tailoring": 138
       },
       "race": "Undead",
@@ -4593,6 +4594,10 @@
           {
             "id": 7316,
             "name": "Disenchant"
+          },
+          {
+            "id": 7357,
+            "name": "Enchant 2H Weapon - Lesser Spirit"
           },
           {
             "id": 4289,
@@ -4915,7 +4920,7 @@
         },
         "Darkspear Trolls": {
           "name": "Friendly",
-          "raw": 6376,
+          "raw": 6407,
           "tier": 4
         },
         "Durotar Supply and Logistics": {
@@ -4940,7 +4945,7 @@
         },
         "Orgrimmar": {
           "name": "Friendly",
-          "raw": 6988,
+          "raw": 7020,
           "tier": 4
         },
         "Powderfuse": {
@@ -4955,12 +4960,12 @@
         },
         "Thunder Bluff": {
           "name": "Friendly",
-          "raw": 6433,
+          "raw": 6521,
           "tier": 4
         },
         "Undercity": {
           "name": "Honored",
-          "raw": 18257,
+          "raw": 18326,
           "tier": 5
         }
       },
@@ -4968,18 +4973,18 @@
       "stats": {
         "critters": 79,
         "deaths": 66,
-        "drinks": 107,
-        "flights": 48,
+        "drinks": 108,
+        "flights": 50,
         "food": 88,
         "health_potions": 25,
-        "hearths": 42,
+        "hearths": 43,
         "honorable_kills": 7,
-        "killing_blows": 1739,
+        "killing_blows": 1755,
         "mana_potions": 20,
-        "mobs": 5289,
-        "quests": 273
+        "mobs": 5305,
+        "quests": 276
       },
-      "xp": 22263
+      "xp": 28005
     },
     "eu:blut-leiche": {
       "achievements": {
@@ -24246,17 +24251,18 @@
       "gear": {},
       "ilvl": null,
       "last_explored": null,
-      "last_login": 1795894597000,
-      "level": 10,
+      "last_login": 1795953732000,
+      "level": 11,
       "level_at": {
-        "10": 1795894772
+        "10": 1795894772,
+        "11": 1795954801
       },
       "professions": {
         "Alchemy": 9,
         "Cooking": 1,
         "First Aid": 48,
         "Fishing": 1,
-        "Herbalism": 15
+        "Herbalism": 18
       },
       "race": "Undead",
       "raids": {},
@@ -24347,23 +24353,23 @@
         },
         "Undercity": {
           "name": "Friendly",
-          "raw": 6725,
+          "raw": 7310,
           "tier": 4
         }
       },
-      "spec": null,
+      "spec": "Affliction",
       "stats": {
         "critters": 1,
-        "deaths": 11,
+        "deaths": 12,
         "drinks": 7,
-        "food": 8,
+        "food": 10,
         "health_potions": 2,
-        "hearths": 7,
-        "killing_blows": 248,
-        "mobs": 247,
-        "quests": 41
+        "hearths": 9,
+        "killing_blows": 316,
+        "mobs": 321,
+        "quests": 48
       },
-      "xp": 4932
+      "xp": 6887
     },
     "eu:rausmit-deviechers": {
       "achievements": {
@@ -24820,6 +24826,7 @@
         "61502": "Novice Druid",
         "62012": "Journeyman Alchemist",
         "728": "Explore Durotar",
+        "750": "Explore The Barrens",
         "847": "Explore Stonetalon Mountains",
         "855": "Explore Moonglade"
       },
@@ -24904,9 +24911,9 @@
         }
       },
       "ilvl": 23,
-      "last_explored": "Durotar",
-      "last_login": 1795894449000,
-      "level": 34,
+      "last_explored": "The Barrens",
+      "last_login": 1795953386000,
+      "level": 35,
       "level_at": {
         "25": 1794866470,
         "26": 1794994743,
@@ -24917,13 +24924,14 @@
         "31": 1795364128,
         "32": 1795459262,
         "33": 1795630689,
-        "34": 1795894772
+        "34": 1795894772,
+        "35": 1795954801
       },
       "professions": {
-        "Alchemy": 186,
-        "Cooking": 177,
+        "Alchemy": 198,
+        "Cooking": 212,
         "Fishing": 75,
-        "Herbalism": 185
+        "Herbalism": 193
       },
       "race": "Tauren",
       "raids": {},
@@ -25056,6 +25064,18 @@
         ],
         "Cooking": [
           {
+            "id": 2499,
+            "name": "Barbecued Buzzard Wing"
+          },
+          {
+            "id": 8618,
+            "name": "Roast Raptor"
+          },
+          {
+            "id": 1875,
+            "name": "Curiously Tasty Omelet"
+          },
+          {
             "id": 1904,
             "name": "Soothing Turtle Bisque"
           },
@@ -25180,7 +25200,7 @@
       "reputations": {
         "Booty Bay": {
           "name": "Neutral",
-          "raw": 2293,
+          "raw": 2368,
           "tier": 3
         },
         "Cenarion Circle": {
@@ -25190,7 +25210,7 @@
         },
         "Darkspear Trolls": {
           "name": "Friendly",
-          "raw": 7688,
+          "raw": 7895,
           "tier": 4
         },
         "Durotar Supply and Logistics": {
@@ -25205,37 +25225,42 @@
         },
         "Everlook": {
           "name": "Neutral",
-          "raw": 2293,
+          "raw": 2368,
           "tier": 3
         },
         "Gadgetzan": {
           "name": "Neutral",
-          "raw": 2293,
+          "raw": 2368,
           "tier": 3
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 9713,
+          "raw": 10138,
           "tier": 5
         },
         "Powderfuse": {
           "name": "Neutral",
-          "raw": 2293,
+          "raw": 2368,
           "tier": 3
         },
         "Ratchet": {
           "name": "Friendly",
-          "raw": 4087,
+          "raw": 4237,
           "tier": 4
+        },
+        "The Defilers": {
+          "name": "Neutral",
+          "raw": 0,
+          "tier": 3
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 15462,
+          "raw": 15593,
           "tier": 5
         },
         "Undercity": {
           "name": "Friendly",
-          "raw": 6888,
+          "raw": 7095,
           "tier": 4
         }
       },
@@ -25244,16 +25269,16 @@
         "critters": 20,
         "deaths": 27,
         "drinks": 15,
-        "flights": 61,
-        "food": 42,
-        "health_potions": 9,
-        "hearths": 36,
-        "killing_blows": 1775,
+        "flights": 63,
+        "food": 44,
+        "health_potions": 10,
+        "hearths": 37,
+        "killing_blows": 1937,
         "mana_potions": 1,
-        "mobs": 3277,
-        "quests": 263
+        "mobs": 3436,
+        "quests": 272
       },
-      "xp": 35579
+      "xp": 26516
     },
     "eu:satarion-zed": {
       "achievements": {
@@ -31909,6 +31934,21 @@
           "level": 57
         }
       },
+      "eu:blck-jck": {
+        "c": {
+          "name": "Blck",
+          "region": "eu",
+          "surname": "Jck"
+        },
+        "lines": [
+          "🛠️ **Kochkunst** auf 150",
+          "🎖️ [Erkundet Arathihochland](https://www.wowhead.com/forever/de/achievement=761)"
+        ],
+        "snap": {
+          "class": "Priest",
+          "level": 36
+        }
+      },
       "eu:blut-leiche": {
         "c": {
           "name": "Blut",
@@ -32069,6 +32109,21 @@
         "snap": {
           "class": "Warlock",
           "level": 15
+        }
+      },
+      "eu:redbully-badbully": {
+        "c": {
+          "name": "Redbully",
+          "rank_name": "Gildenmitglied",
+          "region": "eu",
+          "surname": "Badbully"
+        },
+        "lines": [
+          "🎖️ [Erkundet Brachland](https://www.wowhead.com/forever/de/achievement=750)"
+        ],
+        "snap": {
+          "class": "Druid",
+          "level": 35
         }
       },
       "eu:satarion-zed": {
@@ -32509,6 +32564,7 @@
     "Concussion": "Erschütterung",
     "Concussion Blow": "Erschütternder Schlag",
     "Conjurer's Breeches of the Physician": "Herbeizauberer-Bundhosen des Heilers",
+    "Conjurer's Cloak of the Monkey": "Herbeizauberer-Umhang des Affen",
     "Conjurer's Gloves of the Elder": "Herbeizauberer-Handschuhe des Ältesten",
     "Consecrated Ground": "Geweihter Boden",
     "Consumables": "Verbrauchsgüter",
@@ -33471,7 +33527,7 @@
     "Raincaster Drape": "Regenzauberertuch",
     "Rainstrider Leggings": "Regenschreitergamaschen",
     "Rambling Boots": "Stromer-Stiefel",
-    "Ranged": "Distanz",
+    "Ranged": "Distanzwaffe",
     "Rapid Killing": "Schneller Tod",
     "Raptor Hide Cloak": "Raptorbalgumhang",
     "Raptor Hunter Tunic": "Raptorjägertunika",
@@ -33824,6 +33880,7 @@
     "Stromgarde Cuffs": "Manschetten von Stromgarde",
     "Strong Fishing Pole": "Starke Angel",
     "Strongly Scented Hood": "Intensiv duftende Kapuze",
+    "Sturdy Cloth Trousers": "Feste Stoffbeinkleider",
     "Sturdy Quarterstaff of Intellect": "Stabiler Bauernstecken der Intelligenz",
     "Sturdy Quarterstaff of the Wolf": "Stabiler Bauernstecken des Wolfs",
     "Stygian Bone Amulet": "Stygisches Knochenamulett",
@@ -34888,7 +34945,7 @@
       {
         "class": null,
         "guild": true,
-        "level": 34,
+        "level": 35,
         "name": "Redbully",
         "rank": 2,
         "region": "eu",
@@ -35032,6 +35089,15 @@
       {
         "class": null,
         "guild": true,
+        "level": 21,
+        "name": "Finneck",
+        "rank": 6,
+        "region": "eu",
+        "surname": "Bonewarden"
+      },
+      {
+        "class": null,
+        "guild": true,
         "level": 25,
         "name": "Archibald",
         "rank": 5,
@@ -35041,7 +35107,7 @@
       {
         "class": null,
         "guild": true,
-        "level": 39,
+        "level": 40,
         "name": "Garm",
         "rank": 5,
         "region": "eu",
@@ -35077,6 +35143,15 @@
       {
         "class": null,
         "guild": true,
+        "level": 15,
+        "name": "Satarion",
+        "rank": 6,
+        "region": "eu",
+        "surname": "Zed"
+      },
+      {
+        "class": null,
+        "guild": true,
         "level": 13,
         "name": "Garakosh",
         "rank": 6,
@@ -35100,6 +35175,15 @@
         "rank": 5,
         "region": "eu",
         "surname": "Kuhlumbus"
+      },
+      {
+        "class": null,
+        "guild": true,
+        "level": 15,
+        "name": "Radiesschen",
+        "rank": 6,
+        "region": "eu",
+        "surname": "Zähler"
       },
       {
         "class": null,
@@ -35257,7 +35341,7 @@
       {
         "class": null,
         "guild": true,
-        "level": 40,
+        "level": 41,
         "name": "Quantino",
         "rank": 5,
         "region": "eu",
@@ -35320,7 +35404,7 @@
       {
         "class": null,
         "guild": true,
-        "level": 10,
+        "level": 11,
         "name": "Rama",
         "rank": 6,
         "region": "eu",
@@ -35338,33 +35422,6 @@
       {
         "class": null,
         "guild": true,
-        "level": 20,
-        "name": "Kaya",
-        "rank": 6,
-        "region": "eu",
-        "surname": "Dawnspirit"
-      },
-      {
-        "class": null,
-        "guild": true,
-        "level": 15,
-        "name": "Satarion",
-        "rank": 6,
-        "region": "eu",
-        "surname": "Zed"
-      },
-      {
-        "class": null,
-        "guild": true,
-        "level": 15,
-        "name": "Radiesschen",
-        "rank": 6,
-        "region": "eu",
-        "surname": "Zähler"
-      },
-      {
-        "class": null,
-        "guild": true,
         "level": 15,
         "name": "Gnom",
         "rank": 6,
@@ -35374,18 +35431,18 @@
       {
         "class": null,
         "guild": true,
-        "level": 21,
-        "name": "Finneck",
+        "level": 22,
+        "name": "Kaya",
         "rank": 6,
         "region": "eu",
-        "surname": "Bonewarden"
+        "surname": "Dawnspirit"
       }
     ],
     "message_ids": [
       "1572047649069207714"
     ]
   },
-  "saved_at": 1795953319,
+  "saved_at": 1795954804,
   "weekly": {
     "baseline": {
       "eu:aldric-crowood": {
