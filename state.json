@@ -2482,7 +2482,7 @@
       },
       "ilvl": 22,
       "last_explored": "Durotar",
-      "last_login": 1795969332000,
+      "last_login": 1795983848000,
       "level": 30,
       "level_at": {
         "23": 1794866470,
@@ -2609,7 +2609,7 @@
         },
         "Darkspear Trolls": {
           "name": "Friendly",
-          "raw": 8060,
+          "raw": 8072,
           "tier": 4
         },
         "Earthen Ring": {
@@ -2629,7 +2629,7 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 10322,
+          "raw": 10335,
           "tier": 5
         },
         "Powderfuse": {
@@ -2644,30 +2644,30 @@
         },
         "Thunder Bluff": {
           "name": "Friendly",
-          "raw": 8031,
+          "raw": 8081,
           "tier": 4
         },
         "Undercity": {
           "name": "Friendly",
-          "raw": 6172,
+          "raw": 6185,
           "tier": 4
         }
       },
       "spec": "Enhancement",
       "stats": {
         "critters": 33,
-        "deaths": 26,
+        "deaths": 27,
         "drinks": 18,
-        "flights": 56,
+        "flights": 57,
         "food": 11,
         "health_potions": 8,
         "hearths": 26,
-        "killing_blows": 1477,
+        "killing_blows": 1487,
         "mana_potions": 30,
-        "mobs": 2746,
-        "quests": 190
+        "mobs": 2754,
+        "quests": 192
       },
-      "xp": 2840
+      "xp": 8714
     },
     "eu:barbariana-hunter": {
       "achievements": {
@@ -14743,7 +14743,8 @@
     "eu:humi-return": {
       "achievements": {
         "61994": "Novice Mage",
-        "62018": "Journeyman Enchanter"
+        "62018": "Journeyman Enchanter",
+        "760": "Explore Alterac Mountains"
       },
       "avatar": "https://render.worldofwarcraft.com/forever-eu/character/237/12556781-avatar.jpg",
       "best_item": {
@@ -14779,6 +14780,11 @@
           "count": 2,
           "instance": "Razorfen Kraul"
         },
+        "6141": {
+          "boss": "Amnennar the Coldbringer",
+          "count": 1,
+          "instance": "Razorfen Downs"
+        },
         "63571": {
           "boss": "Rath'mael",
           "count": 1,
@@ -14794,12 +14800,20 @@
       "dungeons": {},
       "first_seen": 1795968947,
       "gear": {
+        "270081": {
+          "name": "Purified Ring",
+          "quality": "RARE"
+        },
         "273039": {
           "name": "Blightleaf Rope",
           "quality": "RARE"
         },
         "273043": {
           "name": "Wand of Mana Concentration",
+          "quality": "RARE"
+        },
+        "274380": {
+          "name": "Decaying Flesh Bands",
           "quality": "RARE"
         },
         "279844": {
@@ -14820,18 +14834,19 @@
         }
       },
       "ilvl": null,
-      "last_explored": null,
-      "last_login": 1795846356000,
-      "level": 36,
+      "last_explored": "Alterac Mountains",
+      "last_login": 1795983938000,
+      "level": 38,
       "level_at": {
-        "36": 1795968947
+        "36": 1795968947,
+        "38": 1795983962
       },
       "professions": {
-        "Cooking": 76,
-        "Enchanting": 206,
+        "Cooking": 87,
+        "Enchanting": 219,
         "First Aid": 75,
-        "Fishing": 132,
-        "Tailoring": 133
+        "Fishing": 150,
+        "Tailoring": 141
       },
       "race": "Undead",
       "raids": {},
@@ -14856,6 +14871,14 @@
           {
             "id": 1538,
             "name": "Coyote Steak"
+          },
+          {
+            "id": 1543,
+            "name": "Crab Cake"
+          },
+          {
+            "id": 1545,
+            "name": "Dry Pork Ribs"
           },
           {
             "id": 4353,
@@ -14976,6 +14999,34 @@
             "name": "Enchant Weapon - Lesser Striking"
           },
           {
+            "id": 7657,
+            "name": "Enchant Cloak - Greater Defense"
+          },
+          {
+            "id": 7658,
+            "name": "Enchant Cloak - Resistance"
+          },
+          {
+            "id": 7661,
+            "name": "Enchant Bracer - Intellect"
+          },
+          {
+            "id": 7662,
+            "name": "Enchant Boots - Stamina"
+          },
+          {
+            "id": 7529,
+            "name": "Enchant Weapon - Striking"
+          },
+          {
+            "id": 7530,
+            "name": "Enchant 2H Weapon - Impact"
+          },
+          {
+            "id": 7532,
+            "name": "Enchant Chest - Lesser Stats"
+          },
+          {
             "id": 7999,
             "name": "Lesser Magic Wand"
           },
@@ -15026,6 +15077,14 @@
           {
             "id": 4401,
             "name": "Enchant Cloak - Lesser Fire Resistance"
+          },
+          {
+            "id": 7533,
+            "name": "Runed Truesilver Rod"
+          },
+          {
+            "id": 7659,
+            "name": "Enchant Gloves - Agility"
           },
           {
             "id": 7316,
@@ -15330,6 +15389,10 @@
             "name": "Blue Overalls"
           },
           {
+            "id": 4311,
+            "name": "Greater Adept's Robe"
+          },
+          {
             "id": 52648,
             "name": "Faction Banner"
           },
@@ -15360,12 +15423,12 @@
         },
         "Darkspear Trolls": {
           "name": "Friendly",
-          "raw": 5645,
+          "raw": 5957,
           "tier": 4
         },
         "Earthen Ring": {
           "name": "Neutral",
-          "raw": 150,
+          "raw": 450,
           "tier": 3
         },
         "Everlook": {
@@ -15378,9 +15441,19 @@
           "raw": 575,
           "tier": 3
         },
+        "Gelkis Clan Centaur": {
+          "name": "Friendly",
+          "raw": 5890,
+          "tier": 4
+        },
+        "Magram Clan Centaur": {
+          "name": "Hated",
+          "raw": -17450,
+          "tier": 0
+        },
         "Orgrimmar": {
           "name": "Friendly",
-          "raw": 6613,
+          "raw": 7151,
           "tier": 4
         },
         "Powderfuse": {
@@ -15395,29 +15468,34 @@
         },
         "Thunder Bluff": {
           "name": "Friendly",
-          "raw": 5602,
+          "raw": 6027,
           "tier": 4
         },
         "Undercity": {
           "name": "Honored",
-          "raw": 17332,
+          "raw": 18245,
           "tier": 5
+        },
+        "Windshapers": {
+          "name": "Neutral",
+          "raw": 0,
+          "tier": 3
         }
       },
       "spec": "Fire",
       "stats": {
-        "critters": 54,
-        "deaths": 32,
-        "drinks": 449,
-        "flights": 70,
-        "food": 198,
-        "health_potions": 23,
-        "hearths": 21,
-        "killing_blows": 1839,
-        "mobs": 4458,
-        "quests": 262
+        "critters": 81,
+        "deaths": 34,
+        "drinks": 541,
+        "flights": 76,
+        "food": 225,
+        "health_potions": 25,
+        "hearths": 23,
+        "killing_blows": 2044,
+        "mobs": 5211,
+        "quests": 277
       },
-      "xp": 40263
+      "xp": 44392
     },
     "eu:ignatius-glattsteyn": {
       "achievements": {},
@@ -34785,7 +34863,24 @@
     ]
   },
   "daily_digest": {
-    "items": {},
+    "items": {
+      "eu:humi-return": {
+        "c": {
+          "name": "Humi",
+          "region": "eu",
+          "surname": "Return"
+        },
+        "lines": [
+          "🛠️ **Angeln** auf 150",
+          "🗝️ **[Hügel von Razorfen](https://www.wowhead.com/forever/de/search?q=H%C3%BCgel%20von%20Razorfen)** zum ersten Mal abgeschlossen",
+          "🎖️ [Erkundet Alteracgebirge](https://www.wowhead.com/forever/de/achievement=760)"
+        ],
+        "snap": {
+          "class": "Mage",
+          "level": 38
+        }
+      }
+    },
     "last": "2026-11-29"
   },
   "de_names": {
@@ -35221,6 +35316,7 @@
     "Deaths in Arathi Basin": "Tode im Arathibecken",
     "Deaths in Darkspear Islands": "Tode auf den Darkspear-Inseln",
     "Deaths in Warsong Gulch": "Tode in der Kriegshymnenschlucht",
+    "Decaying Flesh Bands": "Verwesende Fleischbänder",
     "Decimation": "Dezimierung",
     "Deckhand's Shirt": "Deckmatrosenhemd",
     "Deep Fathom Ring": "Deepfathom-Ring",
@@ -35394,6 +35490,7 @@
     "Enchant Cloak - Resistance": "Umhang - Widerstand",
     "Enchant Gloves - Agility": "Handschuhe - Beweglichkeit",
     "Enchant Shield - Greater Stamina": "Schild - Große Ausdauer",
+    "Enchant Weapon - Lesser Beastslayer": "Waffe - Geringer Wildtiertöter",
     "Enchant Weapon - Lesser Striking": "Waffe - Geringes Schlagen",
     "Enchant Weapon - Minor Striking": "Waffe - Schwaches Schlagen",
     "Enchant Weapon - Recovery": "Waffe - Erholung",
@@ -36436,6 +36533,7 @@
     "Solid Weightstone": "Robuster Gewichtsstein",
     "Sorcerer Bracelets of the Elder": "Zauberhexerarmreifen des Ältesten",
     "Sorcerer Collar": "Zaubererhalsband",
+    "Sorcerer Gloves of the Sorcerer": "Zauberhexerhandschuhe des Zauberers",
     "Soul Harvest": "Seelenernte",
     "Soul Link": "Seelenverbindung",
     "Soul Siphon": "Seelenentzug",
@@ -36633,6 +36731,7 @@
     "Tuskwrap Belt": "Hauerwickelgürtel",
     "Twilight Barrier": "Twilightbarriere",
     "Twilight Cape of the Bandit": "Twilightcape des Banditen",
+    "Twilight Cowl of the Channeler": "Twilightkutte des Kanalisierers",
     "Twilight Focus": "Zwielichtfokus",
     "Twilight Lord Girdle": "Twilightfürstgurt",
     "Twilight Pants of the Sorcerer": "Twilighthose des Zauberers",
@@ -38153,7 +38252,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1795983337,
+  "saved_at": 1795983963,
   "weekly": {
     "baseline": {
       "eu:aldric-crowood": {
