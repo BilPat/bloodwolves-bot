@@ -4989,6 +4989,7 @@
     "eu:blut-leiche": {
       "achievements": {
         "62003": "Novice Rogue",
+        "62006": "Novice Shaman",
         "62009": "Novice Warlock",
         "62010": "Experienced Warlock",
         "62012": "Journeyman Alchemist",
@@ -4997,7 +4998,8 @@
         "62024": "Journeyman Leatherworker",
         "62028": "Journeyman Tailor",
         "62031": "Novice Spelunker",
-        "769": "Explore Silverpine Forest"
+        "769": "Explore Silverpine Forest",
+        "846": "Explore Thousand Needles"
       },
       "avatar": "https://render.worldofwarcraft.com/forever-eu/character/181/6286517-avatar.jpg",
       "best_item": {
@@ -5133,8 +5135,8 @@
         }
       },
       "ilvl": 40,
-      "last_explored": "Silverpine Forest",
-      "last_login": 1795791566000,
+      "last_explored": "Thousand Needles",
+      "last_login": 1795934998000,
       "level": 48,
       "level_at": {
         "42": 1794866470,
@@ -31845,6 +31847,21 @@
           "level": 57
         }
       },
+      "eu:blut-leiche": {
+        "c": {
+          "name": "Blut",
+          "region": "eu",
+          "surname": "Leiche"
+        },
+        "lines": [
+          "🎖️ [Erkundet Tausend Nadeln](https://www.wowhead.com/forever/de/achievement=846)",
+          "🎖️ [Novice Shaman](https://www.wowhead.com/forever/de/achievement=62006)"
+        ],
+        "snap": {
+          "class": "Warlock",
+          "level": 48
+        }
+      },
       "eu:finneck-bonewarden": {
         "c": {
           "name": "Finneck",
@@ -35281,7 +35298,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1795934698,
+  "saved_at": 1795935315,
   "weekly": {
     "baseline": {
       "eu:aldric-crowood": {
