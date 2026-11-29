@@ -4389,7 +4389,7 @@
         },
         "63572": {
           "boss": "Shade of the Archmage",
-          "count": 1,
+          "count": 2,
           "instance": "City of Dalaran"
         },
         "63589": {
@@ -4404,6 +4404,10 @@
       "gear": {
         "271719": {
           "name": "Furs of the Earthen Ring",
+          "quality": "RARE"
+        },
+        "273039": {
+          "name": "Blightleaf Rope",
           "quality": "RARE"
         },
         "273043": {
@@ -4457,8 +4461,8 @@
       },
       "ilvl": 27,
       "last_explored": "Hillsbrad Foothills",
-      "last_login": 1795737918000,
-      "level": 34,
+      "last_login": 1795925197000,
+      "level": 36,
       "level_at": {
         "25": 1794884198,
         "26": 1794959691,
@@ -4467,14 +4471,15 @@
         "31": 1795400528,
         "32": 1795566993,
         "33": 1795654455,
-        "34": 1795739722
+        "34": 1795739722,
+        "36": 1795925859
       },
       "professions": {
-        "Cooking": 103,
+        "Cooking": 148,
         "Enchanting": 90,
         "First Aid": 39,
         "Fishing": 75,
-        "Tailoring": 125
+        "Tailoring": 138
       },
       "race": "Undead",
       "raids": {},
@@ -4483,6 +4488,18 @@
           {
             "id": 8616,
             "name": "Crispy Bat Wing"
+          },
+          {
+            "id": 1901,
+            "name": "Big Bear Steak"
+          },
+          {
+            "id": 1902,
+            "name": "Hot Lion Chops"
+          },
+          {
+            "id": 13344,
+            "name": "Smoked Sagefish"
           },
           {
             "id": 1535,
@@ -4517,8 +4534,16 @@
             "name": "Longjaw Mud Snapper"
           },
           {
+            "id": 4359,
+            "name": "Bristle Whisker Catfish"
+          },
+          {
             "id": 4391,
             "name": "Rainbow Fin Albacore"
+          },
+          {
+            "id": 3963,
+            "name": "Goblin Deviled Clams"
           },
           {
             "id": 3964,
@@ -4535,6 +4560,10 @@
           {
             "id": 54502,
             "name": "Twice-Spiced Raptor Slice"
+          },
+          {
+            "id": 54475,
+            "name": "Root Tea"
           }
         ],
         "Enchanting": [
@@ -4665,6 +4694,10 @@
             "name": "Stylish Red Shirt"
           },
           {
+            "id": 2405,
+            "name": "Formal White Shirt"
+          },
+          {
             "id": 2408,
             "name": "Brown Linen Pants"
           },
@@ -4683,6 +4716,14 @@
           {
             "id": 4850,
             "name": "Azure Silk Hood"
+          },
+          {
+            "id": 4851,
+            "name": "Silk Headband"
+          },
+          {
+            "id": 4852,
+            "name": "Earthen Vest"
           },
           {
             "id": 2359,
@@ -4817,6 +4858,10 @@
             "name": "Lesser Wizard's Robe"
           },
           {
+            "id": 4715,
+            "name": "White Swashbuckler's Shirt"
+          },
+          {
             "id": 4708,
             "name": "Simple Dress"
           },
@@ -4835,6 +4880,10 @@
           {
             "id": 4308,
             "name": "Blue Overalls"
+          },
+          {
+            "id": 4311,
+            "name": "Greater Adept's Robe"
           },
           {
             "id": 52648,
@@ -4871,7 +4920,7 @@
         },
         "Darkspear Trolls": {
           "name": "Friendly",
-          "raw": 5901,
+          "raw": 6376,
           "tier": 4
         },
         "Durotar Supply and Logistics": {
@@ -4896,7 +4945,7 @@
         },
         "Orgrimmar": {
           "name": "Friendly",
-          "raw": 6345,
+          "raw": 6988,
           "tier": 4
         },
         "Powderfuse": {
@@ -4911,31 +4960,31 @@
         },
         "Thunder Bluff": {
           "name": "Friendly",
-          "raw": 5865,
+          "raw": 6433,
           "tier": 4
         },
         "Undercity": {
           "name": "Honored",
-          "raw": 17651,
+          "raw": 18257,
           "tier": 5
         }
       },
       "spec": "Holy",
       "stats": {
-        "critters": 74,
-        "deaths": 44,
-        "drinks": 90,
-        "flights": 37,
-        "food": 83,
-        "health_potions": 22,
-        "hearths": 38,
+        "critters": 79,
+        "deaths": 66,
+        "drinks": 107,
+        "flights": 48,
+        "food": 88,
+        "health_potions": 25,
+        "hearths": 42,
         "honorable_kills": 7,
-        "killing_blows": 1623,
-        "mana_potions": 19,
-        "mobs": 4874,
-        "quests": 251
+        "killing_blows": 1739,
+        "mana_potions": 20,
+        "mobs": 5289,
+        "quests": 273
       },
-      "xp": 37572
+      "xp": 22263
     },
     "eu:blut-leiche": {
       "achievements": {
@@ -32004,6 +32053,7 @@
     "Blemished Wooden Staff": "Verunstalteter Holzstab",
     "Blessing of Kalimdor": "Segen von Kalimdor",
     "Blight Gloves": "Seuchenhandschuhe",
+    "Blightleaf Rope": "Seuchenblattseil",
     "Blindwatcher's Sight": "Sicht des Blindsehers",
     "Block": "Blocken",
     "Block Value": "Blocken",
@@ -32100,6 +32150,7 @@
     "Camper's Lure": "Köder des Lagerers",
     "Canvas Shoulderpads": "Segeltuchschulterpolster",
     "Cape of the Brotherhood": "Cape der Bruderschaft",
+    "Captain's Cloak of the Owl": "Hauptmanns-Umhang der Eule",
     "Carapace of Tuten'kash": "Knochenpanzer von Tuten'kash",
     "Careful Aim": "Sorgfältiges Zielen",
     "Carrot on a Stick": "Karotte am Stiel",
@@ -33362,6 +33413,7 @@
     "Signet of the Zhevra": "Siegel der Zhevras",
     "Silk Headband": "Seidenes Stirnband",
     "Silk Mantle of Gamn": "Seidenmantel von Gamn",
+    "Silk Wizard Hat": "Hexerseidenhut",
     "Silvered Bronze Shoulders": "Bronzene Schultern mit Versilberung",
     "Silverlaine's Family Seal": "Silverlaines Familiensiegel",
     "Silverwing Sentinels": "Schildwachen der Silverwing",
@@ -33441,6 +33493,7 @@
     "Spirit returned to body by shamans": "Wiederbelebungen durch Schamanen",
     "Spiritual Focus": "Spiritueller Fokus",
     "Spiritual Guidance": "Geistige Führung",
+    "Spiritual Healing": "Spirituelle Heilung",
     "Sporid Cape": "Sporen-Cape",
     "Sprightring Helm": "Rüstringhelm",
     "Spritekin Cloak": "Grimmlingumhang",
@@ -35035,7 +35088,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1795924486,
+  "saved_at": 1795925860,
   "weekly": {
     "baseline": {
       "eu:aldric-crowood": {
