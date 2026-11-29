@@ -11586,6 +11586,7 @@
       "achievements": {
         "62000": "Novice Priest",
         "62006": "Novice Shaman",
+        "62018": "Journeyman Enchanter",
         "728": "Explore Durotar",
         "847": "Explore Stonetalon Mountains"
       },
@@ -11620,18 +11621,19 @@
       },
       "ilvl": 19,
       "last_explored": "Stonetalon Mountains",
-      "last_login": 1795910814000,
-      "level": 28,
+      "last_login": 1795985967000,
+      "level": 29,
       "level_at": {
         "26": 1794866470,
         "27": 1795457890,
-        "28": 1795545002
+        "28": 1795545002,
+        "29": 1795986858
       },
       "professions": {
         "Cooking": 1,
         "First Aid": 106,
-        "Leatherworking": 111,
-        "Skinning": 186
+        "Leatherworking": 128,
+        "Skinning": 206
       },
       "race": "Troll",
       "raids": {},
@@ -11742,6 +11744,10 @@
             "name": "Embossed Leather Pants"
           },
           {
+            "id": 2168,
+            "name": "Hillman's Cloak"
+          },
+          {
             "id": 2170,
             "name": "Fine Leather Tunic"
           },
@@ -11778,8 +11784,20 @@
             "name": "Fletcher's Gloves"
           },
           {
+            "id": 5047,
+            "name": "Heavy Quiver"
+          },
+          {
+            "id": 5048,
+            "name": "Heavy Leather Ammo Pouch"
+          },
+          {
             "id": 2172,
             "name": "Fine Leather Belt"
+          },
+          {
+            "id": 2173,
+            "name": "Hillman's Leather Gloves"
           },
           {
             "id": 2175,
@@ -11802,8 +11820,20 @@
             "name": "Cured Medium Hide"
           },
           {
+            "id": 2197,
+            "name": "Cured Heavy Hide"
+          },
+          {
+            "id": 2199,
+            "name": "Heavy Armor Kit"
+          },
+          {
             "id": 11756,
             "name": "Medium Leather"
+          },
+          {
+            "id": 11757,
+            "name": "Heavy Leather"
           },
           {
             "id": 4156,
@@ -11861,7 +11891,7 @@
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 11798,
+          "raw": 12011,
           "tier": 5
         },
         "Durotar Supply and Logistics": {
@@ -11881,7 +11911,7 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 13800,
+          "raw": 14012,
           "tier": 5
         },
         "Powderfuse": {
@@ -11896,30 +11926,30 @@
         },
         "Thunder Bluff": {
           "name": "Friendly",
-          "raw": 8468,
+          "raw": 8681,
           "tier": 4
         },
         "Undercity": {
           "name": "Friendly",
-          "raw": 6468,
+          "raw": 7318,
           "tier": 4
         }
       },
       "spec": "Elemental Combat",
       "stats": {
-        "critters": 4,
+        "critters": 8,
         "deaths": 11,
-        "drinks": 117,
-        "flights": 61,
-        "food": 11,
-        "health_potions": 38,
+        "drinks": 132,
+        "flights": 63,
+        "food": 13,
+        "health_potions": 42,
         "hearths": 21,
-        "killing_blows": 1457,
+        "killing_blows": 1584,
         "mana_potions": 11,
-        "mobs": 2335,
-        "quests": 253
+        "mobs": 2651,
+        "quests": 262
       },
-      "xp": 10014
+      "xp": 15986
     },
     "eu:garakosh-redwalker": {
       "achievements": {
@@ -34893,6 +34923,21 @@
   },
   "daily_digest": {
     "items": {
+      "eu:freya-graufuss": {
+        "c": {
+          "name": "Freya",
+          "rank_name": "Gildenmitglied",
+          "region": "eu",
+          "surname": "Graufuss"
+        },
+        "lines": [
+          "🎖️ [Journeyman Enchanter](https://www.wowhead.com/forever/de/achievement=62018)"
+        ],
+        "snap": {
+          "class": "Shaman",
+          "level": 29
+        }
+      },
       "eu:humi-return": {
         "c": {
           "name": "Humi",
@@ -38296,7 +38341,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1795985711,
+  "saved_at": 1795986859,
   "weekly": {
     "baseline": {
       "eu:aldric-crowood": {
