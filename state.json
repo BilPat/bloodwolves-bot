@@ -13307,15 +13307,16 @@
         "773": "Explore The Hinterlands",
         "846": "Explore Thousand Needles",
         "847": "Explore Stonetalon Mountains",
+        "851": "Explore Tanaris",
         "854": "Explore Un'Goro Crater"
       },
       "avatar": "https://render.worldofwarcraft.com/forever-eu/character/97/4873569-avatar.jpg",
       "best_item": {
-        "id": 19159,
+        "id": 20521,
         "ilvl": null,
-        "name": "Woven Ivy Necklace",
+        "name": "Fury Visor",
         "quality": "RARE",
-        "slot": "Neck"
+        "slot": "Head"
       },
       "boss_kills": {
         "1093": {
@@ -13352,6 +13353,11 @@
           "boss": "Amnennar the Coldbringer",
           "count": 1,
           "instance": "Razorfen Downs"
+        },
+        "6144": {
+          "boss": "Shade of Eranikus",
+          "count": 1,
+          "instance": "Sunken Temple"
         },
         "63571": {
           "boss": "Rath'mael",
@@ -13405,6 +13411,18 @@
           "name": "Woven Ivy Necklace",
           "quality": "RARE"
         },
+        "20130": {
+          "name": "Diamond Flask",
+          "quality": "RARE"
+        },
+        "20517": {
+          "name": "Razorsteel Shoulders",
+          "quality": "RARE"
+        },
+        "20521": {
+          "name": "Fury Visor",
+          "quality": "RARE"
+        },
         "274642": {
           "name": "Blood Ritual Ring",
           "quality": "RARE"
@@ -13447,9 +13465,9 @@
         }
       },
       "ilvl": 46,
-      "last_explored": "Un'Goro Crater",
-      "last_login": 1795834732000,
-      "level": 53,
+      "last_explored": "Tanaris",
+      "last_login": 1795925957000,
+      "level": 55,
       "level_at": {
         "42": 1794866470,
         "44": 1794878167,
@@ -13459,19 +13477,32 @@
         "48": 1795315195,
         "49": 1795374757,
         "51": 1795785940,
-        "53": 1795835818
+        "53": 1795835818,
+        "55": 1795926638
       },
       "professions": {
-        "Cooking": 31,
-        "First Aid": 20,
+        "Cooking": 300,
+        "First Aid": 300,
         "Fishing": 225,
-        "Mining": 206,
-        "Skinning": 291
+        "Mining": 255,
+        "Skinning": 300
       },
       "race": "Tauren",
       "raids": {},
       "recipes": {
         "Cooking": [
+          {
+            "id": 1901,
+            "name": "Big Bear Steak"
+          },
+          {
+            "id": 1902,
+            "name": "Hot Lion Chops"
+          },
+          {
+            "id": 1904,
+            "name": "Soothing Turtle Bisque"
+          },
           {
             "id": 1535,
             "name": "Charred Wolf Meat"
@@ -13485,18 +13516,98 @@
             "name": "Roasted Boar Meat"
           },
           {
+            "id": 1538,
+            "name": "Coyote Steak"
+          },
+          {
+            "id": 1543,
+            "name": "Crab Cake"
+          },
+          {
+            "id": 1545,
+            "name": "Dry Pork Ribs"
+          },
+          {
+            "id": 11740,
+            "name": "Undermine Clam Chowder"
+          },
+          {
+            "id": 4354,
+            "name": "Slitherskin Mackerel"
+          },
+          {
+            "id": 4359,
+            "name": "Bristle Whisker Catfish"
+          },
+          {
+            "id": 4391,
+            "name": "Rainbow Fin Albacore"
+          },
+          {
+            "id": 4392,
+            "name": "Rockscale Cod"
+          },
+          {
+            "id": 3964,
+            "name": "Boiled Clams"
+          },
+          {
             "id": 4786,
             "name": "Herb Baked Egg"
           },
           {
             "id": 52640,
             "name": "Basic Campfire"
+          },
+          {
+            "id": 54498,
+            "name": "Raging Raptor Ribs"
           }
         ],
         "First Aid": [
           {
+            "id": 4414,
+            "name": "Silk Bandage"
+          },
+          {
+            "id": 4415,
+            "name": "Heavy Silk Bandage"
+          },
+          {
+            "id": 4417,
+            "name": "Anti-Venom"
+          },
+          {
             "id": 1838,
             "name": "Linen Bandage"
+          },
+          {
+            "id": 1839,
+            "name": "Heavy Linen Bandage"
+          },
+          {
+            "id": 1840,
+            "name": "Wool Bandage"
+          },
+          {
+            "id": 1841,
+            "name": "Heavy Wool Bandage"
+          },
+          {
+            "id": 10488,
+            "name": "Runecloth Bandage"
+          },
+          {
+            "id": 10489,
+            "name": "Heavy Runecloth Bandage"
+          },
+          {
+            "id": 5767,
+            "name": "Mageweave Bandage"
+          },
+          {
+            "id": 5768,
+            "name": "Heavy Mageweave Bandage"
           },
           {
             "id": 52641,
@@ -13505,6 +13616,34 @@
           {
             "id": 54191,
             "name": "Minor Healing Potion"
+          },
+          {
+            "id": 54192,
+            "name": "Lesser Healing Potion"
+          },
+          {
+            "id": 54193,
+            "name": "Healing Potion"
+          },
+          {
+            "id": 54194,
+            "name": "Greater Healing Potion"
+          },
+          {
+            "id": 54195,
+            "name": "Superior Healing Potion"
+          },
+          {
+            "id": 54196,
+            "name": "Major Healing Potion"
+          },
+          {
+            "id": 55743,
+            "name": "Woolen Tourniquet"
+          },
+          {
+            "id": 55747,
+            "name": "Simple Poultice"
           }
         ],
         "Fishing": [
@@ -13535,6 +13674,14 @@
             "name": "Mining"
           },
           {
+            "id": 5487,
+            "name": "Mining"
+          },
+          {
+            "id": 8796,
+            "name": "Smelt Thorium"
+          },
+          {
             "id": 1599,
             "name": "Smelt Silver"
           },
@@ -13543,16 +13690,16 @@
             "name": "Smelt Bronze"
           },
           {
-            "id": 2036,
-            "name": "Mining"
-          },
-          {
             "id": 2037,
             "name": "Smelt Steel"
           },
           {
             "id": 3324,
             "name": "Smelt Copper"
+          },
+          {
+            "id": 5386,
+            "name": "Smelt Truesilver"
           },
           {
             "id": 5387,
@@ -13590,9 +13737,14 @@
           "raw": 9881,
           "tier": 5
         },
+        "Cenarion Circle": {
+          "name": "Neutral",
+          "raw": 0,
+          "tier": 3
+        },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 13706,
+          "raw": 14343,
           "tier": 5
         },
         "Earthen Ring": {
@@ -13612,7 +13764,7 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 16880,
+          "raw": 17810,
           "tier": 5
         },
         "Powderfuse": {
@@ -13627,34 +13779,29 @@
         },
         "Thunder Bluff": {
           "name": "Revered",
-          "raw": 21948,
+          "raw": 22511,
           "tier": 6
         },
         "Undercity": {
           "name": "Honored",
-          "raw": 11740,
+          "raw": 12370,
           "tier": 5
-        },
-        "Windshapers": {
-          "name": "Neutral",
-          "raw": 0,
-          "tier": 3
         }
       },
       "spec": "Protection",
       "stats": {
-        "critters": 103,
-        "deaths": 84,
+        "critters": 125,
+        "deaths": 90,
         "drinks": 2,
-        "flights": 134,
-        "food": 203,
-        "health_potions": 151,
-        "hearths": 35,
-        "killing_blows": 4770,
-        "mobs": 8212,
-        "quests": 714
+        "flights": 153,
+        "food": 213,
+        "health_potions": 165,
+        "hearths": 41,
+        "killing_blows": 5122,
+        "mobs": 9016,
+        "quests": 756
       },
-      "xp": 113569
+      "xp": 120418
     },
     "eu:howard-wolowitzard": {
       "achievements": {
@@ -31721,6 +31868,26 @@
           "level": 39
         }
       },
+      "eu:h%C3%A4uptling-blutmacht": {
+        "c": {
+          "name": "Häuptling",
+          "rank_name": "Gildenmeister",
+          "region": "eu",
+          "surname": "Blutmacht"
+        },
+        "lines": [
+          "🛠️ **Kochkunst** auf 300",
+          "🛠️ **Erste Hilfe** auf 300",
+          "🛠️ **Bergbau** auf 225",
+          "🛠️ **Kürschnerei** auf 300",
+          "🗝️ **[Versunkener Tempel](https://www.wowhead.com/forever/de/search?q=Versunkener%20Tempel)** zum ersten Mal abgeschlossen",
+          "🎖️ [Erkundet Tanaris](https://www.wowhead.com/forever/de/achievement=851)"
+        ],
+        "snap": {
+          "class": "Warrior",
+          "level": 55
+        }
+      },
       "eu:lockendotter-bonechrusher": {
         "c": {
           "name": "Lockendotter",
@@ -32141,6 +32308,7 @@
     "Butcher's Cleaver": "Schlächterbeil",
     "Butcher's Slicer": "Schlächterschnitzler",
     "Buzz Saw": "Kreissäge",
+    "CHUG! CHUG! CHUG! CHUG!": "GLUCK, GLUCK, GLUCK!",
     "Cadet Belt": "Kadettengürtel",
     "Cadet Leggings": "Kadettengamaschen",
     "Cadet Leggings of Strength": "Kadettengamaschen der Stärke",
@@ -32332,6 +32500,7 @@
     "Devout Robe": "Robe des Gläubigen",
     "Devout Sandals": "Sandalen des Gläubigen",
     "Devout Skirt": "Rock des Gläubigen",
+    "Diamond Flask": "Diamantenfläschchen",
     "Different creature types killed": "Unterschiedliche Arten von Kreaturen getötet",
     "Dire Nail of the Prophet": "Terrornagel des Propheten",
     "Direhammer Leggings": "Düsterhammergamaschen",
@@ -32566,6 +32735,7 @@
     "Footpads of the Fang": "Fußpolster des Giftzahns",
     "Forceful Heavy Armor Kit": "Kraftvolles schweres Rüstungsset",
     "Forceful Medium Armor Kit": "Kraftvolles mittleres Rüstungsset",
+    "Forceful Thick Armor Kit": "Kraftvolles dickes Rüstungsset",
     "Forest Leather Boots": "Waldlederstiefel",
     "Forest Leather Gloves": "Waldlederhandschuhe",
     "Forest Leather Mantle": "Waldledermantel",
@@ -32593,6 +32763,7 @@
     "Furs of the Earthen Ring": "Felle des Irdenen Rings",
     "Fury": "Furor",
     "Fury Ring": "Zornring",
+    "Fury Visor": "Visier des Zorns",
     "Gaea's Handwraps of the Physician": "Gaeas Handlappen des Heilers",
     "Gallan Cuffs": "Gallan-Manschetten",
     "Garb of Florid Feathers": "Überreich verziertes Federgewand",
@@ -32692,6 +32863,7 @@
     "Handstitched Linen Britches": "Handgenähte Leinenkniehosen",
     "Harpy Bangles": "Harpyienreifen",
     "Harpy Claw Ring": "Harpyienklauenring",
+    "Harpy Needler of the Bandit": "Harpyienstachler des Banditen",
     "Harpy Skinner": "Harpyienkürschner",
     "Hated": "Hasserfüllt",
     "Hawk Eye": "Falkenauge",
@@ -33189,6 +33361,8 @@
     "Razorfen Downs": "Hügel von Razorfen",
     "Razorfen Kraul": "Kral von Razorfen",
     "Razormaw Shorts": "Scharfzahnshorts",
+    "Razorsteel": "Klingenstahl",
+    "Razorsteel Shoulders": "Klingenstahlschultern",
     "Rebirthed by druids": "Wiedergeburten durch Druiden",
     "Reckless Swings": "Tollkühne Schwünge",
     "Reckoning": "Abrechnung",
@@ -35088,7 +35262,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1795925860,
+  "saved_at": 1795926639,
   "weekly": {
     "baseline": {
       "eu:aldric-crowood": {
