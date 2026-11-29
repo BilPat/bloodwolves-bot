@@ -876,7 +876,7 @@
       },
       "ilvl": 20,
       "last_explored": "Stonetalon Mountains",
-      "last_login": 1795973752000,
+      "last_login": 1795976983000,
       "level": 28,
       "level_at": {
         "24": 1795289063,
@@ -1371,7 +1371,7 @@
         },
         "Darkspear Trolls": {
           "name": "Friendly",
-          "raw": 5372,
+          "raw": 5410,
           "tier": 4
         },
         "Everlook": {
@@ -1386,7 +1386,7 @@
         },
         "Orgrimmar": {
           "name": "Friendly",
-          "raw": 7723,
+          "raw": 7761,
           "tier": 4
         },
         "Powderfuse": {
@@ -1401,12 +1401,12 @@
         },
         "Thunder Bluff": {
           "name": "Friendly",
-          "raw": 5381,
+          "raw": 5531,
           "tier": 4
         },
         "Undercity": {
           "name": "Honored",
-          "raw": 16260,
+          "raw": 16297,
           "tier": 5
         }
       },
@@ -1418,13 +1418,13 @@
         "flights": 37,
         "food": 1,
         "health_potions": 23,
-        "hearths": 14,
+        "hearths": 15,
         "killing_blows": 1553,
         "mana_potions": 5,
         "mobs": 2710,
-        "quests": 245
+        "quests": 246
       },
-      "xp": 24188
+      "xp": 26453
     },
     "eu:archibald-white": {
       "achievements": {
@@ -30618,6 +30618,11 @@
           "count": 1,
           "instance": "Shadowfang Keep"
         },
+        "1093": {
+          "boss": "Scarlet Commander Mograine",
+          "count": 1,
+          "instance": "Scarlet Monastery"
+        },
         "15027": {
           "boss": "Bazzalan",
           "count": 1,
@@ -30652,6 +30657,11 @@
           "boss": "Durgen Dirgehammer",
           "count": 1,
           "instance": "Hall of Thanes"
+        },
+        "6786": {
+          "boss": "High Inquisitor Whitemane",
+          "count": 1,
+          "instance": "Scarlet Monastery"
         }
       },
       "class": "Hunter",
@@ -30725,8 +30735,8 @@
       },
       "ilvl": 23,
       "last_explored": "Dun Morogh",
-      "last_login": 1795915634000,
-      "level": 33,
+      "last_login": 1795978392000,
+      "level": 34,
       "level_at": {
         "18": 1795149590,
         "20": 1795151747,
@@ -30737,14 +30747,15 @@
         "29": 1795501493,
         "30": 1795584444,
         "32": 1795675630,
-        "33": 1795762612
+        "33": 1795762612,
+        "34": 1795978542
       },
       "professions": {
         "Cooking": 96,
         "First Aid": 150,
         "Fishing": 40,
         "Leatherworking": 100,
-        "Skinning": 220
+        "Skinning": 221
       },
       "race": "Night Elf",
       "raids": {},
@@ -31145,20 +31156,20 @@
       },
       "spec": "Beast Mastery",
       "stats": {
-        "critters": 132,
+        "critters": 138,
         "deaths": 38,
-        "drinks": 34,
-        "flights": 35,
-        "food": 55,
+        "drinks": 57,
+        "flights": 36,
+        "food": 59,
         "health_potions": 14,
-        "hearths": 16,
+        "hearths": 17,
         "honorable_kills": 110,
-        "killing_blows": 2720,
+        "killing_blows": 2825,
         "mana_potions": 1,
-        "mobs": 4477,
+        "mobs": 4783,
         "quests": 253
       },
-      "xp": 27876
+      "xp": 4727
     },
     "us:pwanage-ownage": {
       "achievements": {
@@ -31843,7 +31854,7 @@
         },
         "1093": {
           "boss": "Scarlet Commander Mograine",
-          "count": 2,
+          "count": 3,
           "instance": "Scarlet Monastery"
         },
         "15027": {
@@ -31898,7 +31909,7 @@
         },
         "6786": {
           "boss": "High Inquisitor Whitemane",
-          "count": 2,
+          "count": 3,
           "instance": "Scarlet Monastery"
         }
       },
@@ -31908,6 +31919,10 @@
       "gear": {
         "10329": {
           "name": "Scarlet Belt",
+          "quality": "RARE"
+        },
+        "10333": {
+          "name": "Scarlet Wristguards",
           "quality": "RARE"
         },
         "19509": {
@@ -32057,8 +32072,8 @@
       },
       "ilvl": 29,
       "last_explored": "Arathi Highlands",
-      "last_login": 1795968099000,
-      "level": 39,
+      "last_login": 1795978092000,
+      "level": 40,
       "level_at": {
         "31": 1794965196,
         "32": 1795061895,
@@ -32068,7 +32083,8 @@
         "36": 1795524934,
         "37": 1795663859,
         "38": 1795762612,
-        "39": 1795804170
+        "39": 1795804170,
+        "40": 1795978542
       },
       "professions": {
         "Blacksmithing": 169,
@@ -32436,6 +32452,10 @@
             "name": "Redridge Goulash"
           },
           {
+            "id": 1547,
+            "name": "Succulent Pork Ribs"
+          },
+          {
             "id": 3926,
             "name": "Kaldorei Spider Kabob"
           },
@@ -32686,19 +32706,19 @@
       },
       "spec": "Protection",
       "stats": {
-        "critters": 211,
+        "critters": 216,
         "deaths": 34,
-        "drinks": 6,
-        "flights": 170,
-        "food": 231,
+        "drinks": 10,
+        "flights": 171,
+        "food": 238,
         "health_potions": 51,
-        "hearths": 99,
+        "hearths": 101,
         "honorable_kills": 4,
-        "killing_blows": 3517,
-        "mobs": 8506,
+        "killing_blows": 3608,
+        "mobs": 8808,
         "quests": 366
       },
-      "xp": 60509
+      "xp": 4379
     },
     "us:whizz-aard": {
       "achievements": {
@@ -33823,11 +33843,12 @@
           "surname": "latterday"
         },
         "lines": [
-          "🎖️ [Novice Spelunker](https://www.wowhead.com/forever/de/achievement=62031)"
+          "🎖️ [Novice Spelunker](https://www.wowhead.com/forever/de/achievement=62031)",
+          "🗝️ **[Scarlet Monastery: Cathedral](https://www.wowhead.com/forever/de/search?q=Scarlet%20Monastery%3A%20Cathedral)** zum ersten Mal abgeschlossen"
         ],
         "snap": {
           "class": "Hunter",
-          "level": 33
+          "level": 34
         }
       },
       "us:pwanage-ownage": {
@@ -34158,6 +34179,7 @@
     "Cerise Drape": "Kirschfarbenes Tuch",
     "Cerulean Prideclaw": "Himmelblaue Rudelkralle",
     "Cerulean Ring of Strength": "Himmelblauer Ring der Stärke",
+    "Cerulean Ring of the Bandit": "Himmelblauer Ring des Banditen",
     "Cerulean Ring of the Sorcerer": "Himmelblauer Ring des Zauberers",
     "Cerulean Talisman of Agility": "Himmelblauer Talisman der Beweglichkeit",
     "Chain of Binding": "Kette der Bindung",
@@ -35947,7 +35969,8 @@
         "eu:keta-f%C3%A4se",
         "eu:fred-feuersturm",
         "eu:quantino-pralino",
-        "eu:garm-winterhoof"
+        "eu:garm-winterhoof",
+        "us:steel-appeal"
       ],
       "50": [
         "eu:krakmor-ci%C3%B3rdan",
@@ -37147,7 +37170,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1795976991,
+  "saved_at": 1795978546,
   "weekly": {
     "baseline": {
       "eu:aldric-crowood": {
