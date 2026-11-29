@@ -838,6 +838,7 @@
       "achievements": {
         "62000": "Novice Priest",
         "62006": "Novice Shaman",
+        "62018": "Journeyman Enchanter",
         "728": "Explore Durotar",
         "847": "Explore Stonetalon Mountains"
       },
@@ -875,7 +876,7 @@
       },
       "ilvl": 20,
       "last_explored": "Stonetalon Mountains",
-      "last_login": 1795912129000,
+      "last_login": 1795912945000,
       "level": 26,
       "level_at": {
         "24": 1795289063,
@@ -884,7 +885,7 @@
       },
       "professions": {
         "Cooking": 32,
-        "Enchanting": 140,
+        "Enchanting": 150,
         "First Aid": 83,
         "Fishing": 1,
         "Tailoring": 127
@@ -946,6 +947,30 @@
           {
             "id": 7425,
             "name": "Enchant Bracer - Lesser Stamina"
+          },
+          {
+            "id": 7437,
+            "name": "Enchant 2H Weapon - Lesser Impact"
+          },
+          {
+            "id": 7457,
+            "name": "Enchant Chest - Lesser Absorption"
+          },
+          {
+            "id": 7496,
+            "name": "Enchant Chest - Intellect"
+          },
+          {
+            "id": 7500,
+            "name": "Enchant Bracer - Lesser Intellect"
+          },
+          {
+            "id": 7501,
+            "name": "Enchant Chest - Minor Stats"
+          },
+          {
+            "id": 7502,
+            "name": "Runed Golden Rod"
           },
           {
             "id": 7426,
@@ -22554,7 +22579,7 @@
       },
       "ilvl": null,
       "last_explored": "Durotar",
-      "last_login": 1795911383000,
+      "last_login": 1795912903000,
       "level": 18,
       "level_at": {
         "16": 1795763831,
@@ -22715,11 +22740,6 @@
           "raw": 8345,
           "tier": 4
         },
-        "Durotar Supply and Logistics": {
-          "name": "Neutral",
-          "raw": 0,
-          "tier": 3
-        },
         "Everlook": {
           "name": "Neutral",
           "raw": 600,
@@ -22764,11 +22784,11 @@
         "flights": 2,
         "food": 29,
         "hearths": 2,
-        "killing_blows": 936,
-        "mobs": 1696,
-        "quests": 103
+        "killing_blows": 942,
+        "mobs": 1712,
+        "quests": 105
       },
-      "xp": 10475
+      "xp": 14005
     },
     "eu:quantino-pralino": {
       "achievements": {
@@ -25276,7 +25296,7 @@
       "gear": {},
       "ilvl": null,
       "last_explored": "Silverpine Forest",
-      "last_login": 1795740199000,
+      "last_login": 1795913293000,
       "level": 13,
       "level_at": {
         "13": 1795740863
@@ -28897,7 +28917,7 @@
       },
       "ilvl": 23,
       "last_explored": "Dun Morogh",
-      "last_login": 1795910077000,
+      "last_login": 1795913460000,
       "level": 33,
       "level_at": {
         "18": 1795149590,
@@ -29465,7 +29485,7 @@
       },
       "ilvl": 28,
       "last_explored": "Wetlands",
-      "last_login": 1795905097000,
+      "last_login": 1795913136000,
       "level": 35,
       "level_at": {
         "26": 1794965196,
@@ -29482,7 +29502,7 @@
       "professions": {
         "Alchemy": 220,
         "Cooking": 190,
-        "First Aid": 185,
+        "First Aid": 202,
         "Fishing": 115,
         "Herbalism": 232
       },
@@ -29934,20 +29954,10 @@
           "raw": 700,
           "tier": 3
         },
-        "Shen'dralar": {
-          "name": "Neutral",
-          "raw": 0,
-          "tier": 3
-        },
         "Stormwind": {
           "name": "Honored",
           "raw": 10732,
           "tier": 5
-        },
-        "The League of Arathor": {
-          "name": "Neutral",
-          "raw": 0,
-          "tier": 3
         }
       },
       "spec": "Feral Combat",
@@ -31584,7 +31594,9 @@
           "surname": "Graufuss"
         },
         "lines": [
-          "🎖️ [Erkundet Steinkrallengebirge](https://www.wowhead.com/forever/de/achievement=847)"
+          "🎖️ [Erkundet Steinkrallengebirge](https://www.wowhead.com/forever/de/achievement=847)",
+          "🛠️ **Verzauberkunst** auf 150",
+          "🎖️ [Journeyman Enchanter](https://www.wowhead.com/forever/de/achievement=62018)"
         ],
         "snap": {
           "class": "Priest",
@@ -34984,7 +34996,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1795912771,
+  "saved_at": 1795913980,
   "weekly": {
     "baseline": {
       "eu:aldric-crowood": {
