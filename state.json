@@ -4046,6 +4046,7 @@
         "62003": "Novice Rogue",
         "62009": "Novice Warlock",
         "62018": "Journeyman Enchanter",
+        "62021": "Journeyman Engineer",
         "62024": "Journeyman Leatherworker",
         "62031": "Novice Spelunker",
         "728": "Explore Durotar",
@@ -4112,6 +4113,10 @@
           "name": "Fallenroot Longbow",
           "quality": "RARE"
         },
+        "4253": {
+          "name": "Toughened Leather Gloves",
+          "quality": "RARE"
+        },
         "5404": {
           "name": "Serpent's Shoulders",
           "quality": "RARE"
@@ -4131,7 +4136,7 @@
       },
       "ilvl": null,
       "last_explored": "Durotar",
-      "last_login": 1795957785000,
+      "last_login": 1795963472000,
       "level": 27,
       "level_at": {
         "21": 1795806742,
@@ -4417,6 +4422,11 @@
           "raw": 1183,
           "tier": 3
         },
+        "Darkspear Raiders": {
+          "name": "Neutral",
+          "raw": 0,
+          "tier": 3
+        },
         "Darkspear Trolls": {
           "name": "Honored",
           "raw": 9495,
@@ -4430,6 +4440,11 @@
         "Everlook": {
           "name": "Neutral",
           "raw": 1183,
+          "tier": 3
+        },
+        "Frostwolf Clan": {
+          "name": "Neutral",
+          "raw": 0,
           "tier": 3
         },
         "Gadgetzan": {
@@ -4452,6 +4467,11 @@
           "raw": 2266,
           "tier": 3
         },
+        "The Defilers": {
+          "name": "Neutral",
+          "raw": 220,
+          "tier": 3
+        },
         "Thunder Bluff": {
           "name": "Friendly",
           "raw": 5980,
@@ -4470,17 +4490,17 @@
       },
       "spec": "Marksmanship",
       "stats": {
-        "critters": 42,
-        "deaths": 20,
-        "drinks": 90,
+        "critters": 46,
+        "deaths": 36,
+        "drinks": 92,
         "flights": 24,
-        "food": 62,
-        "health_potions": 9,
+        "food": 64,
+        "health_potions": 12,
         "hearths": 6,
-        "honorable_kills": 94,
-        "killing_blows": 1632,
+        "honorable_kills": 213,
+        "killing_blows": 1664,
         "mana_potions": 1,
-        "mobs": 2287,
+        "mobs": 2299,
         "quests": 158
       },
       "xp": 12238
@@ -30683,6 +30703,10 @@
           "name": "Marbled Buckler",
           "quality": "RARE"
         },
+        "6829": {
+          "name": "Sword of Serenity",
+          "quality": "RARE"
+        },
         "6972": {
           "name": "Fire Hardened Hauberk",
           "quality": "RARE"
@@ -30726,7 +30750,7 @@
       },
       "ilvl": 29,
       "last_explored": "Arathi Highlands",
-      "last_login": 1795958781000,
+      "last_login": 1795963979000,
       "level": 39,
       "level_at": {
         "31": 1794965196,
@@ -32165,7 +32189,8 @@
           "🛠️ **Verzauberkunst** auf 150",
           "🛠️ **Erste Hilfe** auf 150",
           "🤝 **Wohlwollend** bei Darkspear",
-          "🎖️ [Journeyman Enchanter](https://www.wowhead.com/forever/de/achievement=62018)"
+          "🎖️ [Journeyman Enchanter](https://www.wowhead.com/forever/de/achievement=62018)",
+          "🎖️ [Journeyman Engineer](https://www.wowhead.com/forever/de/achievement=62021)"
         ],
         "snap": {
           "class": "Hunter",
@@ -32502,6 +32527,10 @@
     "Aquarius Belt": "Wassermann-Gürtel",
     "Arachnid Gloves of the Champion": "Arachnidenhandschuhe des Champions",
     "Arathi Armbands": "Armbänder der Arathi",
+    "Arathi Basin Honorable Kills": "Ehrenhafte Siege im Arathibecken",
+    "Arathi Basin Killing Blows": "Todesstöße im Arathibecken",
+    "Arathi Basin battles": "Schlachten im Arathibecken",
+    "Arathi Basin victories": "Siege im Arathibecken",
     "Arcane": "Arkan",
     "Arcane Blast": "Arkanschlag",
     "Arcane Concentration": "Arkane Konzentration",
@@ -32878,6 +32907,7 @@
     "Deaths from falling": "Tode durch Stürze",
     "Deaths from fatigue": "Tode durch Erschöpfung",
     "Deaths from fire and lava": "Tode durch Feuer und Lava",
+    "Deaths in Arathi Basin": "Tode im Arathibecken",
     "Deaths in Darkspear Islands": "Tode auf den Darkspear-Inseln",
     "Deaths in Warsong Gulch": "Tode in der Kriegshymnenschlucht",
     "Decimation": "Dezimierung",
@@ -34156,6 +34186,7 @@
     "Swinetusk Shank": "Keilerhauer",
     "Sword": "Schwert",
     "Sword of Omen": "Schwert des Omens",
+    "Sword of Serenity": "Schwert der Beschaulichkeit",
     "Sword of the Fallen": "Schwert der Gefallenen",
     "Tabard": "Wappenrock",
     "Tabitha's Cuffs": "Tabithas Manschetten",
@@ -35691,7 +35722,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1795963210,
+  "saved_at": 1795964086,
   "weekly": {
     "baseline": {
       "eu:aldric-crowood": {
