@@ -15202,6 +15202,7 @@
     },
     "eu:keta-f%C3%A4se": {
       "achievements": {
+        "61989": "Novice Hunter",
         "62003": "Novice Rogue",
         "62009": "Novice Warlock",
         "62024": "Journeyman Leatherworker",
@@ -15379,7 +15380,7 @@
       },
       "ilvl": 35,
       "last_explored": "Durotar",
-      "last_login": 1795779784000,
+      "last_login": 1795947082000,
       "level": 42,
       "level_at": {
         "25": 1794866470,
@@ -26630,7 +26631,9 @@
         "62031": "Novice Spelunker",
         "728": "Explore Durotar",
         "750": "Explore The Barrens",
+        "842": "Explore Teldrassil",
         "846": "Explore Thousand Needles",
+        "847": "Explore Stonetalon Mountains",
         "855": "Explore Moonglade"
       },
       "avatar": "https://render.worldofwarcraft.com/forever-eu/character/102/500326-avatar.jpg",
@@ -26782,8 +26785,8 @@
         }
       },
       "ilvl": 36,
-      "last_explored": "Thousand Needles",
-      "last_login": 1795821852000,
+      "last_explored": "Stonetalon Mountains",
+      "last_login": 1795947152000,
       "level": 44,
       "level_at": {
         "38": 1795221303,
@@ -26965,6 +26968,10 @@
           {
             "id": 4419,
             "name": "Deviate Scale Belt"
+          },
+          {
+            "id": 5051,
+            "name": "Green Whelp Armor"
           },
           {
             "id": 1353,
@@ -27307,12 +27314,12 @@
         },
         "Bolder'ok Clan": {
           "name": "Neutral",
-          "raw": 1121,
+          "raw": 1131,
           "tier": 3
         },
         "Booty Bay": {
           "name": "Friendly",
-          "raw": 5410,
+          "raw": 5470,
           "tier": 4
         },
         "Cenarion Circle": {
@@ -27322,12 +27329,12 @@
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 9406,
+          "raw": 9408,
           "tier": 5
         },
         "Durotar Supply and Logistics": {
           "name": "Neutral",
-          "raw": 2400,
+          "raw": 2525,
           "tier": 3
         },
         "Earthen Ring": {
@@ -27337,12 +27344,12 @@
         },
         "Everlook": {
           "name": "Friendly",
-          "raw": 4435,
+          "raw": 4495,
           "tier": 4
         },
         "Gadgetzan": {
           "name": "Friendly",
-          "raw": 4460,
+          "raw": 4520,
           "tier": 4
         },
         "Nightclaw Druids": {
@@ -27352,27 +27359,32 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 11757,
+          "raw": 11767,
           "tier": 5
         },
         "Powderfuse": {
           "name": "Friendly",
-          "raw": 5212,
+          "raw": 5332,
           "tier": 4
         },
         "Ratchet": {
           "name": "Friendly",
-          "raw": 6292,
+          "raw": 6352,
           "tier": 4
+        },
+        "Thorium Brotherhood": {
+          "name": "Neutral",
+          "raw": 0,
+          "tier": 3
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 13218,
+          "raw": 13221,
           "tier": 5
         },
         "Undercity": {
           "name": "Friendly",
-          "raw": 8940,
+          "raw": 8942,
           "tier": 4
         },
         "Windshapers": {
@@ -27386,16 +27398,16 @@
         "critters": 73,
         "deaths": 19,
         "drinks": 26,
-        "flights": 169,
+        "flights": 176,
         "food": 109,
         "health_potions": 19,
-        "hearths": 49,
-        "killing_blows": 4683,
+        "hearths": 50,
+        "killing_blows": 4694,
         "mana_potions": 3,
-        "mobs": 7890,
-        "quests": 542
+        "mobs": 7899,
+        "quests": 555
       },
-      "xp": 93723
+      "xp": 105485
     },
     "eu:vlad-impalar": {
       "achievements": {
@@ -31924,6 +31936,20 @@
           "level": 55
         }
       },
+      "eu:keta-f%C3%A4se": {
+        "c": {
+          "name": "Keta",
+          "region": "eu",
+          "surname": "Fäse"
+        },
+        "lines": [
+          "🎖️ [Novice Hunter](https://www.wowhead.com/forever/de/achievement=61989)"
+        ],
+        "snap": {
+          "class": "Rogue",
+          "level": 42
+        }
+      },
       "eu:lockendotter-bonechrusher": {
         "c": {
           "name": "Lockendotter",
@@ -32009,6 +32035,21 @@
         "snap": {
           "class": "Mage",
           "level": 15
+        }
+      },
+      "eu:thalia-mondrabe": {
+        "c": {
+          "name": "Thalia",
+          "region": "eu",
+          "surname": "Mondrabe"
+        },
+        "lines": [
+          "🎖️ [Erkundet Teldrassil](https://www.wowhead.com/forever/de/achievement=842)",
+          "🎖️ [Erkundet Steinkrallengebirge](https://www.wowhead.com/forever/de/achievement=847)"
+        ],
+        "snap": {
+          "class": "Druid",
+          "level": 44
         }
       },
       "eu:vlad-impalar": {
@@ -35291,7 +35332,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1795946074,
+  "saved_at": 1795947300,
   "weekly": {
     "baseline": {
       "eu:aldric-crowood": {
