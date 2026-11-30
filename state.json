@@ -32235,8 +32235,8 @@
       },
       "ilvl": 31,
       "last_explored": "Wetlands",
-      "last_login": 1795988227000,
-      "level": 36,
+      "last_login": 1796019234000,
+      "level": 37,
       "level_at": {
         "29": 1795218860,
         "30": 1795295607,
@@ -32245,12 +32245,13 @@
         "33": 1795488057,
         "34": 1795509753,
         "35": 1795666654,
-        "36": 1795728365
+        "36": 1795728365,
+        "37": 1796020503
       },
       "professions": {
         "Cooking": 29,
-        "Herbalism": 232,
-        "Skinning": 235
+        "Herbalism": 234,
+        "Skinning": 237
       },
       "race": "High Order Skyborne",
       "raids": {},
@@ -32345,7 +32346,7 @@
         },
         "Darnassus": {
           "name": "Friendly",
-          "raw": 7827,
+          "raw": 8015,
           "tier": 4
         },
         "Everlook": {
@@ -32358,9 +32359,14 @@
           "raw": 600,
           "tier": 3
         },
+        "Gelkis Clan Centaur": {
+          "name": "Neutral",
+          "raw": 2040,
+          "tier": 3
+        },
         "Gnomeregan Exiles": {
           "name": "Friendly",
-          "raw": 6182,
+          "raw": 6257,
           "tier": 4
         },
         "High Order": {
@@ -32370,13 +32376,18 @@
         },
         "Ironforge": {
           "name": "Friendly",
-          "raw": 7921,
+          "raw": 7996,
           "tier": 4
         },
         "Kirin Tor": {
           "name": "Friendly",
           "raw": 5522,
           "tier": 4
+        },
+        "Magram Clan Centaur": {
+          "name": "Neutral",
+          "raw": 1800,
+          "tier": 3
         },
         "Nightclaw Druids": {
           "name": "Friendly",
@@ -32393,10 +32404,15 @@
           "raw": 501,
           "tier": 3
         },
+        "Shen'dralar": {
+          "name": "Neutral",
+          "raw": 0,
+          "tier": 3
+        },
         "Stormwind": {
-          "name": "Friendly",
-          "raw": 8871,
-          "tier": 4
+          "name": "Honored",
+          "raw": 9058,
+          "tier": 5
         },
         "Wildhammer Clan": {
           "name": "Neutral",
@@ -32407,18 +32423,18 @@
       "spec": "Feral Combat",
       "stats": {
         "critters": 31,
-        "deaths": 60,
-        "drinks": 18,
-        "flights": 64,
-        "food": 21,
-        "health_potions": 25,
+        "deaths": 64,
+        "drinks": 22,
+        "flights": 66,
+        "food": 29,
+        "health_potions": 26,
         "hearths": 41,
-        "killing_blows": 2438,
+        "killing_blows": 2553,
         "mana_potions": 4,
-        "mobs": 4209,
-        "quests": 341
+        "mobs": 4494,
+        "quests": 348
       },
-      "xp": 41753
+      "xp": 27132
     },
     "us:devil-latterday": {
       "achievements": {
@@ -33926,7 +33942,7 @@
       },
       "ilvl": 29,
       "last_explored": "Arathi Highlands",
-      "last_login": 1796011728000,
+      "last_login": 1796019984000,
       "level": 40,
       "level_at": {
         "31": 1794965196,
@@ -33945,7 +33961,7 @@
         "Cooking": 300,
         "First Aid": 225,
         "Fishing": 234,
-        "Mining": 244
+        "Mining": 245
       },
       "race": "Night Elf",
       "raids": {},
@@ -34552,11 +34568,6 @@
           "raw": 1536,
           "tier": 3
         },
-        "Shen'dralar": {
-          "name": "Neutral",
-          "raw": 0,
-          "tier": 3
-        },
         "Stormwind": {
           "name": "Honored",
           "raw": 11623,
@@ -34567,17 +34578,17 @@
       "stats": {
         "critters": 223,
         "deaths": 36,
-        "drinks": 12,
-        "flights": 179,
-        "food": 247,
+        "drinks": 18,
+        "flights": 180,
+        "food": 251,
         "health_potions": 52,
         "hearths": 105,
         "honorable_kills": 5,
-        "killing_blows": 3737,
-        "mobs": 9167,
+        "killing_blows": 3814,
+        "mobs": 9376,
         "quests": 374
       },
-      "xp": 61276
+      "xp": 84401
     },
     "us:whizz-aard": {
       "achievements": {
@@ -35495,6 +35506,20 @@
           "level": 51
         }
       },
+      "us:aeri-moonglow": {
+        "c": {
+          "name": "aeri",
+          "region": "us",
+          "surname": "moonglow"
+        },
+        "lines": [
+          "🤝 **Wohlwollend** bei Stormwind"
+        ],
+        "snap": {
+          "class": "Druid",
+          "level": 37
+        }
+      },
       "us:steel-appeal": {
         "c": {
           "name": "steel",
@@ -36391,6 +36416,7 @@
     "Hated": "Hasserfüllt",
     "Hawk Eye": "Falkenauge",
     "Hawkeye's Cord": "Falkenauges Kordel",
+    "Hawkeye's Shoes": "Falkenauges Schuhe",
     "Head": "Kopf",
     "Headbasher": "Kopfberster",
     "Headhunter's Armor of the Tiger": "Kopfjägerrüstung des Tigers",
@@ -38941,7 +38967,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1796018150,
+  "saved_at": 1796020505,
   "weekly": {
     "baseline": {
       "eu:aldric-crowood": {
