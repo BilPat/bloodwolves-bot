@@ -14045,31 +14045,47 @@
       },
       "avatar": "https://render.worldofwarcraft.com/forever-eu/character/149/143941525-avatar.jpg",
       "best_item": {
-        "id": 15487,
+        "id": 14147,
         "ilvl": null,
-        "name": "War Torn Tunic of the Falcon",
-        "quality": "UNCOMMON",
-        "slot": "Chest"
+        "name": "Cavedweller Bracers",
+        "quality": "RARE",
+        "slot": "Wrist"
       },
-      "boss_kills": {},
+      "boss_kills": {
+        "15027": {
+          "boss": "Bazzalan",
+          "count": 1,
+          "instance": "Ragefire Chasm"
+        }
+      },
       "class": "Paladin",
       "dungeons": {},
       "first_seen": 1795904001,
-      "gear": {},
+      "gear": {
+        "14147": {
+          "name": "Cavedweller Bracers",
+          "quality": "RARE"
+        },
+        "15424": {
+          "name": "Axe of Orgrimmar",
+          "quality": "RARE"
+        }
+      },
       "ilvl": null,
       "last_explored": null,
-      "last_login": 1796026278000,
-      "level": 16,
+      "last_login": 1796033082000,
+      "level": 17,
       "level_at": {
         "14": 1795904001,
         "15": 1795906481,
-        "16": 1795992910
+        "16": 1795992910,
+        "17": 1796034571
       },
       "professions": {
-        "Blacksmithing": 73,
+        "Blacksmithing": 75,
         "Cooking": 21,
         "First Aid": 50,
-        "Fishing": 1,
+        "Fishing": 31,
         "Mining": 63
       },
       "race": "Undead",
@@ -14166,39 +14182,39 @@
         },
         "Darkspear Trolls": {
           "name": "Neutral",
-          "raw": 2660,
+          "raw": 2722,
           "tier": 3
         },
         "Orgrimmar": {
-          "name": "Neutral",
-          "raw": 2810,
-          "tier": 3
+          "name": "Friendly",
+          "raw": 3060,
+          "tier": 4
         },
         "Thunder Bluff": {
           "name": "Neutral",
-          "raw": 1085,
+          "raw": 1147,
           "tier": 3
         },
         "Undercity": {
           "name": "Honored",
-          "raw": 11150,
+          "raw": 11212,
           "tier": 5
         }
       },
       "spec": "Retribution",
       "stats": {
         "critters": 1,
-        "deaths": 4,
-        "drinks": 6,
+        "deaths": 6,
+        "drinks": 8,
         "flights": 1,
-        "food": 2,
-        "health_potions": 3,
+        "food": 4,
+        "health_potions": 4,
         "hearths": 6,
-        "killing_blows": 565,
-        "mobs": 656,
-        "quests": 117
+        "killing_blows": 593,
+        "mobs": 775,
+        "quests": 122
       },
-      "xp": 6554
+      "xp": 3569
     },
     "eu:h%C3%A4uptling-blutmacht": {
       "achievements": {
@@ -16579,7 +16595,7 @@
       },
       "ilvl": null,
       "last_explored": "Mulgore",
-      "last_login": 1795989667000,
+      "last_login": 1796033022000,
       "level": 23,
       "level_at": {
         "20": 1795912769,
@@ -26129,11 +26145,11 @@
       "achievements": {},
       "avatar": "https://render.worldofwarcraft.com/forever-eu/character/60/135507516-avatar.jpg",
       "best_item": {
-        "id": 15932,
+        "id": 281283,
         "ilvl": null,
-        "name": "Disciple's Stein of Frost Protection",
+        "name": "Patchwing Pants",
         "quality": "UNCOMMON",
-        "slot": "Off Hand"
+        "slot": "Legs"
       },
       "boss_kills": {},
       "class": "Warlock",
@@ -26142,19 +26158,20 @@
       "gear": {},
       "ilvl": null,
       "last_explored": null,
-      "last_login": 1795981917000,
-      "level": 12,
+      "last_login": 1796032593000,
+      "level": 13,
       "level_at": {
         "10": 1795894772,
         "11": 1795954801,
-        "12": 1795982065
+        "12": 1795982065,
+        "13": 1796034571
       },
       "professions": {
         "Alchemy": 9,
         "Cooking": 1,
-        "First Aid": 48,
+        "First Aid": 89,
         "Fishing": 1,
-        "Herbalism": 19
+        "Herbalism": 25
       },
       "race": "Undead",
       "raids": {},
@@ -26197,12 +26214,32 @@
         ],
         "First Aid": [
           {
+            "id": 4417,
+            "name": "Anti-Venom"
+          },
+          {
             "id": 1838,
             "name": "Linen Bandage"
           },
           {
+            "id": 1839,
+            "name": "Heavy Linen Bandage"
+          },
+          {
+            "id": 1840,
+            "name": "Wool Bandage"
+          },
+          {
             "id": 52641,
             "name": "First Aid Kit"
+          },
+          {
+            "id": 54191,
+            "name": "Minor Healing Potion"
+          },
+          {
+            "id": 54192,
+            "name": "Lesser Healing Potion"
           }
         ],
         "Fishing": [
@@ -26217,6 +26254,10 @@
             "name": "Herbalism"
           },
           {
+            "id": 52642,
+            "name": "Incense Candle"
+          },
+          {
             "id": 56960,
             "name": "Herbalism"
           }
@@ -26225,7 +26266,7 @@
       "reputations": {
         "Argent Dawn": {
           "name": "Neutral",
-          "raw": 350,
+          "raw": 800,
           "tier": 3
         },
         "Darkspear Trolls": {
@@ -26245,7 +26286,7 @@
         },
         "Undercity": {
           "name": "Friendly",
-          "raw": 7410,
+          "raw": 7735,
           "tier": 4
         }
       },
@@ -26256,12 +26297,12 @@
         "drinks": 11,
         "food": 10,
         "health_potions": 2,
-        "hearths": 9,
-        "killing_blows": 344,
-        "mobs": 354,
-        "quests": 49
+        "hearths": 10,
+        "killing_blows": 405,
+        "mobs": 416,
+        "quests": 57
       },
-      "xp": 1398
+      "xp": 886
     },
     "eu:rausmit-deviechers": {
       "achievements": {
@@ -35433,6 +35474,21 @@
           "level": 30
         }
       },
+      "eu:gnom-brecher": {
+        "c": {
+          "name": "Gnom",
+          "region": "eu",
+          "surname": "Brecher"
+        },
+        "lines": [
+          "🛠️ **Schmiedekunst** auf 75",
+          "🔵 Erstes blaues Item: **[Höhlenbewohner-Armschienen](https://www.wowhead.com/forever/de/item=14147)** (Wrist)"
+        ],
+        "snap": {
+          "class": "Paladin",
+          "level": 17
+        }
+      },
       "eu:h%C3%A4uptling-blutmacht": {
         "c": {
           "name": "Häuptling",
@@ -35491,6 +35547,20 @@
         "snap": {
           "class": "Paladin",
           "level": 18
+        }
+      },
+      "eu:rama-dingdong": {
+        "c": {
+          "name": "Rama",
+          "region": "eu",
+          "surname": "Dingdong"
+        },
+        "lines": [
+          "🛠️ **Erste Hilfe** auf 75"
+        ],
+        "snap": {
+          "class": "Warlock",
+          "level": 13
         }
       },
       "eu:serena-veiford": {
@@ -35851,6 +35921,7 @@
     "Carrot on a Stick": "Karotte am Stiel",
     "Cartilage Shapers": "Knorpelformer",
     "Carving Knife of the Tiger": "Schnitzmesser des Tigers",
+    "Carving Knife of the Whale": "Schnitzmesser des Wals",
     "Catacomb Cloak": "Katakombenumhang",
     "Cauldron Stirrer": "Kesselrührer",
     "Cavedweller Bracers": "Höhlenbewohner-Armschienen",
@@ -37489,6 +37560,7 @@
     "Veteran Adventurer's Rucksack": "Rucksack des Abenteuerveteranen",
     "Veteran Adventurer's Shoulderpads": "Schulterpolster des erfahrenen Abenteurers",
     "Veteran Armor": "Veteranen-Rüstung",
+    "Veteran Cloak": "Veteranen-Mantel",
     "Veteran's Chain Helm": "Kettenhelm des Veteranen",
     "Veteran's Silvered Chain Helm": "Versilberter Kettenhelm des Veteranen",
     "Veteran's Silvered Chain Shirt": "Versilbertes Kettenhemd des Veteranen",
@@ -38986,7 +39058,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1796032509,
+  "saved_at": 1796034573,
   "weekly": {
     "baseline": {
       "eu:aldric-crowood": {
