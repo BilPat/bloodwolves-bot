@@ -12499,7 +12499,7 @@
       },
       "ilvl": 27,
       "last_explored": "Arathi Highlands",
-      "last_login": 1796067186000,
+      "last_login": 1796069141000,
       "level": 40,
       "level_at": {
         "27": 1794866470,
@@ -12517,7 +12517,7 @@
         "40": 1795941078
       },
       "professions": {
-        "Cooking": 225,
+        "Cooking": 246,
         "First Aid": 20,
         "Fishing": 223,
         "Leatherworking": 190,
@@ -12530,6 +12530,10 @@
           {
             "id": 2499,
             "name": "Barbecued Buzzard Wing"
+          },
+          {
+            "id": 12236,
+            "name": "Tender Wolf Steak"
           },
           {
             "id": 1875,
@@ -13026,7 +13030,7 @@
         },
         "Booty Bay": {
           "name": "Neutral",
-          "raw": 2660,
+          "raw": 2675,
           "tier": 3
         },
         "Cenarion Circle": {
@@ -13051,12 +13055,12 @@
         },
         "Everlook": {
           "name": "Neutral",
-          "raw": 2340,
+          "raw": 2355,
           "tier": 3
         },
         "Gadgetzan": {
           "name": "Neutral",
-          "raw": 2340,
+          "raw": 2355,
           "tier": 3
         },
         "Gelkis Clan Centaur": {
@@ -13076,12 +13080,12 @@
         },
         "Powderfuse": {
           "name": "Neutral",
-          "raw": 2445,
+          "raw": 2475,
           "tier": 3
         },
         "Ratchet": {
           "name": "Friendly",
-          "raw": 3755,
+          "raw": 3770,
           "tier": 4
         },
         "Thunder Bluff": {
@@ -13110,12 +13114,12 @@
         "health_potions": 37,
         "hearths": 44,
         "honorable_kills": 71,
-        "killing_blows": 3168,
+        "killing_blows": 3182,
         "mana_potions": 2,
-        "mobs": 4252,
-        "quests": 368
+        "mobs": 4266,
+        "quests": 369
       },
-      "xp": 45138
+      "xp": 56840
     },
     "eu:garret-aschwind": {
       "achievements": {
@@ -23773,8 +23777,8 @@
       },
       "ilvl": 15,
       "last_explored": "Thousand Needles",
-      "last_login": 1796053036000,
-      "level": 30,
+      "last_login": 1796068557000,
+      "level": 31,
       "level_at": {
         "15": 1794866470,
         "16": 1795034370,
@@ -23789,14 +23793,15 @@
         "27": 1795727648,
         "28": 1795960550,
         "29": 1795994072,
-        "30": 1796053226
+        "30": 1796053226,
+        "31": 1796069818
       },
       "professions": {
         "Cooking": 64,
         "First Aid": 46,
         "Fishing": 87,
         "Mining": 9,
-        "Skinning": 191
+        "Skinning": 193
       },
       "race": "Orc",
       "raids": {},
@@ -23883,12 +23888,17 @@
       "reputations": {
         "Booty Bay": {
           "name": "Neutral",
-          "raw": 2421,
+          "raw": 2458,
+          "tier": 3
+        },
+        "Cenarion Circle": {
+          "name": "Neutral",
+          "raw": 0,
           "tier": 3
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 10062,
+          "raw": 10525,
           "tier": 5
         },
         "Durotar Supply and Logistics": {
@@ -23896,56 +23906,81 @@
           "raw": 2075,
           "tier": 3
         },
+        "Earthen Ring": {
+          "name": "Neutral",
+          "raw": 450,
+          "tier": 3
+        },
         "Everlook": {
           "name": "Neutral",
-          "raw": 2421,
+          "raw": 2458,
+          "tier": 3
+        },
+        "Frostwolf Clan": {
+          "name": "Neutral",
+          "raw": 0,
           "tier": 3
         },
         "Gadgetzan": {
           "name": "Neutral",
-          "raw": 2421,
+          "raw": 2458,
+          "tier": 3
+        },
+        "Gelkis Clan Centaur": {
+          "name": "Neutral",
+          "raw": 2380,
+          "tier": 3
+        },
+        "Magram Clan Centaur": {
+          "name": "Neutral",
+          "raw": 100,
           "tier": 3
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 14188,
+          "raw": 14838,
           "tier": 5
         },
         "Powderfuse": {
           "name": "Neutral",
-          "raw": 2421,
+          "raw": 2458,
           "tier": 3
         },
         "Ratchet": {
           "name": "Friendly",
-          "raw": 4742,
+          "raw": 4817,
           "tier": 4
         },
         "Thunder Bluff": {
-          "name": "Friendly",
-          "raw": 8457,
-          "tier": 4
+          "name": "Honored",
+          "raw": 9557,
+          "tier": 5
         },
         "Undercity": {
           "name": "Friendly",
-          "raw": 4198,
+          "raw": 4698,
           "tier": 4
+        },
+        "Windshapers": {
+          "name": "Neutral",
+          "raw": 0,
+          "tier": 3
         }
       },
       "spec": "Enhancement",
       "stats": {
         "critters": 43,
         "deaths": 27,
-        "drinks": 94,
-        "flights": 49,
+        "drinks": 96,
+        "flights": 55,
         "food": 49,
         "health_potions": 17,
         "hearths": 18,
-        "killing_blows": 1904,
-        "mobs": 2389,
-        "quests": 230
+        "killing_blows": 1960,
+        "mobs": 2453,
+        "quests": 252
       },
-      "xp": 29858
+      "xp": 46832
     },
     "eu:palad%C3%ADrne-mageshard": {
       "achievements": {
@@ -25192,7 +25227,7 @@
       },
       "ilvl": 29,
       "last_explored": "Thousand Needles",
-      "last_login": 1795962766000,
+      "last_login": 1796068910000,
       "level": 41,
       "level_at": {
         "28": 1795369205,
@@ -25620,12 +25655,12 @@
         "health_potions": 23,
         "hearths": 21,
         "honorable_kills": 1,
-        "killing_blows": 3451,
+        "killing_blows": 3452,
         "mana_potions": 4,
-        "mobs": 5227,
-        "quests": 410
+        "mobs": 5228,
+        "quests": 413
       },
-      "xp": 45696
+      "xp": 56252
     },
     "eu:radiesschen-z%C3%A4hler": {
       "achievements": {
@@ -30700,7 +30735,7 @@
       },
       "ilvl": null,
       "last_explored": "Durotar",
-      "last_login": 1796035487000,
+      "last_login": 1796069573000,
       "level": 25,
       "level_at": {
         "25": 1795983333
@@ -31010,15 +31045,15 @@
         "critters": 51,
         "deaths": 29,
         "drinks": 3,
-        "flights": 84,
+        "flights": 85,
         "food": 13,
         "health_potions": 12,
         "hearths": 24,
-        "killing_blows": 1985,
-        "mobs": 2978,
+        "killing_blows": 1986,
+        "mobs": 2979,
         "quests": 209
       },
-      "xp": 24284
+      "xp": 24624
     },
     "eu:vlad-impalar": {
       "achievements": {
@@ -35561,376 +35596,8 @@
     ]
   },
   "daily_digest": {
-    "items": {
-      "eu:alto-belli": {
-        "c": {
-          "name": "Alto",
-          "region": "eu",
-          "surname": "Belli"
-        },
-        "lines": [
-          "🗝️ **[Scarlet Monastery: Cathedral](https://www.wowhead.com/forever/de/search?q=Scarlet%20Monastery%3A%20Cathedral)** zum ersten Mal abgeschlossen"
-        ],
-        "snap": {
-          "class": "Paladin",
-          "level": 39
-        }
-      },
-      "eu:aristides-soulreaper": {
-        "c": {
-          "name": "Aristides",
-          "region": "eu",
-          "surname": "Soulreaper"
-        },
-        "lines": [
-          "🛠️ **Schmiedekunst** auf 150",
-          "🛠️ **Bergbau** auf 150",
-          "🎖️ [Journeyman Blacksmith](https://www.wowhead.com/forever/de/achievement=62015)"
-        ],
-        "snap": {
-          "class": "Paladin",
-          "level": 30
-        }
-      },
-      "eu:beast-eye": {
-        "c": {
-          "name": "Beast",
-          "region": "eu",
-          "surname": "Eye"
-        },
-        "lines": [
-          "🛠️ **Verzauberkunst** auf 225",
-          "🎖️ [Expert Enchanter](https://www.wowhead.com/forever/de/achievement=62019)",
-          "🎖️ [Journeyman Alchemist](https://www.wowhead.com/forever/de/achievement=62012)"
-        ],
-        "snap": {
-          "class": "Hunter",
-          "level": 28
-        }
-      },
-      "eu:blck-jck": {
-        "c": {
-          "name": "Blck",
-          "region": "eu",
-          "surname": "Jck"
-        },
-        "lines": [
-          "🗝️ **[Scarlet Monastery: Cathedral](https://www.wowhead.com/forever/de/search?q=Scarlet%20Monastery%3A%20Cathedral)** zum ersten Mal abgeschlossen"
-        ],
-        "snap": {
-          "class": "Priest",
-          "level": 37
-        }
-      },
-      "eu:christopher-kuhlumbus": {
-        "c": {
-          "name": "Christopher",
-          "region": "eu",
-          "surname": "Kuhlumbus"
-        },
-        "lines": [
-          "🛠️ **Kürschnerei** auf 225"
-        ],
-        "snap": {
-          "class": "Shaman",
-          "level": 31
-        }
-      },
-      "eu:dawnbringer-ezios": {
-        "c": {
-          "name": "Dawnbringer",
-          "region": "eu",
-          "surname": "Ezios"
-        },
-        "lines": [
-          "🎖️ [Novice Warrior](https://www.wowhead.com/forever/de/achievement=61499)"
-        ],
-        "snap": {
-          "class": "Warrior",
-          "level": 25
-        }
-      },
-      "eu:finn-graufuss": {
-        "c": {
-          "name": "Finn",
-          "rank_name": "Gildenmitglied",
-          "region": "eu",
-          "surname": "Graufuss"
-        },
-        "lines": [
-          "🎖️ [Erkundet Steinkrallengebirge](https://www.wowhead.com/forever/de/achievement=847)",
-          "🎖️ [Journeyman Enchanter](https://www.wowhead.com/forever/de/achievement=62018)"
-        ],
-        "snap": {
-          "class": "Warlock",
-          "level": 14
-        }
-      },
-      "eu:fred-feuersturm": {
-        "c": {
-          "name": "Fred",
-          "region": "eu",
-          "surname": "Feuersturm"
-        },
-        "lines": [
-          "🗝️ **[Uldaman](https://www.wowhead.com/forever/de/search?q=Uldaman)** zum ersten Mal abgeschlossen"
-        ],
-        "snap": {
-          "class": "Mage",
-          "level": 43
-        }
-      },
-      "eu:freya-graufuss": {
-        "c": {
-          "name": "Freya",
-          "rank_name": "Gildenmitglied",
-          "region": "eu",
-          "surname": "Graufuss"
-        },
-        "lines": [
-          "🎖️ [Journeyman Enchanter](https://www.wowhead.com/forever/de/achievement=62018)",
-          "🤝 **Wohlwollend** bei Donnerfels"
-        ],
-        "snap": {
-          "class": "Shaman",
-          "level": 30
-        }
-      },
-      "eu:gnom-brecher": {
-        "c": {
-          "name": "Gnom",
-          "region": "eu",
-          "surname": "Brecher"
-        },
-        "lines": [
-          "🛠️ **Schmiedekunst** auf 75",
-          "🔵 Erstes blaues Item: **[Höhlenbewohner-Armschienen](https://www.wowhead.com/forever/de/item=14147)** (Wrist)"
-        ],
-        "snap": {
-          "class": "Paladin",
-          "level": 17
-        }
-      },
-      "eu:h%C3%A4uptling-blutmacht": {
-        "c": {
-          "name": "Häuptling",
-          "rank_name": "Gildenmeister",
-          "region": "eu",
-          "surname": "Blutmacht"
-        },
-        "lines": [
-          "🎖️ [Erkundet Mondlichtung](https://www.wowhead.com/forever/de/achievement=855)"
-        ],
-        "snap": {
-          "class": "Warrior",
-          "level": 56
-        }
-      },
-      "eu:humi-return": {
-        "c": {
-          "name": "Humi",
-          "region": "eu",
-          "surname": "Return"
-        },
-        "lines": [
-          "🛠️ **Angeln** auf 150",
-          "🗝️ **[Hügel von Razorfen](https://www.wowhead.com/forever/de/search?q=H%C3%BCgel%20von%20Razorfen)** zum ersten Mal abgeschlossen",
-          "🎖️ [Erkundet Alteracgebirge](https://www.wowhead.com/forever/de/achievement=760)"
-        ],
-        "snap": {
-          "class": "Mage",
-          "level": 38
-        }
-      },
-      "eu:keta-f%C3%A4se": {
-        "c": {
-          "name": "Keta",
-          "region": "eu",
-          "surname": "Fäse"
-        },
-        "lines": [
-          "🎖️ [Journeyman Engineer](https://www.wowhead.com/forever/de/achievement=62021)",
-          "🎖️ [Expert Enchanter](https://www.wowhead.com/forever/de/achievement=62019)"
-        ],
-        "snap": {
-          "class": "Rogue",
-          "level": 42
-        }
-      },
-      "eu:khaladin-ronen": {
-        "c": {
-          "name": "Khaladin",
-          "region": "eu",
-          "surname": "Ronen"
-        },
-        "lines": [
-          "🛠️ **Verzauberkunst** auf 75"
-        ],
-        "snap": {
-          "class": "Mage",
-          "level": 37
-        }
-      },
-      "eu:lagertha-graufuss": {
-        "c": {
-          "name": "Lagertha",
-          "rank_name": "Gildenmitglied",
-          "region": "eu",
-          "surname": "Graufuss"
-        },
-        "lines": [
-          "🎖️ [Journeyman Enchanter](https://www.wowhead.com/forever/de/achievement=62018)"
-        ],
-        "snap": {
-          "class": "Warrior",
-          "level": 22
-        }
-      },
-      "eu:lotiph-banane": {
-        "c": {
-          "name": "Lotiph",
-          "region": "eu",
-          "surname": "Banane"
-        },
-        "lines": [
-          "🔵 Erstes blaues Item: **[Monstrositätenknochen](https://www.wowhead.com/forever/de/item=271205)** (Chest)"
-        ],
-        "snap": {
-          "class": "Paladin",
-          "level": 18
-        }
-      },
-      "eu:ogmar-donnerhammer": {
-        "c": {
-          "name": "Ogmar",
-          "region": "eu",
-          "surname": "Donnerhammer"
-        },
-        "lines": [
-          "📜 Neuer Beruf: **Bergbau**",
-          "🗝️ **[Kral von Razorfen](https://www.wowhead.com/forever/de/search?q=Kral%20von%20Razorfen)** zum ersten Mal abgeschlossen"
-        ],
-        "snap": {
-          "class": "Shaman",
-          "level": 30
-        }
-      },
-      "eu:pfeil-gail": {
-        "c": {
-          "name": "Pfeil",
-          "rank_name": "Gildenmitglied",
-          "region": "eu",
-          "surname": "Gail"
-        },
-        "lines": [
-          "🎖️ [Erkundet Brachland](https://www.wowhead.com/forever/de/achievement=750)"
-        ],
-        "snap": {
-          "class": "Hunter",
-          "level": 16
-        }
-      },
-      "eu:rama-dingdong": {
-        "c": {
-          "name": "Rama",
-          "region": "eu",
-          "surname": "Dingdong"
-        },
-        "lines": [
-          "🛠️ **Erste Hilfe** auf 75"
-        ],
-        "snap": {
-          "class": "Warlock",
-          "level": 13
-        }
-      },
-      "eu:serena-veiford": {
-        "c": {
-          "name": "Serena",
-          "region": "eu",
-          "surname": "Veiford"
-        },
-        "lines": [
-          "🛠️ **Erste Hilfe** auf 75"
-        ],
-        "snap": {
-          "class": "Druid",
-          "level": 24
-        }
-      },
-      "eu:thalia-mondrabe": {
-        "c": {
-          "name": "Thalia",
-          "region": "eu",
-          "surname": "Mondrabe"
-        },
-        "lines": [
-          "🎖️ [Experienced Druid](https://www.wowhead.com/forever/de/achievement=61503)",
-          "🎖️ [Experienced Spelunker](https://www.wowhead.com/forever/de/achievement=62032)"
-        ],
-        "snap": {
-          "class": "Druid",
-          "level": 45
-        }
-      },
-      "eu:vlad-impalar": {
-        "c": {
-          "name": "Vlad",
-          "region": "eu",
-          "surname": "Impalar"
-        },
-        "lines": [
-          "🗝️ **[Maraudon](https://www.wowhead.com/forever/de/search?q=Maraudon)** zum ersten Mal abgeschlossen"
-        ],
-        "snap": {
-          "class": "Paladin",
-          "level": 51
-        }
-      },
-      "us:aeri-moonglow": {
-        "c": {
-          "name": "aeri",
-          "region": "us",
-          "surname": "moonglow"
-        },
-        "lines": [
-          "🤝 **Wohlwollend** bei Stormwind"
-        ],
-        "snap": {
-          "class": "Druid",
-          "level": 37
-        }
-      },
-      "us:steel-appeal": {
-        "c": {
-          "name": "steel",
-          "region": "us",
-          "surname": "appeal"
-        },
-        "lines": [
-          "Neues Reittier: **[Gestreifter Frostsäbler](https://www.wowhead.com/forever/de/search?q=Gestreifter%20Frosts%C3%A4bler)**"
-        ],
-        "snap": {
-          "class": "Warrior",
-          "level": 40
-        }
-      },
-      "us:whizz-aard": {
-        "c": {
-          "name": "whizz",
-          "region": "us",
-          "surname": "aard"
-        },
-        "lines": [
-          "🤝 **Wohlwollend** bei Eisenschmiede"
-        ],
-        "snap": {
-          "class": "Mage",
-          "level": 35
-        }
-      }
-    },
-    "last": "2026-11-29"
+    "items": {},
+    "last": "2026-11-30"
   },
   "de_names": {
     "Abomination Bones": "Monstrositätenknochen",
@@ -36031,6 +35698,7 @@
     "Back": "Rücken",
     "Balance": "Gleichgewicht",
     "Balanced Quarterstaff": "Ausbalancierter Bauernstecken",
+    "Ballast Maul of Power": "Ballastschlägel der Macht",
     "Band of Crimson Light": "Ring des purpurroten Lichts",
     "Band of Purification": "Band der Läuterung",
     "Band of the Fist": "Band der Faust",
@@ -36849,6 +36517,7 @@
     "Heavy Weightstone": "Schwerer Gewichtsstein",
     "Heavy Woolen Gloves": "Schwere Wollhandschuhe",
     "Heavy Woolen Pants": "Schwere Wollhose",
+    "Hefty Battlehammer": "Kräftiger Kampfhammer",
     "Held In Off-hand": "In Schildhand geführt",
     "Hellslayer Battle Axe": "Streitaxt des Höllenschlächters",
     "Heraldic Belt": "Heraldischer Gürtel",
@@ -37341,7 +37010,7 @@
     "Raincaster Drape": "Regenzauberertuch",
     "Rainstrider Leggings": "Regenschreitergamaschen",
     "Rambling Boots": "Stromer-Stiefel",
-    "Ranged": "Distanz",
+    "Ranged": "Distanzwaffe",
     "Rapid Killing": "Schneller Tod",
     "Rapid Recuperation": "Rasche Erholung",
     "Raptor Hide Cloak": "Raptorbalgumhang",
@@ -37402,6 +37071,7 @@
     "Ribbed Breastplate": "Rippenbrustplatte",
     "Rich Purple Silk Shirt": "Dunkellilanes Seidenhemd",
     "Rigid Belt of Shadow Protection": "Starrer Gürtel des Schattenschutzes",
+    "Rigid Leggings of Power": "Starre Gamaschen der Macht",
     "Rigid Shoulders of Stamina": "Starre Schultern der Ausdauer",
     "Ring 1": "Ring 2",
     "Ring of Iron Will": "Ring des eisernen Willens",
@@ -38018,6 +37688,7 @@
     "Wrack": "Zermürben",
     "Wrangler's Belt of the Monkey": "Zänkergürtel des Affen",
     "Wrangler's Cloak of the Tiger": "Zänkerumhang des Tigers",
+    "Wrangler's Gloves of the Gorilla": "Zänkerhandschuhe des Gorillas",
     "Wrangler's Gloves of the Sorcerer": "Zänkerhandschuhe des Zauberers",
     "Wrangler's Leggings of the Tiger": "Zänkergamaschen des Tigers",
     "Wrist": "Handgelenke",
@@ -39405,7 +39076,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1796068557,
+  "saved_at": 1796069820,
   "weekly": {
     "baseline": {
       "eu:aldric-crowood": {
