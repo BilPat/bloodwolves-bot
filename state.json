@@ -17836,7 +17836,7 @@
       },
       "ilvl": 28,
       "last_explored": "The Barrens",
-      "last_login": 1796003249000,
+      "last_login": 1796037788000,
       "level": 37,
       "level_at": {
         "27": 1794866470,
@@ -17853,9 +17853,9 @@
       },
       "professions": {
         "Cooking": 27,
-        "Enchanting": 55,
+        "Enchanting": 130,
         "Fishing": 20,
-        "Tailoring": 140
+        "Tailoring": 148
       },
       "race": "Orc",
       "raids": {},
@@ -17880,8 +17880,16 @@
         ],
         "Enchanting": [
           {
+            "id": 4402,
+            "name": "Enchant Boots - Minor Stamina"
+          },
+          {
             "id": 7999,
             "name": "Lesser Magic Wand"
+          },
+          {
+            "id": 8000,
+            "name": "Greater Magic Wand"
           },
           {
             "id": 7316,
@@ -17900,8 +17908,20 @@
             "name": "Runed Copper Rod"
           },
           {
+            "id": 4292,
+            "name": "Enchant Chest - Minor Absorption"
+          },
+          {
             "id": 4293,
             "name": "Enchant Bracer - Minor Deflect"
+          },
+          {
+            "id": 4300,
+            "name": "Enchant Cloak - Minor Resistance"
+          },
+          {
+            "id": 4301,
+            "name": "Enchant Bracer - Minor Stamina"
           },
           {
             "id": 52649,
@@ -18155,7 +18175,7 @@
         "critters": 32,
         "deaths": 20,
         "drinks": 982,
-        "flights": 88,
+        "flights": 89,
         "food": 418,
         "health_potions": 14,
         "hearths": 36,
@@ -35564,6 +35584,20 @@
           "level": 42
         }
       },
+      "eu:khaladin-ronen": {
+        "c": {
+          "name": "Khaladin",
+          "region": "eu",
+          "surname": "Ronen"
+        },
+        "lines": [
+          "🛠️ **Verzauberkunst** auf 75"
+        ],
+        "snap": {
+          "class": "Mage",
+          "level": 37
+        }
+      },
       "eu:lotiph-banane": {
         "c": {
           "name": "Lotiph",
@@ -39087,7 +39121,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1796037374,
+  "saved_at": 1796038083,
   "weekly": {
     "baseline": {
       "eu:aldric-crowood": {
