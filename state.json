@@ -4639,6 +4639,11 @@
           "count": 2,
           "instance": "Shadowfang Keep"
         },
+        "1093": {
+          "boss": "Scarlet Commander Mograine",
+          "count": 1,
+          "instance": "Scarlet Monastery"
+        },
         "15027": {
           "boss": "Bazzalan",
           "count": 1,
@@ -4678,6 +4683,11 @@
           "boss": "Lyn the Ignored",
           "count": 1,
           "instance": "City of Dalaran"
+        },
+        "6786": {
+          "boss": "High Inquisitor Whitemane",
+          "count": 1,
+          "instance": "Scarlet Monastery"
         }
       },
       "class": "Priest",
@@ -4743,8 +4753,8 @@
       },
       "ilvl": 27,
       "last_explored": "Arathi Highlands",
-      "last_login": 1795953292000,
-      "level": 36,
+      "last_login": 1796001902000,
+      "level": 37,
       "level_at": {
         "25": 1794884198,
         "26": 1794959691,
@@ -4754,14 +4764,15 @@
         "32": 1795566993,
         "33": 1795654455,
         "34": 1795739722,
-        "36": 1795925859
+        "36": 1795925859,
+        "37": 1796002228
       },
       "professions": {
         "Cooking": 150,
         "Enchanting": 113,
         "First Aid": 39,
         "Fishing": 90,
-        "Tailoring": 138
+        "Tailoring": 144
       },
       "race": "Undead",
       "raids": {},
@@ -4874,12 +4885,28 @@
             "name": "Enchant Bracer - Minor Agility"
           },
           {
+            "id": 4367,
+            "name": "Enchant Weapon - Minor Striking"
+          },
+          {
+            "id": 4368,
+            "name": "Enchant 2H Weapon - Minor Impact"
+          },
+          {
+            "id": 4370,
+            "name": "Runed Silver Rod"
+          },
+          {
             "id": 54401,
             "name": "Enchant Bracer - Minor Intellect"
           },
           {
             "id": 7316,
             "name": "Disenchant"
+          },
+          {
+            "id": 7356,
+            "name": "Enchant Shield - Minor Stamina"
           },
           {
             "id": 7357,
@@ -5012,6 +5039,14 @@
             "name": "Earthen Vest"
           },
           {
+            "id": 4853,
+            "name": "Azure Silk Belt"
+          },
+          {
+            "id": 4855,
+            "name": "Crimson Silk Belt"
+          },
+          {
             "id": 2359,
             "name": "Bolt of Linen Cloth"
           },
@@ -5074,6 +5109,10 @@
           {
             "id": 2376,
             "name": "Bolt of Silk Cloth"
+          },
+          {
+            "id": 2377,
+            "name": "Bolt of Mageweave"
           },
           {
             "id": 2378,
@@ -5144,6 +5183,10 @@
             "name": "Lesser Wizard's Robe"
           },
           {
+            "id": 4714,
+            "name": "Red Swashbuckler's Shirt"
+          },
+          {
             "id": 4715,
             "name": "White Swashbuckler's Shirt"
           },
@@ -5206,7 +5249,7 @@
         },
         "Darkspear Trolls": {
           "name": "Friendly",
-          "raw": 6407,
+          "raw": 6576,
           "tier": 4
         },
         "Durotar Supply and Logistics": {
@@ -5231,7 +5274,7 @@
         },
         "Orgrimmar": {
           "name": "Friendly",
-          "raw": 7020,
+          "raw": 7376,
           "tier": 4
         },
         "Powderfuse": {
@@ -5244,33 +5287,38 @@
           "raw": 1588,
           "tier": 3
         },
+        "The Defilers": {
+          "name": "Neutral",
+          "raw": 0,
+          "tier": 3
+        },
         "Thunder Bluff": {
           "name": "Friendly",
-          "raw": 6521,
+          "raw": 6690,
           "tier": 4
         },
         "Undercity": {
           "name": "Honored",
-          "raw": 18326,
+          "raw": 18813,
           "tier": 5
         }
       },
       "spec": "Holy",
       "stats": {
-        "critters": 79,
-        "deaths": 66,
-        "drinks": 108,
-        "flights": 50,
-        "food": 88,
+        "critters": 83,
+        "deaths": 74,
+        "drinks": 114,
+        "flights": 52,
+        "food": 90,
         "health_potions": 25,
-        "hearths": 43,
+        "hearths": 45,
         "honorable_kills": 7,
-        "killing_blows": 1755,
+        "killing_blows": 1787,
         "mana_potions": 20,
-        "mobs": 5305,
-        "quests": 276
+        "mobs": 5630,
+        "quests": 284
       },
-      "xp": 28005
+      "xp": 31298
     },
     "eu:blut-leiche": {
       "achievements": {
@@ -20141,7 +20189,7 @@
       },
       "ilvl": 32,
       "last_explored": "Thousand Needles",
-      "last_login": 1795999411000,
+      "last_login": 1796000919000,
       "level": 39,
       "level_at": {
         "24": 1794866470,
@@ -21320,23 +21368,48 @@
       "achievements": {},
       "avatar": "https://render.worldofwarcraft.com/forever-eu/character/135/145839751-avatar.jpg",
       "best_item": {
-        "id": 281265,
+        "id": 271205,
         "ilvl": null,
-        "name": "Roadwatcher's Confidence",
-        "quality": "UNCOMMON",
-        "slot": "Neck"
+        "name": "Abomination Bones",
+        "quality": "RARE",
+        "slot": "Chest"
       },
-      "boss_kills": {},
+      "boss_kills": {
+        "15027": {
+          "boss": "Bazzalan",
+          "count": 2,
+          "instance": "Ragefire Chasm"
+        },
+        "63571": {
+          "boss": "Rath'mael",
+          "count": 2,
+          "instance": "Ruins of Lordaeron"
+        }
+      },
       "class": "Paladin",
       "dungeons": {},
       "first_seen": 1795999214,
-      "gear": {},
+      "gear": {
+        "271205": {
+          "name": "Abomination Bones",
+          "quality": "RARE"
+        },
+        "271211": {
+          "name": "Vilewalkers",
+          "quality": "RARE"
+        },
+        "273005": {
+          "name": "Satyrskin Cloak",
+          "quality": "RARE"
+        }
+      },
       "ilvl": null,
       "last_explored": null,
-      "last_login": 1795903934000,
-      "level": 16,
+      "last_login": 1796001347000,
+      "level": 18,
       "level_at": {
-        "16": 1795999214
+        "16": 1795999214,
+        "18": 1796002228
       },
       "professions": {
         "Blacksmithing": 37,
@@ -21420,39 +21493,39 @@
         },
         "Darkspear Trolls": {
           "name": "Neutral",
-          "raw": 2478,
+          "raw": 2491,
           "tier": 3
         },
         "Orgrimmar": {
           "name": "Neutral",
-          "raw": 2478,
+          "raw": 2528,
           "tier": 3
         },
         "Thunder Bluff": {
           "name": "Neutral",
-          "raw": 978,
+          "raw": 991,
           "tier": 3
         },
         "Undercity": {
           "name": "Honored",
-          "raw": 10425,
+          "raw": 10437,
           "tier": 5
         }
       },
       "spec": "Protection",
       "stats": {
         "critters": 1,
-        "deaths": 6,
-        "drinks": 4,
+        "deaths": 8,
+        "drinks": 5,
         "flights": 5,
         "food": 23,
         "health_potions": 3,
         "hearths": 7,
-        "killing_blows": 523,
-        "mobs": 676,
-        "quests": 98
+        "killing_blows": 596,
+        "mobs": 1111,
+        "quests": 108
       },
-      "xp": 113
+      "xp": 310
     },
     "eu:mamulo-sham%C3%A4sich": {
       "achievements": {
@@ -33051,7 +33124,7 @@
       },
       "ilvl": 28,
       "last_explored": "Arathi Highlands",
-      "last_login": 1795999893000,
+      "last_login": 1796001173000,
       "level": 37,
       "level_at": {
         "26": 1794965196,
@@ -33072,7 +33145,7 @@
         "Cooking": 190,
         "First Aid": 225,
         "Fishing": 115,
-        "Herbalism": 249
+        "Herbalism": 250
       },
       "race": "Night Elf",
       "raids": {},
@@ -33500,7 +33573,7 @@
         },
         "Darnassus": {
           "name": "Honored",
-          "raw": 16700,
+          "raw": 16762,
           "tier": 5
         },
         "Everlook": {
@@ -33520,12 +33593,12 @@
         },
         "Gnomeregan Exiles": {
           "name": "Friendly",
-          "raw": 8413,
+          "raw": 8476,
           "tier": 4
         },
         "Ironforge": {
           "name": "Friendly",
-          "raw": 8175,
+          "raw": 8237,
           "tier": 4
         },
         "Kirin Tor": {
@@ -33550,7 +33623,7 @@
         },
         "Stormwind": {
           "name": "Honored",
-          "raw": 11620,
+          "raw": 11870,
           "tier": 5
         }
       },
@@ -33560,16 +33633,16 @@
         "deaths": 54,
         "drinks": 147,
         "flights": 89,
-        "food": 80,
+        "food": 81,
         "health_potions": 74,
         "hearths": 34,
         "honorable_kills": 5,
-        "killing_blows": 1458,
+        "killing_blows": 1459,
         "mana_potions": 66,
-        "mobs": 4958,
-        "quests": 352
+        "mobs": 4961,
+        "quests": 359
       },
-      "xp": 58118
+      "xp": 70518
     },
     "us:steel-appeal": {
       "achievements": {
@@ -35262,6 +35335,20 @@
           "level": 28
         }
       },
+      "eu:blck-jck": {
+        "c": {
+          "name": "Blck",
+          "region": "eu",
+          "surname": "Jck"
+        },
+        "lines": [
+          "🗝️ **[Scarlet Monastery: Cathedral](https://www.wowhead.com/forever/de/search?q=Scarlet%20Monastery%3A%20Cathedral)** zum ersten Mal abgeschlossen"
+        ],
+        "snap": {
+          "class": "Priest",
+          "level": 37
+        }
+      },
       "eu:freya-graufuss": {
         "c": {
           "name": "Freya",
@@ -35320,6 +35407,20 @@
         "snap": {
           "class": "Rogue",
           "level": 42
+        }
+      },
+      "eu:lotiph-banane": {
+        "c": {
+          "name": "Lotiph",
+          "region": "eu",
+          "surname": "Banane"
+        },
+        "lines": [
+          "🔵 Erstes blaues Item: **[Monstrositätenknochen](https://www.wowhead.com/forever/de/item=271205)** (Chest)"
+        ],
+        "snap": {
+          "class": "Paladin",
+          "level": 18
         }
       },
       "eu:serena-veiford": {
@@ -35577,6 +35678,7 @@
     "Bloodspattered Gloves of Magic": "Blutbespritzte Handschuhe der Magie",
     "Bloodspattered Gloves of the Boar": "Blutbespritzte Handschuhe des Ebers",
     "Bloodspattered Gloves of the Eagle": "Blutbespritzte Handschuhe des Adlers",
+    "Bloodspattered Sash of the Owl": "Blutbespritzte Schärpe der Eule",
     "Bloodspattered Shield of Nature Protection": "Blutbespritzter Schild des Naturschutzes",
     "Bloodspattered Shoulder Pads": "Blutbespritzte Schulterpolster",
     "Bloodspattered Surcoat of Frost Protection": "Blutbespritzter Übermantel des Frostschutzes",
@@ -36550,6 +36652,7 @@
     "Merc Sword of Stamina": "Söldnerschwert der Ausdauer",
     "Mercenary Leggings": "Söldnergamaschen",
     "Meteor Shard": "Meteorsplitter",
+    "Migi's Friendship Bracelet": "Migis Freundschaftsband",
     "Militant Shortsword of Nature Protection": "Militantes Kurzschwert des Naturschutzes",
     "Mind-numbing Poison": "Gedankenbenebelndes Gift",
     "Mindbender Loop": "Geistbeugerspirale",
@@ -37045,6 +37148,7 @@
     "Soft-soled Linen Boots": "Leinenschuhe mit weichen Sohlen",
     "Soldier's Armor": "Soldatenrüstung",
     "Soldier's Gauntlets of Stamina": "Soldatenstulpen der Ausdauer",
+    "Soldier's Gauntlets of the Whale": "Soldatenstulpen des Wals",
     "Soldier's Girdle of Holy Wrath": "Soldatengurt des heiligen Zorns",
     "Solid Gold Band": "Solides Goldband",
     "Solid Sharpening Stone": "Robuster Wetzstein",
@@ -37079,6 +37183,7 @@
     "Spiked Chain Shoulder Pads of the Defender": "Stachelkettenschulterpolster des Verteidigers",
     "Spiked Chain Wristbands of the Whale": "Stachelkettengelenkbänder des Wals",
     "Spiked Club of Agility": "Stachelkeule der Beweglichkeit",
+    "Spiked Club of Strength": "Stachelkeule der Stärke",
     "Spiked Shell": "Stachelpanzerschale",
     "Spiked Shell Band": "Stachelpanzerschalenring",
     "Spikes": "Stacheln",
@@ -38790,7 +38895,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1796000536,
+  "saved_at": 1796002230,
   "weekly": {
     "baseline": {
       "eu:aldric-crowood": {
