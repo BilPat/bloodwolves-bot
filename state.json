@@ -14077,7 +14077,7 @@
       },
       "ilvl": null,
       "last_explored": null,
-      "last_login": 1796033082000,
+      "last_login": 1796037002000,
       "level": 17,
       "level_at": {
         "14": 1795904001,
@@ -14090,7 +14090,7 @@
         "Cooking": 21,
         "First Aid": 50,
         "Fishing": 31,
-        "Mining": 63
+        "Mining": 64
       },
       "race": "Undead",
       "raids": {},
@@ -14184,24 +14184,49 @@
           "raw": 1050,
           "tier": 3
         },
+        "Booty Bay": {
+          "name": "Neutral",
+          "raw": 525,
+          "tier": 3
+        },
         "Darkspear Trolls": {
           "name": "Neutral",
-          "raw": 2722,
+          "raw": 2747,
+          "tier": 3
+        },
+        "Everlook": {
+          "name": "Neutral",
+          "raw": 525,
+          "tier": 3
+        },
+        "Gadgetzan": {
+          "name": "Neutral",
+          "raw": 525,
           "tier": 3
         },
         "Orgrimmar": {
           "name": "Friendly",
-          "raw": 3060,
+          "raw": 3085,
           "tier": 4
+        },
+        "Powderfuse": {
+          "name": "Neutral",
+          "raw": 525,
+          "tier": 3
+        },
+        "Ratchet": {
+          "name": "Neutral",
+          "raw": 550,
+          "tier": 3
         },
         "Thunder Bluff": {
           "name": "Neutral",
-          "raw": 1147,
+          "raw": 1172,
           "tier": 3
         },
         "Undercity": {
           "name": "Honored",
-          "raw": 11212,
+          "raw": 11312,
           "tier": 5
         }
       },
@@ -14214,11 +14239,11 @@
         "food": 4,
         "health_potions": 4,
         "hearths": 6,
-        "killing_blows": 593,
-        "mobs": 775,
-        "quests": 122
+        "killing_blows": 595,
+        "mobs": 777,
+        "quests": 124
       },
-      "xp": 3569
+      "xp": 5452
     },
     "eu:h%C3%A4uptling-blutmacht": {
       "achievements": {
@@ -38403,7 +38428,7 @@
       {
         "class": null,
         "guild": true,
-        "level": 38,
+        "level": 39,
         "name": "Alto",
         "rank": 5,
         "region": "eu",
@@ -38565,6 +38590,24 @@
       {
         "class": null,
         "guild": true,
+        "level": 38,
+        "name": "Humi",
+        "rank": 6,
+        "region": "eu",
+        "surname": "Return"
+      },
+      {
+        "class": null,
+        "guild": true,
+        "level": 24,
+        "name": "Dawnbringer",
+        "rank": 6,
+        "region": "eu",
+        "surname": "Ezios"
+      },
+      {
+        "class": null,
+        "guild": true,
         "level": 23,
         "name": "Sorayha",
         "rank": 6,
@@ -38664,6 +38707,15 @@
       {
         "class": null,
         "guild": true,
+        "level": 57,
+        "name": "Sloth",
+        "rank": 6,
+        "region": "eu",
+        "surname": "Pride"
+      },
+      {
+        "class": null,
+        "guild": true,
         "level": 25,
         "name": "Archibald",
         "rank": 5,
@@ -38682,7 +38734,7 @@
       {
         "class": null,
         "guild": true,
-        "level": 29,
+        "level": 30,
         "name": "Freya",
         "rank": 2,
         "region": "eu",
@@ -38723,6 +38775,15 @@
         "rank": 6,
         "region": "eu",
         "surname": "Redwalker"
+      },
+      {
+        "class": null,
+        "guild": true,
+        "level": 25,
+        "name": "Viego",
+        "rank": 6,
+        "region": "eu",
+        "surname": "Heigari"
       },
       {
         "class": null,
@@ -38822,6 +38883,15 @@
         "rank": 6,
         "region": "eu",
         "surname": "Thoorn"
+      },
+      {
+        "class": null,
+        "guild": true,
+        "level": 25,
+        "name": "Shiela",
+        "rank": 6,
+        "region": "eu",
+        "surname": "Bee"
       },
       {
         "class": null,
@@ -38970,7 +39040,7 @@
       {
         "class": null,
         "guild": true,
-        "level": 12,
+        "level": 13,
         "name": "Rama",
         "rank": 6,
         "region": "eu",
@@ -38988,11 +39058,20 @@
       {
         "class": null,
         "guild": true,
-        "level": 16,
+        "level": 17,
         "name": "Gnom",
         "rank": 5,
         "region": "eu",
         "surname": "Brecher"
+      },
+      {
+        "class": null,
+        "guild": true,
+        "level": 18,
+        "name": "Lotiph",
+        "rank": 6,
+        "region": "eu",
+        "surname": "Banane"
       },
       {
         "class": null,
@@ -39002,67 +39081,13 @@
         "rank": 6,
         "region": "eu",
         "surname": "Dawnspirit"
-      },
-      {
-        "class": null,
-        "guild": true,
-        "level": 38,
-        "name": "Humi",
-        "rank": 6,
-        "region": "eu",
-        "surname": "Return"
-      },
-      {
-        "class": null,
-        "guild": true,
-        "level": 57,
-        "name": "Sloth",
-        "rank": 6,
-        "region": "eu",
-        "surname": "Pride"
-      },
-      {
-        "class": null,
-        "guild": true,
-        "level": 25,
-        "name": "Shiela",
-        "rank": 6,
-        "region": "eu",
-        "surname": "Bee"
-      },
-      {
-        "class": null,
-        "guild": true,
-        "level": 24,
-        "name": "Dawnbringer",
-        "rank": 6,
-        "region": "eu",
-        "surname": "Ezios"
-      },
-      {
-        "class": null,
-        "guild": true,
-        "level": 25,
-        "name": "Viego",
-        "rank": 6,
-        "region": "eu",
-        "surname": "Heigari"
-      },
-      {
-        "class": null,
-        "guild": true,
-        "level": 17,
-        "name": "Lotiph",
-        "rank": 6,
-        "region": "eu",
-        "surname": "Banane"
       }
     ],
     "message_ids": [
       "1572047649069207714"
     ]
   },
-  "saved_at": 1796036153,
+  "saved_at": 1796037374,
   "weekly": {
     "baseline": {
       "eu:aldric-crowood": {
