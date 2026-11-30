@@ -1978,6 +1978,10 @@
       "dungeons": {},
       "first_seen": 1795383606,
       "gear": {
+        "10329": {
+          "name": "Scarlet Belt",
+          "quality": "RARE"
+        },
         "12994": {
           "name": "Thorbia's Gauntlets",
           "quality": "RARE"
@@ -2029,25 +2033,30 @@
         "872": {
           "name": "Rockslicer",
           "quality": "RARE"
+        },
+        "9435": {
+          "name": "Reticulated Bone Gauntlets",
+          "quality": "RARE"
         }
       },
       "ilvl": 22,
       "last_explored": "Teldrassil",
-      "last_login": 1795994783000,
-      "level": 30,
+      "last_login": 1796081960000,
+      "level": 32,
       "level_at": {
         "23": 1795383606,
         "25": 1795394361,
         "26": 1795539292,
         "27": 1795910116,
-        "30": 1795995630
+        "30": 1795995630,
+        "32": 1796082932
       },
       "professions": {
-        "Blacksmithing": 151,
+        "Blacksmithing": 159,
         "Cooking": 3,
         "First Aid": 120,
         "Fishing": 1,
-        "Mining": 156
+        "Mining": 182
       },
       "race": "Undead",
       "raids": {},
@@ -2058,8 +2067,24 @@
             "name": "Big Bronze Knife"
           },
           {
+            "id": 1985,
+            "name": "Hardened Iron Shortsword"
+          },
+          {
+            "id": 1993,
+            "name": "Green Iron Bracers"
+          },
+          {
+            "id": 1994,
+            "name": "Green Iron Helm"
+          },
+          {
             "id": 1998,
             "name": "Green Iron Leggings"
+          },
+          {
+            "id": 2000,
+            "name": "Green Iron Hauberk"
           },
           {
             "id": 7836,
@@ -2132,6 +2157,10 @@
           {
             "id": 6636,
             "name": "Rough Copper Vest"
+          },
+          {
+            "id": 8636,
+            "name": "Glinting Steel Dagger"
           },
           {
             "id": 1631,
@@ -2386,6 +2415,10 @@
         ],
         "Mining": [
           {
+            "id": 1846,
+            "name": "Smelt Gold"
+          },
+          {
             "id": 1847,
             "name": "Smelt Iron"
           },
@@ -2410,6 +2443,10 @@
             "name": "Mining"
           },
           {
+            "id": 2037,
+            "name": "Smelt Steel"
+          },
+          {
             "id": 3324,
             "name": "Smelt Copper"
           },
@@ -2432,12 +2469,12 @@
         },
         "Darkspear Trolls": {
           "name": "Friendly",
-          "raw": 5718,
+          "raw": 6162,
           "tier": 4
         },
         "Durotar Supply and Logistics": {
           "name": "Neutral",
-          "raw": 2000,
+          "raw": 2075,
           "tier": 3
         },
         "Earthen Ring": {
@@ -2457,7 +2494,7 @@
         },
         "Orgrimmar": {
           "name": "Friendly",
-          "raw": 8268,
+          "raw": 8712,
           "tier": 4
         },
         "Powderfuse": {
@@ -2470,42 +2507,32 @@
           "raw": 1539,
           "tier": 3
         },
-        "The Defilers": {
-          "name": "Neutral",
-          "raw": 0,
-          "tier": 3
-        },
         "Thunder Bluff": {
           "name": "Friendly",
-          "raw": 5888,
+          "raw": 6257,
           "tier": 4
         },
         "Undercity": {
           "name": "Honored",
-          "raw": 17433,
+          "raw": 18758,
           "tier": 5
-        },
-        "Warsong Outriders": {
-          "name": "Neutral",
-          "raw": 0,
-          "tier": 3
         }
       },
       "spec": "Retribution",
       "stats": {
-        "critters": 27,
-        "deaths": 16,
-        "drinks": 27,
-        "flights": 60,
-        "food": 18,
-        "health_potions": 23,
-        "hearths": 31,
-        "killing_blows": 2526,
-        "mana_potions": 5,
-        "mobs": 3023,
-        "quests": 265
+        "critters": 28,
+        "deaths": 17,
+        "drinks": 37,
+        "flights": 68,
+        "food": 21,
+        "health_potions": 30,
+        "hearths": 34,
+        "killing_blows": 2729,
+        "mana_potions": 6,
+        "mobs": 3226,
+        "quests": 281
       },
-      "xp": 27239
+      "xp": 11980
     },
     "eu:aru-tai": {
       "achievements": {
@@ -35540,8 +35567,8 @@
       },
       "ilvl": 25,
       "last_explored": "Redridge Mountains",
-      "last_login": 1796074138000,
-      "level": 35,
+      "last_login": 1796082249000,
+      "level": 36,
       "level_at": {
         "28": 1794965196,
         "29": 1795061895,
@@ -35550,13 +35577,14 @@
         "32": 1795498767,
         "33": 1795649117,
         "34": 1795668038,
-        "35": 1795821218
+        "35": 1795821218,
+        "36": 1796082932
       },
       "professions": {
         "Cooking": 65,
         "Enchanting": 206,
         "First Aid": 80,
-        "Tailoring": 143
+        "Tailoring": 144
       },
       "race": "Human",
       "raids": {},
@@ -35997,6 +36025,10 @@
             "name": "Red Linen Vest"
           },
           {
+            "id": 49305,
+            "name": "Phoenix Bindings"
+          },
+          {
             "id": 56361,
             "name": "Faction Banner"
           },
@@ -36045,6 +36077,11 @@
           "raw": 1373,
           "tier": 3
         },
+        "Cenarion Circle": {
+          "name": "Neutral",
+          "raw": 0,
+          "tier": 3
+        },
         "Darkmoon Faire": {
           "name": "Neutral",
           "raw": 50,
@@ -36052,7 +36089,7 @@
         },
         "Darnassus": {
           "name": "Honored",
-          "raw": 9326,
+          "raw": 9701,
           "tier": 5
         },
         "Everlook": {
@@ -36067,12 +36104,12 @@
         },
         "Gnomeregan Exiles": {
           "name": "Friendly",
-          "raw": 7306,
+          "raw": 7418,
           "tier": 4
         },
         "Ironforge": {
           "name": "Honored",
-          "raw": 9110,
+          "raw": 9297,
           "tier": 5
         },
         "Kirin Tor": {
@@ -36092,26 +36129,26 @@
         },
         "Stormwind": {
           "name": "Honored",
-          "raw": 15983,
+          "raw": 16096,
           "tier": 5
         }
       },
       "spec": "Fire",
       "stats": {
-        "critters": 87,
+        "critters": 88,
         "deaths": 79,
-        "drinks": 1099,
+        "drinks": 1110,
         "flights": 64,
         "food": 148,
         "health_potions": 53,
         "hearths": 29,
         "honorable_kills": 1,
-        "killing_blows": 2215,
+        "killing_blows": 2246,
         "mana_potions": 22,
-        "mobs": 5137,
-        "quests": 324
+        "mobs": 5221,
+        "quests": 332
       },
-      "xp": 49481
+      "xp": 8430
     }
   },
   "craft_board": {
@@ -37003,6 +37040,7 @@
     "Greenweave Cloak of Strength": "Grünzwirnumhang der Stärke",
     "Greenweave Leggings of the Sorcerer": "Grünzwirngamaschen des Zauberers",
     "Greenweave Robe of the Whale": "Grünzwirnrobe des Wals",
+    "Grim Pauldrons": "Düstere Schulterstücke",
     "Grimlok's Charge": "Grimloks Attacke",
     "Grimsteel Cape": "Grimmstahlcape",
     "Grimtoll Wristguards": "Handgelenksschutz des dunklen Tributs",
@@ -37574,7 +37612,7 @@
     "Raincaster Drape": "Regenzauberertuch",
     "Rainstrider Leggings": "Regenschreitergamaschen",
     "Rambling Boots": "Stromer-Stiefel",
-    "Ranged": "Distanz",
+    "Ranged": "Distanzwaffe",
     "Rapid Killing": "Schneller Tod",
     "Rapid Recuperation": "Rasche Erholung",
     "Raptor Hide Cloak": "Raptorbalgumhang",
@@ -39660,7 +39698,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1796082075,
+  "saved_at": 1796082933,
   "weekly": {
     "baseline": {
       "eu:aldric-crowood": {
