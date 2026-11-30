@@ -21571,7 +21571,7 @@
         },
         "63571": {
           "boss": "Rath'mael",
-          "count": 2,
+          "count": 3,
           "instance": "Ruins of Lordaeron"
         }
       },
@@ -21579,6 +21579,10 @@
       "dungeons": {},
       "first_seen": 1795999214,
       "gear": {
+        "251533": {
+          "name": "Forsaken Greataxe",
+          "quality": "RARE"
+        },
         "271205": {
           "name": "Abomination Bones",
           "quality": "RARE"
@@ -21594,17 +21598,18 @@
       },
       "ilvl": null,
       "last_explored": null,
-      "last_login": 1796001347000,
-      "level": 18,
+      "last_login": 1796051431000,
+      "level": 19,
       "level_at": {
         "16": 1795999214,
-        "18": 1796002228
+        "18": 1796002228,
+        "19": 1796051759
       },
       "professions": {
         "Blacksmithing": 37,
         "Cooking": 16,
         "First Aid": 1,
-        "Mining": 49
+        "Mining": 52
       },
       "race": "Undead",
       "raids": {},
@@ -21682,22 +21687,27 @@
         },
         "Darkspear Trolls": {
           "name": "Neutral",
-          "raw": 2491,
+          "raw": 2722,
           "tier": 3
         },
         "Orgrimmar": {
+          "name": "Friendly",
+          "raw": 3060,
+          "tier": 4
+        },
+        "The Defilers": {
           "name": "Neutral",
-          "raw": 2528,
+          "raw": 0,
           "tier": 3
         },
         "Thunder Bluff": {
           "name": "Neutral",
-          "raw": 991,
+          "raw": 1222,
           "tier": 3
         },
         "Undercity": {
           "name": "Honored",
-          "raw": 10437,
+          "raw": 11512,
           "tier": 5
         }
       },
@@ -21709,12 +21719,12 @@
         "flights": 5,
         "food": 23,
         "health_potions": 3,
-        "hearths": 7,
-        "killing_blows": 596,
-        "mobs": 1111,
-        "quests": 108
+        "hearths": 8,
+        "killing_blows": 766,
+        "mobs": 1434,
+        "quests": 125
       },
-      "xp": 310
+      "xp": 18872
     },
     "eu:mamulo-sham%C3%A4sich": {
       "achievements": {
@@ -31198,7 +31208,7 @@
       },
       "ilvl": 37,
       "last_explored": "Tirisfal Glades",
-      "last_login": 1796027954000,
+      "last_login": 1796051008000,
       "level": 51,
       "level_at": {
         "35": 1794866470,
@@ -31222,7 +31232,7 @@
         "Cooking": 300,
         "First Aid": 62,
         "Fishing": 160,
-        "Mining": 250
+        "Mining": 251
       },
       "race": "Undead",
       "raids": {},
@@ -31742,6 +31752,11 @@
           "raw": 3512,
           "tier": 4
         },
+        "Ravasaur Trainers": {
+          "name": "Neutral",
+          "raw": 0,
+          "tier": 3
+        },
         "Thunder Bluff": {
           "name": "Friendly",
           "raw": 8570,
@@ -31759,15 +31774,15 @@
         "deaths": 70,
         "drinks": 54,
         "flights": 136,
-        "food": 101,
+        "food": 103,
         "health_potions": 49,
         "hearths": 59,
-        "killing_blows": 4509,
+        "killing_blows": 4534,
         "mana_potions": 4,
-        "mobs": 10856,
-        "quests": 577
+        "mobs": 10881,
+        "quests": 578
       },
-      "xp": 110374
+      "xp": 131065
     },
     "eu:zugzug-graufuss": {
       "achievements": {
@@ -36850,6 +36865,7 @@
     "Krol'dok Warplate Helmet": "Kriegsplattenhelm von Krol'Dok",
     "Krol'dok Warplate Legplates": "Kriegsplattenbeinplatten von Krol'Dok",
     "Krol'dok Warplate Pauldrons": "Kriegsplattenschulterstücke von Krol'Dok",
+    "Laced Mail Shoulderpads": "Geschnürte Panzerschulterpolster",
     "Lacerate": "Aufschlitzen",
     "Lagrave's Seal": "Lagraves Siegel",
     "Laminated Recurve Bow": "Laminierter Doppelbogen",
@@ -38651,7 +38667,7 @@
       {
         "class": null,
         "guild": true,
-        "level": 28,
+        "level": 29,
         "name": "Anna",
         "rank": 2,
         "region": "eu",
@@ -38723,7 +38739,7 @@
       {
         "class": null,
         "guild": true,
-        "level": 24,
+        "level": 25,
         "name": "Dawnbringer",
         "rank": 6,
         "region": "eu",
@@ -38921,7 +38937,7 @@
       {
         "class": null,
         "guild": true,
-        "level": 30,
+        "level": 31,
         "name": "Christopher",
         "rank": 5,
         "region": "eu",
@@ -39020,7 +39036,7 @@
       {
         "class": null,
         "guild": true,
-        "level": 29,
+        "level": 30,
         "name": "Ogmar",
         "rank": 5,
         "region": "eu",
@@ -39191,7 +39207,7 @@
       {
         "class": null,
         "guild": true,
-        "level": 18,
+        "level": 19,
         "name": "Lotiph",
         "rank": 6,
         "region": "eu",
@@ -39211,7 +39227,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1796050511,
+  "saved_at": 1796051760,
   "weekly": {
     "baseline": {
       "eu:aldric-crowood": {
