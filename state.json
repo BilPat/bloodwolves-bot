@@ -11091,6 +11091,11 @@
           "count": 1,
           "instance": "Razorfen Downs"
         },
+        "6142": {
+          "boss": "Archaedas",
+          "count": 1,
+          "instance": "Uldaman"
+        },
         "63571": {
           "boss": "Rath'mael",
           "count": 2,
@@ -11116,6 +11121,10 @@
       "dungeons": {},
       "first_seen": 1794866470,
       "gear": {
+        "11118": {
+          "name": "Archaedic Stone of Intellect",
+          "quality": "RARE"
+        },
         "16887": {
           "name": "Witch's Finger",
           "quality": "RARE"
@@ -11180,6 +11189,10 @@
           "name": "Ragefire Wand",
           "quality": "RARE"
         },
+        "7515": {
+          "name": "Celestial Orb",
+          "quality": "RARE"
+        },
         "7714": {
           "name": "Hypnotic Blade",
           "quality": "RARE"
@@ -11187,8 +11200,8 @@
       },
       "ilvl": 32,
       "last_explored": "Tirisfal Glades",
-      "last_login": 1795990713000,
-      "level": 42,
+      "last_login": 1796059662000,
+      "level": 43,
       "level_at": {
         "28": 1794866470,
         "29": 1794907721,
@@ -11204,7 +11217,8 @@
         "39": 1795646414,
         "40": 1795702612,
         "41": 1795814775,
-        "42": 1795906481
+        "42": 1795906481,
+        "43": 1796060416
       },
       "professions": {
         "Cooking": 225,
@@ -11216,6 +11230,10 @@
       "raids": {},
       "recipes": {
         "Cooking": [
+          {
+            "id": 2499,
+            "name": "Barbecued Buzzard Wing"
+          },
           {
             "id": 8616,
             "name": "Crispy Bat Wing"
@@ -11748,7 +11766,7 @@
         },
         "Bloodsail Buccaneers": {
           "name": "Hated",
-          "raw": -14950,
+          "raw": -15325,
           "tier": 0
         },
         "Bolder'ok Clan": {
@@ -11758,12 +11776,12 @@
         },
         "Booty Bay": {
           "name": "Friendly",
-          "raw": 3370,
+          "raw": 3457,
           "tier": 4
         },
         "Darkspear Trolls": {
           "name": "Friendly",
-          "raw": 6051,
+          "raw": 6235,
           "tier": 4
         },
         "Durotar Supply and Logistics": {
@@ -11778,56 +11796,56 @@
         },
         "Everlook": {
           "name": "Neutral",
-          "raw": 2362,
+          "raw": 2412,
           "tier": 3
         },
         "Gadgetzan": {
           "name": "Neutral",
-          "raw": 2362,
+          "raw": 2425,
           "tier": 3
         },
         "Orgrimmar": {
           "name": "Friendly",
-          "raw": 6077,
+          "raw": 6242,
           "tier": 4
         },
         "Powderfuse": {
           "name": "Neutral",
-          "raw": 2692,
+          "raw": 2742,
           "tier": 3
         },
         "Ratchet": {
           "name": "Neutral",
-          "raw": 2587,
+          "raw": 2637,
           "tier": 3
         },
         "Thunder Bluff": {
           "name": "Friendly",
-          "raw": 5095,
+          "raw": 5323,
           "tier": 4
         },
         "Undercity": {
           "name": "Honored",
-          "raw": 17707,
+          "raw": 17891,
           "tier": 5
         }
       },
       "spec": "Fire",
       "stats": {
         "critters": 108,
-        "deaths": 25,
-        "drinks": 973,
-        "flights": 63,
-        "food": 373,
+        "deaths": 27,
+        "drinks": 987,
+        "flights": 65,
+        "food": 377,
         "health_potions": 32,
         "hearths": 28,
-        "honorable_kills": 4,
-        "killing_blows": 3007,
+        "honorable_kills": 6,
+        "killing_blows": 3057,
         "mana_potions": 18,
-        "mobs": 6519,
-        "quests": 355
+        "mobs": 6789,
+        "quests": 374
       },
-      "xp": 72298
+      "xp": 38537
     },
     "eu:freya-graufuss": {
       "achievements": {
@@ -29803,9 +29821,11 @@
     "eu:thalia-mondrabe": {
       "achievements": {
         "61502": "Novice Druid",
+        "61503": "Experienced Druid",
         "62006": "Novice Shaman",
         "62024": "Journeyman Leatherworker",
         "62031": "Novice Spelunker",
+        "62032": "Experienced Spelunker",
         "728": "Explore Durotar",
         "750": "Explore The Barrens",
         "842": "Explore Teldrassil",
@@ -29815,9 +29835,9 @@
       },
       "avatar": "https://render.worldofwarcraft.com/forever-eu/character/102/500326-avatar.jpg",
       "best_item": {
-        "id": 10824,
+        "id": 273457,
         "ilvl": null,
-        "name": "Amberglow Talisman",
+        "name": "Sorcerer Collar",
         "quality": "RARE",
         "slot": "Neck"
       },
@@ -29916,6 +29936,10 @@
           "name": "Worgenbane Talisman",
           "quality": "RARE"
         },
+        "274380": {
+          "name": "Decaying Flesh Bands",
+          "quality": "RARE"
+        },
         "274605": {
           "name": "Briny Sash",
           "quality": "RARE"
@@ -29926,6 +29950,10 @@
         },
         "279885": {
           "name": "Ceremonial Mallet",
+          "quality": "RARE"
+        },
+        "287007": {
+          "name": "Stretched Footpads",
           "quality": "RARE"
         },
         "3230": {
@@ -29948,6 +29976,10 @@
           "name": "Fenrus' Hide",
           "quality": "RARE"
         },
+        "6803": {
+          "name": "Prophetic Cane",
+          "quality": "RARE"
+        },
         "7690": {
           "name": "Ebon Vise",
           "quality": "RARE"
@@ -29963,15 +29995,16 @@
       },
       "ilvl": 36,
       "last_explored": "Stonetalon Mountains",
-      "last_login": 1795947152000,
-      "level": 44,
+      "last_login": 1796059653000,
+      "level": 45,
       "level_at": {
         "38": 1795221303,
         "40": 1795287308,
         "41": 1795609365,
         "42": 1795638305,
         "43": 1795698943,
-        "44": 1795768974
+        "44": 1795768974,
+        "45": 1796060416
       },
       "professions": {
         "Cooking": 225,
@@ -30549,11 +30582,6 @@
           "raw": 6352,
           "tier": 4
         },
-        "Thorium Brotherhood": {
-          "name": "Neutral",
-          "raw": 0,
-          "tier": 3
-        },
         "Thunder Bluff": {
           "name": "Honored",
           "raw": 13221,
@@ -30570,21 +30598,21 @@
           "tier": 4
         }
       },
-      "spec": "Feral Combat",
+      "spec": "Restoration",
       "stats": {
         "critters": 73,
-        "deaths": 19,
-        "drinks": 26,
+        "deaths": 20,
+        "drinks": 32,
         "flights": 176,
-        "food": 109,
+        "food": 110,
         "health_potions": 19,
         "hearths": 50,
         "killing_blows": 4694,
-        "mana_potions": 3,
-        "mobs": 7899,
+        "mana_potions": 4,
+        "mobs": 8106,
         "quests": 555
       },
-      "xp": 105485
+      "xp": 22538
     },
     "eu:viego-heigari": {
       "achievements": {
@@ -35622,6 +35650,20 @@
           "level": 14
         }
       },
+      "eu:fred-feuersturm": {
+        "c": {
+          "name": "Fred",
+          "region": "eu",
+          "surname": "Feuersturm"
+        },
+        "lines": [
+          "🗝️ **[Uldaman](https://www.wowhead.com/forever/de/search?q=Uldaman)** zum ersten Mal abgeschlossen"
+        ],
+        "snap": {
+          "class": "Mage",
+          "level": 43
+        }
+      },
       "eu:freya-graufuss": {
         "c": {
           "name": "Freya",
@@ -35785,6 +35827,21 @@
           "level": 24
         }
       },
+      "eu:thalia-mondrabe": {
+        "c": {
+          "name": "Thalia",
+          "region": "eu",
+          "surname": "Mondrabe"
+        },
+        "lines": [
+          "🎖️ [Experienced Druid](https://www.wowhead.com/forever/de/achievement=61503)",
+          "🎖️ [Experienced Spelunker](https://www.wowhead.com/forever/de/achievement=62032)"
+        ],
+        "snap": {
+          "class": "Druid",
+          "level": 45
+        }
+      },
       "eu:vlad-impalar": {
         "c": {
           "name": "Vlad",
@@ -35886,12 +35943,14 @@
     "Arcane Instability": "Arkane Instabilität",
     "Arcane Meditation": "Arkane Meditation",
     "Arcane Mind": "Arkaner Geist",
+    "Arcane Resilience": "Arkane Widerstandsfähigkeit",
     "Arcane Resistance": "Arkanwiderstand",
     "Arcane Staff": "Arkaner Stab",
     "Arcane Wrath": "Arkaner Zorn",
     "Arced War Axe": "Gekrümmte Kriegsaxt",
     "Archaedas": "Archaedas",
     "Archaedas kills (Uldaman)": "Siege über Archaedas (Uldaman)",
+    "Archaedic Stone of Intellect": "Archaedischer Stein der Intelligenz",
     "Archaedic Stone of the Falcon": "Archaedischer Stein des Falken",
     "Archer's Boots of the Monkey": "Bogenschützen-Stiefel des Affen",
     "Archer's Bracers of the Falcon": "Bogenschützen-Armschienen des Falken",
@@ -36137,6 +36196,7 @@
     "Catacomb Cloak": "Katakombenumhang",
     "Cauldron Stirrer": "Kesselrührer",
     "Cavedweller Bracers": "Höhlenbewohner-Armschienen",
+    "Celestial Orb": "Himmlische Kugel",
     "Celestial Pauldrons of the Elder": "Himmlische Schulterstücke des Ältesten",
     "Cenarion Circle": "Zirkel des Cenarius",
     "Ceranium Rod": "Ceraniumrute",
@@ -37276,6 +37336,7 @@
     "Renegotiated Ring": "Nachverhandelter Ring",
     "Repairman's Cape": "Schlossercape",
     "Repentance": "Buße",
+    "Replenish Mana II": "Mana auffüllen II",
     "Replica Crescent Necklace": "Nachbildung einer Mondsichelhalskette",
     "Reputation": "Ruf",
     "Resistance Breaker Spaulder": "Schiftung des Widerstandsbrechers",
@@ -37505,6 +37566,7 @@
     "Skinning Knife": "Kürschnermesser",
     "Skinning Skill": "Kürschnerfertigkeit",
     "Skull Ring": "Schädelring",
+    "Skullbreaker": "Schädelbrecher",
     "Skullthumper": "Schädelbrecher",
     "Skycaller's Leather Shoes": "Lederschuhe des Himmelsrufers",
     "Skywatcher's Vestments": "Himmelsschauergewänder",
@@ -37603,6 +37665,7 @@
     "Stormwind Stockade": "Verlies von Stormwind",
     "Stormy Galestrider": "Stürmischer Windschreiter",
     "Strength": "Stärke",
+    "Stretched Footpads": "Gedehnte Fußpolster",
     "Stretched Leather Trousers": "Gedehnte Lederbeinkleider",
     "Striking Staff": "Schlagstab",
     "Striped Frostsaber": "Gestreifter Frostsäbler",
@@ -39296,7 +39359,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1796059569,
+  "saved_at": 1796060417,
   "weekly": {
     "baseline": {
       "eu:aldric-crowood": {
