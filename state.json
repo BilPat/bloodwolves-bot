@@ -911,7 +911,7 @@
       },
       "ilvl": 20,
       "last_explored": "Stonetalon Mountains",
-      "last_login": 1796042788000,
+      "last_login": 1796045717000,
       "level": 29,
       "level_at": {
         "24": 1795289063,
@@ -10578,15 +10578,17 @@
       "achievements": {
         "62000": "Novice Priest",
         "62006": "Novice Shaman",
-        "728": "Explore Durotar"
+        "62018": "Journeyman Enchanter",
+        "728": "Explore Durotar",
+        "847": "Explore Stonetalon Mountains"
       },
       "avatar": "https://render.worldofwarcraft.com/forever-eu/character/48/117476144-avatar.jpg",
       "best_item": {
-        "id": 11288,
-        "ilvl": 23,
-        "name": "Greater Magic Wand",
+        "id": 2957,
+        "ilvl": null,
+        "name": "Journeyman's Vest",
         "quality": "UNCOMMON",
-        "slot": "Ranged"
+        "slot": "Chest"
       },
       "boss_kills": {},
       "class": "Warlock",
@@ -10594,8 +10596,8 @@
       "first_seen": 1795289063,
       "gear": {},
       "ilvl": 4,
-      "last_explored": "Durotar",
-      "last_login": 1795448020000,
+      "last_explored": "Stonetalon Mountains",
+      "last_login": 1796045350000,
       "level": 14,
       "level_at": {
         "12": 1795289063,
@@ -10614,8 +10616,8 @@
       "recipes": {
         "Alchemy": [
           {
-            "id": 54211,
-            "name": "Elixir of Minor Force"
+            "id": 1832,
+            "name": "Minor Troll's Blood Elixir"
           },
           {
             "id": 1378,
@@ -10626,16 +10628,16 @@
             "name": "Elixir of Minor Defense"
           },
           {
+            "id": 52646,
+            "name": "Mana Well"
+          },
+          {
             "id": 54210,
             "name": "Minor Arcane Elixir"
           },
           {
-            "id": 1832,
-            "name": "Minor Troll's Blood Elixir"
-          },
-          {
-            "id": 52646,
-            "name": "Mana Well"
+            "id": 54211,
+            "name": "Elixir of Minor Force"
           }
         ],
         "Cooking": [
@@ -10644,66 +10646,66 @@
             "name": "Crispy Bat Wing"
           },
           {
-            "id": 4786,
-            "name": "Herb Baked Egg"
-          },
-          {
-            "id": 52640,
-            "name": "Basic Campfire"
-          },
-          {
-            "id": 4355,
-            "name": "Longjaw Mud Snapper"
-          },
-          {
-            "id": 1538,
-            "name": "Coyote Steak"
-          },
-          {
             "id": 13344,
             "name": "Smoked Sagefish"
-          },
-          {
-            "id": 1536,
-            "name": "Spiced Wolf Meat"
-          },
-          {
-            "id": 4391,
-            "name": "Rainbow Fin Albacore"
-          },
-          {
-            "id": 4353,
-            "name": "Brilliant Smallfish"
-          },
-          {
-            "id": 1537,
-            "name": "Roasted Boar Meat"
           },
           {
             "id": 1535,
             "name": "Charred Wolf Meat"
           },
           {
+            "id": 1536,
+            "name": "Spiced Wolf Meat"
+          },
+          {
+            "id": 1537,
+            "name": "Roasted Boar Meat"
+          },
+          {
+            "id": 1538,
+            "name": "Coyote Steak"
+          },
+          {
+            "id": 4353,
+            "name": "Brilliant Smallfish"
+          },
+          {
             "id": 4354,
             "name": "Slitherskin Mackerel"
           },
           {
+            "id": 4355,
+            "name": "Longjaw Mud Snapper"
+          },
+          {
+            "id": 4391,
+            "name": "Rainbow Fin Albacore"
+          },
+          {
             "id": 3964,
             "name": "Boiled Clams"
+          },
+          {
+            "id": 4786,
+            "name": "Herb Baked Egg"
+          },
+          {
+            "id": 52640,
+            "name": "Basic Campfire"
           }
         ],
         "First Aid": [
           {
-            "id": 54191,
-            "name": "Minor Healing Potion"
+            "id": 1838,
+            "name": "Linen Bandage"
           },
           {
             "id": 52641,
             "name": "First Aid Kit"
           },
           {
-            "id": 1838,
-            "name": "Linen Bandage"
+            "id": 54191,
+            "name": "Minor Healing Potion"
           }
         ],
         "Fishing": [
@@ -10718,12 +10720,12 @@
             "name": "Herbalism"
           },
           {
-            "id": 56960,
-            "name": "Herbalism"
-          },
-          {
             "id": 52642,
             "name": "Incense Candle"
+          },
+          {
+            "id": 56960,
+            "name": "Herbalism"
           }
         ]
       },
@@ -19838,6 +19840,7 @@
       "achievements": {
         "62000": "Novice Priest",
         "62006": "Novice Shaman",
+        "62018": "Journeyman Enchanter",
         "728": "Explore Durotar",
         "847": "Explore Stonetalon Mountains"
       },
@@ -19856,7 +19859,7 @@
       "gear": {},
       "ilvl": 12,
       "last_explored": "Stonetalon Mountains",
-      "last_login": 1795626774000,
+      "last_login": 1796045534000,
       "level": 22,
       "level_at": {
         "20": 1794866470,
@@ -19914,6 +19917,10 @@
             "name": "Runed Copper Pants"
           },
           {
+            "id": 1860,
+            "name": "Gemmed Copper Gauntlets"
+          },
+          {
             "id": 1861,
             "name": "Coarse Grinding Stone"
           },
@@ -19952,6 +19959,10 @@
           {
             "id": 1637,
             "name": "Runed Copper Belt"
+          },
+          {
+            "id": 1638,
+            "name": "Runed Copper Breastplate"
           },
           {
             "id": 1639,
@@ -20127,7 +20138,7 @@
         },
         "Darkspear Trolls": {
           "name": "Friendly",
-          "raw": 3963,
+          "raw": 3968,
           "tier": 4
         },
         "Earthen Ring": {
@@ -20152,7 +20163,7 @@
         },
         "Orgrimmar": {
           "name": "Friendly",
-          "raw": 6390,
+          "raw": 6395,
           "tier": 4
         },
         "Powderfuse": {
@@ -20167,12 +20178,12 @@
         },
         "Thunder Bluff": {
           "name": "Friendly",
-          "raw": 5455,
+          "raw": 5460,
           "tier": 4
         },
         "Undercity": {
           "name": "Friendly",
-          "raw": 3132,
+          "raw": 3152,
           "tier": 4
         },
         "Windshapers": {
@@ -20191,9 +20202,9 @@
         "hearths": 9,
         "killing_blows": 1145,
         "mobs": 1425,
-        "quests": 204
+        "quests": 206
       },
-      "xp": 8579
+      "xp": 8679
     },
     "eu:lazy-quinn": {
       "achievements": {
@@ -33303,7 +33314,7 @@
       },
       "ilvl": 28,
       "last_explored": "Arathi Highlands",
-      "last_login": 1796041563000,
+      "last_login": 1796044779000,
       "level": 38,
       "level_at": {
         "26": 1794965196,
@@ -33812,7 +33823,7 @@
         "critters": 75,
         "deaths": 54,
         "drinks": 148,
-        "flights": 90,
+        "flights": 91,
         "food": 81,
         "health_potions": 77,
         "hearths": 34,
@@ -33820,9 +33831,9 @@
         "killing_blows": 1526,
         "mana_potions": 66,
         "mobs": 5036,
-        "quests": 362
+        "quests": 363
       },
-      "xp": 14975
+      "xp": 17910
     },
     "us:steel-appeal": {
       "achievements": {
@@ -35529,6 +35540,22 @@
           "level": 37
         }
       },
+      "eu:finn-graufuss": {
+        "c": {
+          "name": "Finn",
+          "rank_name": "Gildenmitglied",
+          "region": "eu",
+          "surname": "Graufuss"
+        },
+        "lines": [
+          "🎖️ [Erkundet Steinkrallengebirge](https://www.wowhead.com/forever/de/achievement=847)",
+          "🎖️ [Journeyman Enchanter](https://www.wowhead.com/forever/de/achievement=62018)"
+        ],
+        "snap": {
+          "class": "Warlock",
+          "level": 14
+        }
+      },
       "eu:freya-graufuss": {
         "c": {
           "name": "Freya",
@@ -35618,6 +35645,21 @@
         "snap": {
           "class": "Mage",
           "level": 37
+        }
+      },
+      "eu:lagertha-graufuss": {
+        "c": {
+          "name": "Lagertha",
+          "rank_name": "Gildenmitglied",
+          "region": "eu",
+          "surname": "Graufuss"
+        },
+        "lines": [
+          "🎖️ [Journeyman Enchanter](https://www.wowhead.com/forever/de/achievement=62018)"
+        ],
+        "snap": {
+          "class": "Warrior",
+          "level": 22
         }
       },
       "eu:lotiph-banane": {
@@ -37443,6 +37485,7 @@
     "Spell Piercing": "Zauberdurchdringung",
     "Spell Power": "Zaubermacht",
     "Spellbinder Gloves": "Zauberbinder-Handschuhe",
+    "Spellbinder Pants": "Zauberbinder-Hose",
     "Spellstone": "Zauberstein",
     "Spidersilk Boots": "Spinnenseidenstiefel",
     "Spidertank Oilrag": "Spinnenpanzeröllappen",
@@ -39164,7 +39207,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1796044675,
+  "saved_at": 1796046110,
   "weekly": {
     "baseline": {
       "eu:aldric-crowood": {
