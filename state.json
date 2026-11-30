@@ -3263,6 +3263,11 @@
           "count": 3,
           "instance": "Lower Blackrock Spire"
         },
+        "6146": {
+          "boss": "King Gordok",
+          "count": 1,
+          "instance": "Dire Maul"
+        },
         "63570": {
           "boss": "Edwin VanCleef",
           "count": 1,
@@ -3473,7 +3478,7 @@
       },
       "ilvl": 50,
       "last_explored": "Thousand Needles",
-      "last_login": 1796043997000,
+      "last_login": 1796053832000,
       "level": 58,
       "level_at": {
         "38": 1794866470,
@@ -4205,19 +4210,19 @@
       },
       "spec": "Restoration",
       "stats": {
-        "critters": 373,
-        "deaths": 78,
-        "drinks": 972,
+        "critters": 376,
+        "deaths": 79,
+        "drinks": 991,
         "flights": 132,
-        "food": 214,
+        "food": 216,
         "health_potions": 59,
         "hearths": 45,
-        "killing_blows": 3778,
-        "mana_potions": 43,
-        "mobs": 18467,
+        "killing_blows": 3782,
+        "mana_potions": 44,
+        "mobs": 18595,
         "quests": 578
       },
-      "xp": 134269
+      "xp": 152219
     },
     "eu:beast-eye": {
       "achievements": {
@@ -6812,8 +6817,8 @@
       },
       "ilvl": 19,
       "last_explored": "Thousand Needles",
-      "last_login": 1795980233000,
-      "level": 30,
+      "last_login": 1796054708000,
+      "level": 31,
       "level_at": {
         "21": 1794866470,
         "22": 1794947955,
@@ -6824,14 +6829,15 @@
         "27": 1795629303,
         "28": 1795713250,
         "29": 1795884886,
-        "30": 1795899334
+        "30": 1795899334,
+        "31": 1796055451
       },
       "professions": {
-        "Cooking": 97,
+        "Cooking": 98,
         "First Aid": 180,
         "Fishing": 28,
         "Leatherworking": 143,
-        "Skinning": 215
+        "Skinning": 225
       },
       "race": "Tauren",
       "raids": {},
@@ -7212,14 +7218,19 @@
         ]
       },
       "reputations": {
+        "Bloodsail Buccaneers": {
+          "name": "Hated",
+          "raw": -6625,
+          "tier": 0
+        },
         "Booty Bay": {
           "name": "Neutral",
-          "raw": 2502,
+          "raw": 2602,
           "tier": 3
         },
         "Darkspear Trolls": {
           "name": "Friendly",
-          "raw": 6746,
+          "raw": 6783,
           "tier": 4
         },
         "Durotar Supply and Logistics": {
@@ -7234,37 +7245,37 @@
         },
         "Everlook": {
           "name": "Neutral",
-          "raw": 2502,
+          "raw": 2589,
           "tier": 3
         },
         "Gadgetzan": {
           "name": "Neutral",
-          "raw": 2502,
+          "raw": 2589,
           "tier": 3
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 9641,
+          "raw": 9678,
           "tier": 5
         },
         "Powderfuse": {
           "name": "Neutral",
-          "raw": 2502,
+          "raw": 2589,
           "tier": 3
         },
         "Ratchet": {
           "name": "Friendly",
-          "raw": 4504,
+          "raw": 4666,
           "tier": 4
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 15403,
+          "raw": 15553,
           "tier": 5
         },
         "Undercity": {
           "name": "Friendly",
-          "raw": 3771,
+          "raw": 3958,
           "tier": 4
         }
       },
@@ -7272,17 +7283,17 @@
       "stats": {
         "critters": 20,
         "deaths": 10,
-        "drinks": 113,
-        "flights": 53,
-        "food": 148,
-        "health_potions": 36,
-        "hearths": 40,
-        "killing_blows": 1816,
+        "drinks": 117,
+        "flights": 57,
+        "food": 152,
+        "health_potions": 38,
+        "hearths": 41,
+        "killing_blows": 1870,
         "mana_potions": 16,
-        "mobs": 2162,
-        "quests": 264
+        "mobs": 2216,
+        "quests": 277
       },
-      "xp": 45206
+      "xp": 33488
     },
     "eu:damien-thoorn": {
       "achievements": {
@@ -35565,6 +35576,20 @@
           "level": 37
         }
       },
+      "eu:christopher-kuhlumbus": {
+        "c": {
+          "name": "Christopher",
+          "region": "eu",
+          "surname": "Kuhlumbus"
+        },
+        "lines": [
+          "🛠️ **Kürschnerei** auf 225"
+        ],
+        "snap": {
+          "class": "Shaman",
+          "level": 31
+        }
+      },
       "eu:finn-graufuss": {
         "c": {
           "name": "Finn",
@@ -36285,6 +36310,7 @@
     "Devout Skirt": "Rock des Gläubigen",
     "Diamond Flask": "Diamantenfläschchen",
     "Different creature types killed": "Unterschiedliche Arten von Kreaturen getötet",
+    "Dire Maul": "Düsterbruch",
     "Dire Nail of the Prophet": "Terrornagel des Propheten",
     "Direhammer Leggings": "Düsterhammergamaschen",
     "Dirt-trodden Boots": "Schmutzstarrende Stiefel",
@@ -36860,6 +36886,8 @@
     "Kaleidoscope Chain": "Kaleidoskopkette",
     "Killing Blows": "Todesstöße",
     "Kills": "Siege",
+    "King Gordok": "König Gordok",
+    "King Gordok kills (Dire Maul)": "Siege über König Gordok (Düsterbruch)",
     "Knife-Polishing Rag": "Messerpoliertuch",
     "Knucklebound Thimble": "Knöchelgebundener Fingerhut",
     "Kodo Hunter's Leggings": "Kodojäger-Gamaschen",
@@ -37899,6 +37927,9 @@
           "eu:krakmor-ci%C3%B3rdan",
           "eu:baumora-axiom"
         ],
+        "Dire Maul: North": [
+          "eu:baumora-axiom"
+        ],
         "Gnomeregan": "eu:krakmor-ci%C3%B3rdan",
         "Hall of Thanes": "us:steel-appeal",
         "Lower Blackrock Spire": [
@@ -37931,7 +37962,16 @@
       },
       "raid": {}
     },
-    "firsts_pending": {},
+    "firsts_pending": {
+      "dungeon|Dire Maul: North": {
+        "keys": [
+          "eu:baumora-axiom"
+        ],
+        "kind": "dungeon",
+        "since": 1796055451,
+        "what": "Dire Maul: North"
+      }
+    },
     "firsts_reposted": [],
     "milestone_order": {
       "20": [
@@ -39237,7 +39277,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1796053228,
+  "saved_at": 1796055453,
   "weekly": {
     "baseline": {
       "eu:aldric-crowood": {
