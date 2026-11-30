@@ -23725,7 +23725,13 @@
         "quality": "RARE",
         "slot": "Wrist"
       },
-      "boss_kills": {},
+      "boss_kills": {
+        "6139": {
+          "boss": "Charlga Razorflank",
+          "count": 1,
+          "instance": "Razorfen Kraul"
+        }
+      },
       "class": "Shaman",
       "dungeons": {},
       "first_seen": 1794866470,
@@ -23741,8 +23747,8 @@
       },
       "ilvl": 15,
       "last_explored": "Thousand Needles",
-      "last_login": 1796044147000,
-      "level": 29,
+      "last_login": 1796053036000,
+      "level": 30,
       "level_at": {
         "15": 1794866470,
         "16": 1795034370,
@@ -23756,14 +23762,15 @@
         "26": 1795700427,
         "27": 1795727648,
         "28": 1795960550,
-        "29": 1795994072
+        "29": 1795994072,
+        "30": 1796053226
       },
       "professions": {
         "Cooking": 64,
         "First Aid": 46,
         "Fishing": 87,
         "Mining": 9,
-        "Skinning": 189
+        "Skinning": 191
       },
       "race": "Orc",
       "raids": {},
@@ -23850,12 +23857,12 @@
       "reputations": {
         "Booty Bay": {
           "name": "Neutral",
-          "raw": 2346,
+          "raw": 2421,
           "tier": 3
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 9856,
+          "raw": 10062,
           "tier": 5
         },
         "Durotar Supply and Logistics": {
@@ -23865,54 +23872,54 @@
         },
         "Everlook": {
           "name": "Neutral",
-          "raw": 2346,
+          "raw": 2421,
           "tier": 3
         },
         "Gadgetzan": {
           "name": "Neutral",
-          "raw": 2346,
+          "raw": 2421,
           "tier": 3
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 13982,
+          "raw": 14188,
           "tier": 5
         },
         "Powderfuse": {
           "name": "Neutral",
-          "raw": 2346,
+          "raw": 2421,
           "tier": 3
         },
         "Ratchet": {
           "name": "Friendly",
-          "raw": 4592,
+          "raw": 4742,
           "tier": 4
         },
         "Thunder Bluff": {
           "name": "Friendly",
-          "raw": 7970,
+          "raw": 8457,
           "tier": 4
         },
         "Undercity": {
           "name": "Friendly",
-          "raw": 3655,
+          "raw": 4198,
           "tier": 4
         }
       },
       "spec": "Enhancement",
       "stats": {
         "critters": 43,
-        "deaths": 26,
-        "drinks": 91,
-        "flights": 48,
+        "deaths": 27,
+        "drinks": 94,
+        "flights": 49,
         "food": 49,
-        "health_potions": 16,
-        "hearths": 17,
-        "killing_blows": 1832,
-        "mobs": 2149,
-        "quests": 219
+        "health_potions": 17,
+        "hearths": 18,
+        "killing_blows": 1904,
+        "mobs": 2389,
+        "quests": 230
       },
-      "xp": 29942
+      "xp": 29858
     },
     "eu:palad%C3%ADrne-mageshard": {
       "achievements": {
@@ -35701,11 +35708,12 @@
           "surname": "Donnerhammer"
         },
         "lines": [
-          "📜 Neuer Beruf: **Bergbau**"
+          "📜 Neuer Beruf: **Bergbau**",
+          "🗝️ **[Kral von Razorfen](https://www.wowhead.com/forever/de/search?q=Kral%20von%20Razorfen)** zum ersten Mal abgeschlossen"
         ],
         "snap": {
           "class": "Shaman",
-          "level": 29
+          "level": 30
         }
       },
       "eu:rama-dingdong": {
@@ -37627,6 +37635,7 @@
     "Thunderbrow Ring": "Ring der Donnerbraue",
     "Thundering Strikes": "Donnernde Stöße",
     "Tidal Focus": "Gezeitenfokus",
+    "Tiger Band": "Tigerband",
     "Tiger Hide Boots": "Tigerbalg-Stiefel",
     "Tiger Hunter Gloves": "Tigerjäger-Handschuhe",
     "Tigerbane": "Tigerbann",
@@ -37956,7 +37965,8 @@
         "eu:christopher-kuhlumbus",
         "eu:aru-tai",
         "eu:aristides-soulreaper",
-        "eu:freya-graufuss"
+        "eu:freya-graufuss",
+        "eu:ogmar-donnerhammer"
       ],
       "40": [
         "eu:baumora-axiom",
@@ -39227,7 +39237,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1796052382,
+  "saved_at": 1796053228,
   "weekly": {
     "baseline": {
       "eu:aldric-crowood": {
