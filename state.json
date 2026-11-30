@@ -11039,6 +11039,7 @@
         "61994": "Novice Mage",
         "62018": "Journeyman Enchanter",
         "62028": "Journeyman Tailor",
+        "62032": "Experienced Spelunker",
         "768": "Explore Tirisfal Glades",
         "769": "Explore Silverpine Forest"
       },
@@ -11129,6 +11130,10 @@
           "name": "Witch's Finger",
           "quality": "RARE"
         },
+        "2277": {
+          "name": "Necromancer Leggings",
+          "quality": "RARE"
+        },
         "251534": {
           "name": "Gnarled Necromancer's Staff",
           "quality": "RARE"
@@ -11200,7 +11205,7 @@
       },
       "ilvl": 32,
       "last_explored": "Tirisfal Glades",
-      "last_login": 1796059662000,
+      "last_login": 1796070058000,
       "level": 43,
       "level_at": {
         "28": 1794866470,
@@ -11834,18 +11839,18 @@
       "stats": {
         "critters": 108,
         "deaths": 27,
-        "drinks": 987,
+        "drinks": 1002,
         "flights": 65,
-        "food": 377,
+        "food": 378,
         "health_potions": 32,
-        "hearths": 28,
+        "hearths": 30,
         "honorable_kills": 6,
-        "killing_blows": 3057,
+        "killing_blows": 3075,
         "mana_potions": 18,
-        "mobs": 6789,
+        "mobs": 6934,
         "quests": 374
       },
-      "xp": 38537
+      "xp": 54836
     },
     "eu:freya-graufuss": {
       "achievements": {
@@ -35596,7 +35601,22 @@
     ]
   },
   "daily_digest": {
-    "items": {},
+    "items": {
+      "eu:fred-feuersturm": {
+        "c": {
+          "name": "Fred",
+          "region": "eu",
+          "surname": "Feuersturm"
+        },
+        "lines": [
+          "🎖️ [Experienced Spelunker](https://www.wowhead.com/forever/de/achievement=62032)"
+        ],
+        "snap": {
+          "class": "Mage",
+          "level": 43
+        }
+      }
+    },
     "last": "2026-11-30"
   },
   "de_names": {
@@ -36349,6 +36369,7 @@
     "Forest Leather Gloves": "Waldlederhandschuhe",
     "Forest Leather Mantle": "Waldledermantel",
     "Forest Pendant of the Hierophant": "Waldanhänger des Hierophanten",
+    "Forest Pendant of the Owl": "Waldanhänger der Eule",
     "Forest Troll Leggings": "Waldtrollgamaschen",
     "Forest's Embrace": "Umarmung des Waldes",
     "Formal White Shirt": "Formelles weißes Hemd",
@@ -39076,7 +39097,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1796069820,
+  "saved_at": 1796070391,
   "weekly": {
     "baseline": {
       "eu:aldric-crowood": {
