@@ -195,6 +195,11 @@
           "count": 1,
           "instance": "Shadowfang Keep"
         },
+        "1093": {
+          "boss": "Scarlet Commander Mograine",
+          "count": 2,
+          "instance": "Scarlet Monastery"
+        },
         "15027": {
           "boss": "Bazzalan",
           "count": 1,
@@ -234,12 +239,25 @@
           "boss": "Lyn the Ignored",
           "count": 1,
           "instance": "City of Dalaran"
+        },
+        "6786": {
+          "boss": "High Inquisitor Whitemane",
+          "count": 2,
+          "instance": "Scarlet Monastery"
         }
       },
       "class": "Paladin",
       "dungeons": {},
       "first_seen": 1794866470,
       "gear": {
+        "10330": {
+          "name": "Scarlet Leggings",
+          "quality": "RARE"
+        },
+        "10333": {
+          "name": "Scarlet Wristguards",
+          "quality": "RARE"
+        },
         "16886": {
           "name": "Outlaw Sabre",
           "quality": "RARE"
@@ -324,6 +342,10 @@
           "name": "Marbled Buckler",
           "quality": "RARE"
         },
+        "6802": {
+          "name": "Sword of Omen",
+          "quality": "RARE"
+        },
         "6906": {
           "name": "Algae Fists",
           "quality": "RARE"
@@ -335,8 +357,8 @@
       },
       "ilvl": 29,
       "last_explored": "Silverpine Forest",
-      "last_login": 1795910307000,
-      "level": 37,
+      "last_login": 1795998212000,
+      "level": 39,
       "level_at": {
         "26": 1794866470,
         "27": 1794957233,
@@ -349,7 +371,8 @@
         "34": 1795737286,
         "35": 1795785356,
         "36": 1795841682,
-        "37": 1795912769
+        "37": 1795912769,
+        "39": 1795999214
       },
       "professions": {
         "Blacksmithing": 185,
@@ -768,7 +791,7 @@
         },
         "Darkspear Trolls": {
           "name": "Friendly",
-          "raw": 7138,
+          "raw": 7545,
           "tier": 4
         },
         "Durotar Supply and Logistics": {
@@ -793,7 +816,7 @@
         },
         "Orgrimmar": {
           "name": "Friendly",
-          "raw": 7657,
+          "raw": 8288,
           "tier": 4
         },
         "Powderfuse": {
@@ -808,31 +831,31 @@
         },
         "Thunder Bluff": {
           "name": "Friendly",
-          "raw": 6765,
+          "raw": 7002,
           "tier": 4
         },
         "Undercity": {
           "name": "Honored",
-          "raw": 19907,
+          "raw": 20295,
           "tier": 5
         }
       },
       "spec": "Protection",
       "stats": {
-        "critters": 59,
-        "deaths": 34,
-        "drinks": 101,
-        "flights": 64,
+        "critters": 64,
+        "deaths": 37,
+        "drinks": 123,
+        "flights": 65,
         "food": 10,
-        "health_potions": 23,
-        "hearths": 29,
+        "health_potions": 24,
+        "hearths": 30,
         "honorable_kills": 6,
-        "killing_blows": 2720,
+        "killing_blows": 2821,
         "mana_potions": 8,
-        "mobs": 5682,
-        "quests": 308
+        "mobs": 6195,
+        "quests": 322
       },
-      "xp": 58480
+      "xp": 1601
     },
     "eu:anna-graufuss": {
       "achievements": {
@@ -20886,7 +20909,7 @@
       },
       "ilvl": 5,
       "last_explored": "Thousand Needles",
-      "last_login": 1795948025000,
+      "last_login": 1795998095000,
       "level": 10,
       "level_at": {
         "10": 1795316059
@@ -21116,7 +21139,7 @@
           "tier": 3
         }
       },
-      "spec": "Demonology",
+      "spec": "Destruction",
       "stats": {
         "food": 1,
         "health_potions": 2,
@@ -21292,6 +21315,144 @@
         "quests": 109
       },
       "xp": 16576
+    },
+    "eu:lotiph-banane": {
+      "achievements": {},
+      "avatar": "https://render.worldofwarcraft.com/forever-eu/character/135/145839751-avatar.jpg",
+      "best_item": {
+        "id": 281265,
+        "ilvl": null,
+        "name": "Roadwatcher's Confidence",
+        "quality": "UNCOMMON",
+        "slot": "Neck"
+      },
+      "boss_kills": {},
+      "class": "Paladin",
+      "dungeons": {},
+      "first_seen": 1795999214,
+      "gear": {},
+      "ilvl": null,
+      "last_explored": null,
+      "last_login": 1795903934000,
+      "level": 16,
+      "level_at": {
+        "16": 1795999214
+      },
+      "professions": {
+        "Blacksmithing": 37,
+        "Cooking": 16,
+        "First Aid": 1,
+        "Mining": 49
+      },
+      "race": "Undead",
+      "raids": {},
+      "recipes": {
+        "Blacksmithing": [
+          {
+            "id": 1798,
+            "name": "Rough Weightstone"
+          },
+          {
+            "id": 6636,
+            "name": "Rough Copper Vest"
+          },
+          {
+            "id": 1631,
+            "name": "Rough Sharpening Stone"
+          },
+          {
+            "id": 1634,
+            "name": "Copper Bracers"
+          },
+          {
+            "id": 54212,
+            "name": "Copper Rod"
+          }
+        ],
+        "Cooking": [
+          {
+            "id": 1535,
+            "name": "Charred Wolf Meat"
+          },
+          {
+            "id": 1537,
+            "name": "Roasted Boar Meat"
+          },
+          {
+            "id": 4786,
+            "name": "Herb Baked Egg"
+          },
+          {
+            "id": 52640,
+            "name": "Basic Campfire"
+          }
+        ],
+        "First Aid": [
+          {
+            "id": 1838,
+            "name": "Linen Bandage"
+          },
+          {
+            "id": 54191,
+            "name": "Minor Healing Potion"
+          }
+        ],
+        "Mining": [
+          {
+            "id": 1569,
+            "name": "Mining"
+          },
+          {
+            "id": 3324,
+            "name": "Smelt Copper"
+          },
+          {
+            "id": 52643,
+            "name": "Lodestone"
+          }
+        ]
+      },
+      "reputations": {
+        "Argent Dawn": {
+          "name": "Neutral",
+          "raw": 1050,
+          "tier": 3
+        },
+        "Darkspear Trolls": {
+          "name": "Neutral",
+          "raw": 2478,
+          "tier": 3
+        },
+        "Orgrimmar": {
+          "name": "Neutral",
+          "raw": 2478,
+          "tier": 3
+        },
+        "Thunder Bluff": {
+          "name": "Neutral",
+          "raw": 978,
+          "tier": 3
+        },
+        "Undercity": {
+          "name": "Honored",
+          "raw": 10425,
+          "tier": 5
+        }
+      },
+      "spec": "Protection",
+      "stats": {
+        "critters": 1,
+        "deaths": 6,
+        "drinks": 4,
+        "flights": 5,
+        "food": 23,
+        "health_potions": 3,
+        "hearths": 7,
+        "killing_blows": 523,
+        "mobs": 676,
+        "quests": 98
+      },
+      "xp": 113
     },
     "eu:mamulo-sham%C3%A4sich": {
       "achievements": {
@@ -33642,7 +33803,7 @@
       },
       "ilvl": 29,
       "last_explored": "Arathi Highlands",
-      "last_login": 1795992082000,
+      "last_login": 1795998925000,
       "level": 40,
       "level_at": {
         "31": 1794965196,
@@ -34276,19 +34437,19 @@
       },
       "spec": "Protection",
       "stats": {
-        "critters": 222,
-        "deaths": 34,
+        "critters": 223,
+        "deaths": 35,
         "drinks": 12,
-        "flights": 175,
-        "food": 244,
+        "flights": 176,
+        "food": 245,
         "health_potions": 52,
         "hearths": 103,
-        "honorable_kills": 4,
-        "killing_blows": 3690,
-        "mobs": 9084,
+        "honorable_kills": 5,
+        "killing_blows": 3707,
+        "mobs": 9098,
         "quests": 373
       },
-      "xp": 47929
+      "xp": 48834
     },
     "us:whizz-aard": {
       "achievements": {
@@ -35044,6 +35205,20 @@
   },
   "daily_digest": {
     "items": {
+      "eu:alto-belli": {
+        "c": {
+          "name": "Alto",
+          "region": "eu",
+          "surname": "Belli"
+        },
+        "lines": [
+          "🗝️ **[Scarlet Monastery: Cathedral](https://www.wowhead.com/forever/de/search?q=Scarlet%20Monastery%3A%20Cathedral)** zum ersten Mal abgeschlossen"
+        ],
+        "snap": {
+          "class": "Paladin",
+          "level": 39
+        }
+      },
       "eu:aristides-soulreaper": {
         "c": {
           "name": "Aristides",
@@ -35346,6 +35521,7 @@
     "Binds when equipped": "Wird beim Anlegen gebunden",
     "Binds when picked up": "Wird beim Aufheben gebunden",
     "Birchwood Maul of Magic": "Birkenholzschlägel der Magie",
+    "Birchwood Maul of Stamina": "Birkenholzschlägel der Ausdauer",
     "Bite of Serra'kis": "Biss von Serra'kis",
     "Black Skeletal Horse": "Schwarzes Skelettpferd",
     "Black Widow Band": "Band der schwarzen Witwe",
@@ -36226,6 +36402,7 @@
     "Jade Belt of the Champion": "Jadegürtel des Champions",
     "Jagged Dagger": "Gezackter Dolch",
     "Jarkal's Enhancing Necklace": "Jarkals intensivierende Halskette",
+    "Jazeraint Shield of the Elder": "Jazeraintschild des Ältesten",
     "Jet Chain of the Monkey": "Jettkette des Affen",
     "Jewel of the Guard Captain": "Juwel des Wachbefehlshabers",
     "Jinxed Hoodoo Kilt": "Verwunschener Hoodookilt",
@@ -37166,6 +37343,7 @@
     "Weapon Expertise": "Waffenexperte",
     "Weapon skills at maximum skill": "Waffenfertigkeiten auf maximaler Fertigkeit",
     "Weaponmaster": "Waffenmeister",
+    "Weathered Belt": "Verwitterter Gürtel",
     "Weighted Throwing Axe": "Beschwerte Wurfaxt",
     "Welken Ring": "Welkenring",
     "Whelpscale Necklace": "Welpenschuppenhalskette",
@@ -37590,6 +37768,9 @@
     "eu:lognaar-leafnon": {
       "mounts": {}
     },
+    "eu:lotiph-banane": {
+      "mounts": {}
+    },
     "eu:mamulo-sham%c3%a4sich": {
       "mounts": {
         "3111": "Cerulean Prideclaw"
@@ -37851,6 +38032,7 @@
       "lazy-quinn": "Lazy Quinn",
       "liquider-nasenb%C3%A4r": "Liquider Nasenbär",
       "lockendotter-bonechrusher": "Lockendotter Bonechrusher",
+      "lotiph-banane": "Lotiph Banane",
       "maniac-menacepuppy": "Maniac Menacepuppy",
       "mento-zemento": "Mento Zemento",
       "mia-graufuss": "Mia Graufuss",
@@ -37905,7 +38087,7 @@
       {
         "class": null,
         "guild": true,
-        "level": 29,
+        "level": 30,
         "name": "Aristides",
         "rank": 5,
         "region": "eu",
@@ -37932,7 +38114,7 @@
       {
         "class": null,
         "guild": true,
-        "level": 37,
+        "level": 38,
         "name": "Alto",
         "rank": 5,
         "region": "eu",
@@ -37977,7 +38159,7 @@
       {
         "class": null,
         "guild": true,
-        "level": 36,
+        "level": 37,
         "name": "Khaladin",
         "rank": 5,
         "region": "eu",
@@ -38013,7 +38195,7 @@
       {
         "class": null,
         "guild": true,
-        "level": 36,
+        "level": 37,
         "name": "Blck",
         "rank": 5,
         "region": "eu",
@@ -38229,7 +38411,7 @@
       {
         "class": null,
         "guild": true,
-        "level": 23,
+        "level": 24,
         "name": "Serena",
         "rank": 6,
         "region": "eu",
@@ -38355,7 +38537,7 @@
       {
         "class": null,
         "guild": true,
-        "level": 28,
+        "level": 29,
         "name": "Ogmar",
         "rank": 5,
         "region": "eu",
@@ -38445,7 +38627,7 @@
       {
         "class": null,
         "guild": true,
-        "level": 12,
+        "level": 13,
         "name": "Ignatius",
         "rank": 2,
         "region": "eu",
@@ -38517,9 +38699,9 @@
       {
         "class": null,
         "guild": true,
-        "level": 15,
+        "level": 16,
         "name": "Gnom",
-        "rank": 6,
+        "rank": 5,
         "region": "eu",
         "surname": "Brecher"
       },
@@ -38576,13 +38758,22 @@
         "rank": 6,
         "region": "eu",
         "surname": "Heigari"
+      },
+      {
+        "class": null,
+        "guild": true,
+        "level": 17,
+        "name": "Lotiph",
+        "rank": 6,
+        "region": "eu",
+        "surname": "Banane"
       }
     ],
     "message_ids": [
       "1572047649069207714"
     ]
   },
-  "saved_at": 1795996544,
+  "saved_at": 1795999216,
   "weekly": {
     "baseline": {
       "eu:aldric-crowood": {
@@ -40468,6 +40659,38 @@
           "quests": 38
         },
         "xp": 2366
+      },
+      "eu:lotiph-banane": {
+        "achievements": 0,
+        "clears": {},
+        "epics": [],
+        "level": 16,
+        "professions": {
+          "Blacksmithing": 37,
+          "Cooking": 16,
+          "First Aid": 1,
+          "Mining": 49
+        },
+        "rep": {
+          "Argent Dawn": 1050,
+          "Darkspear Trolls": 2478,
+          "Orgrimmar": 2478,
+          "Thunder Bluff": 978,
+          "Undercity": 10425
+        },
+        "stats": {
+          "critters": 1,
+          "deaths": 6,
+          "drinks": 4,
+          "flights": 5,
+          "food": 23,
+          "health_potions": 3,
+          "hearths": 7,
+          "killing_blows": 523,
+          "mobs": 676,
+          "quests": 98
+        },
+        "xp": 113
       },
       "eu:maniac-menacepuppy": {
         "achievements": 0,
