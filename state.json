@@ -7635,7 +7635,7 @@
       },
       "ilvl": null,
       "last_explored": "The Barrens",
-      "last_login": 1796129847000,
+      "last_login": 1796152262000,
       "level": 26,
       "level_at": {
         "24": 1795983333,
@@ -8074,8 +8074,8 @@
         "food": 32,
         "health_potions": 14,
         "hearths": 42,
-        "killing_blows": 2328,
-        "mobs": 4250,
+        "killing_blows": 2671,
+        "mobs": 4592,
         "quests": 200
       },
       "xp": 138
@@ -22824,7 +22824,7 @@
       },
       "ilvl": 19,
       "last_explored": null,
-      "last_login": 1796151408000,
+      "last_login": 1796151919000,
       "level": 26,
       "level_at": {
         "14": 1794866470,
@@ -22841,7 +22841,7 @@
       },
       "professions": {
         "Cooking": 55,
-        "Engineering": 58,
+        "Engineering": 61,
         "First Aid": 55,
         "Fishing": 20,
         "Mining": 133
@@ -22903,6 +22903,18 @@
           {
             "id": 2418,
             "name": "Rough Copper Bomb"
+          },
+          {
+            "id": 2419,
+            "name": "Copper Tube"
+          },
+          {
+            "id": 2420,
+            "name": "Rough Boomstick"
+          },
+          {
+            "id": 4294,
+            "name": "Arclight Spanner"
           },
           {
             "id": 52650,
@@ -25382,18 +25394,19 @@
       "gear": {},
       "ilvl": null,
       "last_explored": "The Barrens",
-      "last_login": 1796065552000,
-      "level": 16,
+      "last_login": 1796152098000,
+      "level": 18,
       "level_at": {
         "11": 1795721971,
         "15": 1795802109,
-        "16": 1795858819
+        "16": 1795858819,
+        "18": 1796152728
       },
       "professions": {
         "Cooking": 1,
-        "First Aid": 64,
-        "Leatherworking": 100,
-        "Skinning": 124
+        "First Aid": 84,
+        "Leatherworking": 101,
+        "Skinning": 129
       },
       "race": "Troll",
       "raids": {},
@@ -25610,63 +25623,68 @@
       "reputations": {
         "Booty Bay": {
           "name": "Neutral",
-          "raw": 675,
+          "raw": 1360,
           "tier": 3
         },
         "Darkspear Trolls": {
-          "name": "Friendly",
-          "raw": 8926,
-          "tier": 4
+          "name": "Honored",
+          "raw": 9145,
+          "tier": 5
+        },
+        "Durotar Supply and Logistics": {
+          "name": "Neutral",
+          "raw": 0,
+          "tier": 3
         },
         "Everlook": {
           "name": "Neutral",
-          "raw": 675,
+          "raw": 1360,
           "tier": 3
         },
         "Gadgetzan": {
           "name": "Neutral",
-          "raw": 675,
+          "raw": 1360,
           "tier": 3
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 9082,
+          "raw": 9732,
           "tier": 5
         },
         "Powderfuse": {
           "name": "Neutral",
-          "raw": 675,
+          "raw": 1360,
           "tier": 3
         },
         "Ratchet": {
           "name": "Neutral",
-          "raw": 1250,
+          "raw": 2621,
           "tier": 3
         },
         "Thunder Bluff": {
           "name": "Friendly",
-          "raw": 3775,
+          "raw": 4068,
           "tier": 4
         },
         "Undercity": {
           "name": "Neutral",
-          "raw": 1175,
+          "raw": 1393,
           "tier": 3
         }
       },
       "spec": "Beast Mastery",
       "stats": {
-        "critters": 1,
+        "critters": 2,
         "deaths": 1,
-        "flights": 6,
+        "flights": 11,
         "food": 5,
         "health_potions": 2,
-        "hearths": 9,
-        "killing_blows": 478,
-        "mobs": 658,
-        "quests": 86
+        "hearths": 10,
+        "killing_blows": 626,
+        "mobs": 855,
+        "quests": 104
       },
-      "xp": 11235
+      "xp": 9885
     },
     "eu:pippilotta-viktualiah": {
       "achievements": {
@@ -36664,6 +36682,22 @@
           "level": 25
         }
       },
+      "eu:pfeil-gail": {
+        "c": {
+          "name": "Pfeil",
+          "rank_name": "Gildenmitglied",
+          "region": "eu",
+          "surname": "Gail"
+        },
+        "lines": [
+          "🛠️ **Erste Hilfe** auf 75",
+          "🤝 **Wohlwollend** bei Darkspear"
+        ],
+        "snap": {
+          "class": "Hunter",
+          "level": 18
+        }
+      },
       "eu:pippilotta-viktualiah": {
         "c": {
           "name": "Pippilotta",
@@ -40297,7 +40331,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1796151638,
+  "saved_at": 1796152730,
   "weekly": {
     "baseline": {
       "eu:aldric-crowood": {
