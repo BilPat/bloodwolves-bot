@@ -3251,6 +3251,11 @@
           "count": 1,
           "instance": "Wailing Caverns"
         },
+        "15031": {
+          "boss": "Baron Rivendare",
+          "count": 2,
+          "instance": "Stratholme"
+        },
         "6137": {
           "boss": "Aku'mai",
           "count": 1,
@@ -3387,6 +3392,10 @@
           "name": "Devout Mantle",
           "quality": "RARE"
         },
+        "16716": {
+          "name": "Wildheart Belt",
+          "quality": "RARE"
+        },
         "17732": {
           "name": "Rotgrip Mantle",
           "quality": "RARE"
@@ -3411,12 +3420,20 @@
           "name": "Lorespinner",
           "quality": "RARE"
         },
+        "18723": {
+          "name": "Animated Chain Necklace",
+          "quality": "RARE"
+        },
         "22204": {
           "name": "Wristguards of Renown",
           "quality": "RARE"
         },
         "22234": {
           "name": "Mantle of Lost Hope",
+          "quality": "RARE"
+        },
+        "226782": {
+          "name": "Feralheart Bindings",
           "quality": "RARE"
         },
         "252532": {
@@ -3506,8 +3523,8 @@
       },
       "ilvl": 50,
       "last_explored": "Thousand Needles",
-      "last_login": 1796063980000,
-      "level": 58,
+      "last_login": 1796097142000,
+      "level": 59,
       "level_at": {
         "38": 1794866470,
         "41": 1794886176,
@@ -3523,7 +3540,8 @@
         "54": 1795539292,
         "56": 1795571036,
         "57": 1795808394,
-        "58": 1795898407
+        "58": 1795898407,
+        "59": 1796099031
       },
       "professions": {
         "Cooking": 193,
@@ -4136,9 +4154,9 @@
       },
       "reputations": {
         "Argent Dawn": {
-          "name": "Neutral",
-          "raw": 2877,
-          "tier": 3
+          "name": "Friendly",
+          "raw": 4947,
+          "tier": 4
         },
         "Barkskin Burrow": {
           "name": "Hostile",
@@ -4161,9 +4179,9 @@
           "tier": 4
         },
         "Cenarion Circle": {
-          "name": "Neutral",
-          "raw": 2935,
-          "tier": 3
+          "name": "Friendly",
+          "raw": 3318,
+          "tier": 4
         },
         "Darkspear Trolls": {
           "name": "Friendly",
@@ -4236,21 +4254,21 @@
           "tier": 4
         }
       },
-      "spec": "Restoration",
+      "spec": "Balance",
       "stats": {
-        "critters": 395,
-        "deaths": 81,
-        "drinks": 1019,
-        "flights": 132,
-        "food": 217,
-        "health_potions": 61,
-        "hearths": 46,
-        "killing_blows": 3794,
-        "mana_potions": 44,
-        "mobs": 18871,
-        "quests": 578
+        "critters": 440,
+        "deaths": 84,
+        "drinks": 1069,
+        "flights": 144,
+        "food": 230,
+        "health_potions": 65,
+        "hearths": 48,
+        "killing_blows": 4058,
+        "mana_potions": 45,
+        "mobs": 19549,
+        "quests": 587
       },
-      "xp": 189134
+      "xp": 194659
     },
     "eu:beast-eye": {
       "achievements": {
@@ -36433,6 +36451,7 @@
     "Ancestral Woollies": "Vorfahren-Wollwäsche",
     "Ancient Heirloom": "Uraltes Erbstück",
     "Anger Management": "Aggressionskontrolle",
+    "Animated Chain Necklace": "Animiertes Kettenhalsband",
     "Anticipation": "Vorahnung",
     "Apothecary Gloves": "Apotheker-Handschuhe",
     "Apprentice Sash": "Lehrlingsschärpe",
@@ -36527,6 +36546,8 @@
     "Barkeeper's Cloak": "Barkeeper-Umhang",
     "Barkshell Tunic": "Rindenhüllentunika",
     "Barkskin Burrow": "Bau der Baumrindenfurbolgs",
+    "Baron Rivendare": "Baron Rivendare",
+    "Baron Rivendare kills (Stratholme)": "Siege über Baron Rivendare (Stratholme)",
     "Baron's Scepter": "Szepter des Barons",
     "Barrage": "Sperrfeuer",
     "Battered Cloak": "Ramponierter Umhang",
@@ -36961,6 +36982,7 @@
     "Earthen Silk Hood": "Irdene Seidenkapuze",
     "Earthen Silk Slippers": "Irdene Seidenpantoffeln",
     "Ebon Vise": "Ebenholzvisor",
+    "Eclipse": "Finsternis",
     "Edward's Knife": "Edwards Messer",
     "Edwin VanCleef": "Edwin van Cleef",
     "Edwin VanCleef Kills (Deadmines)": "Siege über Edwin van Cleef (Todesminen)",
@@ -37091,6 +37113,15 @@
     "Feral Instinct": "Instinkt der Wildnis",
     "Feral Shoulder Pads": "Wild-Schulterpolster",
     "Feral Swiftness": "Schnelligkeit der Wildnis",
+    "Feralheart Bindings": "Bindungen des ungezähmten Herzens",
+    "Feralheart Boots": "Stiefel des ungezähmten Herzens",
+    "Feralheart Chest": "Brustteil des ungezähmten Herzens",
+    "Feralheart Gloves": "Handschuhe des ungezähmten Herzens",
+    "Feralheart Helm": "Helm des ungezähmten Herzens",
+    "Feralheart Legs": "Beinteile des ungezähmten Herzens",
+    "Feralheart Raiment": "Ungezähmtes Herz",
+    "Feralheart Shoulders": "Schulterteile des ungezähmten Herzens",
+    "Feralheart Waist": "Hüftschutz des ungezähmten Herzens",
     "Ferine Leggings": "Ferinen-Gamaschen",
     "Ferocity": "Wildheit",
     "Fighter Broadsword of the Elder": "Kämpferbreitschwert des Ältesten",
@@ -37412,6 +37443,7 @@
     "Improved Concussive Shot": "Verbesserter erschütternder Schuss",
     "Improved Corruption": "Verbesserte Verderbnis",
     "Improved Drains": "Verbessertes Entziehen",
+    "Improved Entangling Roots": "Verbesserte Wucherwurzeln",
     "Improved Fire Blast": "Verbesserter Feuerschlag",
     "Improved Flamestrike": "Verbesserter Flammenstoß",
     "Improved Frostbolt": "Verbesserter Frostblitz",
@@ -37442,6 +37474,7 @@
     "Improved Slam": "Verbessertes Zerschmettern",
     "Improved Slice and Dice": "Verbessertes Zerhäckseln",
     "Improved Sprint": "Verbessertes Sprinten",
+    "Improved Starfire": "Verbessertes Sternenfeuer",
     "Improved Stings": "Verbesserte Stiche und Bisse",
     "Improved Stormstrike": "Verbesserter Sturmschlag",
     "Improved Sunder Armor": "Verbessertes Rüstung zerreißen",
@@ -37633,7 +37666,9 @@
     "Missile Barrage": "Geschosssalve",
     "Mistscape Bracers": "Blaunebelarmschienen",
     "Monkey Ring": "Affenring",
+    "Moon and Stars": "Mond und Sterne",
     "Moonglow": "Mondschein",
+    "Moonkin Form": "Moonkingestalt",
     "Moonsilver Blade": "Mondsilberklinge",
     "Moonstone Wand": "Mondsteinzauberstab",
     "Mortal Shots": "Todbringende Schüsse",
@@ -37666,6 +37701,7 @@
     "Nature Damage": "Naturschaden",
     "Nature Resistance": "Naturwiderstand",
     "Nature's Focus": "Naturfokus",
+    "Nature's Grace": "Anmut der Natur",
     "Nature's Majesty": "Erhabenheit der Natur",
     "Nature's Reach": "Reichweite der Natur",
     "Nature's Splendor": "Pracht der Natur",
@@ -37717,6 +37753,7 @@
     "Outrunner's Gloves of the Gorilla": "Kundschafter-Handschuhe des Gorillas",
     "Outrunner's Legguards of the Eagle": "Kundschafter-Beinschützer des Adlers",
     "Outrunner's Slippers of Strength": "Kundschafter-Schuhe der Stärke",
+    "Overgrowth": "Wildes Wachstum",
     "Overlord Wyrmthalak": "Oberanführer Wyrmthalak",
     "Overlord Wyrmthalak kills (Lower Blackrock Spire)": "Siege über Oberanführer Wyrmthalak (Untere Schwarzfelsspitze)",
     "Overlord's Vambraces of Stamina": "Oberherrenunterarmschienen der Ausdauer",
@@ -38464,6 +38501,15 @@
     "Wild Growth": "Wildwuchs",
     "Wild Headdress": "Wilder Kopfputz",
     "Wildhammer Clan": "Wildhammerklan",
+    "Wildheart Belt": "Gürtel des Wildherzens",
+    "Wildheart Boots": "Stiefel des Wildherzens",
+    "Wildheart Bracers": "Armschienen des Wildherzens",
+    "Wildheart Cowl": "Gugel des Wildherzens",
+    "Wildheart Gloves": "Handschuhe des Wildherzens",
+    "Wildheart Kilt": "Kilt des Wildherzens",
+    "Wildheart Raiment": "Herz der Wildnis",
+    "Wildheart Spaulders": "Schiftung des Wildherzens",
+    "Wildheart Vest": "Weste des Wildherzens",
     "Wildhunter Cloak": "Wildjäger-Umhang",
     "Wildkeeper Leggings": "Wildhüter-Gamaschen",
     "Willow Boots of Stamina": "Weidenstiefel der Ausdauer",
@@ -38563,6 +38609,9 @@
         "Ruins of Lordaeron": "eu:krakmor-ci%C3%B3rdan",
         "Scarlet Monastery: Cathedral": "eu:krakmor-ci%C3%B3rdan",
         "Shadowfang Keep": "eu:krakmor-ci%C3%B3rdan",
+        "Stratholme: Service Gate": [
+          "eu:baumora-axiom"
+        ],
         "Sunken Temple": [
           "eu:krakmor-ci%C3%B3rdan"
         ],
@@ -38590,6 +38639,14 @@
         "kind": "dungeon",
         "since": 1796055451,
         "what": "Dire Maul: North"
+      },
+      "dungeon|Stratholme: Service Gate": {
+        "keys": [
+          "eu:baumora-axiom"
+        ],
+        "kind": "dungeon",
+        "since": 1796099031,
+        "what": "Stratholme: Service Gate"
       }
     },
     "firsts_reposted": [],
@@ -39914,7 +39971,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1796097178,
+  "saved_at": 1796099033,
   "weekly": {
     "baseline": {
       "eu:aldric-crowood": {
