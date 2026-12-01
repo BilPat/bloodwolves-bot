@@ -13250,6 +13250,7 @@
     },
     "eu:garret-aschwind": {
       "achievements": {
+        "61502": "Novice Druid",
         "61997": "Novice Paladin",
         "61998": "Experienced Paladin",
         "62012": "Journeyman Alchemist",
@@ -13259,6 +13260,7 @@
         "62024": "Journeyman Leatherworker",
         "62028": "Journeyman Tailor",
         "62031": "Novice Spelunker",
+        "62032": "Experienced Spelunker",
         "846": "Explore Thousand Needles",
         "855": "Explore Moonglade"
       },
@@ -13394,7 +13396,7 @@
       },
       "ilvl": 43,
       "last_explored": "Moonglade",
-      "last_login": 1795882103000,
+      "last_login": 1796111930000,
       "level": 48,
       "level_at": {
         "40": 1794866470,
@@ -36360,6 +36362,21 @@
           "level": 43
         }
       },
+      "eu:garret-aschwind": {
+        "c": {
+          "name": "Garret",
+          "region": "eu",
+          "surname": "Aschwind"
+        },
+        "lines": [
+          "🎖️ [Novice Druid](https://www.wowhead.com/forever/de/achievement=61502)",
+          "🎖️ [Experienced Spelunker](https://www.wowhead.com/forever/de/achievement=62032)"
+        ],
+        "snap": {
+          "class": "Paladin",
+          "level": 48
+        }
+      },
       "eu:khaladin-ronen": {
         "c": {
           "name": "Khaladin",
@@ -38654,14 +38671,6 @@
       "raid": {}
     },
     "firsts_pending": {
-      "dungeon|Dire Maul: North": {
-        "keys": [
-          "eu:baumora-axiom"
-        ],
-        "kind": "dungeon",
-        "since": 1796055451,
-        "what": "Dire Maul: North"
-      },
       "dungeon|Stratholme: Service Gate": {
         "keys": [
           "eu:baumora-axiom"
@@ -39993,7 +40002,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1796111467,
+  "saved_at": 1796113605,
   "weekly": {
     "baseline": {
       "eu:aldric-crowood": {
