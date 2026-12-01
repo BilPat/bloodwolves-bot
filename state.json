@@ -14335,20 +14335,21 @@
       },
       "ilvl": null,
       "last_explored": null,
-      "last_login": 1796038590000,
-      "level": 17,
+      "last_login": 1796122794000,
+      "level": 19,
       "level_at": {
         "14": 1795904001,
         "15": 1795906481,
         "16": 1795992910,
-        "17": 1796034571
+        "17": 1796034571,
+        "19": 1796124039
       },
       "professions": {
-        "Blacksmithing": 75,
+        "Blacksmithing": 78,
         "Cooking": 21,
-        "First Aid": 50,
+        "First Aid": 51,
         "Fishing": 31,
-        "Mining": 64
+        "Mining": 76
       },
       "race": "Undead",
       "raids": {},
@@ -14427,8 +14428,16 @@
         ],
         "Mining": [
           {
+            "id": 1848,
+            "name": "Smelt Tin"
+          },
+          {
             "id": 1570,
             "name": "Mining"
+          },
+          {
+            "id": 1600,
+            "name": "Smelt Bronze"
           },
           {
             "id": 3324,
@@ -14448,47 +14457,47 @@
         },
         "Booty Bay": {
           "name": "Neutral",
-          "raw": 525,
+          "raw": 968,
           "tier": 3
         },
         "Darkspear Trolls": {
-          "name": "Neutral",
-          "raw": 2810,
-          "tier": 3
+          "name": "Friendly",
+          "raw": 3216,
+          "tier": 4
         },
         "Everlook": {
           "name": "Neutral",
-          "raw": 525,
+          "raw": 968,
           "tier": 3
         },
         "Gadgetzan": {
           "name": "Neutral",
-          "raw": 525,
+          "raw": 968,
           "tier": 3
         },
         "Orgrimmar": {
           "name": "Friendly",
-          "raw": 3147,
+          "raw": 4510,
           "tier": 4
         },
         "Powderfuse": {
           "name": "Neutral",
-          "raw": 525,
+          "raw": 968,
           "tier": 3
         },
         "Ratchet": {
           "name": "Neutral",
-          "raw": 550,
+          "raw": 1437,
           "tier": 3
         },
         "Thunder Bluff": {
           "name": "Neutral",
-          "raw": 1422,
+          "raw": 1960,
           "tier": 3
         },
         "Undercity": {
           "name": "Honored",
-          "raw": 11375,
+          "raw": 11912,
           "tier": 5
         }
       },
@@ -14497,15 +14506,15 @@
         "critters": 1,
         "deaths": 6,
         "drinks": 8,
-        "flights": 2,
-        "food": 4,
-        "health_potions": 4,
-        "hearths": 6,
-        "killing_blows": 595,
-        "mobs": 777,
-        "quests": 126
+        "flights": 5,
+        "food": 6,
+        "health_potions": 5,
+        "hearths": 7,
+        "killing_blows": 717,
+        "mobs": 1047,
+        "quests": 148
       },
-      "xp": 10953
+      "xp": 7308
     },
     "eu:h%C3%A4uptling-blutmacht": {
       "achievements": {
@@ -36385,6 +36394,20 @@
           "level": 48
         }
       },
+      "eu:gnom-brecher": {
+        "c": {
+          "name": "Gnom",
+          "region": "eu",
+          "surname": "Brecher"
+        },
+        "lines": [
+          "🛠️ **Bergbau** auf 75"
+        ],
+        "snap": {
+          "class": "Paladin",
+          "level": 19
+        }
+      },
       "eu:khaladin-ronen": {
         "c": {
           "name": "Khaladin",
@@ -37912,7 +37935,7 @@
     "Raincaster Drape": "Regenzauberertuch",
     "Rainstrider Leggings": "Regenschreitergamaschen",
     "Rambling Boots": "Stromer-Stiefel",
-    "Ranged": "Distanz",
+    "Ranged": "Distanzwaffe",
     "Rapid Killing": "Schneller Tod",
     "Rapid Recuperation": "Rasche Erholung",
     "Raptor Hide Cloak": "Raptorbalgumhang",
@@ -40016,7 +40039,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1796122616,
+  "saved_at": 1796124040,
   "weekly": {
     "baseline": {
       "eu:aldric-crowood": {
