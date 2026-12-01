@@ -183,11 +183,11 @@
       },
       "avatar": "https://render.worldofwarcraft.com/forever-eu/character/164/3483300-avatar.jpg",
       "best_item": {
-        "id": 250498,
+        "id": 14549,
         "ilvl": null,
-        "name": "Veteran's Chain Helm",
-        "quality": "RARE",
-        "slot": "Head"
+        "name": "Boots of Avoidance",
+        "quality": "EPIC",
+        "slot": "Feet"
       },
       "boss_kills": {
         "1092": {
@@ -261,6 +261,18 @@
         "10333": {
           "name": "Scarlet Wristguards",
           "quality": "RARE"
+        },
+        "13026": {
+          "name": "Heaven's Light",
+          "quality": "RARE"
+        },
+        "13145": {
+          "name": "Enormous Ogre Belt",
+          "quality": "RARE"
+        },
+        "14549": {
+          "name": "Boots of Avoidance",
+          "quality": "EPIC"
         },
         "16886": {
           "name": "Outlaw Sabre",
@@ -365,11 +377,15 @@
         "7724": {
           "name": "Gauntlets of Divinity",
           "quality": "RARE"
+        },
+        "7938": {
+          "name": "Truesilver Gauntlets",
+          "quality": "RARE"
         }
       },
       "ilvl": 29,
       "last_explored": "Silverpine Forest",
-      "last_login": 1796080200000,
+      "last_login": 1796124167000,
       "level": 40,
       "level_at": {
         "26": 1794866470,
@@ -804,7 +820,7 @@
         },
         "Darkspear Trolls": {
           "name": "Friendly",
-          "raw": 7970,
+          "raw": 8020,
           "tier": 4
         },
         "Durotar Supply and Logistics": {
@@ -829,7 +845,7 @@
         },
         "Orgrimmar": {
           "name": "Friendly",
-          "raw": 8788,
+          "raw": 8838,
           "tier": 4
         },
         "Powderfuse": {
@@ -844,12 +860,12 @@
         },
         "Thunder Bluff": {
           "name": "Friendly",
-          "raw": 7202,
+          "raw": 7252,
           "tier": 4
         },
         "Undercity": {
           "name": "Honored",
-          "raw": 20570,
+          "raw": 20770,
           "tier": 5
         }
       },
@@ -861,14 +877,14 @@
         "flights": 69,
         "food": 12,
         "health_potions": 24,
-        "hearths": 33,
+        "hearths": 34,
         "honorable_kills": 6,
-        "killing_blows": 2979,
+        "killing_blows": 2988,
         "mana_potions": 10,
-        "mobs": 6647,
-        "quests": 337
+        "mobs": 6656,
+        "quests": 339
       },
-      "xp": 22778
+      "xp": 26193
     },
     "eu:anna-graufuss": {
       "achievements": {
@@ -14335,7 +14351,7 @@
       },
       "ilvl": null,
       "last_explored": null,
-      "last_login": 1796122794000,
+      "last_login": 1796124449000,
       "level": 19,
       "level_at": {
         "14": 1795904001,
@@ -14462,7 +14478,7 @@
         },
         "Darkspear Trolls": {
           "name": "Friendly",
-          "raw": 3216,
+          "raw": 3253,
           "tier": 4
         },
         "Everlook": {
@@ -14477,7 +14493,7 @@
         },
         "Orgrimmar": {
           "name": "Friendly",
-          "raw": 4510,
+          "raw": 4547,
           "tier": 4
         },
         "Powderfuse": {
@@ -14492,12 +14508,12 @@
         },
         "Thunder Bluff": {
           "name": "Neutral",
-          "raw": 1960,
+          "raw": 1997,
           "tier": 3
         },
         "Undercity": {
           "name": "Honored",
-          "raw": 11912,
+          "raw": 12062,
           "tier": 5
         }
       },
@@ -14512,9 +14528,9 @@
         "hearths": 7,
         "killing_blows": 717,
         "mobs": 1047,
-        "quests": 148
+        "quests": 150
       },
-      "xp": 7308
+      "xp": 10418
     },
     "eu:h%C3%A4uptling-blutmacht": {
       "achievements": {
@@ -36333,6 +36349,21 @@
   },
   "daily_digest": {
     "items": {
+      "eu:alto-belli": {
+        "c": {
+          "name": "Alto",
+          "region": "eu",
+          "surname": "Belli"
+        },
+        "lines": [
+          "🟣 Neu angelegt: **[Stiefel der Vermeidung](https://www.wowhead.com/forever/de/item=14549)** (Feet)",
+          "Neues Reittier: **[Schlachtross beschwören](https://www.wowhead.com/forever/de/search?q=Schlachtross%20beschw%C3%B6ren)**"
+        ],
+        "snap": {
+          "class": "Paladin",
+          "level": 40
+        }
+      },
       "eu:blck-jck": {
         "c": {
           "name": "Blck",
@@ -36725,6 +36756,7 @@
     "Bonebinder's Signet": "Siegelring des Knochenbinders",
     "Bonerust Leggings": "Knochenrostgamaschen",
     "Bonus Armor": "Bonusrüstung",
+    "Boots of Avoidance": "Stiefel der Vermeidung",
     "Boots of the Enchanter": "Stiefel des Verzauberers",
     "Boss Kills": "Boss-Kills",
     "Boulderheart Band": "Felsenherzband",
@@ -37137,11 +37169,14 @@
     "Engineering": "Ingenieurskunst",
     "Engineering Schematics learned": "Erlernte Ingenieurskunstschemata",
     "Enhancement": "Verstärkung",
+    "Enormous Ogre Belt": "Riesiger Ogergürtel",
     "Enrage": "Wutanfall",
     "Ensign Cloak": "Fähnrich-Umhang",
     "Ephemeral Choker": "Ephemerer Halsreif",
+    "Epic": "Episch",
     "Epic items acquired": "Erhaltene epische Gegenstände",
     "Epic items looted": "Geplünderte epische Gegenstände",
+    "Equipped epic items in item slots": "Angelegte epische Gegenstände",
     "Ethereal Mantle": "Ätherischer Mantel",
     "Ethereal Talisman": "Astraler Talisman",
     "Everglow Lantern": "Immerscheinlaterne",
@@ -37195,6 +37230,8 @@
     "Feralheart Waist": "Hüftschutz des ungezähmten Herzens",
     "Ferine Leggings": "Ferinen-Gamaschen",
     "Ferocity": "Wildheit",
+    "Field Plate Helmet of the Beast": "Feldplattenhelm der Bestie",
+    "Field Plate Pauldrons of the Gorilla": "Feldplattenschulterstücke des Gorillas",
     "Fighter Broadsword of the Elder": "Kämpferbreitschwert des Ältesten",
     "Filigreed Shining Circlet": "Filigraner glänzender Reif",
     "Fine Leather Belt": "Feiner Ledergürtel",
@@ -37422,6 +37459,7 @@
     "Heat Resistant Mitts": "Hitzebeständige Fäustlinge",
     "Heating Up": "Aufwärmen",
     "Heavehammer": "Wuchthammer",
+    "Heaven's Light": "Himmelslicht",
     "Heavy Armor Kit": "Schweres Rüstungsset",
     "Heavy Bronze Mace": "Schwerer bronzener Streitkolben",
     "Heavy Cord Bracers": "Schwere Kordel-Armschienen",
@@ -37591,6 +37629,7 @@
     "Jewel of the Guard Captain": "Juwel des Wachbefehlshabers",
     "Jinxed Hoodoo Kilt": "Verwunschener Hoodookilt",
     "Journeyman's Vest": "Gesellenweste",
+    "Jouster's Chestplate": "Tjoster-Brustplatte",
     "Jumanza Grips": "Jumanza Handschutz",
     "Jungle Boots": "Dschungel-Stiefel",
     "Justicar's Belt": "Gürtel des Rechtsprechers",
@@ -37935,7 +37974,7 @@
     "Raincaster Drape": "Regenzauberertuch",
     "Rainstrider Leggings": "Regenschreitergamaschen",
     "Rambling Boots": "Stromer-Stiefel",
-    "Ranged": "Distanzwaffe",
+    "Ranged": "Distanz",
     "Rapid Killing": "Schneller Tod",
     "Rapid Recuperation": "Rasche Erholung",
     "Raptor Hide Cloak": "Raptorbalgumhang",
@@ -38444,6 +38483,7 @@
     "Triprunner Dungarees": "Stolperläufer-Latzhose",
     "Trueshot Aura": "Aura des Volltreffers",
     "Truesilver Breastplate": "Echtsilberbrustplatte",
+    "Truesilver Gauntlets": "Echtsilberstulpen",
     "Tundra Boots": "Tundra-Stiefel",
     "Tundra Necklace of Intellect": "Tundrahalskette der Intelligenz",
     "Tundra Ring of the Bandit": "Tundraring des Gorillas",
@@ -38793,6 +38833,7 @@
     },
     "eu:alto-belli": {
       "mounts": {
+        "2923": "Summon Warhorse",
         "3111": "Cerulean Prideclaw",
         "3130": "Veteran Adventurer's Loyal Companion"
       }
@@ -40039,7 +40080,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1796124040,
+  "saved_at": 1796124913,
   "weekly": {
     "baseline": {
       "eu:aldric-crowood": {
