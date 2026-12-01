@@ -33932,11 +33932,11 @@
       },
       "avatar": "https://render.worldofwarcraft.com/forever-us/character/49/20858161-avatar.jpg",
       "best_item": {
-        "id": 9624,
+        "id": 7746,
         "ilvl": null,
-        "name": "Triprunner Dungarees",
+        "name": "Explorers' League Commendation",
         "quality": "RARE",
-        "slot": "Legs"
+        "slot": "Neck"
       },
       "boss_kills": {
         "1092": {
@@ -33963,6 +33963,11 @@
           "boss": "Bazil Thredd",
           "count": 2,
           "instance": "Stormwind Stockade"
+        },
+        "6139": {
+          "boss": "Charlga Razorflank",
+          "count": 1,
+          "instance": "Razorfen Kraul"
         },
         "6140": {
           "boss": "Mekgineer Thermaplugg",
@@ -34047,6 +34052,10 @@
           "name": "Defias Jailbreakers",
           "quality": "RARE"
         },
+        "274152": {
+          "name": "Roogug's Severed Head",
+          "quality": "RARE"
+        },
         "274295": {
           "name": "Band of Crimson Light",
           "quality": "RARE"
@@ -34082,7 +34091,7 @@
       },
       "ilvl": 28,
       "last_explored": "Arathi Highlands",
-      "last_login": 1796044779000,
+      "last_login": 1796092029000,
       "level": 38,
       "level_at": {
         "26": 1794965196,
@@ -34589,19 +34598,19 @@
       "spec": "Feral Combat",
       "stats": {
         "critters": 75,
-        "deaths": 54,
-        "drinks": 148,
-        "flights": 91,
+        "deaths": 55,
+        "drinks": 151,
+        "flights": 92,
         "food": 81,
         "health_potions": 77,
-        "hearths": 34,
+        "hearths": 35,
         "honorable_kills": 5,
-        "killing_blows": 1526,
-        "mana_potions": 66,
-        "mobs": 5036,
-        "quests": 363
+        "killing_blows": 1535,
+        "mana_potions": 68,
+        "mobs": 5202,
+        "quests": 370
       },
-      "xp": 17910
+      "xp": 45338
     },
     "us:steel-appeal": {
       "achievements": {
@@ -34847,7 +34856,7 @@
       },
       "ilvl": 29,
       "last_explored": "Arathi Highlands",
-      "last_login": 1796091366000,
+      "last_login": 1796092278000,
       "level": 41,
       "level_at": {
         "31": 1794965196,
@@ -35483,18 +35492,18 @@
       "spec": "Protection",
       "stats": {
         "critters": 224,
-        "deaths": 37,
+        "deaths": 38,
         "drinks": 18,
         "flights": 188,
         "food": 255,
-        "health_potions": 54,
-        "hearths": 108,
+        "health_potions": 55,
+        "hearths": 109,
         "honorable_kills": 5,
-        "killing_blows": 3918,
-        "mobs": 9628,
+        "killing_blows": 3919,
+        "mobs": 9629,
         "quests": 380
       },
-      "xp": 18695
+      "xp": 18929
     },
     "us:whizz-aard": {
       "achievements": {
@@ -35546,7 +35555,7 @@
         },
         "6139": {
           "boss": "Charlga Razorflank",
-          "count": 1,
+          "count": 2,
           "instance": "Razorfen Kraul"
         },
         "6140": {
@@ -35667,7 +35676,7 @@
       },
       "ilvl": 25,
       "last_explored": "Redridge Mountains",
-      "last_login": 1796082249000,
+      "last_login": 1796092920000,
       "level": 36,
       "level_at": {
         "28": 1794965196,
@@ -35927,6 +35936,10 @@
           {
             "id": 54214,
             "name": "Novice's Practice Wand"
+          },
+          {
+            "id": 54407,
+            "name": "Enchant Weapon - Recovery"
           }
         ],
         "First Aid": [
@@ -36073,6 +36086,10 @@
             "name": "Phoenix Pants"
           },
           {
+            "id": 2389,
+            "name": "Gloves of Meditation"
+          },
+          {
             "id": 2391,
             "name": "Spidersilk Boots"
           },
@@ -36095,6 +36112,10 @@
           {
             "id": 4002,
             "name": "Woolen Bag"
+          },
+          {
+            "id": 4003,
+            "name": "Small Silk Pack"
           },
           {
             "id": 4019,
@@ -36172,14 +36193,14 @@
           "raw": 700,
           "tier": 3
         },
+        "Azeroth Commerce Authority": {
+          "name": "Neutral",
+          "raw": 2000,
+          "tier": 3
+        },
         "Booty Bay": {
           "name": "Neutral",
           "raw": 1373,
-          "tier": 3
-        },
-        "Cenarion Circle": {
-          "name": "Neutral",
-          "raw": 0,
           "tier": 3
         },
         "Darkmoon Faire": {
@@ -36189,7 +36210,7 @@
         },
         "Darnassus": {
           "name": "Honored",
-          "raw": 9701,
+          "raw": 9851,
           "tier": 5
         },
         "Everlook": {
@@ -36204,12 +36225,12 @@
         },
         "Gnomeregan Exiles": {
           "name": "Friendly",
-          "raw": 7418,
+          "raw": 7456,
           "tier": 4
         },
         "Ironforge": {
           "name": "Honored",
-          "raw": 9297,
+          "raw": 9335,
           "tier": 5
         },
         "Kirin Tor": {
@@ -36229,26 +36250,26 @@
         },
         "Stormwind": {
           "name": "Honored",
-          "raw": 16096,
+          "raw": 16133,
           "tier": 5
         }
       },
       "spec": "Fire",
       "stats": {
         "critters": 88,
-        "deaths": 79,
-        "drinks": 1110,
-        "flights": 64,
+        "deaths": 80,
+        "drinks": 1132,
+        "flights": 66,
         "food": 148,
-        "health_potions": 53,
+        "health_potions": 54,
         "hearths": 29,
         "honorable_kills": 1,
-        "killing_blows": 2246,
+        "killing_blows": 2295,
         "mana_potions": 22,
-        "mobs": 5221,
-        "quests": 332
+        "mobs": 5411,
+        "quests": 335
       },
-      "xp": 8430
+      "xp": 20459
     }
   },
   "craft_board": {
@@ -36334,6 +36355,20 @@
         "snap": {
           "class": "Shaman",
           "level": 20
+        }
+      },
+      "us:pwanage-ownage": {
+        "c": {
+          "name": "pwanage",
+          "region": "us",
+          "surname": "ownage"
+        },
+        "lines": [
+          "🗝️ **[Kral von Razorfen](https://www.wowhead.com/forever/de/search?q=Kral%20von%20Razorfen)** zum ersten Mal abgeschlossen"
+        ],
+        "snap": {
+          "class": "Druid",
+          "level": 38
         }
       }
     },
@@ -37190,6 +37225,7 @@
     "Greenweave Cloak of Strength": "Grünzwirnumhang der Stärke",
     "Greenweave Leggings of the Sorcerer": "Grünzwirngamaschen des Zauberers",
     "Greenweave Robe of the Whale": "Grünzwirnrobe des Wals",
+    "Grim Fetish": "Grimmiger Fetisch",
     "Grim Pauldrons": "Düstere Schulterstücke",
     "Grimlok's Charge": "Grimloks Attacke",
     "Grimsteel Cape": "Grimmstahlcape",
@@ -37211,6 +37247,7 @@
     "Guard's Gloves": "Handschuhe des Gardisten",
     "Guard's Silvered Chain Shirt": "Versilbertes Kettenhemd des Gardisten",
     "Guarded": "Bewacht",
+    "Guardian Gloves": "Wächterhandschuhe",
     "Guardian Pants": "Wächterhose",
     "Guardian Talisman": "Wächtertalisman",
     "Guardian's Favor": "Gunst des Hüters",
@@ -37850,6 +37887,7 @@
     "Rockslicer": "Steinschneider",
     "Rod of Molten Fire": "Rute des flüssigen Feuers",
     "Rogue": "Schurke",
+    "Roogug's Severed Head": "Roogugs abgetrennter Kopf",
     "Rotgrip Mantle": "Faulschnappers Mantel",
     "Rotmender's Garb": "Gewand des Fäulnisheilers",
     "Rotmender's Gloves": "Handschuhe des Fäulnisheilers",
@@ -39852,7 +39890,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1796092114,
+  "saved_at": 1796093458,
   "weekly": {
     "baseline": {
       "eu:aldric-crowood": {
