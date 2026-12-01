@@ -2057,7 +2057,7 @@
       },
       "ilvl": 22,
       "last_explored": "Teldrassil",
-      "last_login": 1796132899000,
+      "last_login": 1796165458000,
       "level": 33,
       "level_at": {
         "23": 1795383606,
@@ -2069,11 +2069,11 @@
         "33": 1796133397
       },
       "professions": {
-        "Blacksmithing": 159,
+        "Blacksmithing": 175,
         "Cooking": 4,
         "First Aid": 120,
         "Fishing": 1,
-        "Mining": 184
+        "Mining": 187
       },
       "race": "Undead",
       "raids": {},
@@ -2106,6 +2106,10 @@
           {
             "id": 7836,
             "name": "Golden Rod"
+          },
+          {
+            "id": 7837,
+            "name": "Truesilver Rod"
           },
           {
             "id": 1798,
@@ -2272,6 +2276,10 @@
             "name": "Golden Skeleton Key"
           },
           {
+            "id": 11185,
+            "name": "Truesilver Skeleton Key"
+          },
+          {
             "id": 3972,
             "name": "Pearl-handled Dagger"
           },
@@ -2282,6 +2290,26 @@
           {
             "id": 4910,
             "name": "Copper Dagger"
+          },
+          {
+            "id": 5307,
+            "name": "Barbaric Iron Breastplate"
+          },
+          {
+            "id": 5311,
+            "name": "Steel Breastplate"
+          },
+          {
+            "id": 5312,
+            "name": "Solid Sharpening Stone"
+          },
+          {
+            "id": 5313,
+            "name": "Solid Weightstone"
+          },
+          {
+            "id": 5314,
+            "name": "Solid Grinding Stone"
           },
           {
             "id": 5338,
@@ -2298,6 +2326,10 @@
           {
             "id": 5341,
             "name": "Bronze Battle Axe"
+          },
+          {
+            "id": 4206,
+            "name": "Golden Scale Bracers"
           },
           {
             "id": 4285,
@@ -2468,6 +2500,10 @@
             "name": "Smelt Copper"
           },
           {
+            "id": 5387,
+            "name": "Smelt Mithril"
+          },
+          {
             "id": 52643,
             "name": "Lodestone"
           }
@@ -2486,7 +2522,7 @@
         },
         "Darkspear Trolls": {
           "name": "Friendly",
-          "raw": 6456,
+          "raw": 6481,
           "tier": 4
         },
         "Durotar Supply and Logistics": {
@@ -2511,7 +2547,7 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 9225,
+          "raw": 9325,
           "tier": 5
         },
         "Powderfuse": {
@@ -2524,19 +2560,14 @@
           "raw": 1539,
           "tier": 3
         },
-        "The Defilers": {
-          "name": "Neutral",
-          "raw": 0,
-          "tier": 3
-        },
         "Thunder Bluff": {
           "name": "Friendly",
-          "raw": 6476,
+          "raw": 6501,
           "tier": 4
         },
         "Undercity": {
           "name": "Honored",
-          "raw": 19315,
+          "raw": 19340,
           "tier": 5
         }
       },
@@ -2544,17 +2575,17 @@
       "stats": {
         "critters": 28,
         "deaths": 19,
-        "drinks": 49,
-        "flights": 71,
-        "food": 22,
-        "health_potions": 40,
-        "hearths": 36,
-        "killing_blows": 2911,
+        "drinks": 54,
+        "flights": 72,
+        "food": 24,
+        "health_potions": 42,
+        "hearths": 37,
+        "killing_blows": 2982,
         "mana_potions": 8,
-        "mobs": 3434,
-        "quests": 293
+        "mobs": 3513,
+        "quests": 297
       },
-      "xp": 20921
+      "xp": 52124
     },
     "eu:aru-tai": {
       "achievements": {
@@ -14405,21 +14436,22 @@
       },
       "ilvl": null,
       "last_explored": null,
-      "last_login": 1796124449000,
-      "level": 19,
+      "last_login": 1796165346000,
+      "level": 20,
       "level_at": {
         "14": 1795904001,
         "15": 1795906481,
         "16": 1795992910,
         "17": 1796034571,
-        "19": 1796124039
+        "19": 1796124039,
+        "20": 1796167069
       },
       "professions": {
-        "Blacksmithing": 78,
+        "Blacksmithing": 79,
         "Cooking": 21,
-        "First Aid": 51,
+        "First Aid": 60,
         "Fishing": 31,
-        "Mining": 76
+        "Mining": 83
       },
       "race": "Undead",
       "raids": {},
@@ -14527,64 +14559,69 @@
         },
         "Booty Bay": {
           "name": "Neutral",
-          "raw": 968,
+          "raw": 1461,
           "tier": 3
         },
         "Darkspear Trolls": {
           "name": "Friendly",
-          "raw": 3253,
+          "raw": 3360,
           "tier": 4
+        },
+        "Durotar Supply and Logistics": {
+          "name": "Neutral",
+          "raw": 2000,
+          "tier": 3
         },
         "Everlook": {
           "name": "Neutral",
-          "raw": 968,
+          "raw": 1461,
           "tier": 3
         },
         "Gadgetzan": {
           "name": "Neutral",
-          "raw": 968,
+          "raw": 1461,
           "tier": 3
         },
         "Orgrimmar": {
           "name": "Friendly",
-          "raw": 4547,
+          "raw": 4972,
           "tier": 4
         },
         "Powderfuse": {
           "name": "Neutral",
-          "raw": 968,
+          "raw": 1461,
           "tier": 3
         },
         "Ratchet": {
           "name": "Neutral",
-          "raw": 1437,
+          "raw": 2423,
           "tier": 3
         },
         "Thunder Bluff": {
           "name": "Neutral",
-          "raw": 1997,
+          "raw": 2103,
           "tier": 3
         },
         "Undercity": {
           "name": "Honored",
-          "raw": 12062,
+          "raw": 12168,
           "tier": 5
         }
       },
       "spec": "Retribution",
       "stats": {
-        "critters": 1,
+        "critters": 13,
         "deaths": 6,
         "drinks": 8,
-        "flights": 5,
-        "food": 6,
+        "flights": 8,
+        "food": 9,
         "health_potions": 5,
         "hearths": 7,
-        "killing_blows": 717,
-        "mobs": 1047,
-        "quests": 150
+        "killing_blows": 802,
+        "mobs": 1221,
+        "quests": 164
       },
-      "xp": 10418
+      "xp": 10068
     },
     "eu:h%C3%A4uptling-blutmacht": {
       "achievements": {
@@ -29525,6 +29562,10 @@
           "name": "Ogre Horn Ring",
           "quality": "RARE"
         },
+        "276754": {
+          "name": "Sunderbark Vigil",
+          "quality": "RARE"
+        },
         "9533": {
           "name": "Masons Fraternity Ring",
           "quality": "RARE"
@@ -29532,11 +29573,12 @@
       },
       "ilvl": null,
       "last_explored": "Moonglade",
-      "last_login": 1796081771000,
-      "level": 58,
+      "last_login": 1796165852000,
+      "level": 59,
       "level_at": {
         "57": 1795968947,
-        "58": 1796078435
+        "58": 1796078435,
+        "59": 1796167069
       },
       "professions": {
         "Alchemy": 288,
@@ -29906,7 +29948,7 @@
       "reputations": {
         "Argent Dawn": {
           "name": "Neutral",
-          "raw": 2365,
+          "raw": 2735,
           "tier": 3
         },
         "Bloodsail Buccaneers": {
@@ -29921,7 +29963,7 @@
         },
         "Booty Bay": {
           "name": "Honored",
-          "raw": 10286,
+          "raw": 10411,
           "tier": 5
         },
         "Cenarion Circle": {
@@ -29931,7 +29973,7 @@
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 16155,
+          "raw": 16205,
           "tier": 5
         },
         "Earthen Ring": {
@@ -29940,13 +29982,13 @@
           "tier": 3
         },
         "Everlook": {
-          "name": "Friendly",
-          "raw": 8908,
-          "tier": 4
+          "name": "Honored",
+          "raw": 9058,
+          "tier": 5
         },
         "Gadgetzan": {
           "name": "Honored",
-          "raw": 10378,
+          "raw": 10503,
           "tier": 5
         },
         "Gelkis Clan Centaur": {
@@ -29961,22 +30003,22 @@
         },
         "Orgrimmar": {
           "name": "Revered",
-          "raw": 21343,
+          "raw": 21468,
           "tier": 6
         },
         "Powderfuse": {
           "name": "Honored",
-          "raw": 9478,
+          "raw": 9603,
           "tier": 5
         },
         "Ratchet": {
           "name": "Honored",
-          "raw": 10297,
+          "raw": 10422,
           "tier": 5
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 15733,
+          "raw": 15783,
           "tier": 5
         },
         "Timbermaw Hold": {
@@ -29986,25 +30028,25 @@
         },
         "Undercity": {
           "name": "Revered",
-          "raw": 27636,
+          "raw": 27761,
           "tier": 6
         }
       },
       "spec": "Protection",
       "stats": {
-        "critters": 74,
-        "deaths": 92,
-        "drinks": 78,
-        "flights": 166,
+        "critters": 82,
+        "deaths": 94,
+        "drinks": 79,
+        "flights": 173,
         "food": 27,
-        "health_potions": 137,
-        "hearths": 52,
-        "killing_blows": 7386,
-        "mana_potions": 79,
-        "mobs": 10066,
-        "quests": 929
+        "health_potions": 142,
+        "hearths": 54,
+        "killing_blows": 7542,
+        "mana_potions": 80,
+        "mobs": 10220,
+        "quests": 969
       },
-      "xp": 41796
+      "xp": 41186
     },
     "eu:sorayha-avalon": {
       "achievements": {
@@ -36537,6 +36579,20 @@
           "class": "Paladin",
           "level": 13
         }
+      },
+      "eu:sloth-pride": {
+        "c": {
+          "name": "Sloth",
+          "region": "eu",
+          "surname": "Pride"
+        },
+        "lines": [
+          "🤝 **Wohlwollend** bei Everlook"
+        ],
+        "snap": {
+          "class": "Paladin",
+          "level": 59
+        }
       }
     },
     "last": "2026-12-01"
@@ -36761,6 +36817,7 @@
     "Bloodsail Buccaneers": "Blutsegelbukaniere",
     "Bloodsnout Striker": "Blutschnauzenschläger",
     "Bloodspattered Gloves of Magic": "Blutbespritzte Handschuhe der Magie",
+    "Bloodspattered Gloves of Power": "Blutbespritzte Handschuhe der Macht",
     "Bloodspattered Gloves of the Boar": "Blutbespritzte Handschuhe des Ebers",
     "Bloodspattered Gloves of the Eagle": "Blutbespritzte Handschuhe des Adlers",
     "Bloodspattered Sash of the Owl": "Blutbespritzte Schärpe der Eule",
@@ -38105,6 +38162,7 @@
     "Rough Bronze Leggings": "Raue bronzene Gamaschen",
     "Rough Bronze Shoulders": "Raue bronzene Schultern",
     "Rough Copper Vest": "Raue Kupferweste",
+    "Rough Sharpening Stone": "Rauer Wetzstein",
     "Rough-hewn Kodo Leggings": "Grobgehauene Kodogamaschen",
     "Royal Gloves of the Elder": "Königliche Handschuhe des Ältesten",
     "Royal Mallet of the Sorcerer": "Königlicher Schlaghammer des Zauberers",
@@ -38403,6 +38461,7 @@
     "Summon Warhorse": "Schlachtross beschwören",
     "Summoner's Wand": "Zauberstab des Beschwörers",
     "Summons accepted": "Beschwörungen angenommen",
+    "Sunderbark Vigil": "Rindenrisswacht",
     "Sunken Temple": "Versunkener Tempel",
     "Superior Bracers of the Bandit": "Überragende Armschienen des Banditen",
     "Superior Shoulders of the Beast": "Überragende Schultern der Bestie",
@@ -38800,7 +38859,8 @@
         "eu:zugzug-graufuss",
         "eu:finneck-bonewarden",
         "eu:pippilotta-viktualiah",
-        "eu:pandora-snow"
+        "eu:pandora-snow",
+        "eu:gnom-brecher"
       ],
       "30": [
         "eu:fred-feuersturm",
@@ -39726,7 +39786,7 @@
       {
         "class": null,
         "guild": true,
-        "level": 58,
+        "level": 59,
         "name": "Sloth",
         "rank": 6,
         "region": "eu",
@@ -40077,7 +40137,7 @@
       {
         "class": null,
         "guild": true,
-        "level": 19,
+        "level": 20,
         "name": "Gnom",
         "rank": 5,
         "region": "eu",
@@ -40115,7 +40175,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1796165016,
+  "saved_at": 1796167070,
   "weekly": {
     "baseline": {
       "eu:aldric-crowood": {
