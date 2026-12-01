@@ -33401,6 +33401,11 @@
           "count": 2,
           "instance": "Blackfathom Deeps"
         },
+        "6139": {
+          "boss": "Charlga Razorflank",
+          "count": 1,
+          "instance": "Razorfen Kraul"
+        },
         "6140": {
           "boss": "Mekgineer Thermaplugg",
           "count": 1,
@@ -33498,8 +33503,8 @@
       },
       "ilvl": 23,
       "last_explored": "Dun Morogh",
-      "last_login": 1796087541000,
-      "level": 34,
+      "last_login": 1796104118000,
+      "level": 35,
       "level_at": {
         "18": 1795149590,
         "20": 1795151747,
@@ -33511,14 +33516,15 @@
         "30": 1795584444,
         "32": 1795675630,
         "33": 1795762612,
-        "34": 1795978542
+        "34": 1795978542,
+        "35": 1796104712
       },
       "professions": {
         "Cooking": 96,
         "First Aid": 150,
         "Fishing": 40,
         "Leatherworking": 100,
-        "Skinning": 221
+        "Skinning": 225
       },
       "race": "Night Elf",
       "raids": {},
@@ -33878,32 +33884,37 @@
         },
         "Azeroth Commerce Authority": {
           "name": "Neutral",
-          "raw": 2000,
+          "raw": 2075,
           "tier": 3
         },
         "Booty Bay": {
           "name": "Neutral",
-          "raw": 500,
+          "raw": 637,
           "tier": 3
         },
         "Darnassus": {
           "name": "Honored",
-          "raw": 15881,
+          "raw": 15918,
           "tier": 5
+        },
+        "Everlook": {
+          "name": "Neutral",
+          "raw": 637,
+          "tier": 3
         },
         "Gadgetzan": {
           "name": "Neutral",
-          "raw": 600,
+          "raw": 737,
           "tier": 3
         },
         "Gnomeregan Exiles": {
           "name": "Friendly",
-          "raw": 7272,
+          "raw": 7385,
           "tier": 4
         },
         "Ironforge": {
           "name": "Friendly",
-          "raw": 8128,
+          "raw": 8203,
           "tier": 4
         },
         "Kirin Tor": {
@@ -33911,9 +33922,14 @@
           "raw": 2142,
           "tier": 3
         },
+        "Powderfuse": {
+          "name": "Neutral",
+          "raw": 637,
+          "tier": 3
+        },
         "Ratchet": {
           "name": "Neutral",
-          "raw": 500,
+          "raw": 775,
           "tier": 3
         },
         "Silverwing Sentinels": {
@@ -33923,26 +33939,26 @@
         },
         "Stormwind": {
           "name": "Honored",
-          "raw": 9022,
+          "raw": 9060,
           "tier": 5
         }
       },
       "spec": "Beast Mastery",
       "stats": {
-        "critters": 138,
+        "critters": 139,
         "deaths": 38,
-        "drinks": 57,
-        "flights": 37,
-        "food": 59,
+        "drinks": 61,
+        "flights": 39,
+        "food": 61,
         "health_potions": 14,
-        "hearths": 17,
+        "hearths": 18,
         "honorable_kills": 110,
-        "killing_blows": 2825,
+        "killing_blows": 3010,
         "mana_potions": 1,
-        "mobs": 4783,
-        "quests": 254
+        "mobs": 5052,
+        "quests": 267
       },
-      "xp": 10701
+      "xp": 3590
     },
     "us:pwanage-ownage": {
       "achievements": {
@@ -36398,6 +36414,21 @@
           "level": 37
         }
       },
+      "us:devil-latterday": {
+        "c": {
+          "name": "devil",
+          "region": "us",
+          "surname": "latterday"
+        },
+        "lines": [
+          "🛠️ **Kürschnerei** auf 225",
+          "🗝️ **[Kral von Razorfen](https://www.wowhead.com/forever/de/search?q=Kral%20von%20Razorfen)** zum ersten Mal abgeschlossen"
+        ],
+        "snap": {
+          "class": "Hunter",
+          "level": 35
+        }
+      },
       "us:pwanage-ownage": {
         "c": {
           "name": "pwanage",
@@ -37201,6 +37232,7 @@
     "Frayed Gloves": "Ausgefranste Handschuhe",
     "Frayed Pants": "Ausgefranste Hose",
     "Frayed Robe": "Ausgefranste Robe",
+    "Frenzy": "Raserei",
     "Friendly": "Freundlich",
     "Frost Damage": "Frostschaden",
     "Frost Resistance": "Frostwiderstand",
@@ -37861,7 +37893,7 @@
     "Raincaster Drape": "Regenzauberertuch",
     "Rainstrider Leggings": "Regenschreitergamaschen",
     "Rambling Boots": "Stromer-Stiefel",
-    "Ranged": "Distanz",
+    "Ranged": "Distanzwaffe",
     "Rapid Killing": "Schneller Tod",
     "Rapid Recuperation": "Rasche Erholung",
     "Raptor Hide Cloak": "Raptorbalgumhang",
@@ -39971,7 +40003,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1796104101,
+  "saved_at": 1796104713,
   "weekly": {
     "baseline": {
       "eu:aldric-crowood": {
