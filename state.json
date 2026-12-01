@@ -6846,6 +6846,7 @@
     "eu:christopher-kuhlumbus": {
       "achievements": {
         "62006": "Novice Shaman",
+        "62024": "Journeyman Leatherworker",
         "846": "Explore Thousand Needles",
         "847": "Explore Stonetalon Mountains"
       },
@@ -6903,7 +6904,7 @@
       },
       "ilvl": 19,
       "last_explored": "Thousand Needles",
-      "last_login": 1796066325000,
+      "last_login": 1796127003000,
       "level": 31,
       "level_at": {
         "21": 1794866470,
@@ -6922,7 +6923,7 @@
         "Cooking": 98,
         "First Aid": 180,
         "Fishing": 28,
-        "Leatherworking": 143,
+        "Leatherworking": 152,
         "Skinning": 225
       },
       "race": "Tauren",
@@ -7224,6 +7225,10 @@
             "name": "Heavy Leather"
           },
           {
+            "id": 5050,
+            "name": "Dusky Leather Armor"
+          },
+          {
             "id": 4156,
             "name": "Handstitched Leather Vest"
           },
@@ -7236,8 +7241,40 @@
             "name": "Guardian Pants"
           },
           {
+            "id": 4163,
+            "name": "Barbaric Shoulders"
+          },
+          {
             "id": 52647,
             "name": "Camp Tent"
+          },
+          {
+            "id": 55136,
+            "name": "Mender's Leather Belt"
+          },
+          {
+            "id": 55137,
+            "name": "Skycaller's Leather Belt"
+          },
+          {
+            "id": 55138,
+            "name": "Skirmisher's Leather Belt"
+          },
+          {
+            "id": 55139,
+            "name": "Warden's Leather Belt"
+          },
+          {
+            "id": 55140,
+            "name": "Stalker's Leather Belt"
+          },
+          {
+            "id": 55141,
+            "name": "Skulker's Leather Belt"
+          },
+          {
+            "id": 55142,
+            "name": "Prowler's Leather Belt"
           },
           {
             "id": 55156,
@@ -7316,7 +7353,7 @@
         },
         "Darkspear Trolls": {
           "name": "Friendly",
-          "raw": 6783,
+          "raw": 6802,
           "tier": 4
         },
         "Durotar Supply and Logistics": {
@@ -7341,7 +7378,7 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 9678,
+          "raw": 9697,
           "tier": 5
         },
         "Powderfuse": {
@@ -7356,12 +7393,12 @@
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 15553,
+          "raw": 15628,
           "tier": 5
         },
         "Undercity": {
           "name": "Friendly",
-          "raw": 3958,
+          "raw": 3977,
           "tier": 4
         }
       },
@@ -7370,16 +7407,16 @@
         "critters": 20,
         "deaths": 10,
         "drinks": 118,
-        "flights": 57,
+        "flights": 58,
         "food": 153,
         "health_potions": 39,
         "hearths": 41,
-        "killing_blows": 1876,
+        "killing_blows": 1878,
         "mana_potions": 16,
-        "mobs": 2222,
-        "quests": 278
+        "mobs": 2224,
+        "quests": 279
       },
-      "xp": 38097
+      "xp": 39467
     },
     "eu:damien-thoorn": {
       "achievements": {
@@ -7587,7 +7624,7 @@
       },
       "ilvl": null,
       "last_explored": "The Barrens",
-      "last_login": 1796122002000,
+      "last_login": 1796127092000,
       "level": 26,
       "level_at": {
         "24": 1795983333,
@@ -19129,7 +19166,7 @@
       },
       "ilvl": 53,
       "last_explored": "Feralas",
-      "last_login": 1796117494000,
+      "last_login": 1796127853000,
       "level": 60,
       "level_at": {
         "45": 1794866470,
@@ -34009,11 +34046,11 @@
       },
       "avatar": "https://render.worldofwarcraft.com/forever-us/character/49/20858161-avatar.jpg",
       "best_item": {
-        "id": 7746,
+        "id": 9624,
         "ilvl": null,
-        "name": "Explorers' League Commendation",
+        "name": "Triprunner Dungarees",
         "quality": "RARE",
-        "slot": "Neck"
+        "slot": "Legs"
       },
       "boss_kills": {
         "1092": {
@@ -34168,7 +34205,7 @@
       },
       "ilvl": 28,
       "last_explored": "Arathi Highlands",
-      "last_login": 1796092029000,
+      "last_login": 1796126689000,
       "level": 38,
       "level_at": {
         "26": 1794965196,
@@ -34188,9 +34225,9 @@
       "professions": {
         "Alchemy": 241,
         "Cooking": 190,
-        "First Aid": 225,
+        "First Aid": 231,
         "Fishing": 115,
-        "Herbalism": 252
+        "Herbalism": 255
       },
       "race": "Night Elf",
       "raids": {},
@@ -34608,7 +34645,7 @@
         },
         "Booty Bay": {
           "name": "Neutral",
-          "raw": 1050,
+          "raw": 1145,
           "tier": 3
         },
         "Cenarion Circle": {
@@ -34623,12 +34660,12 @@
         },
         "Everlook": {
           "name": "Neutral",
-          "raw": 812,
+          "raw": 860,
           "tier": 3
         },
         "Gadgetzan": {
           "name": "Neutral",
-          "raw": 912,
+          "raw": 960,
           "tier": 3
         },
         "Gelkis Clan Centaur": {
@@ -34658,12 +34695,12 @@
         },
         "Powderfuse": {
           "name": "Neutral",
-          "raw": 812,
+          "raw": 860,
           "tier": 3
         },
         "Ratchet": {
           "name": "Neutral",
-          "raw": 887,
+          "raw": 935,
           "tier": 3
         },
         "Stormwind": {
@@ -34675,19 +34712,19 @@
       "spec": "Feral Combat",
       "stats": {
         "critters": 75,
-        "deaths": 55,
-        "drinks": 151,
-        "flights": 92,
-        "food": 81,
-        "health_potions": 77,
-        "hearths": 35,
+        "deaths": 58,
+        "drinks": 152,
+        "flights": 93,
+        "food": 83,
+        "health_potions": 80,
+        "hearths": 36,
         "honorable_kills": 5,
-        "killing_blows": 1535,
+        "killing_blows": 1596,
         "mana_potions": 68,
-        "mobs": 5202,
-        "quests": 370
+        "mobs": 5263,
+        "quests": 373
       },
-      "xp": 45338
+      "xp": 62881
     },
     "us:steel-appeal": {
       "achievements": {
@@ -36387,6 +36424,21 @@
           "level": 38
         }
       },
+      "eu:christopher-kuhlumbus": {
+        "c": {
+          "name": "Christopher",
+          "region": "eu",
+          "surname": "Kuhlumbus"
+        },
+        "lines": [
+          "🛠️ **Lederverarbeitung** auf 150",
+          "🎖️ [Journeyman Leatherworker](https://www.wowhead.com/forever/de/achievement=62024)"
+        ],
+        "snap": {
+          "class": "Shaman",
+          "level": 31
+        }
+      },
       "eu:efrye-frostheal": {
         "c": {
           "name": "Efrye",
@@ -37984,7 +38036,7 @@
     "Raincaster Drape": "Regenzauberertuch",
     "Rainstrider Leggings": "Regenschreitergamaschen",
     "Rambling Boots": "Stromer-Stiefel",
-    "Ranged": "Distanz",
+    "Ranged": "Distanzwaffe",
     "Rapid Killing": "Schneller Tod",
     "Rapid Recuperation": "Rasche Erholung",
     "Raptor Hide Cloak": "Raptorbalgumhang",
@@ -40091,7 +40143,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1796126260,
+  "saved_at": 1796128184,
   "weekly": {
     "baseline": {
       "eu:aldric-crowood": {
