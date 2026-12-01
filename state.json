@@ -2057,22 +2057,23 @@
       },
       "ilvl": 22,
       "last_explored": "Teldrassil",
-      "last_login": 1796081960000,
-      "level": 32,
+      "last_login": 1796132899000,
+      "level": 33,
       "level_at": {
         "23": 1795383606,
         "25": 1795394361,
         "26": 1795539292,
         "27": 1795910116,
         "30": 1795995630,
-        "32": 1796082932
+        "32": 1796082932,
+        "33": 1796133397
       },
       "professions": {
         "Blacksmithing": 159,
-        "Cooking": 3,
+        "Cooking": 4,
         "First Aid": 120,
         "Fishing": 1,
-        "Mining": 182
+        "Mining": 184
       },
       "race": "Undead",
       "raids": {},
@@ -2485,7 +2486,7 @@
         },
         "Darkspear Trolls": {
           "name": "Friendly",
-          "raw": 6162,
+          "raw": 6456,
           "tier": 4
         },
         "Durotar Supply and Logistics": {
@@ -2509,9 +2510,9 @@
           "tier": 3
         },
         "Orgrimmar": {
-          "name": "Friendly",
-          "raw": 8712,
-          "tier": 4
+          "name": "Honored",
+          "raw": 9225,
+          "tier": 5
         },
         "Powderfuse": {
           "name": "Neutral",
@@ -2523,32 +2524,37 @@
           "raw": 1539,
           "tier": 3
         },
+        "The Defilers": {
+          "name": "Neutral",
+          "raw": 0,
+          "tier": 3
+        },
         "Thunder Bluff": {
           "name": "Friendly",
-          "raw": 6257,
+          "raw": 6476,
           "tier": 4
         },
         "Undercity": {
           "name": "Honored",
-          "raw": 18758,
+          "raw": 19315,
           "tier": 5
         }
       },
       "spec": "Retribution",
       "stats": {
         "critters": 28,
-        "deaths": 17,
-        "drinks": 37,
-        "flights": 68,
-        "food": 21,
-        "health_potions": 30,
-        "hearths": 34,
-        "killing_blows": 2729,
-        "mana_potions": 6,
-        "mobs": 3226,
-        "quests": 281
+        "deaths": 19,
+        "drinks": 49,
+        "flights": 71,
+        "food": 22,
+        "health_potions": 40,
+        "hearths": 36,
+        "killing_blows": 2911,
+        "mana_potions": 8,
+        "mobs": 3434,
+        "quests": 293
       },
-      "xp": 11980
+      "xp": 20921
     },
     "eu:aru-tai": {
       "achievements": {
@@ -6904,8 +6910,8 @@
       },
       "ilvl": 19,
       "last_explored": "Thousand Needles",
-      "last_login": 1796127003000,
-      "level": 31,
+      "last_login": 1796132822000,
+      "level": 32,
       "level_at": {
         "21": 1794866470,
         "22": 1794947955,
@@ -6917,7 +6923,8 @@
         "28": 1795713250,
         "29": 1795884886,
         "30": 1795899334,
-        "31": 1796055451
+        "31": 1796055451,
+        "32": 1796133397
       },
       "professions": {
         "Cooking": 98,
@@ -7353,7 +7360,7 @@
         },
         "Darkspear Trolls": {
           "name": "Friendly",
-          "raw": 6802,
+          "raw": 6852,
           "tier": 4
         },
         "Durotar Supply and Logistics": {
@@ -7378,7 +7385,7 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 9697,
+          "raw": 9897,
           "tier": 5
         },
         "Powderfuse": {
@@ -7393,12 +7400,12 @@
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 15628,
+          "raw": 15678,
           "tier": 5
         },
         "Undercity": {
           "name": "Friendly",
-          "raw": 3977,
+          "raw": 4027,
           "tier": 4
         }
       },
@@ -7406,17 +7413,17 @@
       "stats": {
         "critters": 20,
         "deaths": 10,
-        "drinks": 118,
-        "flights": 58,
-        "food": 153,
-        "health_potions": 39,
-        "hearths": 41,
-        "killing_blows": 1878,
+        "drinks": 123,
+        "flights": 60,
+        "food": 155,
+        "health_potions": 40,
+        "hearths": 42,
+        "killing_blows": 1903,
         "mana_potions": 16,
-        "mobs": 2224,
-        "quests": 279
+        "mobs": 2259,
+        "quests": 281
       },
-      "xp": 39467
+      "xp": 1871
     },
     "eu:damien-thoorn": {
       "achievements": {
@@ -24507,7 +24514,7 @@
       },
       "ilvl": 15,
       "last_explored": "Thousand Needles",
-      "last_login": 1796118937000,
+      "last_login": 1796133194000,
       "level": 32,
       "level_at": {
         "15": 1794866470,
@@ -24532,7 +24539,7 @@
         "First Aid": 46,
         "Fishing": 87,
         "Mining": 9,
-        "Skinning": 209
+        "Skinning": 223
       },
       "race": "Orc",
       "raids": {},
@@ -24581,8 +24588,16 @@
             "name": "Linen Bandage"
           },
           {
+            "id": 1839,
+            "name": "Heavy Linen Bandage"
+          },
+          {
             "id": 52641,
             "name": "First Aid Kit"
+          },
+          {
+            "id": 54191,
+            "name": "Minor Healing Potion"
           }
         ],
         "Fishing": [
@@ -24619,7 +24634,7 @@
       "reputations": {
         "Booty Bay": {
           "name": "Neutral",
-          "raw": 2458,
+          "raw": 2521,
           "tier": 3
         },
         "Darkspear Trolls": {
@@ -24639,12 +24654,12 @@
         },
         "Everlook": {
           "name": "Neutral",
-          "raw": 2458,
+          "raw": 2521,
           "tier": 3
         },
         "Gadgetzan": {
           "name": "Neutral",
-          "raw": 2458,
+          "raw": 2521,
           "tier": 3
         },
         "Gelkis Clan Centaur": {
@@ -24664,12 +24679,12 @@
         },
         "Powderfuse": {
           "name": "Neutral",
-          "raw": 2458,
+          "raw": 2521,
           "tier": 3
         },
         "Ratchet": {
           "name": "Friendly",
-          "raw": 4817,
+          "raw": 4942,
           "tier": 4
         },
         "Thunder Bluff": {
@@ -24688,15 +24703,15 @@
         "critters": 43,
         "deaths": 27,
         "drinks": 97,
-        "flights": 55,
+        "flights": 58,
         "food": 49,
         "health_potions": 17,
         "hearths": 18,
-        "killing_blows": 2006,
-        "mobs": 2499,
-        "quests": 254
+        "killing_blows": 2070,
+        "mobs": 2565,
+        "quests": 264
       },
-      "xp": 10122
+      "xp": 37198
     },
     "eu:palad%C3%ADrne-mageshard": {
       "achievements": {
@@ -34974,7 +34989,7 @@
       },
       "ilvl": 29,
       "last_explored": "Arathi Highlands",
-      "last_login": 1796092278000,
+      "last_login": 1796132902000,
       "level": 41,
       "level_at": {
         "31": 1794965196,
@@ -36414,6 +36429,20 @@
           "level": 40
         }
       },
+      "eu:aristides-soulreaper": {
+        "c": {
+          "name": "Aristides",
+          "region": "eu",
+          "surname": "Soulreaper"
+        },
+        "lines": [
+          "🤝 **Wohlwollend** bei Orgrimmar"
+        ],
+        "snap": {
+          "class": "Paladin",
+          "level": 33
+        }
+      },
       "eu:blck-jck": {
         "c": {
           "name": "Blck",
@@ -37425,6 +37454,7 @@
     "Goblin Igniter": "Goblin-Anzünder",
     "Gold Lion Shield": "Goldlöwenschild",
     "Golden Iron Destroyer": "Goldener Eisenzerstörer",
+    "Golden Scale Bracers": "Goldene Schuppenarmschienen",
     "Golem War Cloak": "Kriegsumhang des Golems",
     "Gore Drinker": "Blutgier",
     "Grassland Sash": "Graslandschärpe",
@@ -40147,7 +40177,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1796132786,
+  "saved_at": 1796133399,
   "weekly": {
     "baseline": {
       "eu:aldric-crowood": {
