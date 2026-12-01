@@ -4771,6 +4771,7 @@
         "62000": "Novice Priest",
         "62031": "Novice Spelunker",
         "736": "Explore Mulgore",
+        "760": "Explore Alterac Mountains",
         "761": "Explore Arathi Highlands",
         "769": "Explore Silverpine Forest",
         "772": "Explore Hillsbrad Foothills"
@@ -4791,7 +4792,7 @@
         },
         "1093": {
           "boss": "Scarlet Commander Mograine",
-          "count": 1,
+          "count": 2,
           "instance": "Scarlet Monastery"
         },
         "15027": {
@@ -4836,7 +4837,7 @@
         },
         "6786": {
           "boss": "High Inquisitor Whitemane",
-          "count": 1,
+          "count": 2,
           "instance": "Scarlet Monastery"
         }
       },
@@ -4899,12 +4900,16 @@
         "7001": {
           "name": "Gravestone Scepter",
           "quality": "RARE"
+        },
+        "7713": {
+          "name": "Illusionary Rod",
+          "quality": "RARE"
         }
       },
       "ilvl": 27,
-      "last_explored": "Arathi Highlands",
-      "last_login": 1796001902000,
-      "level": 37,
+      "last_explored": "Alterac Mountains",
+      "last_login": 1796086142000,
+      "level": 38,
       "level_at": {
         "25": 1794884198,
         "26": 1794959691,
@@ -4915,14 +4920,15 @@
         "33": 1795654455,
         "34": 1795739722,
         "36": 1795925859,
-        "37": 1796002228
+        "37": 1796002228,
+        "38": 1796086316
       },
       "professions": {
         "Cooking": 150,
-        "Enchanting": 113,
+        "Enchanting": 115,
         "First Aid": 39,
         "Fishing": 90,
-        "Tailoring": 144
+        "Tailoring": 145
       },
       "race": "Undead",
       "raids": {},
@@ -5145,6 +5151,10 @@
             "name": "Hands of Darkness"
           },
           {
+            "id": 4870,
+            "name": "Azure Silk Cloak"
+          },
+          {
             "id": 55423,
             "name": "Novice Arcanist's Sash"
           },
@@ -5155,6 +5165,10 @@
           {
             "id": 2401,
             "name": "Stylish Red Shirt"
+          },
+          {
+            "id": 2404,
+            "name": "Dark Silk Shirt"
           },
           {
             "id": 2405,
@@ -5377,6 +5391,10 @@
             "name": "Filigreed Pearly Leggings"
           },
           {
+            "id": 55469,
+            "name": "Filigreed Silky Circlet"
+          },
+          {
             "id": 55366,
             "name": "Linen Reagent Bag"
           },
@@ -5399,7 +5417,7 @@
         },
         "Darkspear Trolls": {
           "name": "Friendly",
-          "raw": 6576,
+          "raw": 7353,
           "tier": 4
         },
         "Durotar Supply and Logistics": {
@@ -5424,7 +5442,7 @@
         },
         "Orgrimmar": {
           "name": "Friendly",
-          "raw": 7376,
+          "raw": 8161,
           "tier": 4
         },
         "Powderfuse": {
@@ -5444,31 +5462,36 @@
         },
         "Thunder Bluff": {
           "name": "Friendly",
-          "raw": 6690,
+          "raw": 7242,
           "tier": 4
         },
         "Undercity": {
           "name": "Honored",
-          "raw": 18813,
+          "raw": 19572,
           "tier": 5
+        },
+        "Windshapers": {
+          "name": "Neutral",
+          "raw": 0,
+          "tier": 3
         }
       },
       "spec": "Holy",
       "stats": {
-        "critters": 83,
-        "deaths": 74,
-        "drinks": 114,
-        "flights": 52,
-        "food": 90,
+        "critters": 87,
+        "deaths": 90,
+        "drinks": 120,
+        "flights": 58,
+        "food": 93,
         "health_potions": 25,
-        "hearths": 45,
+        "hearths": 49,
         "honorable_kills": 7,
-        "killing_blows": 1787,
+        "killing_blows": 1851,
         "mana_potions": 20,
-        "mobs": 5630,
-        "quests": 284
+        "mobs": 6004,
+        "quests": 304
       },
-      "xp": 31298
+      "xp": 51948
     },
     "eu:blut-leiche": {
       "achievements": {
@@ -8262,7 +8285,7 @@
       },
       "ilvl": 25,
       "last_explored": "Hillsbrad Foothills",
-      "last_login": 1796042955000,
+      "last_login": 1796085448000,
       "level": 35,
       "level_at": {
         "22": 1794866470,
@@ -8279,10 +8302,10 @@
         "35": 1795840111
       },
       "professions": {
-        "Cooking": 225,
-        "First Aid": 225,
-        "Fishing": 293,
-        "Herbalism": 294,
+        "Cooking": 300,
+        "First Aid": 300,
+        "Fishing": 300,
+        "Herbalism": 300,
         "Tailoring": 250
       },
       "race": "Undead",
@@ -8296,6 +8319,10 @@
           {
             "id": 8616,
             "name": "Crispy Bat Wing"
+          },
+          {
+            "id": 12236,
+            "name": "Tender Wolf Steak"
           },
           {
             "id": 1875,
@@ -8364,6 +8391,22 @@
           {
             "id": 3932,
             "name": "Crispy Lizard Tail"
+          },
+          {
+            "id": 10247,
+            "name": "Hot Smoked Bass"
+          },
+          {
+            "id": 10249,
+            "name": "Poached Sunscale Salmon"
+          },
+          {
+            "id": 10251,
+            "name": "Mightfish Steak"
+          },
+          {
+            "id": 10252,
+            "name": "Baked Salmon"
           },
           {
             "id": 4353,
@@ -8436,8 +8479,20 @@
             "name": "Heavy Wool Bandage"
           },
           {
+            "id": 10488,
+            "name": "Runecloth Bandage"
+          },
+          {
+            "id": 10489,
+            "name": "Heavy Runecloth Bandage"
+          },
+          {
             "id": 5767,
             "name": "Mageweave Bandage"
+          },
+          {
+            "id": 5768,
+            "name": "Heavy Mageweave Bandage"
           },
           {
             "id": 52641,
@@ -8456,12 +8511,24 @@
             "name": "Healing Potion"
           },
           {
+            "id": 54195,
+            "name": "Superior Healing Potion"
+          },
+          {
             "id": 55743,
             "name": "Woolen Tourniquet"
           },
           {
+            "id": 55745,
+            "name": "Superior Poultice"
+          },
+          {
             "id": 55747,
             "name": "Simple Poultice"
+          },
+          {
+            "id": 55748,
+            "name": "Potent Anti-Venom"
           }
         ],
         "Fishing": [
@@ -8512,6 +8579,10 @@
           {
             "id": 4867,
             "name": "Hands of Darkness"
+          },
+          {
+            "id": 4870,
+            "name": "Azure Silk Cloak"
           },
           {
             "id": 4871,
@@ -8834,6 +8905,10 @@
             "name": "Runecloth Bag"
           },
           {
+            "id": 10422,
+            "name": "Cindercloth Pants"
+          },
+          {
             "id": 10425,
             "name": "Runecloth Pants"
           },
@@ -9097,18 +9172,18 @@
       "spec": "Holy",
       "stats": {
         "critters": 37,
-        "deaths": 88,
+        "deaths": 94,
         "drinks": 227,
-        "flights": 132,
-        "food": 157,
+        "flights": 146,
+        "food": 163,
         "health_potions": 16,
-        "hearths": 83,
-        "killing_blows": 1792,
+        "hearths": 90,
+        "killing_blows": 1799,
         "mana_potions": 68,
-        "mobs": 4538,
-        "quests": 259
+        "mobs": 4543,
+        "quests": 261
       },
-      "xp": 14903
+      "xp": 26353
     },
     "eu:efrye-frostmage": {
       "achievements": {
@@ -17901,6 +17976,7 @@
     "eu:khaladin-ronen": {
       "achievements": {
         "61994": "Novice Mage",
+        "62028": "Journeyman Tailor",
         "728": "Explore Durotar",
         "750": "Explore The Barrens"
       },
@@ -17932,6 +18008,11 @@
           "boss": "Charlga Razorflank",
           "count": 2,
           "instance": "Razorfen Kraul"
+        },
+        "6140": {
+          "boss": "Mekgineer Thermaplugg",
+          "count": 1,
+          "instance": "Gnomeregan"
         },
         "63572": {
           "boss": "Shade of the Archmage",
@@ -17982,12 +18063,16 @@
         "7001": {
           "name": "Gravestone Scepter",
           "quality": "RARE"
+        },
+        "9623": {
+          "name": "Civinad Robes",
+          "quality": "RARE"
         }
       },
       "ilvl": 28,
       "last_explored": "The Barrens",
-      "last_login": 1796037788000,
-      "level": 37,
+      "last_login": 1796084814000,
+      "level": 38,
       "level_at": {
         "27": 1794866470,
         "28": 1795022064,
@@ -17999,13 +18084,14 @@
         "34": 1795569430,
         "35": 1795690475,
         "36": 1795742253,
-        "37": 1796003748
+        "37": 1796003748,
+        "38": 1796086316
       },
       "professions": {
         "Cooking": 27,
         "Enchanting": 130,
         "Fishing": 20,
-        "Tailoring": 148
+        "Tailoring": 152
       },
       "race": "Orc",
       "raids": {},
@@ -18214,6 +18300,10 @@
             "name": "Red Linen Bag"
           },
           {
+            "id": 4714,
+            "name": "Red Swashbuckler's Shirt"
+          },
+          {
             "id": 4708,
             "name": "Simple Dress"
           },
@@ -18261,7 +18351,7 @@
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 12016,
+          "raw": 12041,
           "tier": 5
         },
         "Durotar Supply and Logistics": {
@@ -18296,7 +18386,7 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 15247,
+          "raw": 15347,
           "tier": 5
         },
         "Powderfuse": {
@@ -18311,12 +18401,12 @@
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 10611,
+          "raw": 10636,
           "tier": 5
         },
         "Undercity": {
           "name": "Friendly",
-          "raw": 5871,
+          "raw": 5896,
           "tier": 4
         }
       },
@@ -18324,17 +18414,17 @@
       "stats": {
         "critters": 32,
         "deaths": 20,
-        "drinks": 982,
-        "flights": 89,
+        "drinks": 997,
+        "flights": 93,
         "food": 418,
         "health_potions": 14,
-        "hearths": 36,
-        "killing_blows": 2613,
-        "mana_potions": 10,
-        "mobs": 4817,
-        "quests": 278
+        "hearths": 38,
+        "killing_blows": 2696,
+        "mana_potions": 11,
+        "mobs": 5153,
+        "quests": 284
       },
-      "xp": 53174
+      "xp": 8028
     },
     "eu:klebrige-finger": {
       "achievements": {
@@ -36160,6 +36250,38 @@
   },
   "daily_digest": {
     "items": {
+      "eu:blck-jck": {
+        "c": {
+          "name": "Blck",
+          "region": "eu",
+          "surname": "Jck"
+        },
+        "lines": [
+          "🎖️ [Erkundet Alteracgebirge](https://www.wowhead.com/forever/de/achievement=760)"
+        ],
+        "snap": {
+          "class": "Priest",
+          "level": 38
+        }
+      },
+      "eu:efrye-frostheal": {
+        "c": {
+          "name": "Efrye",
+          "rank_name": "Gildenmitglied",
+          "region": "eu",
+          "surname": "Frostheal"
+        },
+        "lines": [
+          "🛠️ **Kochkunst** auf 300",
+          "🛠️ **Erste Hilfe** auf 300",
+          "🛠️ **Angeln** auf 300",
+          "🛠️ **Kräuterkunde** auf 300"
+        ],
+        "snap": {
+          "class": "Priest",
+          "level": 35
+        }
+      },
       "eu:fred-feuersturm": {
         "c": {
           "name": "Fred",
@@ -36172,6 +36294,22 @@
         "snap": {
           "class": "Mage",
           "level": 43
+        }
+      },
+      "eu:khaladin-ronen": {
+        "c": {
+          "name": "Khaladin",
+          "region": "eu",
+          "surname": "Ronen"
+        },
+        "lines": [
+          "🛠️ **Schneiderei** auf 150",
+          "🗝️ **[Gnomeregan](https://www.wowhead.com/forever/de/search?q=Gnomeregan)** zum ersten Mal abgeschlossen",
+          "🎖️ [Journeyman Tailor](https://www.wowhead.com/forever/de/achievement=62028)"
+        ],
+        "snap": {
+          "class": "Mage",
+          "level": 38
         }
       },
       "eu:pippilotta-viktualiah": {
@@ -36507,6 +36645,7 @@
     "Celestial Pauldrons of the Elder": "Himmlische Schulterstücke des Ältesten",
     "Cenarion Circle": "Zirkel des Cenarius",
     "Ceranium Rod": "Ceraniumrute",
+    "Ceremonial Gown": "Zeremonielles Kleid",
     "Ceremonial Leather Ankleguards": "Zeremonieller Lederknöchelschutz",
     "Ceremonial Leather Bracers": "Zeremonielle Lederarmschienen",
     "Ceremonial Leather Gloves": "Zeremonielle Lederhandschuhe",
@@ -36563,6 +36702,7 @@
     "Concussion": "Erschütterung",
     "Concussion Blow": "Erschütternder Schlag",
     "Conjurer's Breeches of the Physician": "Herbeizauberer-Bundhosen des Heilers",
+    "Conjurer's Cinch of the Channeler": "Herbeizauberer-Sattelgurt des Kanalisierers",
     "Conjurer's Cloak of the Boar": "Herbeizauberer-Umhang des Ebers",
     "Conjurer's Cloak of the Monkey": "Herbeizauberer-Umhang des Affen",
     "Conjurer's Gloves of the Elder": "Herbeizauberer-Handschuhe des Ältesten",
@@ -37183,6 +37323,7 @@
     "Idol": "Götze",
     "Idol of Shifting Tides": "Götze der wandelnden Gezeiten",
     "Ignite": "Entzünden",
+    "Illusionary Rod": "Illusionäre Rute",
     "Impact": "Einschlag",
     "Impale": "Durchbohren",
     "Imperial Plate": "Stolz des Imperiums",
@@ -37420,6 +37561,7 @@
     "Miscellaneous": "Verschiedenes",
     "Misplaced Shooter": "Verlegte Büchse",
     "Missile Barrage": "Geschosssalve",
+    "Mistscape Bracers": "Blaunebelarmschienen",
     "Monkey Ring": "Affenring",
     "Moonglow": "Mondschein",
     "Moonsilver Blade": "Mondsilberklinge",
@@ -37612,7 +37754,7 @@
     "Raincaster Drape": "Regenzauberertuch",
     "Rainstrider Leggings": "Regenschreitergamaschen",
     "Rambling Boots": "Stromer-Stiefel",
-    "Ranged": "Distanzwaffe",
+    "Ranged": "Distanz",
     "Rapid Killing": "Schneller Tod",
     "Rapid Recuperation": "Rasche Erholung",
     "Raptor Hide Cloak": "Raptorbalgumhang",
@@ -37642,6 +37784,7 @@
     "Redoubt": "Verschanzen",
     "Reflection": "Reflexion",
     "Refractory Scaleguards": "Lichtbrechende Schuppengamaschen",
+    "Regal Gloves of the Prophet": "Königliche Handschuhe des Propheten",
     "Regent's Cloak": "Regentenumhang",
     "Reinforced Bow": "Verstärkter Bogen",
     "Reinforced Linen Cape": "Verstärktes Leinencape",
@@ -38126,6 +38269,7 @@
     "Twilight Barrier": "Twilightbarriere",
     "Twilight Cape of the Bandit": "Twilightcape des Banditen",
     "Twilight Cowl of the Channeler": "Twilightkutte des Kanalisierers",
+    "Twilight Cowl of the Owl": "Twilightkutte der Eule",
     "Twilight Focus": "Zwielichtfokus",
     "Twilight Lord Girdle": "Twilightfürstgurt",
     "Twilight Pants of the Sorcerer": "Twilighthose des Zauberers",
@@ -39698,7 +39842,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1796082933,
+  "saved_at": 1796086317,
   "weekly": {
     "baseline": {
       "eu:aldric-crowood": {
