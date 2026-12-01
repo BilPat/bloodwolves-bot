@@ -24599,8 +24599,8 @@
       },
       "ilvl": 15,
       "last_explored": "Thousand Needles",
-      "last_login": 1796141772000,
-      "level": 32,
+      "last_login": 1796156828000,
+      "level": 33,
       "level_at": {
         "15": 1794866470,
         "16": 1795034370,
@@ -24617,14 +24617,15 @@
         "29": 1795994072,
         "30": 1796053226,
         "31": 1796069818,
-        "32": 1796119142
+        "32": 1796119142,
+        "33": 1796157968
       },
       "professions": {
         "Cooking": 64,
         "First Aid": 46,
-        "Fishing": 87,
-        "Mining": 10,
-        "Skinning": 223
+        "Fishing": 150,
+        "Mining": 18,
+        "Skinning": 225
       },
       "race": "Orc",
       "raids": {},
@@ -24707,7 +24708,7 @@
         ],
         "Skinning": [
           {
-            "id": 4768,
+            "id": 5746,
             "name": "Skinning"
           },
           {
@@ -24724,7 +24725,7 @@
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 10525,
+          "raw": 10600,
           "tier": 5
         },
         "Durotar Supply and Logistics": {
@@ -24759,7 +24760,7 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 14838,
+          "raw": 14913,
           "tier": 5
         },
         "Powderfuse": {
@@ -24779,24 +24780,24 @@
         },
         "Undercity": {
           "name": "Friendly",
-          "raw": 4698,
+          "raw": 4848,
           "tier": 4
         }
       },
       "spec": "Enhancement",
       "stats": {
         "critters": 43,
-        "deaths": 27,
+        "deaths": 30,
         "drinks": 97,
-        "flights": 58,
+        "flights": 61,
         "food": 49,
         "health_potions": 17,
         "hearths": 18,
-        "killing_blows": 2070,
-        "mobs": 2565,
-        "quests": 264
+        "killing_blows": 2104,
+        "mobs": 2601,
+        "quests": 272
       },
-      "xp": 37819
+      "xp": 1305
     },
     "eu:palad%C3%ADrne-mageshard": {
       "achievements": {
@@ -36505,7 +36506,23 @@
     ]
   },
   "daily_digest": {
-    "items": {},
+    "items": {
+      "eu:ogmar-donnerhammer": {
+        "c": {
+          "name": "Ogmar",
+          "region": "eu",
+          "surname": "Donnerhammer"
+        },
+        "lines": [
+          "🛠️ **Angeln** auf 150",
+          "🛠️ **Kürschnerei** auf 225"
+        ],
+        "snap": {
+          "class": "Shaman",
+          "level": 33
+        }
+      }
+    },
     "last": "2026-12-01"
   },
   "de_names": {
@@ -40081,7 +40098,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1796156533,
+  "saved_at": 1796157969,
   "weekly": {
     "baseline": {
       "eu:aldric-crowood": {
