@@ -7526,11 +7526,11 @@
       },
       "avatar": "https://render.worldofwarcraft.com/forever-eu/character/148/12731796-avatar.jpg",
       "best_item": {
-        "id": 6459,
+        "id": 250528,
         "ilvl": null,
-        "name": "Savage Trodders",
+        "name": "Veteran's Silvered Chain Helm",
         "quality": "RARE",
-        "slot": "Feet"
+        "slot": "Head"
       },
       "boss_kills": {
         "15027": {
@@ -7556,6 +7556,14 @@
           "name": "Subterranean Cape",
           "quality": "RARE"
         },
+        "250524": {
+          "name": "Guard's Silvered Chain Leggings",
+          "quality": "RARE"
+        },
+        "250528": {
+          "name": "Veteran's Silvered Chain Helm",
+          "quality": "RARE"
+        },
         "6459": {
           "name": "Savage Trodders",
           "quality": "RARE"
@@ -7563,14 +7571,15 @@
       },
       "ilvl": null,
       "last_explored": "The Barrens",
-      "last_login": 1796114656000,
-      "level": 25,
+      "last_login": 1796122002000,
+      "level": 26,
       "level_at": {
         "24": 1795983333,
-        "25": 1796057671
+        "25": 1796057671,
+        "26": 1796122614
       },
       "professions": {
-        "Blacksmithing": 153,
+        "Blacksmithing": 154,
         "Cooking": 150,
         "First Aid": 31,
         "Fishing": 1,
@@ -7813,6 +7822,14 @@
             "name": "Acolyte's Chain Leggings"
           },
           {
+            "id": 54736,
+            "name": "Guard's Silvered Chain Leggings"
+          },
+          {
+            "id": 54740,
+            "name": "Veteran's Silvered Chain Helm"
+          },
+          {
             "id": 54212,
             "name": "Copper Rod"
           },
@@ -7929,6 +7946,11 @@
           "raw": 3717,
           "tier": 4
         },
+        "Durotar Supply and Logistics": {
+          "name": "Neutral",
+          "raw": 2000,
+          "tier": 3
+        },
         "Earthen Ring": {
           "name": "Neutral",
           "raw": 600,
@@ -7984,15 +8006,15 @@
       "stats": {
         "critters": 58,
         "deaths": 28,
-        "flights": 65,
+        "flights": 67,
         "food": 32,
         "health_potions": 14,
-        "hearths": 41,
-        "killing_blows": 2081,
-        "mobs": 4006,
-        "quests": 199
+        "hearths": 42,
+        "killing_blows": 2328,
+        "mobs": 4250,
+        "quests": 200
       },
-      "xp": 33488
+      "xp": 138
     },
     "eu:devastator-vane": {
       "achievements": {
@@ -36738,6 +36760,7 @@
     "Cadet Belt": "Kadettengürtel",
     "Cadet Leggings": "Kadettengamaschen",
     "Cadet Leggings of Strength": "Kadettengamaschen der Stärke",
+    "Cadet's Bow": "Kadettenbogen",
     "Calico Cloak": "Kattunumhang",
     "Call of Flame": "Ruf der Flamme",
     "Camouflaged Tunic": "Tarntunika",
@@ -36803,6 +36826,7 @@
     "Cloud of Chained Essence": "Wolke der angeketteten Essenz",
     "Coal Miner Boots": "Kohlebergarbeiter Stiefel",
     "Cobalt Legguards": "Kobaltblaue Beinschützer",
+    "Cobalt Ring of the Monkey": "Kobaltring des Affen",
     "Cobrahn's Grasp": "Kobrahns Griff",
     "Cold Blood": "Kaltblütigkeit",
     "Cold Steel Gauntlets": "Kaltstahlstulpen",
@@ -37325,6 +37349,7 @@
     "Grunt's Pauldrons of Stamina": "Grunzerschulterstücke der Ausdauer",
     "Guard's Chain Belt": "Kettengürtel des Gardisten",
     "Guard's Gloves": "Handschuhe des Gardisten",
+    "Guard's Silvered Chain Leggings": "Versilberte Kettengamaschen des Gardisten",
     "Guard's Silvered Chain Shirt": "Versilbertes Kettenhemd des Gardisten",
     "Guarded": "Bewacht",
     "Guardian Gloves": "Wächterhandschuhe",
@@ -38210,6 +38235,7 @@
     "Sparkleshell Mantle": "Spiegelpanzermantel",
     "Spearing Strike": "Aufspießender Stoß",
     "Spectral Necklace of Stamina": "Spektralhalskette der Ausdauer",
+    "Spectral Necklace of the Bear": "Spektralhalskette des Bären",
     "Spectral Necklace of the Eagle": "Spektralhalskette des Adlers",
     "Spell Damage": "Zauberschaden",
     "Spell Damage Vs Elementals": "Zauberschaden gegen Elementare",
@@ -39358,7 +39384,7 @@
       {
         "class": null,
         "guild": true,
-        "level": 59,
+        "level": 60,
         "name": "Baumora",
         "rank": 5,
         "region": "eu",
@@ -39439,7 +39465,7 @@
       {
         "class": null,
         "guild": true,
-        "level": 51,
+        "level": 52,
         "name": "Vlad",
         "rank": 5,
         "region": "eu",
@@ -39493,7 +39519,7 @@
       {
         "class": null,
         "guild": true,
-        "level": 25,
+        "level": 26,
         "name": "Dawnbringer",
         "rank": 6,
         "region": "eu",
@@ -39790,7 +39816,7 @@
       {
         "class": null,
         "guild": true,
-        "level": 31,
+        "level": 32,
         "name": "Ogmar",
         "rank": 5,
         "region": "eu",
@@ -39952,7 +39978,7 @@
       {
         "class": null,
         "guild": true,
-        "level": 17,
+        "level": 19,
         "name": "Gnom",
         "rank": 5,
         "region": "eu",
@@ -39979,7 +40005,7 @@
       {
         "class": null,
         "guild": true,
-        "level": 39,
+        "level": 40,
         "name": "Lethian",
         "rank": 6,
         "region": "eu",
@@ -39990,7 +40016,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1796121939,
+  "saved_at": 1796122616,
   "weekly": {
     "baseline": {
       "eu:aldric-crowood": {
