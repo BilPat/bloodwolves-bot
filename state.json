@@ -338,6 +338,10 @@
           "name": "Twilight Lord Girdle",
           "quality": "RARE"
         },
+        "274600": {
+          "name": "Berserker Shackles",
+          "quality": "RARE"
+        },
         "279842": {
           "name": "Battle Spaulders",
           "quality": "RARE"
@@ -385,8 +389,8 @@
       },
       "ilvl": 29,
       "last_explored": "Silverpine Forest",
-      "last_login": 1796145832000,
-      "level": 40,
+      "last_login": 1796168702000,
+      "level": 41,
       "level_at": {
         "26": 1794866470,
         "27": 1794957233,
@@ -401,7 +405,8 @@
         "36": 1795841682,
         "37": 1795912769,
         "39": 1795999214,
-        "40": 1796080490
+        "40": 1796080490,
+        "41": 1796169332
       },
       "professions": {
         "Blacksmithing": 185,
@@ -810,17 +815,17 @@
         },
         "Bloodsail Buccaneers": {
           "name": "Hated",
-          "raw": -10250,
+          "raw": -11250,
           "tier": 0
         },
         "Booty Bay": {
           "name": "Neutral",
-          "raw": 1620,
+          "raw": 1995,
           "tier": 3
         },
         "Darkspear Trolls": {
           "name": "Friendly",
-          "raw": 8020,
+          "raw": 8420,
           "tier": 4
         },
         "Durotar Supply and Logistics": {
@@ -830,61 +835,66 @@
         },
         "Earthen Ring": {
           "name": "Neutral",
-          "raw": 900,
+          "raw": 1200,
           "tier": 3
         },
         "Everlook": {
           "name": "Neutral",
-          "raw": 1172,
+          "raw": 1422,
           "tier": 3
         },
         "Gadgetzan": {
           "name": "Neutral",
-          "raw": 1172,
+          "raw": 1422,
           "tier": 3
         },
         "Orgrimmar": {
-          "name": "Friendly",
-          "raw": 8838,
-          "tier": 4
+          "name": "Honored",
+          "raw": 9126,
+          "tier": 5
         },
         "Powderfuse": {
-          "name": "Neutral",
-          "raw": 1172,
-          "tier": 3
-        },
-        "Ratchet": {
           "name": "Neutral",
           "raw": 1397,
           "tier": 3
         },
+        "Ratchet": {
+          "name": "Neutral",
+          "raw": 1647,
+          "tier": 3
+        },
         "Thunder Bluff": {
           "name": "Friendly",
-          "raw": 7252,
+          "raw": 7390,
           "tier": 4
         },
         "Undercity": {
           "name": "Honored",
-          "raw": 20770,
+          "raw": 20907,
           "tier": 5
+        },
+        "Windshapers": {
+          "name": "Neutral",
+          "raw": 0,
+          "tier": 3
         }
       },
       "spec": "Protection",
       "stats": {
-        "critters": 75,
-        "deaths": 38,
-        "drinks": 135,
-        "flights": 69,
+        "critters": 110,
+        "deaths": 41,
+        "drinks": 146,
+        "flights": 71,
         "food": 12,
         "health_potions": 24,
         "hearths": 34,
         "honorable_kills": 6,
-        "killing_blows": 2991,
+        "killing_blows": 3067,
         "mana_potions": 10,
-        "mobs": 6659,
-        "quests": 339
+        "mobs": 6995,
+        "quests": 346
       },
-      "xp": 27034
+      "xp": 2307
     },
     "eu:anna-graufuss": {
       "achievements": {
@@ -36567,6 +36577,20 @@
   },
   "daily_digest": {
     "items": {
+      "eu:alto-belli": {
+        "c": {
+          "name": "Alto",
+          "region": "eu",
+          "surname": "Belli"
+        },
+        "lines": [
+          "🤝 **Wohlwollend** bei Orgrimmar"
+        ],
+        "snap": {
+          "class": "Paladin",
+          "level": 41
+        }
+      },
       "eu:ogmar-donnerhammer": {
         "c": {
           "name": "Ogmar",
@@ -36780,6 +36804,7 @@
     "Benediction": "Segnung",
     "Benevolence": "Güte",
     "Bent Large Shield": "Gebogener großer Schild",
+    "Berserker Shackles": "Berserkerfesseln",
     "Berylline Pads": "Beryllpolster",
     "Bestial Swiftness": "Erhöhte Tiergeschwindigkeit",
     "Beverages consumed": "Getränke verbraucht",
@@ -37309,6 +37334,7 @@
     "Felbough Arm": "Teufelsastwaffe",
     "Feline Mantle": "Felinen-Mantel",
     "Female": "Weiblich",
+    "Fen Ring of the Beast": "Moorring der Bestie",
     "Fen Ring of the Tiger": "Moorring des Tigers",
     "Fenrus' Hide": "Fenrus' Balg",
     "Feral Bindings of Nature's Wrath": "Wild-Bindungen des Naturzorns",
@@ -40191,7 +40217,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1796168516,
+  "saved_at": 1796169333,
   "weekly": {
     "baseline": {
       "eu:aldric-crowood": {
