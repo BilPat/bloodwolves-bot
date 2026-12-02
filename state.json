@@ -21463,7 +21463,7 @@
       },
       "ilvl": null,
       "last_explored": "Thousand Needles",
-      "last_login": 1796209510000,
+      "last_login": 1796212869000,
       "level": 42,
       "level_at": {
         "39": 1796080490,
@@ -21892,7 +21892,7 @@
         "flights": 94,
         "food": 61,
         "health_potions": 38,
-        "hearths": 24,
+        "hearths": 25,
         "honorable_kills": 1,
         "killing_blows": 3099,
         "mobs": 4702,
@@ -24726,7 +24726,7 @@
       },
       "ilvl": 15,
       "last_explored": "Thousand Needles",
-      "last_login": 1796207936000,
+      "last_login": 1796213601000,
       "level": 33,
       "level_at": {
         "15": 1794866470,
@@ -24751,7 +24751,7 @@
         "Cooking": 64,
         "First Aid": 46,
         "Fishing": 152,
-        "Mining": 53,
+        "Mining": 70,
         "Skinning": 225
       },
       "race": "Orc",
@@ -24825,12 +24825,24 @@
         ],
         "Mining": [
           {
-            "id": 1569,
+            "id": 1848,
+            "name": "Smelt Tin"
+          },
+          {
+            "id": 1570,
             "name": "Mining"
+          },
+          {
+            "id": 1600,
+            "name": "Smelt Bronze"
           },
           {
             "id": 3324,
             "name": "Smelt Copper"
+          },
+          {
+            "id": 52643,
+            "name": "Lodestone"
           }
         ],
         "Skinning": [
@@ -24848,6 +24860,11 @@
         "Booty Bay": {
           "name": "Neutral",
           "raw": 2521,
+          "tier": 3
+        },
+        "Darkspear Raiders": {
+          "name": "Neutral",
+          "raw": 0,
           "tier": 3
         },
         "Darkspear Trolls": {
@@ -40368,7 +40385,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1796212625,
+  "saved_at": 1796214570,
   "weekly": {
     "baseline": {
       "eu:aldric-crowood": {
