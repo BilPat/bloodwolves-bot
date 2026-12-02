@@ -17057,6 +17057,7 @@
         "62018": "Journeyman Enchanter",
         "62028": "Journeyman Tailor",
         "62031": "Novice Spelunker",
+        "62032": "Experienced Spelunker",
         "736": "Explore Mulgore",
         "769": "Explore Silverpine Forest",
         "855": "Explore Moonglade"
@@ -17072,7 +17073,7 @@
       "boss_kills": {
         "1092": {
           "boss": "Archmage Arugal",
-          "count": 1,
+          "count": 3,
           "instance": "Shadowfang Keep"
         },
         "15027": {
@@ -17115,6 +17116,10 @@
           "name": "Totemic Leather Tunic",
           "quality": "RARE"
         },
+        "252503": {
+          "name": "Wisdom's Leather Pants",
+          "quality": "RARE"
+        },
         "4253": {
           "name": "Toughened Leather Gloves",
           "quality": "RARE"
@@ -17127,8 +17132,16 @@
           "name": "Serpent's Shoulders",
           "quality": "RARE"
         },
+        "6319": {
+          "name": "Girdle of the Blindwatcher",
+          "quality": "RARE"
+        },
         "6340": {
           "name": "Fenrus' Hide",
+          "quality": "RARE"
+        },
+        "6414": {
+          "name": "Seal of Sylvanas",
           "quality": "RARE"
         },
         "6449": {
@@ -17138,23 +17151,28 @@
         "6468": {
           "name": "Deviate Scale Belt",
           "quality": "RARE"
+        },
+        "6505": {
+          "name": "Crescent Staff",
+          "quality": "RARE"
         }
       },
       "ilvl": null,
       "last_explored": "Mulgore",
-      "last_login": 1796033022000,
-      "level": 23,
+      "last_login": 1796231319000,
+      "level": 24,
       "level_at": {
         "20": 1795912769,
         "22": 1795952373,
-        "23": 1795956938
+        "23": 1795956938,
+        "24": 1796231919
       },
       "professions": {
         "Cooking": 72,
         "First Aid": 80,
         "Fishing": 16,
-        "Leatherworking": 120,
-        "Skinning": 171
+        "Leatherworking": 126,
+        "Skinning": 182
       },
       "race": "Tauren",
       "raids": {},
@@ -17311,6 +17329,10 @@
             "name": "Embossed Leather Pants"
           },
           {
+            "id": 2168,
+            "name": "Hillman's Cloak"
+          },
+          {
             "id": 2170,
             "name": "Fine Leather Tunic"
           },
@@ -17347,6 +17369,14 @@
             "name": "Fletcher's Gloves"
           },
           {
+            "id": 5047,
+            "name": "Heavy Quiver"
+          },
+          {
+            "id": 5048,
+            "name": "Heavy Leather Ammo Pouch"
+          },
+          {
             "id": 2172,
             "name": "Fine Leather Belt"
           },
@@ -17375,12 +17405,24 @@
             "name": "Cured Medium Hide"
           },
           {
+            "id": 2197,
+            "name": "Cured Heavy Hide"
+          },
+          {
+            "id": 2199,
+            "name": "Heavy Armor Kit"
+          },
+          {
             "id": 3343,
             "name": "Kodo Hide Bag"
           },
           {
             "id": 11756,
             "name": "Medium Leather"
+          },
+          {
+            "id": 11757,
+            "name": "Heavy Leather"
           },
           {
             "id": 4156,
@@ -17407,8 +17449,16 @@
             "name": "Totemic Leather Hood"
           },
           {
+            "id": 55171,
+            "name": "Wisdom's Leather Pants"
+          },
+          {
             "id": 55174,
             "name": "Defender's Leather Pants"
+          },
+          {
+            "id": 55176,
+            "name": "Brawler's Leather Pants"
           },
           {
             "id": 55184,
@@ -17458,7 +17508,7 @@
         },
         "Darkspear Trolls": {
           "name": "Friendly",
-          "raw": 3957,
+          "raw": 4034,
           "tier": 4
         },
         "Durotar Supply and Logistics": {
@@ -17478,7 +17528,7 @@
         },
         "Orgrimmar": {
           "name": "Friendly",
-          "raw": 4970,
+          "raw": 5046,
           "tier": 4
         },
         "Powderfuse": {
@@ -17493,29 +17543,29 @@
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 10180,
+          "raw": 10256,
           "tier": 5
         },
         "Undercity": {
           "name": "Neutral",
-          "raw": 2395,
+          "raw": 2701,
           "tier": 3
         }
       },
-      "spec": "Enhancement",
+      "spec": "Elemental Combat",
       "stats": {
-        "critters": 23,
+        "critters": 38,
         "deaths": 2,
-        "drinks": 21,
-        "flights": 16,
-        "food": 41,
+        "drinks": 35,
+        "flights": 17,
+        "food": 46,
         "health_potions": 17,
-        "hearths": 10,
-        "killing_blows": 1112,
-        "mobs": 1579,
-        "quests": 132
+        "hearths": 11,
+        "killing_blows": 1149,
+        "mobs": 1811,
+        "quests": 134
       },
-      "xp": 3706
+      "xp": 8489
     },
     "eu:keta-f%C3%A4se": {
       "achievements": {
@@ -36847,6 +36897,20 @@
           "level": 21
         }
       },
+      "eu:kaya-dawnspirit": {
+        "c": {
+          "name": "Kaya",
+          "region": "eu",
+          "surname": "Dawnspirit"
+        },
+        "lines": [
+          "🎖️ [Experienced Spelunker](https://www.wowhead.com/forever/de/achievement=62032)"
+        ],
+        "snap": {
+          "class": "Shaman",
+          "level": 24
+        }
+      },
       "eu:khaladin-ronen": {
         "c": {
           "name": "Khaladin",
@@ -37242,6 +37306,7 @@
     "Catacomb Cloak": "Katakombenumhang",
     "Cauldron Stirrer": "Kesselrührer",
     "Cavedweller Bracers": "Höhlenbewohner-Armschienen",
+    "Cedar Walking Stick": "Zedernholz-Wanderstecken",
     "Celestial Orb": "Himmlische Kugel",
     "Celestial Pauldrons of the Elder": "Himmlische Schulterstücke des Ältesten",
     "Cenarion Circle": "Zirkel des Cenarius",
@@ -37757,6 +37822,7 @@
     "Giantstone Medallion": "Riesensteinmedallion",
     "Gift of Nature": "Geschenk der Natur",
     "Girdle of Extracted Answers": "Gurt der entrissenen Antworten",
+    "Girdle of the Blindwatcher": "Gurt des Blindsehers",
     "Glimmering Mail Girdle": "Gleißender Panzergurt",
     "Glinteye Slippers": "Glanzaugenpantoffeln",
     "Glistening Stompers": "Glitzernde Stampfer",
@@ -37902,7 +37968,9 @@
     "Hidden Belt": "Versteckter Gürtel",
     "Hidden Boots": "Versteckte Stiefel",
     "Hidden Bracers": "Versteckte Armschienen",
+    "Hidden Chestpiece": "Versteckter Brustharnisch",
     "Hidden Cloak": "Versteckter Umhang",
+    "Hidden Gloves": "Versteckte Handschuhe",
     "Hidden Helm": "Versteckter Helm",
     "Hidden Shirt": "Verstecktes Hemd",
     "Hidden Shoulder": "Versteckte Schulter",
@@ -38344,6 +38412,7 @@
     "Primal Bite": "Urtümlicher Biss",
     "Primal Boots": "Urzeitliche Stiefel",
     "Primitive Hand Blade": "Primitive Handklinge",
+    "Primitive Kilt": "Primitiver Kilt",
     "Primitive Mantle": "Primitiver Mantel",
     "Primitive Walking Stick": "Primitiver Wanderstecken",
     "Princess Theradras": "Prinzessin Theradras",
@@ -38458,6 +38527,7 @@
     "Retribution": "Vergeltung",
     "Revelosh's Spaulders of the Eagle": "Reveloshs Schiftung des Adlers",
     "Revenant Gauntlets of the Beast": "Klagegeiststulpen der Bestie",
+    "Reverberation": "Nachklingen",
     "Revered": "Respektvoll",
     "Reverence": "Andacht",
     "Revived by druids": "Von Druiden wiederbelebt",
@@ -39072,6 +39142,7 @@
     "Windsong Drape": "Windsongtuch",
     "Windswept Slippers": "Windgepeitschte Pantoffeln",
     "Wingblade": "Flügelklinge",
+    "Wisdom's Leather Pants": "Lederhose der Weisheit",
     "Witch's Finger": "Hexenfinger",
     "Witchdoctor's Dress": "Kleid des Hexendoktors",
     "Witherbite Bracers": "Welkbissarmschienen",
@@ -39247,8 +39318,8 @@
     }
   },
   "group_board": {
-    "last": "2026-12-01",
-    "message_id": "1577373784661303417"
+    "last": "2026-12-02",
+    "message_id": "1577735772662931582"
   },
   "officer_board": {
     "message_ids": [
@@ -40511,7 +40582,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1796230736,
+  "saved_at": 1796231921,
   "weekly": {
     "baseline": {
       "eu:aldric-crowood": {
