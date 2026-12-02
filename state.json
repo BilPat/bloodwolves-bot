@@ -3355,6 +3355,11 @@
           "count": 1,
           "instance": "Wailing Caverns"
         },
+        "15030": {
+          "boss": "Darkmaster Gandling",
+          "count": 2,
+          "instance": "Scholomance"
+        },
         "15031": {
           "boss": "Baron Rivendare",
           "count": 3,
@@ -3476,6 +3481,10 @@
           "name": "Hands of the Exalted Herald",
           "quality": "RARE"
         },
+        "13096": {
+          "name": "Band of the Hierophant",
+          "quality": "RARE"
+        },
         "13111": {
           "name": "Sandals of the Insurgent",
           "quality": "RARE"
@@ -3572,6 +3581,10 @@
           "name": "Purified Ring",
           "quality": "RARE"
         },
+        "272407": {
+          "name": "Blessed Band of Light",
+          "quality": "RARE"
+        },
         "273643": {
           "name": "Worgenbane Talisman",
           "quality": "RARE"
@@ -3651,7 +3664,7 @@
       },
       "ilvl": 50,
       "last_explored": "Thousand Needles",
-      "last_login": 1796198465000,
+      "last_login": 1796243317000,
       "level": 60,
       "level_at": {
         "38": 1794866470,
@@ -4283,9 +4296,9 @@
       },
       "reputations": {
         "Argent Dawn": {
-          "name": "Friendly",
-          "raw": 7199,
-          "tier": 4
+          "name": "Honored",
+          "raw": 13176,
+          "tier": 5
         },
         "Barkskin Burrow": {
           "name": "Hostile",
@@ -4294,7 +4307,7 @@
         },
         "Bloodsail Buccaneers": {
           "name": "Hated",
-          "raw": -10250,
+          "raw": -11000,
           "tier": 0
         },
         "Bolder'ok Clan": {
@@ -4304,7 +4317,7 @@
         },
         "Booty Bay": {
           "name": "Friendly",
-          "raw": 5278,
+          "raw": 5428,
           "tier": 4
         },
         "Cenarion Circle": {
@@ -4314,7 +4327,7 @@
         },
         "Darkspear Trolls": {
           "name": "Friendly",
-          "raw": 8171,
+          "raw": 8173,
           "tier": 4
         },
         "Earthen Ring": {
@@ -4324,12 +4337,12 @@
         },
         "Everlook": {
           "name": "Friendly",
-          "raw": 4828,
+          "raw": 4903,
           "tier": 4
         },
         "Gadgetzan": {
           "name": "Friendly",
-          "raw": 6518,
+          "raw": 6593,
           "tier": 4
         },
         "Nightclaw Druids": {
@@ -4339,17 +4352,17 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 10095,
+          "raw": 10097,
           "tier": 5
         },
         "Powderfuse": {
           "name": "Friendly",
-          "raw": 5776,
+          "raw": 5851,
           "tier": 4
         },
         "Ratchet": {
           "name": "Friendly",
-          "raw": 5769,
+          "raw": 5844,
           "tier": 4
         },
         "Shen'dralar": {
@@ -4364,7 +4377,7 @@
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 11057,
+          "raw": 11067,
           "tier": 5
         },
         "Timbermaw Hold": {
@@ -4374,7 +4387,7 @@
         },
         "Undercity": {
           "name": "Honored",
-          "raw": 9056,
+          "raw": 9058,
           "tier": 5
         },
         "Windshapers": {
@@ -4385,17 +4398,17 @@
       },
       "spec": "Restoration",
       "stats": {
-        "critters": 567,
-        "deaths": 93,
-        "drinks": 1214,
-        "flights": 169,
-        "food": 253,
-        "health_potions": 68,
-        "hearths": 55,
-        "killing_blows": 4164,
-        "mana_potions": 49,
-        "mobs": 21376,
-        "quests": 611
+        "critters": 850,
+        "deaths": 104,
+        "drinks": 1307,
+        "flights": 180,
+        "food": 257,
+        "health_potions": 77,
+        "hearths": 58,
+        "killing_blows": 4485,
+        "mana_potions": 52,
+        "mobs": 23233,
+        "quests": 616
       },
       "xp": 0
     },
@@ -8534,7 +8547,7 @@
       },
       "ilvl": 25,
       "last_explored": "Hillsbrad Foothills",
-      "last_login": 1796217906000,
+      "last_login": 1796243783000,
       "level": 35,
       "level_at": {
         "22": 1794866470,
@@ -9430,14 +9443,14 @@
       "stats": {
         "critters": 39,
         "deaths": 134,
-        "drinks": 227,
-        "flights": 161,
+        "drinks": 228,
+        "flights": 165,
         "food": 176,
         "health_potions": 16,
-        "hearths": 101,
-        "killing_blows": 1830,
+        "hearths": 104,
+        "killing_blows": 1848,
         "mana_potions": 69,
-        "mobs": 4556,
+        "mobs": 4574,
         "quests": 261
       },
       "xp": 29620
@@ -9468,7 +9481,7 @@
       "gear": {},
       "ilvl": 3,
       "last_explored": "Hillsbrad Foothills",
-      "last_login": 1796194635000,
+      "last_login": 1796243868000,
       "level": 10,
       "level_at": {
         "10": 1795051505
@@ -36895,7 +36908,22 @@
     ]
   },
   "daily_digest": {
-    "items": {},
+    "items": {
+      "eu:baumora-axiom": {
+        "c": {
+          "name": "Baumora",
+          "region": "eu",
+          "surname": "Axiom"
+        },
+        "lines": [
+          "🤝 **Wohlwollend** bei Argentumdämmerung"
+        ],
+        "snap": {
+          "class": "Druid",
+          "level": 60
+        }
+      }
+    },
     "last": "2026-12-02"
   },
   "de_names": {
@@ -37004,6 +37032,7 @@
     "Band of Crimson Light": "Ring des purpurroten Lichts",
     "Band of Purification": "Band der Läuterung",
     "Band of the Fist": "Band der Faust",
+    "Band of the Hierophant": "Hierophanten-Band",
     "Band of the Undercity": "Band von Undercity",
     "Bandage used most": "Am häufigsten angelegter Verband",
     "Bandages used": "Angelegte Verbände",
@@ -37103,6 +37132,7 @@
     "Blazing Wand": "Loderflammenzauberstab",
     "Bleak Howler Armguards": "Armschützer des kahlen Heulers",
     "Blemished Wooden Staff": "Verunstalteter Holzstab",
+    "Blessed Band of Light": "Gesegnetes Band des Lichts",
     "Blessing of Kalimdor": "Segen von Kalimdor",
     "Blight Gloves": "Seuchenhandschuhe",
     "Blightleaf Rope": "Seuchenblattseil",
@@ -37342,6 +37372,8 @@
     "Dark Leather Shoulders": "Dunkle Lederschultern",
     "Dark Leather Tunic": "Dunkle Ledertunika",
     "Dark Ritual Leggings": "Dunkle Ritualgamaschen",
+    "Darkmaster Gandling": "Dunkelmeister Gandling",
+    "Darkmaster Gandling kills (Scholomance)": "Siege über Dunkelmeister Gandling (Scholomance)",
     "Darkmist Cape of the Beast": "Graunebelcape der Bestie",
     "Darkmoon Faire": "Dunkelmond-Jahrmarkt",
     "Darkspear Islands Honorable Kills": "Ehrenhafte Siege auf den Darkspear-Inseln",
@@ -39146,6 +39178,9 @@
         "Razorfen Kraul": "eu:krakmor-ci%C3%B3rdan",
         "Ruins of Lordaeron": "eu:krakmor-ci%C3%B3rdan",
         "Scarlet Monastery: Cathedral": "eu:krakmor-ci%C3%B3rdan",
+        "Scholomance": [
+          "eu:baumora-axiom"
+        ],
         "Shadowfang Keep": "eu:krakmor-ci%C3%B3rdan",
         "Stratholme: Service Gate": [
           "eu:baumora-axiom"
@@ -39169,7 +39204,16 @@
       },
       "raid": {}
     },
-    "firsts_pending": {},
+    "firsts_pending": {
+      "dungeon|Scholomance": {
+        "keys": [
+          "eu:baumora-axiom"
+        ],
+        "kind": "dungeon",
+        "since": 1796244218,
+        "what": "Scholomance"
+      }
+    },
     "firsts_reposted": [],
     "milestone_order": {
       "20": [
@@ -40501,7 +40545,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1796242911,
+  "saved_at": 1796244220,
   "weekly": {
     "baseline": {
       "eu:aldric-crowood": {
