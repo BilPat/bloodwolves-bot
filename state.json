@@ -389,7 +389,7 @@
       },
       "ilvl": 29,
       "last_explored": "Silverpine Forest",
-      "last_login": 1796168702000,
+      "last_login": 1796204352000,
       "level": 41,
       "level_at": {
         "26": 1794866470,
@@ -409,9 +409,9 @@
         "41": 1796169332
       },
       "professions": {
-        "Blacksmithing": 185,
+        "Blacksmithing": 200,
         "Cooking": 12,
-        "Mining": 212
+        "Mining": 213
       },
       "race": "Undead",
       "raids": {},
@@ -516,6 +516,10 @@
           {
             "id": 1868,
             "name": "Heavy Grinding Stone"
+          },
+          {
+            "id": 5319,
+            "name": "Steel Plate Helm"
           },
           {
             "id": 6636,
@@ -718,6 +722,10 @@
             "name": "Veteran's Silvered Chain Helm"
           },
           {
+            "id": 54758,
+            "name": "Officer's Boots"
+          },
+          {
             "id": 54768,
             "name": "Officer's Belt"
           },
@@ -825,7 +833,7 @@
         },
         "Darkspear Trolls": {
           "name": "Friendly",
-          "raw": 8420,
+          "raw": 8607,
           "tier": 4
         },
         "Durotar Supply and Logistics": {
@@ -850,7 +858,7 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 9126,
+          "raw": 9257,
           "tier": 5
         },
         "Powderfuse": {
@@ -865,18 +873,13 @@
         },
         "Thunder Bluff": {
           "name": "Friendly",
-          "raw": 7390,
+          "raw": 7521,
           "tier": 4
         },
         "Undercity": {
           "name": "Honored",
-          "raw": 20907,
+          "raw": 20982,
           "tier": 5
-        },
-        "Windshapers": {
-          "name": "Neutral",
-          "raw": 0,
-          "tier": 3
         }
       },
       "spec": "Protection",
@@ -884,17 +887,17 @@
         "critters": 110,
         "deaths": 41,
         "drinks": 146,
-        "flights": 71,
+        "flights": 74,
         "food": 12,
         "health_potions": 24,
-        "hearths": 34,
+        "hearths": 35,
         "honorable_kills": 6,
-        "killing_blows": 3067,
+        "killing_blows": 3068,
         "mana_potions": 10,
-        "mobs": 6995,
-        "quests": 346
+        "mobs": 6996,
+        "quests": 349
       },
-      "xp": 2307
+      "xp": 7786
     },
     "eu:anna-graufuss": {
       "achievements": {
@@ -22496,7 +22499,9 @@
       "xp": 16576
     },
     "eu:lotiph-banane": {
-      "achievements": {},
+      "achievements": {
+        "728": "Explore Durotar"
+      },
       "avatar": "https://render.worldofwarcraft.com/forever-eu/character/135/145839751-avatar.jpg",
       "best_item": {
         "id": 271205,
@@ -22539,8 +22544,8 @@
         }
       },
       "ilvl": null,
-      "last_explored": null,
-      "last_login": 1796051431000,
+      "last_explored": "Durotar",
+      "last_login": 1796204092000,
       "level": 19,
       "level_at": {
         "16": 1795999214,
@@ -22629,27 +22634,22 @@
         },
         "Darkspear Trolls": {
           "name": "Neutral",
-          "raw": 2722,
+          "raw": 2747,
           "tier": 3
         },
         "Orgrimmar": {
           "name": "Friendly",
-          "raw": 3060,
+          "raw": 3160,
           "tier": 4
-        },
-        "The Defilers": {
-          "name": "Neutral",
-          "raw": 0,
-          "tier": 3
         },
         "Thunder Bluff": {
           "name": "Neutral",
-          "raw": 1222,
+          "raw": 1247,
           "tier": 3
         },
         "Undercity": {
           "name": "Honored",
-          "raw": 11512,
+          "raw": 11537,
           "tier": 5
         }
       },
@@ -22662,11 +22662,11 @@
         "food": 23,
         "health_potions": 3,
         "hearths": 8,
-        "killing_blows": 766,
-        "mobs": 1434,
-        "quests": 125
+        "killing_blows": 779,
+        "mobs": 1448,
+        "quests": 126
       },
-      "xp": 18872
+      "xp": 20441
     },
     "eu:mamulo-sham%C3%A4sich": {
       "achievements": {
@@ -36699,6 +36699,20 @@
           "level": 39
         }
       },
+      "eu:lotiph-banane": {
+        "c": {
+          "name": "Lotiph",
+          "region": "eu",
+          "surname": "Banane"
+        },
+        "lines": [
+          "🎖️ [Erkundet Durotar](https://www.wowhead.com/forever/de/achievement=728)"
+        ],
+        "snap": {
+          "class": "Paladin",
+          "level": 19
+        }
+      },
       "eu:ogmar-donnerhammer": {
         "c": {
           "name": "Ogmar",
@@ -40325,7 +40339,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1796203380,
+  "saved_at": 1796204899,
   "weekly": {
     "baseline": {
       "eu:aldric-crowood": {
