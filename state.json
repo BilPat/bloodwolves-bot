@@ -14481,11 +14481,11 @@
       },
       "avatar": "https://render.worldofwarcraft.com/forever-eu/character/149/143941525-avatar.jpg",
       "best_item": {
-        "id": 14147,
+        "id": 250492,
         "ilvl": null,
-        "name": "Cavedweller Bracers",
+        "name": "Crusader's Chain Shirt",
         "quality": "RARE",
-        "slot": "Wrist"
+        "slot": "Chest"
       },
       "boss_kills": {
         "15027": {
@@ -14505,26 +14505,31 @@
         "15424": {
           "name": "Axe of Orgrimmar",
           "quality": "RARE"
+        },
+        "250492": {
+          "name": "Crusader's Chain Shirt",
+          "quality": "RARE"
         }
       },
       "ilvl": null,
       "last_explored": null,
-      "last_login": 1796165346000,
-      "level": 20,
+      "last_login": 1796215971000,
+      "level": 21,
       "level_at": {
         "14": 1795904001,
         "15": 1795906481,
         "16": 1795992910,
         "17": 1796034571,
         "19": 1796124039,
-        "20": 1796167069
+        "20": 1796167069,
+        "21": 1796215989
       },
       "professions": {
-        "Blacksmithing": 79,
+        "Blacksmithing": 98,
         "Cooking": 21,
-        "First Aid": 60,
+        "First Aid": 87,
         "Fishing": 31,
-        "Mining": 83
+        "Mining": 105
       },
       "race": "Undead",
       "raids": {},
@@ -14539,8 +14544,16 @@
             "name": "Rough Grinding Stone"
           },
           {
+            "id": 1858,
+            "name": "Runed Copper Gauntlets"
+          },
+          {
             "id": 1861,
             "name": "Coarse Grinding Stone"
+          },
+          {
+            "id": 1862,
+            "name": "Rough Bronze Shoulders"
           },
           {
             "id": 6636,
@@ -14553,6 +14566,22 @@
           {
             "id": 1634,
             "name": "Copper Bracers"
+          },
+          {
+            "id": 1635,
+            "name": "Runed Copper Bracers"
+          },
+          {
+            "id": 1636,
+            "name": "Coarse Sharpening Stone"
+          },
+          {
+            "id": 1642,
+            "name": "Patterned Bronze Bracers"
+          },
+          {
+            "id": 54704,
+            "name": "Crusader's Chain Shirt"
           },
           {
             "id": 54212,
@@ -14632,12 +14661,12 @@
         },
         "Booty Bay": {
           "name": "Neutral",
-          "raw": 1461,
+          "raw": 1815,
           "tier": 3
         },
         "Darkspear Trolls": {
           "name": "Friendly",
-          "raw": 3360,
+          "raw": 3707,
           "tier": 4
         },
         "Durotar Supply and Logistics": {
@@ -14645,56 +14674,62 @@
           "raw": 2000,
           "tier": 3
         },
+        "Earthen Ring": {
+          "name": "Neutral",
+          "raw": 200,
+          "tier": 3
+        },
         "Everlook": {
           "name": "Neutral",
-          "raw": 1461,
+          "raw": 1815,
           "tier": 3
         },
         "Gadgetzan": {
           "name": "Neutral",
-          "raw": 1461,
+          "raw": 1815,
           "tier": 3
         },
         "Orgrimmar": {
           "name": "Friendly",
-          "raw": 4972,
+          "raw": 5545,
           "tier": 4
         },
         "Powderfuse": {
           "name": "Neutral",
-          "raw": 1461,
+          "raw": 1815,
           "tier": 3
         },
         "Ratchet": {
-          "name": "Neutral",
-          "raw": 2423,
-          "tier": 3
+          "name": "Friendly",
+          "raw": 3130,
+          "tier": 4
         },
         "Thunder Bluff": {
           "name": "Neutral",
-          "raw": 2103,
+          "raw": 2601,
           "tier": 3
         },
         "Undercity": {
           "name": "Honored",
-          "raw": 12168,
+          "raw": 12928,
           "tier": 5
         }
       },
       "spec": "Retribution",
       "stats": {
-        "critters": 13,
-        "deaths": 6,
+        "critters": 14,
+        "deaths": 8,
         "drinks": 8,
-        "flights": 8,
-        "food": 9,
-        "health_potions": 5,
-        "hearths": 7,
-        "killing_blows": 802,
-        "mobs": 1221,
-        "quests": 164
+        "flights": 14,
+        "food": 15,
+        "health_potions": 8,
+        "hearths": 9,
+        "killing_blows": 1021,
+        "mana_potions": 1,
+        "mobs": 1571,
+        "quests": 188
       },
-      "xp": 10068
+      "xp": 22510
     },
     "eu:h%C3%A4uptling-blutmacht": {
       "achievements": {
@@ -36728,6 +36763,20 @@
           "level": 60
         }
       },
+      "eu:gnom-brecher": {
+        "c": {
+          "name": "Gnom",
+          "region": "eu",
+          "surname": "Brecher"
+        },
+        "lines": [
+          "🛠️ **Erste Hilfe** auf 75"
+        ],
+        "snap": {
+          "class": "Paladin",
+          "level": 21
+        }
+      },
       "eu:khaladin-ronen": {
         "c": {
           "name": "Khaladin",
@@ -37025,6 +37074,7 @@
     "Bloodsnout Striker": "Blutschnauzenschläger",
     "Bloodspattered Gloves of Magic": "Blutbespritzte Handschuhe der Magie",
     "Bloodspattered Gloves of Power": "Blutbespritzte Handschuhe der Macht",
+    "Bloodspattered Gloves of the Bear": "Blutbespritzte Handschuhe des Bären",
     "Bloodspattered Gloves of the Boar": "Blutbespritzte Handschuhe des Ebers",
     "Bloodspattered Gloves of the Eagle": "Blutbespritzte Handschuhe des Adlers",
     "Bloodspattered Sash of the Owl": "Blutbespritzte Schärpe der Eule",
@@ -37222,6 +37272,7 @@
     "Crossbow": "Armbrust",
     "Cruelty": "Grausamkeit",
     "Crusader's Chain Leggings": "Kettengamaschen des Kreuzfahrers",
+    "Crusader's Chain Shirt": "Kettenhemd des Kreuzfahrers",
     "Crusader's Silvered Chain Leggings": "Versilberte Kettengamaschen des Kreuzfahrers",
     "Crustacean Boots": "Krustentier-Stiefel",
     "Cryptwalker Boots": "Gruftwandler-Stiefel",
@@ -40385,7 +40436,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1796214570,
+  "saved_at": 1796215991,
   "weekly": {
     "baseline": {
       "eu:aldric-crowood": {
