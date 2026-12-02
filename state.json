@@ -19294,6 +19294,11 @@
           "count": 1,
           "instance": "Wailing Caverns"
         },
+        "15030": {
+          "boss": "Darkmaster Gandling",
+          "count": 1,
+          "instance": "Scholomance"
+        },
         "6137": {
           "boss": "Aku'mai",
           "count": 2,
@@ -19497,7 +19502,7 @@
       },
       "ilvl": 53,
       "last_explored": "Feralas",
-      "last_login": 1796237145000,
+      "last_login": 1796249718000,
       "level": 60,
       "level_at": {
         "45": 1794866470,
@@ -19517,7 +19522,7 @@
         "Alchemy": 300,
         "Cooking": 300,
         "First Aid": 300,
-        "Fishing": 178,
+        "Fishing": 179,
         "Herbalism": 300
       },
       "race": "Tauren",
@@ -20065,7 +20070,7 @@
       "reputations": {
         "Argent Dawn": {
           "name": "Neutral",
-          "raw": 525,
+          "raw": 2427,
           "tier": 3
         },
         "Barkskin Burrow": {
@@ -20095,7 +20100,7 @@
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 14810,
+          "raw": 15012,
           "tier": 5
         },
         "Durotar Supply and Logistics": {
@@ -20120,7 +20125,7 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 19456,
+          "raw": 19658,
           "tier": 5
         },
         "Powderfuse": {
@@ -20135,34 +20140,34 @@
         },
         "Thunder Bluff": {
           "name": "Revered",
-          "raw": 23058,
+          "raw": 23261,
           "tier": 6
         },
         "Timbermaw Hold": {
           "name": "Friendly",
-          "raw": 3125,
+          "raw": 3225,
           "tier": 4
         },
         "Undercity": {
           "name": "Honored",
-          "raw": 16543,
+          "raw": 16903,
           "tier": 5
         }
       },
       "spec": "Feral Combat",
       "stats": {
-        "critters": 175,
+        "critters": 230,
         "deaths": 72,
-        "drinks": 313,
-        "flights": 318,
-        "food": 323,
-        "health_potions": 91,
-        "hearths": 79,
+        "drinks": 340,
+        "flights": 322,
+        "food": 326,
+        "health_potions": 92,
+        "hearths": 80,
         "honorable_kills": 1,
-        "killing_blows": 5739,
+        "killing_blows": 5769,
         "mana_potions": 10,
-        "mobs": 13533,
-        "quests": 912
+        "mobs": 13977,
+        "quests": 921
       },
       "xp": 0
     },
@@ -20967,7 +20972,7 @@
       },
       "ilvl": 32,
       "last_explored": "Thousand Needles",
-      "last_login": 1796246980000,
+      "last_login": 1796249433000,
       "level": 40,
       "level_at": {
         "24": 1794866470,
@@ -21523,14 +21528,14 @@
         "flights": 69,
         "food": 38,
         "health_potions": 52,
-        "hearths": 27,
+        "hearths": 28,
         "honorable_kills": 1,
-        "killing_blows": 2788,
+        "killing_blows": 2790,
         "mana_potions": 19,
-        "mobs": 5527,
+        "mobs": 5529,
         "quests": 320
       },
-      "xp": 9944
+      "xp": 10924
     },
     "eu:lethian-helvegen": {
       "achievements": {
@@ -33628,6 +33633,7 @@
     "us:aeri-moonglow": {
       "achievements": {
         "61502": "Novice Druid",
+        "61989": "Novice Hunter",
         "62024": "Journeyman Leatherworker",
         "841": "Explore Wetlands",
         "842": "Explore Teldrassil",
@@ -33747,7 +33753,7 @@
       },
       "ilvl": 31,
       "last_explored": "Wetlands",
-      "last_login": 1796239125000,
+      "last_login": 1796250205000,
       "level": 38,
       "level_at": {
         "29": 1795218860,
@@ -34722,7 +34728,7 @@
       },
       "ilvl": 28,
       "last_explored": "Arathi Highlands",
-      "last_login": 1796177075000,
+      "last_login": 1796248695000,
       "level": 39,
       "level_at": {
         "26": 1794965196,
@@ -34741,11 +34747,11 @@
         "39": 1796178551
       },
       "professions": {
-        "Alchemy": 242,
+        "Alchemy": 245,
         "Cooking": 196,
         "First Aid": 231,
         "Fishing": 115,
-        "Herbalism": 255
+        "Herbalism": 257
       },
       "race": "Night Elf",
       "raids": {},
@@ -35170,6 +35176,11 @@
           "raw": 1520,
           "tier": 3
         },
+        "Brotherhood of the Horse": {
+          "name": "Neutral",
+          "raw": 456,
+          "tier": 3
+        },
         "Cenarion Circle": {
           "name": "Neutral",
           "raw": 2960,
@@ -35177,7 +35188,7 @@
         },
         "Darnassus": {
           "name": "Honored",
-          "raw": 17225,
+          "raw": 17256,
           "tier": 5
         },
         "Everlook": {
@@ -35197,12 +35208,12 @@
         },
         "Gnomeregan Exiles": {
           "name": "Friendly",
-          "raw": 8826,
+          "raw": 8857,
           "tier": 4
         },
         "Ironforge": {
           "name": "Friendly",
-          "raw": 8587,
+          "raw": 8656,
           "tier": 4
         },
         "Kirin Tor": {
@@ -35227,7 +35238,7 @@
         },
         "Stormwind": {
           "name": "Honored",
-          "raw": 12557,
+          "raw": 12645,
           "tier": 5
         }
       },
@@ -35236,17 +35247,17 @@
         "critters": 75,
         "deaths": 59,
         "drinks": 154,
-        "flights": 94,
-        "food": 84,
+        "flights": 95,
+        "food": 85,
         "health_potions": 81,
         "hearths": 37,
         "honorable_kills": 5,
-        "killing_blows": 1635,
+        "killing_blows": 1669,
         "mana_potions": 70,
-        "mobs": 5321,
-        "quests": 382
+        "mobs": 5354,
+        "quests": 393
       },
-      "xp": 14548
+      "xp": 47164
     },
     "us:steel-appeal": {
       "achievements": {
@@ -36969,6 +36980,20 @@
           "class": "Warrior",
           "level": 26
         }
+      },
+      "us:aeri-moonglow": {
+        "c": {
+          "name": "aeri",
+          "region": "us",
+          "surname": "moonglow"
+        },
+        "lines": [
+          "🎖️ [Novice Hunter](https://www.wowhead.com/forever/de/achievement=61989)"
+        ],
+        "snap": {
+          "class": "Druid",
+          "level": 38
+        }
       }
     },
     "last": "2026-12-02"
@@ -38611,6 +38636,7 @@
     "Savage Trodders": "Wilde Treter",
     "Savannah Bracers": "Savannenarmschienen",
     "Savannah Ring of the Bandit": "Savannenring des Banditen",
+    "Sawbones Shirt": "Sägeknochens Hemd",
     "Scaled Cloak of Power": "Schuppenumhang der Macht",
     "Scaled Cloak of the Bandit": "Schuppenumhang des Banditen",
     "Scaled Leather Belt of the Boar": "Lederschuppengürtel des Ebers",
@@ -39228,7 +39254,8 @@
         "Ruins of Lordaeron": "eu:krakmor-ci%C3%B3rdan",
         "Scarlet Monastery: Cathedral": "eu:krakmor-ci%C3%B3rdan",
         "Scholomance": [
-          "eu:baumora-axiom"
+          "eu:baumora-axiom",
+          "eu:krakmor-ci%C3%B3rdan"
         ],
         "Shadowfang Keep": "eu:krakmor-ci%C3%B3rdan",
         "Stratholme: Service Gate": [
@@ -39256,7 +39283,8 @@
     "firsts_pending": {
       "dungeon|Scholomance": {
         "keys": [
-          "eu:baumora-axiom"
+          "eu:baumora-axiom",
+          "eu:krakmor-ci%C3%B3rdan"
         ],
         "kind": "dungeon",
         "since": 1796244218,
@@ -40595,7 +40623,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1796248559,
+  "saved_at": 1796250838,
   "weekly": {
     "baseline": {
       "eu:aldric-crowood": {
