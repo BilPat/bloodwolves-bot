@@ -18194,6 +18194,11 @@
         "slot": "Neck"
       },
       "boss_kills": {
+        "1093": {
+          "boss": "Scarlet Commander Mograine",
+          "count": 1,
+          "instance": "Scarlet Monastery"
+        },
         "15027": {
           "boss": "Bazzalan",
           "count": 1,
@@ -18223,6 +18228,11 @@
           "boss": "Shade of the Archmage",
           "count": 1,
           "instance": "City of Dalaran"
+        },
+        "6786": {
+          "boss": "High Inquisitor Whitemane",
+          "count": 1,
+          "instance": "Scarlet Monastery"
         }
       },
       "class": "Mage",
@@ -18239,6 +18249,10 @@
         },
         "273840": {
           "name": "Cursed Murloc Eye",
+          "quality": "RARE"
+        },
+        "274295": {
+          "name": "Band of Crimson Light",
           "quality": "RARE"
         },
         "279843": {
@@ -18269,6 +18283,10 @@
           "name": "Gravestone Scepter",
           "quality": "RARE"
         },
+        "7713": {
+          "name": "Illusionary Rod",
+          "quality": "RARE"
+        },
         "9623": {
           "name": "Civinad Robes",
           "quality": "RARE"
@@ -18276,8 +18294,8 @@
       },
       "ilvl": 28,
       "last_explored": "The Barrens",
-      "last_login": 1796121415000,
-      "level": 38,
+      "last_login": 1796202971000,
+      "level": 39,
       "level_at": {
         "27": 1794866470,
         "28": 1795022064,
@@ -18290,7 +18308,8 @@
         "35": 1795690475,
         "36": 1795742253,
         "37": 1796003748,
-        "38": 1796086316
+        "38": 1796086316,
+        "39": 1796203379
       },
       "professions": {
         "Cooking": 27,
@@ -18556,7 +18575,7 @@
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 12110,
+          "raw": 12202,
           "tier": 5
         },
         "Durotar Supply and Logistics": {
@@ -18591,7 +18610,7 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 15566,
+          "raw": 15658,
           "tier": 5
         },
         "Powderfuse": {
@@ -18606,30 +18625,30 @@
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 10761,
+          "raw": 11003,
           "tier": 5
         },
         "Undercity": {
           "name": "Friendly",
-          "raw": 5965,
+          "raw": 6335,
           "tier": 4
         }
       },
       "spec": "Arcane",
       "stats": {
-        "critters": 32,
-        "deaths": 20,
-        "drinks": 1013,
+        "critters": 37,
+        "deaths": 24,
+        "drinks": 1073,
         "flights": 97,
-        "food": 436,
+        "food": 452,
         "health_potions": 14,
         "hearths": 40,
-        "killing_blows": 2742,
+        "killing_blows": 2829,
         "mana_potions": 11,
-        "mobs": 5212,
-        "quests": 296
+        "mobs": 5530,
+        "quests": 301
       },
-      "xp": 41152
+      "xp": 18656
     },
     "eu:klebrige-finger": {
       "achievements": {
@@ -21428,19 +21447,20 @@
       },
       "ilvl": null,
       "last_explored": "Thousand Needles",
-      "last_login": 1796163473000,
-      "level": 41,
+      "last_login": 1796202053000,
+      "level": 42,
       "level_at": {
         "39": 1796080490,
         "40": 1796134828,
-        "41": 1796140604
+        "41": 1796140604,
+        "42": 1796203379
       },
       "professions": {
         "Cooking": 50,
         "Engineering": 198,
         "First Aid": 213,
         "Fishing": 64,
-        "Mining": 176
+        "Mining": 180
       },
       "race": "Undead",
       "raids": {},
@@ -21789,12 +21809,12 @@
         },
         "Bolder'ok Clan": {
           "name": "Neutral",
-          "raw": 401,
+          "raw": 731,
           "tier": 3
         },
         "Booty Bay": {
           "name": "Neutral",
-          "raw": 2679,
+          "raw": 2837,
           "tier": 3
         },
         "Darkspear Trolls": {
@@ -21814,12 +21834,12 @@
         },
         "Everlook": {
           "name": "Neutral",
-          "raw": 2299,
+          "raw": 2457,
           "tier": 3
         },
         "Gadgetzan": {
           "name": "Neutral",
-          "raw": 2299,
+          "raw": 2457,
           "tier": 3
         },
         "Orgrimmar": {
@@ -21829,12 +21849,12 @@
         },
         "Powderfuse": {
           "name": "Neutral",
-          "raw": 2554,
+          "raw": 2869,
           "tier": 3
         },
         "Ratchet": {
           "name": "Friendly",
-          "raw": 3464,
+          "raw": 3621,
           "tier": 4
         },
         "Thunder Bluff": {
@@ -21852,17 +21872,17 @@
       "stats": {
         "critters": 39,
         "deaths": 33,
-        "drinks": 100,
+        "drinks": 102,
         "flights": 94,
-        "food": 58,
+        "food": 60,
         "health_potions": 37,
         "hearths": 24,
         "honorable_kills": 1,
-        "killing_blows": 3024,
-        "mobs": 4622,
-        "quests": 418
+        "killing_blows": 3075,
+        "mobs": 4675,
+        "quests": 429
       },
-      "xp": 72645
+      "xp": 15376
     },
     "eu:liquider-nasenb%C3%A4r": {
       "achievements": {
@@ -36665,6 +36685,20 @@
           "level": 60
         }
       },
+      "eu:khaladin-ronen": {
+        "c": {
+          "name": "Khaladin",
+          "region": "eu",
+          "surname": "Ronen"
+        },
+        "lines": [
+          "🗝️ **[Scarlet Monastery: Cathedral](https://www.wowhead.com/forever/de/search?q=Scarlet%20Monastery%3A%20Cathedral)** zum ersten Mal abgeschlossen"
+        ],
+        "snap": {
+          "class": "Mage",
+          "level": 39
+        }
+      },
       "eu:ogmar-donnerhammer": {
         "c": {
           "name": "Ogmar",
@@ -36765,6 +36799,7 @@
     "Arcane": "Arkan",
     "Arcane Blast": "Arkanschlag",
     "Arcane Concentration": "Arkane Konzentration",
+    "Arcane Geometry": "Arkane Geometrie",
     "Arcane Impact": "Arkaner Einschlag",
     "Arcane Instability": "Arkane Instabilität",
     "Arcane Meditation": "Arkane Meditation",
@@ -40290,7 +40325,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1796202026,
+  "saved_at": 1796203380,
   "weekly": {
     "baseline": {
       "eu:aldric-crowood": {
