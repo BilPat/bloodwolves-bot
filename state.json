@@ -3276,6 +3276,7 @@
       "achievements": {
         "61502": "Novice Druid",
         "61503": "Experienced Druid",
+        "61504": "Master Druid",
         "62009": "Novice Warlock",
         "62024": "Journeyman Leatherworker",
         "62025": "Expert Leatherworker",
@@ -3288,11 +3289,11 @@
       },
       "avatar": "https://render.worldofwarcraft.com/forever-eu/character/86/5697366-avatar.jpg",
       "best_item": {
-        "id": 9534,
+        "id": 226784,
         "ilvl": null,
-        "name": "Engineer's Guild Headpiece",
-        "quality": "RARE",
-        "slot": "Head"
+        "name": "Feralheart Gauntlets",
+        "quality": "EPIC",
+        "slot": "Hands"
       },
       "boss_kills": {
         "1092": {
@@ -3317,7 +3318,7 @@
         },
         "1096": {
           "boss": "General Drakkisath",
-          "count": 1,
+          "count": 6,
           "instance": "Upper Blackrock Spire"
         },
         "15027": {
@@ -3332,7 +3333,7 @@
         },
         "15031": {
           "boss": "Baron Rivendare",
-          "count": 2,
+          "count": 3,
           "instance": "Stratholme"
         },
         "6137": {
@@ -3372,7 +3373,7 @@
         },
         "6145": {
           "boss": "Overlord Wyrmthalak",
-          "count": 4,
+          "count": 5,
           "instance": "Lower Blackrock Spire"
         },
         "6146": {
@@ -3467,12 +3468,24 @@
           "name": "Bleak Howler Armguards",
           "quality": "RARE"
         },
+        "16690": {
+          "name": "Devout Robe",
+          "quality": "RARE"
+        },
         "16695": {
           "name": "Devout Mantle",
           "quality": "RARE"
         },
+        "16715": {
+          "name": "Wildheart Boots",
+          "quality": "RARE"
+        },
         "16716": {
           "name": "Wildheart Belt",
+          "quality": "RARE"
+        },
+        "16719": {
+          "name": "Wildheart Kilt",
           "quality": "RARE"
         },
         "17732": {
@@ -3511,9 +3524,21 @@
           "name": "Mantle of Lost Hope",
           "quality": "RARE"
         },
+        "22406": {
+          "name": "Redemption",
+          "quality": "RARE"
+        },
+        "226780": {
+          "name": "Feralheart Cord",
+          "quality": "RARE"
+        },
         "226782": {
           "name": "Feralheart Bindings",
           "quality": "RARE"
+        },
+        "226784": {
+          "name": "Feralheart Gauntlets",
+          "quality": "EPIC"
         },
         "252532": {
           "name": "Skycaller's Leather Shoes",
@@ -3602,8 +3627,8 @@
       },
       "ilvl": 50,
       "last_explored": "Thousand Needles",
-      "last_login": 1796097142000,
-      "level": 59,
+      "last_login": 1796173537000,
+      "level": 60,
       "level_at": {
         "38": 1794866470,
         "41": 1794886176,
@@ -3620,7 +3645,8 @@
         "56": 1795571036,
         "57": 1795808394,
         "58": 1795898407,
-        "59": 1796099031
+        "59": 1796099031,
+        "60": 1796173957
       },
       "professions": {
         "Cooking": 193,
@@ -4234,7 +4260,7 @@
       "reputations": {
         "Argent Dawn": {
           "name": "Friendly",
-          "raw": 4947,
+          "raw": 7199,
           "tier": 4
         },
         "Barkskin Burrow": {
@@ -4264,13 +4290,13 @@
         },
         "Darkspear Trolls": {
           "name": "Friendly",
-          "raw": 7906,
+          "raw": 8171,
           "tier": 4
         },
         "Earthen Ring": {
-          "name": "Friendly",
-          "raw": 6250,
-          "tier": 4
+          "name": "Honored",
+          "raw": 9100,
+          "tier": 5
         },
         "Everlook": {
           "name": "Friendly",
@@ -4289,7 +4315,7 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 9635,
+          "raw": 10095,
           "tier": 5
         },
         "Powderfuse": {
@@ -4314,7 +4340,7 @@
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 10792,
+          "raw": 11057,
           "tier": 5
         },
         "Timbermaw Hold": {
@@ -4323,9 +4349,9 @@
           "tier": 2
         },
         "Undercity": {
-          "name": "Friendly",
-          "raw": 8791,
-          "tier": 4
+          "name": "Honored",
+          "raw": 9056,
+          "tier": 5
         },
         "Windshapers": {
           "name": "Friendly",
@@ -4333,21 +4359,21 @@
           "tier": 4
         }
       },
-      "spec": "Balance",
+      "spec": "Restoration",
       "stats": {
-        "critters": 440,
-        "deaths": 84,
-        "drinks": 1069,
-        "flights": 144,
-        "food": 230,
-        "health_potions": 65,
-        "hearths": 48,
-        "killing_blows": 4058,
-        "mana_potions": 45,
-        "mobs": 19549,
-        "quests": 587
+        "critters": 567,
+        "deaths": 93,
+        "drinks": 1214,
+        "flights": 169,
+        "food": 253,
+        "health_potions": 68,
+        "hearths": 55,
+        "killing_blows": 4164,
+        "mana_potions": 49,
+        "mobs": 21376,
+        "quests": 610
       },
-      "xp": 194659
+      "xp": 0
     },
     "eu:beast-eye": {
       "achievements": {
@@ -8436,7 +8462,7 @@
       },
       "ilvl": 25,
       "last_explored": "Hillsbrad Foothills",
-      "last_login": 1796154954000,
+      "last_login": 1796173403000,
       "level": 35,
       "level_at": {
         "22": 1794866470,
@@ -8546,6 +8572,10 @@
           {
             "id": 10247,
             "name": "Hot Smoked Bass"
+          },
+          {
+            "id": 10248,
+            "name": "Nightfin Soup"
           },
           {
             "id": 10249,
@@ -9327,18 +9357,18 @@
       "spec": "Holy",
       "stats": {
         "critters": 38,
-        "deaths": 132,
+        "deaths": 134,
         "drinks": 227,
-        "flights": 155,
-        "food": 168,
+        "flights": 159,
+        "food": 173,
         "health_potions": 16,
-        "hearths": 97,
-        "killing_blows": 1819,
+        "hearths": 99,
+        "killing_blows": 1821,
         "mana_potions": 69,
-        "mobs": 4544,
+        "mobs": 4548,
         "quests": 261
       },
-      "xp": 29158
+      "xp": 29620
     },
     "eu:efrye-frostmage": {
       "achievements": {
@@ -36591,6 +36621,23 @@
           "level": 41
         }
       },
+      "eu:baumora-axiom": {
+        "c": {
+          "name": "Baumora",
+          "region": "eu",
+          "surname": "Axiom"
+        },
+        "lines": [
+          "🤝 **Wohlwollend** bei Der Irdene Ring",
+          "🤝 **Wohlwollend** bei Unterstadt",
+          "🎖️ [Master Druid](https://www.wowhead.com/forever/de/achievement=61504)",
+          "🟣 Neu angelegt: **[Stulpen des ungezähmten Herzens](https://www.wowhead.com/forever/de/item=226784)** (Hands)"
+        ],
+        "snap": {
+          "class": "Druid",
+          "level": 60
+        }
+      },
       "eu:ogmar-donnerhammer": {
         "c": {
           "name": "Ogmar",
@@ -37348,6 +37395,8 @@
     "Feralheart Bindings": "Bindungen des ungezähmten Herzens",
     "Feralheart Boots": "Stiefel des ungezähmten Herzens",
     "Feralheart Chest": "Brustteil des ungezähmten Herzens",
+    "Feralheart Cord": "Kordel des ungezähmten Herzens",
+    "Feralheart Gauntlets": "Stulpen des ungezähmten Herzens",
     "Feralheart Gloves": "Handschuhe des ungezähmten Herzens",
     "Feralheart Helm": "Helm des ungezähmten Herzens",
     "Feralheart Legs": "Beinteile des ungezähmten Herzens",
@@ -37878,6 +37927,7 @@
     "Master of Deception": "Meister der Täuschung",
     "Master of Defense": "Meister der Verteidigung",
     "Master of Elements": "Meister der Elemente",
+    "Master's Cloak of the Prophet": "Meisterumhang des Propheten",
     "Materials produced from disenchanting": "Durch Entzaubern produzierte Materialien",
     "Maw of Min'loth": "Schlund von Min'loth",
     "Meathook Slicer": "Fleischhakenschlitzer",
@@ -38131,6 +38181,7 @@
     "Reckoning": "Abrechnung",
     "Reconnaissance Boots": "Aufklärer-Stiefel",
     "Redeemed by paladins": "Erlösungen durch Paladine",
+    "Redemption": "Erlösung",
     "Redoubt": "Verschanzen",
     "Reflection": "Reflexion",
     "Refractory Scaleguards": "Lichtbrechende Schuppengamaschen",
@@ -38948,7 +38999,8 @@
         "eu:vlad-impalar"
       ],
       "60": [
-        "eu:krakmor-ci%C3%B3rdan"
+        "eu:krakmor-ci%C3%B3rdan",
+        "eu:baumora-axiom"
       ]
     }
   },
@@ -40217,7 +40269,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1796172381,
+  "saved_at": 1796173959,
   "weekly": {
     "baseline": {
       "eu:aldric-crowood": {
