@@ -4,11 +4,11 @@
       "achievements": {},
       "avatar": "https://render.worldofwarcraft.com/forever-eu/character/37/90175525-avatar.jpg",
       "best_item": {
-        "id": 282064,
-        "ilvl": 12,
-        "name": "Tim's Lost Rib",
+        "id": 281284,
+        "ilvl": null,
+        "name": "Howlhide Vest",
         "quality": "UNCOMMON",
-        "slot": "Main Hand"
+        "slot": "Chest"
       },
       "boss_kills": {},
       "class": "Rogue",
@@ -17,7 +17,7 @@
       "gear": {},
       "ilvl": 3,
       "last_explored": null,
-      "last_login": 1795374419000,
+      "last_login": 1796240363000,
       "level": 11,
       "level_at": {
         "10": 1795121683,
@@ -27,19 +27,15 @@
         "Cooking": 13,
         "First Aid": 52,
         "Leatherworking": 42,
-        "Skinning": 82
+        "Skinning": 83
       },
       "race": "Undead",
       "raids": {},
       "recipes": {
         "Cooking": [
           {
-            "id": 4786,
-            "name": "Herb Baked Egg"
-          },
-          {
-            "id": 52640,
-            "name": "Basic Campfire"
+            "id": 1535,
+            "name": "Charred Wolf Meat"
           },
           {
             "id": 1536,
@@ -50,61 +46,33 @@
             "name": "Roasted Boar Meat"
           },
           {
-            "id": 1535,
-            "name": "Charred Wolf Meat"
+            "id": 4786,
+            "name": "Herb Baked Egg"
+          },
+          {
+            "id": 52640,
+            "name": "Basic Campfire"
           }
         ],
         "First Aid": [
           {
-            "id": 1839,
-            "name": "Heavy Linen Bandage"
+            "id": 1838,
+            "name": "Linen Bandage"
           },
           {
-            "id": 54191,
-            "name": "Minor Healing Potion"
+            "id": 1839,
+            "name": "Heavy Linen Bandage"
           },
           {
             "id": 52641,
             "name": "First Aid Kit"
           },
           {
-            "id": 1838,
-            "name": "Linen Bandage"
+            "id": 54191,
+            "name": "Minor Healing Potion"
           }
         ],
         "Leatherworking": [
-          {
-            "id": 1356,
-            "name": "Light Armor Kit"
-          },
-          {
-            "id": 2162,
-            "name": "Handstitched Leather Belt"
-          },
-          {
-            "id": 1362,
-            "name": "Embossed Leather Vest"
-          },
-          {
-            "id": 2195,
-            "name": "Cured Light Hide"
-          },
-          {
-            "id": 4987,
-            "name": "Handstitched Leather Cloak"
-          },
-          {
-            "id": 1708,
-            "name": "Light Leather"
-          },
-          {
-            "id": 4156,
-            "name": "Handstitched Leather Vest"
-          },
-          {
-            "id": 52647,
-            "name": "Camp Tent"
-          },
           {
             "id": 1353,
             "name": "Handstitched Leather Boots"
@@ -114,8 +82,40 @@
             "name": "Handstitched Leather Pants"
           },
           {
+            "id": 1356,
+            "name": "Light Armor Kit"
+          },
+          {
+            "id": 1362,
+            "name": "Embossed Leather Vest"
+          },
+          {
+            "id": 1708,
+            "name": "Light Leather"
+          },
+          {
+            "id": 2162,
+            "name": "Handstitched Leather Belt"
+          },
+          {
+            "id": 4987,
+            "name": "Handstitched Leather Cloak"
+          },
+          {
             "id": 4988,
             "name": "Handstitched Leather Bracers"
+          },
+          {
+            "id": 2195,
+            "name": "Cured Light Hide"
+          },
+          {
+            "id": 4156,
+            "name": "Handstitched Leather Vest"
+          },
+          {
+            "id": 52647,
+            "name": "Camp Tent"
           },
           {
             "id": 55206,
@@ -170,7 +170,7 @@
         "mobs": 316,
         "quests": 47
       },
-      "xp": 2792
+      "xp": 3009
     },
     "eu:alto-belli": {
       "achievements": {
@@ -6985,6 +6985,11 @@
           "count": 1,
           "instance": "Wailing Caverns"
         },
+        "6139": {
+          "boss": "Charlga Razorflank",
+          "count": 1,
+          "instance": "Razorfen Kraul"
+        },
         "63572": {
           "boss": "Shade of the Archmage",
           "count": 1,
@@ -7042,8 +7047,8 @@
       },
       "ilvl": 19,
       "last_explored": "Thousand Needles",
-      "last_login": 1796225156000,
-      "level": 33,
+      "last_login": 1796240547000,
+      "level": 34,
       "level_at": {
         "21": 1794866470,
         "22": 1794947955,
@@ -7057,11 +7062,12 @@
         "30": 1795899334,
         "31": 1796055451,
         "32": 1796133397,
-        "33": 1796225715
+        "33": 1796225715,
+        "34": 1796240786
       },
       "professions": {
         "Cooking": 98,
-        "First Aid": 180,
+        "First Aid": 193,
         "Fishing": 28,
         "Leatherworking": 156,
         "Skinning": 225
@@ -7131,6 +7137,10 @@
           {
             "id": 4414,
             "name": "Silk Bandage"
+          },
+          {
+            "id": 4415,
+            "name": "Heavy Silk Bandage"
           },
           {
             "id": 4417,
@@ -7425,6 +7435,10 @@
             "name": "Prowler's Leather Belt"
           },
           {
+            "id": 55150,
+            "name": "Stormrider's Leather Helm"
+          },
+          {
             "id": 55156,
             "name": "Forceful Heavy Armor Kit"
           },
@@ -7496,12 +7510,12 @@
         },
         "Booty Bay": {
           "name": "Neutral",
-          "raw": 2602,
+          "raw": 2677,
           "tier": 3
         },
         "Darkspear Trolls": {
           "name": "Friendly",
-          "raw": 7227,
+          "raw": 7315,
           "tier": 4
         },
         "Durotar Supply and Logistics": {
@@ -7516,37 +7530,37 @@
         },
         "Everlook": {
           "name": "Neutral",
-          "raw": 2589,
+          "raw": 2664,
           "tier": 3
         },
         "Gadgetzan": {
           "name": "Neutral",
-          "raw": 2589,
+          "raw": 2664,
           "tier": 3
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 10385,
+          "raw": 10472,
           "tier": 5
         },
         "Powderfuse": {
           "name": "Neutral",
-          "raw": 2589,
+          "raw": 2664,
           "tier": 3
         },
         "Ratchet": {
           "name": "Friendly",
-          "raw": 4666,
+          "raw": 4816,
           "tier": 4
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 16353,
+          "raw": 16591,
           "tier": 5
         },
         "Undercity": {
           "name": "Friendly",
-          "raw": 4590,
+          "raw": 4790,
           "tier": 4
         }
       },
@@ -7555,16 +7569,16 @@
         "critters": 20,
         "deaths": 11,
         "drinks": 135,
-        "flights": 68,
+        "flights": 72,
         "food": 157,
         "health_potions": 43,
         "hearths": 44,
-        "killing_blows": 2021,
-        "mana_potions": 16,
-        "mobs": 2566,
-        "quests": 300
+        "killing_blows": 2082,
+        "mana_potions": 18,
+        "mobs": 2766,
+        "quests": 306
       },
-      "xp": 24388
+      "xp": 9403
     },
     "eu:damien-thoorn": {
       "achievements": {
@@ -22690,6 +22704,14 @@
           "name": "Vilewalkers",
           "quality": "RARE"
         },
+        "271213": {
+          "name": "Mirror of Rath'mael",
+          "quality": "RARE"
+        },
+        "271218": {
+          "name": "Vileblood Scimitar",
+          "quality": "RARE"
+        },
         "273005": {
           "name": "Satyrskin Cloak",
           "quality": "RARE"
@@ -22697,12 +22719,13 @@
       },
       "ilvl": null,
       "last_explored": "Durotar",
-      "last_login": 1796207662000,
-      "level": 19,
+      "last_login": 1796240265000,
+      "level": 20,
       "level_at": {
         "16": 1795999214,
         "18": 1796002228,
-        "19": 1796051759
+        "19": 1796051759,
+        "20": 1796240786
       },
       "professions": {
         "Blacksmithing": 37,
@@ -22810,15 +22833,15 @@
         "critters": 1,
         "deaths": 8,
         "drinks": 5,
-        "flights": 6,
+        "flights": 9,
         "food": 23,
         "health_potions": 3,
-        "hearths": 8,
-        "killing_blows": 779,
-        "mobs": 1448,
+        "hearths": 9,
+        "killing_blows": 784,
+        "mobs": 1453,
         "quests": 126
       },
-      "xp": 20441
+      "xp": 186
     },
     "eu:mamulo-sham%C3%A4sich": {
       "achievements": {
@@ -36907,11 +36930,12 @@
           "surname": "Kuhlumbus"
         },
         "lines": [
-          "⚔️ Erster Kill: **[den Schemen des Erzmagiers](https://www.wowhead.com/forever/de/search?q=den%20Schemen%20des%20Erzmagiers)** (City of Dalaran)"
+          "⚔️ Erster Kill: **[den Schemen des Erzmagiers](https://www.wowhead.com/forever/de/search?q=den%20Schemen%20des%20Erzmagiers)** (City of Dalaran)",
+          "🗝️ **[Kral von Razorfen](https://www.wowhead.com/forever/de/search?q=Kral%20von%20Razorfen)** zum ersten Mal abgeschlossen"
         ],
         "snap": {
           "class": "Shaman",
-          "level": 33
+          "level": 34
         }
       },
       "eu:gnom-brecher": {
@@ -39082,6 +39106,7 @@
     "Vigor": "Lebenskraft",
     "Vile Poisons": "Üble Gifte",
     "Vile Protector": "Grässlicher Beschützer",
+    "Vileblood Scimitar": "Ekelblutkrummsäbel",
     "Vilewalkers": "Übelgänger",
     "Vine Pruner's Cloak": "Umhang des Rebenschneiders",
     "Violet Sash": "Violette Schärpe",
@@ -39299,7 +39324,8 @@
         "eu:pippilotta-viktualiah",
         "eu:pandora-snow",
         "eu:gnom-brecher",
-        "eu:pfeil-gail"
+        "eu:pfeil-gail",
+        "eu:lotiph-banane"
       ],
       "30": [
         "eu:fred-feuersturm",
@@ -40616,7 +40642,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1796239987,
+  "saved_at": 1796240788,
   "weekly": {
     "baseline": {
       "eu:aldric-crowood": {
