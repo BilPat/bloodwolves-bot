@@ -15565,6 +15565,7 @@
       "achievements": {
         "61499": "Novice Warrior",
         "61500": "Experienced Warrior",
+        "62356": "Explore Mount Hyjal",
         "773": "Explore The Hinterlands",
         "846": "Explore Thousand Needles",
         "847": "Explore Stonetalon Mountains",
@@ -15713,6 +15714,10 @@
           "name": "Fatebound Buckler",
           "quality": "RARE"
         },
+        "281587": {
+          "name": "Greatflank Flayer",
+          "quality": "RARE"
+        },
         "6686": {
           "name": "Tusken Helm",
           "quality": "RARE"
@@ -15727,9 +15732,9 @@
         }
       },
       "ilvl": 46,
-      "last_explored": "Moonglade",
-      "last_login": 1795994157000,
-      "level": 56,
+      "last_explored": "Mount Hyjal",
+      "last_login": 1796253800000,
+      "level": 58,
       "level_at": {
         "42": 1794866470,
         "44": 1794878167,
@@ -15741,7 +15746,8 @@
         "51": 1795785940,
         "53": 1795835818,
         "55": 1795926638,
-        "56": 1795976990
+        "56": 1795976990,
+        "58": 1796254450
       },
       "professions": {
         "Cooking": 300,
@@ -15993,10 +15999,15 @@
         ]
       },
       "reputations": {
+        "Argent Dawn": {
+          "name": "Neutral",
+          "raw": 290,
+          "tier": 3
+        },
         "Barkskin Burrow": {
-          "name": "Hostile",
-          "raw": -3200,
-          "tier": 1
+          "name": "Unfriendly",
+          "raw": -2345,
+          "tier": 2
         },
         "Bloodsail Buccaneers": {
           "name": "Hated",
@@ -16038,11 +16049,6 @@
           "raw": 9789,
           "tier": 5
         },
-        "Guardians of Hyjal": {
-          "name": "Neutral",
-          "raw": 0,
-          "tier": 3
-        },
         "Orgrimmar": {
           "name": "Honored",
           "raw": 18060,
@@ -16076,18 +16082,18 @@
       },
       "spec": "Protection",
       "stats": {
-        "critters": 127,
-        "deaths": 91,
+        "critters": 131,
+        "deaths": 95,
         "drinks": 2,
-        "flights": 159,
-        "food": 220,
-        "health_potions": 172,
-        "hearths": 42,
-        "killing_blows": 5314,
-        "mobs": 9308,
-        "quests": 788
+        "flights": 162,
+        "food": 226,
+        "health_potions": 180,
+        "hearths": 43,
+        "killing_blows": 5515,
+        "mobs": 9538,
+        "quests": 846
       },
-      "xp": 147137
+      "xp": 69121
     },
     "eu:howard-wolowitzard": {
       "achievements": {
@@ -25917,7 +25923,7 @@
       },
       "ilvl": 15,
       "last_explored": "Thousand Needles",
-      "last_login": 1796251616000,
+      "last_login": 1796253944000,
       "level": 33,
       "level_at": {
         "15": 1794866470,
@@ -25942,8 +25948,8 @@
         "Cooking": 64,
         "First Aid": 46,
         "Fishing": 152,
-        "Mining": 70,
-        "Skinning": 229
+        "Mining": 71,
+        "Skinning": 232
       },
       "race": "Orc",
       "raids": {},
@@ -26055,7 +26061,7 @@
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 10687,
+          "raw": 10787,
           "tier": 5
         },
         "Durotar Supply and Logistics": {
@@ -26090,7 +26096,7 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 15188,
+          "raw": 15213,
           "tier": 5
         },
         "Powderfuse": {
@@ -26105,12 +26111,12 @@
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 9645,
+          "raw": 9670,
           "tier": 5
         },
         "Undercity": {
           "name": "Friendly",
-          "raw": 5011,
+          "raw": 5036,
           "tier": 4
         }
       },
@@ -26118,16 +26124,16 @@
       "stats": {
         "critters": 43,
         "deaths": 34,
-        "drinks": 110,
+        "drinks": 112,
         "flights": 62,
         "food": 49,
         "health_potions": 17,
         "hearths": 18,
-        "killing_blows": 2223,
-        "mobs": 2722,
-        "quests": 282
+        "killing_blows": 2242,
+        "mobs": 2741,
+        "quests": 283
       },
-      "xp": 48850
+      "xp": 55387
     },
     "eu:palad%C3%ADrne-mageshard": {
       "achievements": {
@@ -27060,7 +27066,7 @@
       },
       "ilvl": null,
       "last_explored": "Durotar",
-      "last_login": 1796075153000,
+      "last_login": 1796253744000,
       "level": 20,
       "level_at": {
         "16": 1795763831,
@@ -27073,7 +27079,7 @@
         "Cooking": 24,
         "First Aid": 53,
         "Leatherworking": 40,
-        "Skinning": 143
+        "Skinning": 145
       },
       "race": "Troll",
       "raids": {},
@@ -27215,63 +27221,63 @@
         },
         "Booty Bay": {
           "name": "Neutral",
-          "raw": 1269,
+          "raw": 1539,
           "tier": 3
         },
         "Darkspear Trolls": {
           "name": "Friendly",
-          "raw": 8488,
+          "raw": 8588,
           "tier": 4
         },
         "Everlook": {
           "name": "Neutral",
-          "raw": 1269,
+          "raw": 1539,
           "tier": 3
         },
         "Gadgetzan": {
           "name": "Neutral",
-          "raw": 1269,
+          "raw": 1539,
           "tier": 3
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 9357,
+          "raw": 9457,
           "tier": 5
         },
         "Powderfuse": {
           "name": "Neutral",
-          "raw": 1269,
+          "raw": 1539,
           "tier": 3
         },
         "Ratchet": {
           "name": "Neutral",
-          "raw": 2238,
+          "raw": 2778,
           "tier": 3
         },
         "Thunder Bluff": {
           "name": "Friendly",
-          "raw": 4000,
+          "raw": 4175,
           "tier": 4
         },
         "Undercity": {
           "name": "Neutral",
-          "raw": 2650,
+          "raw": 2750,
           "tier": 3
         }
       },
       "spec": "Elemental Combat",
       "stats": {
         "critters": 39,
-        "deaths": 26,
-        "drinks": 38,
+        "deaths": 29,
+        "drinks": 42,
         "flights": 2,
         "food": 29,
         "hearths": 2,
-        "killing_blows": 1103,
-        "mobs": 1927,
-        "quests": 123
+        "killing_blows": 1164,
+        "mobs": 2004,
+        "quests": 127
       },
-      "xp": 1472
+      "xp": 10898
     },
     "eu:quantino-pralino": {
       "achievements": {
@@ -34910,7 +34916,7 @@
       },
       "ilvl": 31,
       "last_explored": "Wetlands",
-      "last_login": 1796250205000,
+      "last_login": 1796253730000,
       "level": 38,
       "level_at": {
         "29": 1795218860,
@@ -38138,6 +38144,21 @@
           "level": 26
         }
       },
+      "eu:h%C3%A4uptling-blutmacht": {
+        "c": {
+          "name": "Häuptling",
+          "rank_name": "Gildenmeister",
+          "region": "eu",
+          "surname": "Blutmacht"
+        },
+        "lines": [
+          "🎖️ [Erkundet Mount Hyjal](https://www.wowhead.com/forever/de/achievement=62356)"
+        ],
+        "snap": {
+          "class": "Warrior",
+          "level": 58
+        }
+      },
       "eu:sloth-pride": {
         "c": {
           "name": "Sloth",
@@ -39082,6 +39103,7 @@
     "Grizzled Pelt": "Ergrauter Pelz",
     "Grizzly Bracers": "Grizzly-Armschienen",
     "Grizzly Gloves": "Grizzly-Handschuhe",
+    "Grizzly Jerkin of the Falcon": "Grizzly-Wams des Falken",
     "Grizzly Pants of Intellect": "Grizzly-Hose der Intelligenz",
     "Grove Scoundrel's Shirt": "Hemd des Hainschufts",
     "Grunt's Belt of Strength": "Grunzergürtel der Stärke",
@@ -39155,6 +39177,7 @@
     "Heavy Shot": "Schweres Geschoss",
     "Heavy Throwing Dagger": "Schwerer Wurfdolch",
     "Heavy Weightstone": "Schwerer Gewichtsstein",
+    "Heavy Woolen Cloak": "Schwerer Wollumhang",
     "Heavy Woolen Gloves": "Schwere Wollhandschuhe",
     "Heavy Woolen Pants": "Schwere Wollhose",
     "Hefty Battlehammer": "Kräftiger Kampfhammer",
@@ -41895,7 +41918,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1796253580,
+  "saved_at": 1796254451,
   "weekly": {
     "baseline": {
       "eu:aldric-crowood": {
