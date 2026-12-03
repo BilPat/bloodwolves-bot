@@ -2935,6 +2935,7 @@
         "61994": "Novice Mage",
         "728": "Explore Durotar",
         "750": "Explore The Barrens",
+        "846": "Explore Thousand Needles",
         "847": "Explore Stonetalon Mountains"
       },
       "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/204/18127052-avatar.jpg",
@@ -2976,8 +2977,8 @@
         }
       },
       "ilvl": null,
-      "last_explored": "The Barrens",
-      "last_login": 1796256481000,
+      "last_explored": "Thousand Needles",
+      "last_login": 1796292100000,
       "level": 30,
       "level_at": {
         "30": 1796252188
@@ -3120,7 +3121,7 @@
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 11790,
+          "raw": 11815,
           "tier": 5
         },
         "Earthen Ring": {
@@ -3140,7 +3141,7 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 13558,
+          "raw": 13583,
           "tier": 5
         },
         "Powderfuse": {
@@ -3155,12 +3156,12 @@
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 9330,
+          "raw": 9430,
           "tier": 5
         },
         "Undercity": {
           "name": "Friendly",
-          "raw": 3626,
+          "raw": 3651,
           "tier": 4
         }
       },
@@ -3168,17 +3169,18 @@
       "stats": {
         "critters": 11,
         "deaths": 80,
-        "drinks": 190,
-        "flights": 98,
-        "food": 92,
+        "drinks": 193,
+        "flights": 99,
+        "food": 95,
         "health_potions": 17,
         "hearths": 45,
-        "killing_blows": 1688,
+        "honorable_kills": 1,
+        "killing_blows": 1693,
         "mana_potions": 6,
-        "mobs": 3327,
-        "quests": 223
+        "mobs": 3331,
+        "quests": 224
       },
-      "xp": 25993
+      "xp": 30023
     },
     "eu:barbariana-hunter": {
       "achievements": {
@@ -3928,7 +3930,7 @@
       },
       "ilvl": 50,
       "last_explored": "Thousand Needles",
-      "last_login": 1796265555000,
+      "last_login": 1796292450000,
       "level": 60,
       "level_at": {
         "38": 1794866470,
@@ -19482,7 +19484,7 @@
       },
       "ilvl": 28,
       "last_explored": "The Barrens",
-      "last_login": 1796257944000,
+      "last_login": 1796292106000,
       "level": 40,
       "level_at": {
         "27": 1794866470,
@@ -19503,7 +19505,7 @@
       "professions": {
         "Cooking": 27,
         "Enchanting": 130,
-        "Fishing": 20,
+        "Fishing": 25,
         "Tailoring": 152
       },
       "race": "Orc",
@@ -19601,6 +19603,10 @@
             "name": "Simple Kilt"
           },
           {
+            "id": 4867,
+            "name": "Hands of Darkness"
+          },
+          {
             "id": 55423,
             "name": "Novice Arcanist's Sash"
           },
@@ -19695,6 +19701,10 @@
           {
             "id": 2383,
             "name": "Soft-soled Linen Boots"
+          },
+          {
+            "id": 2396,
+            "name": "Boots of the Enchanter"
           },
           {
             "id": 3973,
@@ -38119,6 +38129,20 @@
           "level": 41
         }
       },
+      "eu:at-ze": {
+        "c": {
+          "name": "At",
+          "region": "eu",
+          "surname": "Ze"
+        },
+        "lines": [
+          "🎖️ [Erkundet Tausend Nadeln](https://www.wowhead.com/forever/de/achievement=846)"
+        ],
+        "snap": {
+          "class": "Mage",
+          "level": 30
+        }
+      },
       "eu:baumora-axiom": {
         "c": {
           "name": "Baumora",
@@ -41924,7 +41948,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1796292008,
+  "saved_at": 1796293285,
   "weekly": {
     "baseline": {
       "eu:aldric-crowood": {
