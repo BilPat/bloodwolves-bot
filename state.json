@@ -17597,6 +17597,7 @@
       "achievements": {
         "61502": "Novice Druid",
         "61997": "Novice Paladin",
+        "62009": "Novice Warlock",
         "62012": "Journeyman Alchemist",
         "62018": "Journeyman Enchanter",
         "62021": "Journeyman Engineer",
@@ -17608,7 +17609,7 @@
         "846": "Explore Thousand Needles",
         "855": "Explore Moonglade"
       },
-      "avatar": "https://render.worldofwarcraft.com/forever-eu/character/66/25290562-avatar.jpg",
+      "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/66/25290562-avatar.jpg",
       "best_item": {
         "id": 6627,
         "ilvl": null,
@@ -17704,21 +17705,22 @@
       },
       "ilvl": 22,
       "last_explored": "Thousand Needles",
-      "last_login": 1795783806000,
-      "level": 32,
+      "last_login": 1796296712000,
+      "level": 33,
       "level_at": {
         "28": 1794866470,
         "29": 1795007756,
         "30": 1795287308,
         "31": 1795371435,
-        "32": 1795624353
+        "32": 1795624353,
+        "33": 1796296819
       },
       "professions": {
-        "Blacksmithing": 92,
+        "Blacksmithing": 115,
         "Cooking": 121,
         "First Aid": 90,
         "Fishing": 134,
-        "Mining": 111
+        "Mining": 118
       },
       "race": "Undead",
       "raids": {},
@@ -17731,6 +17733,10 @@
           {
             "id": 1798,
             "name": "Rough Weightstone"
+          },
+          {
+            "id": 1799,
+            "name": "Heavy Weightstone"
           },
           {
             "id": 1800,
@@ -17747,6 +17753,10 @@
           {
             "id": 1851,
             "name": "Thick War Axe"
+          },
+          {
+            "id": 1853,
+            "name": "Heavy Bronze Mace"
           },
           {
             "id": 1855,
@@ -17771,6 +17781,22 @@
           {
             "id": 1861,
             "name": "Coarse Grinding Stone"
+          },
+          {
+            "id": 1862,
+            "name": "Rough Bronze Shoulders"
+          },
+          {
+            "id": 1864,
+            "name": "Silvered Bronze Boots"
+          },
+          {
+            "id": 1865,
+            "name": "Silvered Bronze Gauntlets"
+          },
+          {
+            "id": 1868,
+            "name": "Heavy Grinding Stone"
           },
           {
             "id": 6636,
@@ -17817,8 +17843,24 @@
             "name": "Rough Bronze Cuirass"
           },
           {
+            "id": 1642,
+            "name": "Patterned Bronze Bracers"
+          },
+          {
+            "id": 1644,
+            "name": "Heavy Sharpening Stone"
+          },
+          {
             "id": 1646,
             "name": "Copper Mace"
+          },
+          {
+            "id": 1649,
+            "name": "Bronze Mace"
+          },
+          {
+            "id": 1650,
+            "name": "Bronze Axe"
           },
           {
             "id": 1651,
@@ -17827,6 +17869,10 @@
           {
             "id": 1652,
             "name": "Copper Shortsword"
+          },
+          {
+            "id": 1653,
+            "name": "Bronze Shortsword"
           },
           {
             "id": 4389,
@@ -17841,12 +17887,32 @@
             "name": "Silver Skeleton Key"
           },
           {
+            "id": 3972,
+            "name": "Pearl-handled Dagger"
+          },
+          {
+            "id": 3975,
+            "name": "Silvered Bronze Breastplate"
+          },
+          {
             "id": 4910,
             "name": "Copper Dagger"
           },
           {
             "id": 5338,
             "name": "Copper Claymore"
+          },
+          {
+            "id": 5339,
+            "name": "Bronze Warhammer"
+          },
+          {
+            "id": 5340,
+            "name": "Bronze Greatsword"
+          },
+          {
+            "id": 5341,
+            "name": "Bronze Battle Axe"
           },
           {
             "id": 4285,
@@ -17867,6 +17933,10 @@
           {
             "id": 54694,
             "name": "Glowing Copper Boots"
+          },
+          {
+            "id": 54695,
+            "name": "Sterling Silver Boots"
           },
           {
             "id": 54212,
@@ -18033,7 +18103,7 @@
       "reputations": {
         "Booty Bay": {
           "name": "Neutral",
-          "raw": 2044,
+          "raw": 2094,
           "tier": 3
         },
         "Darkspear Trolls": {
@@ -18053,12 +18123,12 @@
         },
         "Everlook": {
           "name": "Neutral",
-          "raw": 2044,
+          "raw": 2094,
           "tier": 3
         },
         "Gadgetzan": {
           "name": "Neutral",
-          "raw": 2044,
+          "raw": 2094,
           "tier": 3
         },
         "Orgrimmar": {
@@ -18068,12 +18138,12 @@
         },
         "Powderfuse": {
           "name": "Neutral",
-          "raw": 2044,
+          "raw": 2094,
           "tier": 3
         },
         "Ratchet": {
           "name": "Friendly",
-          "raw": 3989,
+          "raw": 4089,
           "tier": 4
         },
         "Thunder Bluff": {
@@ -18089,20 +18159,20 @@
       },
       "spec": "Protection",
       "stats": {
-        "critters": 53,
-        "deaths": 13,
+        "critters": 57,
+        "deaths": 14,
         "drinks": 16,
-        "flights": 59,
-        "food": 89,
-        "health_potions": 32,
-        "hearths": 34,
+        "flights": 61,
+        "food": 91,
+        "health_potions": 34,
+        "hearths": 36,
         "honorable_kills": 1,
-        "killing_blows": 2972,
+        "killing_blows": 3116,
         "mana_potions": 2,
-        "mobs": 4985,
-        "quests": 265
+        "mobs": 5126,
+        "quests": 271
       },
-      "xp": 18123
+      "xp": 2308
     },
     "eu:kaya-dawnspirit": {
       "achievements": {
@@ -25941,7 +26011,7 @@
       },
       "ilvl": 15,
       "last_explored": "Thousand Needles",
-      "last_login": 1796293516000,
+      "last_login": 1796296064000,
       "level": 34,
       "level_at": {
         "15": 1794866470,
@@ -26149,7 +26219,7 @@
         "critters": 43,
         "deaths": 37,
         "drinks": 118,
-        "flights": 63,
+        "flights": 64,
         "food": 49,
         "health_potions": 17,
         "hearths": 18,
@@ -38208,6 +38278,20 @@
           "level": 58
         }
       },
+      "eu:kamah-suhtrah": {
+        "c": {
+          "name": "Kamah",
+          "region": "eu",
+          "surname": "Suhtrah"
+        },
+        "lines": [
+          "🎖️ [Novice Warlock](https://www.wowhead.com/forever/de/achievement=62009)"
+        ],
+        "snap": {
+          "class": "Paladin",
+          "level": 33
+        }
+      },
       "eu:sloth-pride": {
         "c": {
           "name": "Sloth",
@@ -39763,7 +39847,7 @@
     "Raincaster Drape": "Regenzauberertuch",
     "Rainstrider Leggings": "Regenschreitergamaschen",
     "Rambling Boots": "Stromer-Stiefel",
-    "Ranged": "Distanz",
+    "Ranged": "Distanzwaffe",
     "Rapid Killing": "Schneller Tod",
     "Rapid Recuperation": "Rasche Erholung",
     "Raptor Hide Cloak": "Raptorbalgumhang",
@@ -41438,6 +41522,15 @@
       {
         "class": null,
         "guild": true,
+        "level": 25,
+        "name": "Ivella",
+        "rank": 6,
+        "region": "eu",
+        "surname": "Ezios"
+      },
+      {
+        "class": null,
+        "guild": true,
         "level": 23,
         "name": "Sorayha",
         "rank": 6,
@@ -41447,7 +41540,7 @@
       {
         "class": null,
         "guild": true,
-        "level": 44,
+        "level": 45,
         "name": "Fred",
         "rank": 5,
         "region": "eu",
@@ -41565,6 +41658,15 @@
         "class": null,
         "guild": true,
         "level": 30,
+        "name": "At",
+        "rank": 6,
+        "region": "eu",
+        "surname": "Ze"
+      },
+      {
+        "class": null,
+        "guild": true,
+        "level": 30,
         "name": "Freya",
         "rank": 2,
         "region": "eu",
@@ -41672,7 +41774,7 @@
       {
         "class": null,
         "guild": true,
-        "level": 32,
+        "level": 33,
         "name": "Kamah",
         "rank": 5,
         "region": "eu",
@@ -41726,7 +41828,7 @@
       {
         "class": null,
         "guild": true,
-        "level": 33,
+        "level": 34,
         "name": "Ogmar",
         "rank": 5,
         "region": "eu",
@@ -41843,6 +41945,24 @@
       {
         "class": null,
         "guild": true,
+        "level": 30,
+        "name": "Bloodkaiser",
+        "rank": 6,
+        "region": "eu",
+        "surname": "Nachtjäger"
+      },
+      {
+        "class": null,
+        "guild": true,
+        "level": 26,
+        "name": "Thorandir",
+        "rank": 6,
+        "region": "eu",
+        "surname": "Unberogen"
+      },
+      {
+        "class": null,
+        "guild": true,
         "level": 14,
         "name": "Finn",
         "rank": 2,
@@ -41924,42 +42044,6 @@
       {
         "class": null,
         "guild": true,
-        "level": 25,
-        "name": "Ivella",
-        "rank": 6,
-        "region": "eu",
-        "surname": "Ezios"
-      },
-      {
-        "class": null,
-        "guild": true,
-        "level": 26,
-        "name": "Thorandir",
-        "rank": 6,
-        "region": "eu",
-        "surname": "Unberogen"
-      },
-      {
-        "class": null,
-        "guild": true,
-        "level": 30,
-        "name": "Bloodkaiser",
-        "rank": 6,
-        "region": "eu",
-        "surname": "Nachtjäger"
-      },
-      {
-        "class": null,
-        "guild": true,
-        "level": 30,
-        "name": "At",
-        "rank": 6,
-        "region": "eu",
-        "surname": "Ze"
-      },
-      {
-        "class": null,
-        "guild": true,
         "level": 8,
         "name": "Aya",
         "rank": 6,
@@ -41971,7 +42055,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1796295414,
+  "saved_at": 1796296820,
   "weekly": {
     "baseline": {
       "eu:aldric-crowood": {
