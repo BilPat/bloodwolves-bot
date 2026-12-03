@@ -15436,7 +15436,7 @@
       "achievements": {
         "61994": "Novice Mage"
       },
-      "avatar": "https://render.worldofwarcraft.com/forever-eu/character/149/143941525-avatar.jpg",
+      "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6937/149/143941525-avatar.jpg",
       "best_item": {
         "id": 6642,
         "ilvl": null,
@@ -15454,6 +15454,11 @@
           "boss": "Bazzalan",
           "count": 1,
           "instance": "Ragefire Chasm"
+        },
+        "6137": {
+          "boss": "Aku'mai",
+          "count": 1,
+          "instance": "Blackfathom Deeps"
         }
       },
       "class": "Paladin",
@@ -15472,6 +15477,10 @@
           "name": "Crusader's Chain Shirt",
           "quality": "RARE"
         },
+        "273841": {
+          "name": "Twilight Maul",
+          "quality": "RARE"
+        },
         "6414": {
           "name": "Seal of Sylvanas",
           "quality": "RARE"
@@ -15479,12 +15488,16 @@
         "6642": {
           "name": "Phantom Armor",
           "quality": "RARE"
+        },
+        "6906": {
+          "name": "Algae Fists",
+          "quality": "RARE"
         }
       },
       "ilvl": null,
       "last_explored": null,
-      "last_login": 1796311936000,
-      "level": 23,
+      "last_login": 1796339956000,
+      "level": 24,
       "level_at": {
         "14": 1795904001,
         "15": 1795906481,
@@ -15494,7 +15507,8 @@
         "20": 1796167069,
         "21": 1796215989,
         "22": 1796244952,
-        "23": 1796253579
+        "23": 1796253579,
+        "24": 1796340008
       },
       "professions": {
         "Blacksmithing": 98,
@@ -15632,7 +15646,7 @@
       "reputations": {
         "Argent Dawn": {
           "name": "Neutral",
-          "raw": 1050,
+          "raw": 1250,
           "tier": 3
         },
         "Booty Bay": {
@@ -15642,7 +15656,7 @@
         },
         "Darkspear Trolls": {
           "name": "Friendly",
-          "raw": 4045,
+          "raw": 4737,
           "tier": 4
         },
         "Durotar Supply and Logistics": {
@@ -15652,7 +15666,7 @@
         },
         "Earthen Ring": {
           "name": "Neutral",
-          "raw": 200,
+          "raw": 650,
           "tier": 3
         },
         "Everlook": {
@@ -15667,7 +15681,7 @@
         },
         "Orgrimmar": {
           "name": "Friendly",
-          "raw": 5882,
+          "raw": 6218,
           "tier": 4
         },
         "Powderfuse": {
@@ -15681,31 +15695,31 @@
           "tier": 4
         },
         "Thunder Bluff": {
-          "name": "Neutral",
-          "raw": 2938,
-          "tier": 3
+          "name": "Friendly",
+          "raw": 3396,
+          "tier": 4
         },
         "Undercity": {
           "name": "Honored",
-          "raw": 14278,
+          "raw": 14558,
           "tier": 5
         }
       },
       "spec": "Retribution",
       "stats": {
         "critters": 23,
-        "deaths": 9,
-        "drinks": 9,
-        "flights": 17,
+        "deaths": 10,
+        "drinks": 15,
+        "flights": 24,
         "food": 22,
         "health_potions": 10,
         "hearths": 9,
-        "killing_blows": 1108,
+        "killing_blows": 1143,
         "mana_potions": 2,
-        "mobs": 1806,
-        "quests": 199
+        "mobs": 2059,
+        "quests": 210
       },
-      "xp": 8412
+      "xp": 31696
     },
     "eu:h%C3%A4uptling-blutmacht": {
       "achievements": {
@@ -26451,6 +26465,157 @@
         "quests": 293
       },
       "xp": 33242
+    },
+    "eu:palacetamol-sechshundert": {
+      "achievements": {
+        "61502": "Novice Druid",
+        "61503": "Experienced Druid",
+        "61504": "Master Druid",
+        "62006": "Novice Shaman",
+        "62012": "Journeyman Alchemist",
+        "62013": "Expert Alchemist",
+        "62014": "Artisan Alchemist",
+        "62018": "Journeyman Enchanter",
+        "62024": "Journeyman Leatherworker",
+        "62028": "Journeyman Tailor",
+        "62029": "Expert Tailor",
+        "62031": "Novice Spelunker",
+        "62032": "Experienced Spelunker",
+        "62354": "Explore Riverglades",
+        "728": "Explore Durotar",
+        "750": "Explore The Barrens",
+        "765": "Explore Badlands",
+        "773": "Explore The Hinterlands",
+        "782": "Explore Swamp of Sorrows",
+        "802": "Explore Westfall",
+        "846": "Explore Thousand Needles",
+        "847": "Explore Stonetalon Mountains",
+        "849": "Explore Feralas",
+        "851": "Explore Tanaris",
+        "853": "Explore Felwood",
+        "854": "Explore Un'Goro Crater",
+        "855": "Explore Moonglade"
+      },
+      "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6949/255/160118271-avatar.jpg",
+      "best_item": {
+        "id": 281285,
+        "ilvl": null,
+        "name": "Finscale Soles",
+        "quality": "UNCOMMON",
+        "slot": "Feet"
+      },
+      "boss_kills": {},
+      "class": "Paladin",
+      "dungeons": {},
+      "first_seen": 1796340008,
+      "gear": {},
+      "ilvl": null,
+      "last_explored": "Feralas",
+      "last_login": 1796331255000,
+      "level": 11,
+      "level_at": {
+        "11": 1796340008
+      },
+      "professions": {
+        "Cooking": 1,
+        "Engineering": 44,
+        "First Aid": 47,
+        "Mining": 12
+      },
+      "race": "Undead",
+      "raids": {},
+      "recipes": {
+        "Cooking": [
+          {
+            "id": 1535,
+            "name": "Charred Wolf Meat"
+          },
+          {
+            "id": 1537,
+            "name": "Roasted Boar Meat"
+          },
+          {
+            "id": 4786,
+            "name": "Herb Baked Egg"
+          },
+          {
+            "id": 52640,
+            "name": "Basic Campfire"
+          }
+        ],
+        "Engineering": [
+          {
+            "id": 2413,
+            "name": "Rough Blasting Powder"
+          },
+          {
+            "id": 2414,
+            "name": "Rough Dynamite"
+          },
+          {
+            "id": 2415,
+            "name": "Crafted Light Shot"
+          }
+        ],
+        "First Aid": [
+          {
+            "id": 1838,
+            "name": "Linen Bandage"
+          },
+          {
+            "id": 54191,
+            "name": "Minor Healing Potion"
+          }
+        ],
+        "Mining": [
+          {
+            "id": 1569,
+            "name": "Mining"
+          },
+          {
+            "id": 3324,
+            "name": "Smelt Copper"
+          }
+        ]
+      },
+      "reputations": {
+        "Argent Dawn": {
+          "name": "Neutral",
+          "raw": 350,
+          "tier": 3
+        },
+        "Darkspear Trolls": {
+          "name": "Neutral",
+          "raw": 2087,
+          "tier": 3
+        },
+        "Orgrimmar": {
+          "name": "Neutral",
+          "raw": 2087,
+          "tier": 3
+        },
+        "Thunder Bluff": {
+          "name": "Neutral",
+          "raw": 587,
+          "tier": 3
+        },
+        "Undercity": {
+          "name": "Friendly",
+          "raw": 7610,
+          "tier": 4
+        }
+      },
+      "spec": "Retribution",
+      "stats": {
+        "deaths": 1,
+        "drinks": 1,
+        "health_potions": 4,
+        "hearths": 1,
+        "killing_blows": 282,
+        "mobs": 282,
+        "quests": 49
+      },
+      "xp": 4029
     },
     "eu:palad%C3%ADrne-mageshard": {
       "achievements": {
@@ -39861,6 +40026,7 @@
     "Mental Quickness": "Geistige Schnelligkeit",
     "Mental Strength": "Mentale Stärke",
     "Merc Sword of Healing": "Söldnerschwert der Heilung",
+    "Merc Sword of Holy Wrath": "Söldnerschwert des heiligen Zorns",
     "Merc Sword of Stamina": "Söldnerschwert der Ausdauer",
     "Mercenary Leggings": "Söldnergamaschen",
     "Meteor Shard": "Meteorsplitter",
@@ -40084,7 +40250,7 @@
     "Raincaster Drape": "Regenzauberertuch",
     "Rainstrider Leggings": "Regenschreitergamaschen",
     "Rambling Boots": "Stromer-Stiefel",
-    "Ranged": "Distanzwaffe",
+    "Ranged": "Distanz",
     "Rapid Killing": "Schneller Tod",
     "Rapid Recuperation": "Rasche Erholung",
     "Raptor Hide Cloak": "Raptorbalgumhang",
@@ -40634,6 +40800,7 @@
     "Twilight Focus": "Zwielichtfokus",
     "Twilight Gloves of Healing": "Twilighthandschuhe der Heilung",
     "Twilight Lord Girdle": "Twilightfürstgurt",
+    "Twilight Maul": "Twilighthammer",
     "Twilight Pants of the Channeler": "Twilighthose des Kanalisierers",
     "Twilight Pants of the Sorcerer": "Twilighthose des Zauberers",
     "Twin Disciplines": "Zwillingsdisziplinen",
@@ -41278,6 +41445,13 @@
         "3130": "Veteran Adventurer's Loyal Companion"
       }
     },
+    "eu:palacetamol-sechshundert": {
+      "mounts": {
+        "3111": "Cerulean Prideclaw",
+        "3130": "Veteran Adventurer's Loyal Companion",
+        "72": "Brown Kodo"
+      }
+    },
     "eu:palad%c3%adrne-mageshard": {
       "mounts": {}
     },
@@ -41520,6 +41694,7 @@
       "mimisiku-meatshield": "Mimisiku Meatshield",
       "nekrion-grabw%C3%A4chter": "Nekrion Grabwächter",
       "ogmar-donnerhammer": "Ogmar Donnerhammer",
+      "palacetamol-sechshundert": "Palacetamol Sechshundert",
       "pandora-snow": "Pandora Snow",
       "pantherra-wolf": "Pantherra Wolf",
       "pfeil-gail": "Pfeil Gail",
@@ -41568,7 +41743,7 @@
       {
         "class": null,
         "guild": true,
-        "level": 34,
+        "level": 35,
         "name": "Aristides",
         "rank": 5,
         "region": "eu",
@@ -41595,7 +41770,7 @@
       {
         "class": null,
         "guild": true,
-        "level": 42,
+        "level": 43,
         "name": "Alto",
         "rank": 5,
         "region": "eu",
@@ -41676,7 +41851,7 @@
       {
         "class": null,
         "guild": true,
-        "level": 39,
+        "level": 40,
         "name": "Blck",
         "rank": 5,
         "region": "eu",
@@ -41847,7 +42022,7 @@
       {
         "class": null,
         "guild": true,
-        "level": 30,
+        "level": 31,
         "name": "Mimisiku",
         "rank": 5,
         "region": "eu",
@@ -42000,7 +42175,7 @@
       {
         "class": null,
         "guild": true,
-        "level": 24,
+        "level": 25,
         "name": "Kreuzaua",
         "rank": 6,
         "region": "eu",
@@ -42270,7 +42445,7 @@
       {
         "class": null,
         "guild": true,
-        "level": 23,
+        "level": 24,
         "name": "Gnom",
         "rank": 5,
         "region": "eu",
@@ -42288,7 +42463,7 @@
       {
         "class": null,
         "guild": true,
-        "level": 29,
+        "level": 30,
         "name": "Kaya",
         "rank": 6,
         "region": "eu",
@@ -42297,18 +42472,27 @@
       {
         "class": null,
         "guild": true,
-        "level": 10,
+        "level": 13,
         "name": "Aya",
         "rank": 6,
         "region": "eu",
         "surname": "Nazume"
+      },
+      {
+        "class": null,
+        "guild": true,
+        "level": 11,
+        "name": "Palacetamol",
+        "rank": 6,
+        "region": "eu",
+        "surname": "Sechshundert"
       }
     ],
     "message_ids": [
       "1572047649069207714"
     ]
   },
-  "saved_at": 1796338578,
+  "saved_at": 1796340011,
   "weekly": {
     "baseline": {
       "eu:aldric-crowood": {
@@ -44638,6 +44822,16 @@
           "quests": 212
         },
         "xp": 18500
+      },
+      "eu:palacetamol-sechshundert": {
+        "achievements": 0,
+        "clears": {},
+        "epics": [],
+        "level": 1,
+        "professions": {},
+        "rep": {},
+        "stats": {},
+        "xp": 0
       },
       "eu:pandora-snow": {
         "achievements": 0,
