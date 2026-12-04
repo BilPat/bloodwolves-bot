@@ -182,7 +182,7 @@
         "769": "Explore Silverpine Forest",
         "846": "Explore Thousand Needles"
       },
-      "avatar": "https://render.worldofwarcraft.com/forever-eu/character/164/3483300-avatar.jpg",
+      "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6937/164/3483300-avatar.jpg",
       "best_item": {
         "id": 14549,
         "ilvl": null,
@@ -223,7 +223,7 @@
         },
         "6141": {
           "boss": "Amnennar the Coldbringer",
-          "count": 1,
+          "count": 2,
           "instance": "Razorfen Downs"
         },
         "63570": {
@@ -266,6 +266,10 @@
         },
         "10333": {
           "name": "Scarlet Wristguards",
+          "quality": "RARE"
+        },
+        "10776": {
+          "name": "Silky Spider Cape",
           "quality": "RARE"
         },
         "10824": {
@@ -403,8 +407,8 @@
       },
       "ilvl": 29,
       "last_explored": "Thousand Needles",
-      "last_login": 1796307638000,
-      "level": 42,
+      "last_login": 1796342438000,
+      "level": 43,
       "level_at": {
         "26": 1794866470,
         "27": 1794957233,
@@ -421,12 +425,13 @@
         "39": 1795999214,
         "40": 1796080490,
         "41": 1796169332,
-        "42": 1796309238
+        "42": 1796309238,
+        "43": 1796345759
       },
       "professions": {
         "Blacksmithing": 200,
         "Cooking": 12,
-        "Mining": 215
+        "Mining": 217
       },
       "race": "Undead",
       "raids": {},
@@ -838,18 +843,18 @@
         },
         "Bloodsail Buccaneers": {
           "name": "Hated",
-          "raw": -14475,
+          "raw": -14975,
           "tier": 0
         },
         "Booty Bay": {
-          "name": "Neutral",
-          "raw": 2852,
-          "tier": 3
+          "name": "Friendly",
+          "raw": 3002,
+          "tier": 4
         },
         "Darkspear Trolls": {
-          "name": "Friendly",
-          "raw": 8753,
-          "tier": 4
+          "name": "Honored",
+          "raw": 9078,
+          "tier": 5
         },
         "Durotar Supply and Logistics": {
           "name": "Neutral",
@@ -863,56 +868,56 @@
         },
         "Everlook": {
           "name": "Neutral",
-          "raw": 1920,
+          "raw": 1995,
           "tier": 3
         },
         "Gadgetzan": {
           "name": "Neutral",
-          "raw": 1932,
+          "raw": 2007,
           "tier": 3
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 9617,
+          "raw": 9792,
           "tier": 5
         },
         "Powderfuse": {
           "name": "Neutral",
-          "raw": 1870,
+          "raw": 1945,
           "tier": 3
         },
         "Ratchet": {
           "name": "Neutral",
-          "raw": 2145,
+          "raw": 2220,
           "tier": 3
         },
         "Thunder Bluff": {
           "name": "Friendly",
-          "raw": 7780,
+          "raw": 7880,
           "tier": 4
         },
         "Undercity": {
           "name": "Revered",
-          "raw": 21241,
+          "raw": 21341,
           "tier": 6
         }
       },
       "spec": "Protection",
       "stats": {
-        "critters": 151,
-        "deaths": 45,
-        "drinks": 170,
-        "flights": 85,
-        "food": 12,
+        "critters": 168,
+        "deaths": 47,
+        "drinks": 180,
+        "flights": 88,
+        "food": 14,
         "health_potions": 25,
-        "hearths": 38,
-        "honorable_kills": 6,
-        "killing_blows": 3382,
-        "mana_potions": 11,
-        "mobs": 7757,
-        "quests": 366
+        "hearths": 39,
+        "honorable_kills": 7,
+        "killing_blows": 3553,
+        "mana_potions": 14,
+        "mobs": 8296,
+        "quests": 378
       },
-      "xp": 60062
+      "xp": 29083
     },
     "eu:anna-graufuss": {
       "achievements": {
@@ -3186,14 +3191,16 @@
       "xp": 10201
     },
     "eu:aya-nazume": {
-      "achievements": {},
+      "achievements": {
+        "728": "Explore Durotar"
+      },
       "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6841/211/171932371-avatar.jpg",
       "best_item": {
-        "id": 281269,
+        "id": 6527,
         "ilvl": null,
-        "name": "Mogra's Friendship Bracelet",
+        "name": "Ancestral Robe",
         "quality": "UNCOMMON",
-        "slot": "Wrist"
+        "slot": "Chest"
       },
       "boss_kills": {},
       "class": "Warlock",
@@ -3201,16 +3208,17 @@
       "first_seen": 1796318366,
       "gear": {},
       "ilvl": null,
-      "last_explored": null,
-      "last_login": 1796317673000,
-      "level": 10,
+      "last_explored": "Durotar",
+      "last_login": 1796342838000,
+      "level": 13,
       "level_at": {
-        "10": 1796318366
+        "10": 1796318366,
+        "13": 1796345759
       },
       "professions": {
         "Cooking": 1,
         "First Aid": 1,
-        "Herbalism": 32
+        "Herbalism": 33
       },
       "race": "Troll",
       "raids": {},
@@ -3259,41 +3267,69 @@
         ]
       },
       "reputations": {
+        "Booty Bay": {
+          "name": "Neutral",
+          "raw": 805,
+          "tier": 3
+        },
+        "Darkmoon Faire": {
+          "name": "Neutral",
+          "raw": 0,
+          "tier": 3
+        },
         "Darkspear Trolls": {
           "name": "Friendly",
-          "raw": 6407,
+          "raw": 8042,
           "tier": 4
+        },
+        "Everlook": {
+          "name": "Neutral",
+          "raw": 805,
+          "tier": 3
+        },
+        "Gadgetzan": {
+          "name": "Neutral",
+          "raw": 805,
+          "tier": 3
         },
         "Orgrimmar": {
           "name": "Friendly",
-          "raw": 5720,
+          "raw": 7580,
           "tier": 4
+        },
+        "Powderfuse": {
+          "name": "Neutral",
+          "raw": 805,
+          "tier": 3
         },
         "Ratchet": {
           "name": "Neutral",
-          "raw": 900,
+          "raw": 1510,
           "tier": 3
         },
         "Thunder Bluff": {
           "name": "Friendly",
-          "raw": 3112,
+          "raw": 3187,
           "tier": 4
         },
         "Undercity": {
           "name": "Neutral",
-          "raw": 512,
+          "raw": 587,
           "tier": 3
         }
       },
       "spec": "Affliction",
       "stats": {
-        "critters": 4,
-        "deaths": 3,
-        "killing_blows": 249,
-        "mobs": 267,
-        "quests": 38
+        "critters": 6,
+        "deaths": 5,
+        "food": 1,
+        "health_potions": 1,
+        "hearths": 2,
+        "killing_blows": 392,
+        "mobs": 474,
+        "quests": 68
       },
-      "xp": 5620
+      "xp": 10535
     },
     "eu:barbariana-hunter": {
       "achievements": {
@@ -5320,9 +5356,9 @@
       },
       "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6937/251/6748923-avatar.jpg",
       "best_item": {
-        "id": 273457,
+        "id": 10769,
         "ilvl": null,
-        "name": "Sorcerer Collar",
+        "name": "Glowing Eye of Mordresh",
         "quality": "RARE",
         "slot": "Neck"
       },
@@ -5357,6 +5393,11 @@
           "count": 1,
           "instance": "Razorfen Kraul"
         },
+        "6141": {
+          "boss": "Amnennar the Coldbringer",
+          "count": 1,
+          "instance": "Razorfen Downs"
+        },
         "63570": {
           "boss": "Edwin VanCleef",
           "count": 1,
@@ -5387,6 +5428,10 @@
       "dungeons": {},
       "first_seen": 1794884198,
       "gear": {
+        "10769": {
+          "name": "Glowing Eye of Mordresh",
+          "quality": "RARE"
+        },
         "271719": {
           "name": "Furs of the Earthen Ring",
           "quality": "RARE"
@@ -5450,8 +5495,8 @@
       },
       "ilvl": 27,
       "last_explored": "Alterac Mountains",
-      "last_login": 1796258380000,
-      "level": 39,
+      "last_login": 1796342513000,
+      "level": 40,
       "level_at": {
         "25": 1794884198,
         "26": 1794959691,
@@ -5464,14 +5509,15 @@
         "36": 1795925859,
         "37": 1796002228,
         "38": 1796086316,
-        "39": 1796258907
+        "39": 1796258907,
+        "40": 1796345759
       },
       "professions": {
         "Cooking": 150,
         "Enchanting": 115,
         "First Aid": 41,
         "Fishing": 90,
-        "Tailoring": 145
+        "Tailoring": 146
       },
       "race": "Undead",
       "raids": {},
@@ -5955,17 +6001,17 @@
         },
         "Bloodsail Buccaneers": {
           "name": "Hated",
-          "raw": -7500,
+          "raw": -7750,
           "tier": 0
         },
         "Booty Bay": {
           "name": "Neutral",
-          "raw": 1244,
+          "raw": 1644,
           "tier": 3
         },
         "Darkspear Trolls": {
           "name": "Friendly",
-          "raw": 8472,
+          "raw": 8597,
           "tier": 4
         },
         "Durotar Supply and Logistics": {
@@ -5980,56 +6026,56 @@
         },
         "Everlook": {
           "name": "Neutral",
-          "raw": 1144,
+          "raw": 1469,
           "tier": 3
         },
         "Gadgetzan": {
           "name": "Neutral",
-          "raw": 1144,
+          "raw": 1469,
           "tier": 3
         },
         "Orgrimmar": {
-          "name": "Friendly",
-          "raw": 8886,
-          "tier": 4
+          "name": "Honored",
+          "raw": 9011,
+          "tier": 5
         },
         "Powderfuse": {
           "name": "Neutral",
-          "raw": 1144,
+          "raw": 1419,
           "tier": 3
         },
         "Ratchet": {
           "name": "Neutral",
-          "raw": 1688,
+          "raw": 2013,
           "tier": 3
         },
         "Thunder Bluff": {
           "name": "Friendly",
-          "raw": 7611,
+          "raw": 7661,
           "tier": 4
         },
         "Undercity": {
           "name": "Honored",
-          "raw": 19941,
+          "raw": 19991,
           "tier": 5
         }
       },
       "spec": "Holy",
       "stats": {
-        "critters": 102,
-        "deaths": 104,
-        "drinks": 140,
-        "flights": 61,
-        "food": 95,
-        "health_potions": 25,
-        "hearths": 51,
+        "critters": 139,
+        "deaths": 108,
+        "drinks": 146,
+        "flights": 62,
+        "food": 98,
+        "health_potions": 26,
+        "hearths": 53,
         "honorable_kills": 7,
-        "killing_blows": 1956,
-        "mana_potions": 20,
-        "mobs": 6379,
-        "quests": 318
+        "killing_blows": 2035,
+        "mana_potions": 21,
+        "mobs": 7050,
+        "quests": 327
       },
-      "xp": 62458
+      "xp": 62953
     },
     "eu:bloodkaiser-nachtj%C3%A4ger": {
       "achievements": {
@@ -9393,7 +9439,7 @@
       },
       "ilvl": 25,
       "last_explored": "Hillsbrad Foothills",
-      "last_login": 1796313642000,
+      "last_login": 1796343056000,
       "level": 35,
       "level_at": {
         "22": 1794866470,
@@ -9414,7 +9460,7 @@
         "First Aid": 300,
         "Fishing": 300,
         "Herbalism": 300,
-        "Tailoring": 256
+        "Tailoring": 285
       },
       "race": "Undead",
       "raids": {},
@@ -10037,6 +10083,10 @@
             "name": "Mooncloth Bag"
           },
           {
+            "id": 10435,
+            "name": "Runecloth Shoulders"
+          },
+          {
             "id": 3973,
             "name": "Pearl-clasped Cloak"
           },
@@ -10296,18 +10346,18 @@
       "spec": "Holy",
       "stats": {
         "critters": 39,
-        "deaths": 140,
+        "deaths": 144,
         "drinks": 228,
-        "flights": 177,
+        "flights": 185,
         "food": 180,
         "health_potions": 16,
-        "hearths": 112,
-        "killing_blows": 1852,
+        "hearths": 116,
+        "killing_blows": 1858,
         "mana_potions": 69,
-        "mobs": 4575,
+        "mobs": 4579,
         "quests": 261
       },
-      "xp": 29620
+      "xp": 31288
     },
     "eu:efrye-frostmage": {
       "achievements": {
@@ -15894,7 +15944,7 @@
       },
       "ilvl": 46,
       "last_explored": "Mount Hyjal",
-      "last_login": 1796253800000,
+      "last_login": 1796342948000,
       "level": 58,
       "level_at": {
         "42": 1794866470,
@@ -16166,9 +16216,9 @@
           "tier": 3
         },
         "Barkskin Burrow": {
-          "name": "Unfriendly",
-          "raw": -2345,
-          "tier": 2
+          "name": "Neutral",
+          "raw": 1675,
+          "tier": 3
         },
         "Bloodsail Buccaneers": {
           "name": "Hated",
@@ -16192,7 +16242,7 @@
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 14443,
+          "raw": 14481,
           "tier": 5
         },
         "Earthen Ring": {
@@ -16210,9 +16260,14 @@
           "raw": 9789,
           "tier": 5
         },
+        "Guardians of Hyjal": {
+          "name": "Neutral",
+          "raw": 0,
+          "tier": 3
+        },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 18060,
+          "raw": 18097,
           "tier": 5
         },
         "Powderfuse": {
@@ -16227,7 +16282,7 @@
         },
         "Thunder Bluff": {
           "name": "Revered",
-          "raw": 22686,
+          "raw": 22723,
           "tier": 6
         },
         "Timbermaw Hold": {
@@ -16237,24 +16292,24 @@
         },
         "Undercity": {
           "name": "Honored",
-          "raw": 12545,
+          "raw": 12695,
           "tier": 5
         }
       },
       "spec": "Protection",
       "stats": {
         "critters": 131,
-        "deaths": 95,
+        "deaths": 96,
         "drinks": 2,
         "flights": 162,
         "food": 226,
-        "health_potions": 180,
-        "hearths": 43,
-        "killing_blows": 5515,
-        "mobs": 9538,
-        "quests": 846
+        "health_potions": 183,
+        "hearths": 44,
+        "killing_blows": 5592,
+        "mobs": 9779,
+        "quests": 861
       },
-      "xp": 69121
+      "xp": 151177
     },
     "eu:howard-wolowitzard": {
       "achievements": {
@@ -17262,7 +17317,7 @@
     },
     "eu:ignatius-glattsteyn": {
       "achievements": {},
-      "avatar": "https://render.worldofwarcraft.com/forever-eu/character/82/86210642-avatar.jpg",
+      "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6937/82/86210642-avatar.jpg",
       "best_item": {
         "id": 250482,
         "ilvl": null,
@@ -17282,7 +17337,7 @@
       },
       "ilvl": 4,
       "last_explored": null,
-      "last_login": 1795990482000,
+      "last_login": 1796344315000,
       "level": 13,
       "level_at": {
         "10": 1795569430,
@@ -17293,7 +17348,7 @@
         "Blacksmithing": 62,
         "Cooking": 3,
         "First Aid": 23,
-        "Mining": 79
+        "Mining": 80
       },
       "race": "Undead",
       "raids": {},
@@ -17471,37 +17526,37 @@
         },
         "Darkspear Trolls": {
           "name": "Neutral",
-          "raw": 2412,
+          "raw": 2437,
           "tier": 3
         },
         "Orgrimmar": {
           "name": "Neutral",
-          "raw": 2468,
+          "raw": 2493,
           "tier": 3
         },
         "Thunder Bluff": {
           "name": "Neutral",
-          "raw": 818,
+          "raw": 843,
           "tier": 3
         },
         "Undercity": {
           "name": "Friendly",
-          "raw": 8197,
+          "raw": 8622,
           "tier": 4
         }
       },
       "spec": "Protection",
       "stats": {
-        "deaths": 10,
+        "deaths": 11,
         "drinks": 1,
-        "flights": 1,
-        "food": 4,
-        "hearths": 8,
-        "killing_blows": 339,
-        "mobs": 458,
-        "quests": 68
+        "flights": 4,
+        "food": 5,
+        "hearths": 9,
+        "killing_blows": 350,
+        "mobs": 469,
+        "quests": 74
       },
-      "xp": 4031
+      "xp": 9207
     },
     "eu:ivella-ezios": {
       "achievements": {
@@ -26254,7 +26309,7 @@
       },
       "ilvl": 15,
       "last_explored": "Thousand Needles",
-      "last_login": 1796301371000,
+      "last_login": 1796342907000,
       "level": 34,
       "level_at": {
         "15": 1794866470,
@@ -26280,7 +26335,7 @@
         "Cooking": 64,
         "First Aid": 46,
         "Fishing": 165,
-        "Mining": 71,
+        "Mining": 72,
         "Skinning": 240
       },
       "race": "Orc",
@@ -26393,7 +26448,12 @@
         },
         "Booty Bay": {
           "name": "Neutral",
-          "raw": 2686,
+          "raw": 2698,
+          "tier": 3
+        },
+        "Darkmoon Faire": {
+          "name": "Neutral",
+          "raw": 0,
           "tier": 3
         },
         "Darkspear Trolls": {
@@ -26413,12 +26473,12 @@
         },
         "Everlook": {
           "name": "Neutral",
-          "raw": 2603,
+          "raw": 2616,
           "tier": 3
         },
         "Gadgetzan": {
           "name": "Neutral",
-          "raw": 2603,
+          "raw": 2616,
           "tier": 3
         },
         "Gelkis Clan Centaur": {
@@ -26438,12 +26498,12 @@
         },
         "Powderfuse": {
           "name": "Neutral",
-          "raw": 2603,
+          "raw": 2616,
           "tier": 3
         },
         "Ratchet": {
           "name": "Friendly",
-          "raw": 5024,
+          "raw": 5049,
           "tier": 4
         },
         "Thunder Bluff": {
@@ -26455,6 +26515,11 @@
           "name": "Friendly",
           "raw": 5061,
           "tier": 4
+        },
+        "Warsong Outriders": {
+          "name": "Neutral",
+          "raw": 0,
+          "tier": 3
         }
       },
       "spec": "Enhancement",
@@ -26466,8 +26531,8 @@
         "food": 49,
         "health_potions": 18,
         "hearths": 18,
-        "killing_blows": 2326,
-        "mobs": 2826,
+        "killing_blows": 2395,
+        "mobs": 2894,
         "quests": 293
       },
       "xp": 33242
@@ -30373,7 +30438,7 @@
         "62009": "Novice Warlock",
         "769": "Explore Silverpine Forest"
       },
-      "avatar": "https://render.worldofwarcraft.com/forever-eu/character/197/73163717-avatar.jpg",
+      "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/197/73163717-avatar.jpg",
       "best_item": {
         "id": 2977,
         "ilvl": null,
@@ -30388,7 +30453,7 @@
       "gear": {},
       "ilvl": null,
       "last_explored": "Silverpine Forest",
-      "last_login": 1796160367000,
+      "last_login": 1796342118000,
       "level": 13,
       "level_at": {
         "13": 1795740863
@@ -37020,7 +37085,7 @@
         },
         "63571": {
           "boss": "Rath'mael",
-          "count": 2,
+          "count": 3,
           "instance": "Ruins of Lordaeron"
         },
         "63572": {
@@ -37198,7 +37263,7 @@
       },
       "ilvl": 29,
       "last_explored": "Arathi Highlands",
-      "last_login": 1796266181000,
+      "last_login": 1796344770000,
       "level": 41,
       "level_at": {
         "31": 1794965196,
@@ -37840,13 +37905,13 @@
         "critters": 224,
         "deaths": 39,
         "drinks": 18,
-        "flights": 192,
+        "flights": 193,
         "food": 257,
         "health_potions": 56,
-        "hearths": 112,
+        "hearths": 113,
         "honorable_kills": 5,
-        "killing_blows": 4083,
-        "mobs": 9818,
+        "killing_blows": 4216,
+        "mobs": 9955,
         "quests": 383
       },
       "xp": 48539
@@ -38022,7 +38087,7 @@
       },
       "ilvl": 25,
       "last_explored": "Redridge Mountains",
-      "last_login": 1796329383000,
+      "last_login": 1796343982000,
       "level": 37,
       "level_at": {
         "28": 1794965196,
@@ -38329,6 +38394,10 @@
             "name": "Simple Linen Pants"
           },
           {
+            "id": 2401,
+            "name": "Stylish Red Shirt"
+          },
+          {
             "id": 2408,
             "name": "Brown Linen Pants"
           },
@@ -38405,6 +38474,14 @@
             "name": "Green Woolen Vest"
           },
           {
+            "id": 2373,
+            "name": "Woolen Boots"
+          },
+          {
+            "id": 2375,
+            "name": "Gray Woolen Shirt"
+          },
+          {
             "id": 2376,
             "name": "Bolt of Silk Cloth"
           },
@@ -38419,6 +38496,14 @@
           {
             "id": 2380,
             "name": "Handstitched Linen Britches"
+          },
+          {
+            "id": 2381,
+            "name": "Heavy Woolen Gloves"
+          },
+          {
+            "id": 2383,
+            "name": "Soft-soled Linen Boots"
           },
           {
             "id": 2385,
@@ -38479,6 +38564,10 @@
           {
             "id": 4708,
             "name": "Simple Dress"
+          },
+          {
+            "id": 4709,
+            "name": "White Woolen Dress"
           },
           {
             "id": 4302,
@@ -38547,12 +38636,12 @@
         },
         "Bloodsail Buccaneers": {
           "name": "Hated",
-          "raw": -9000,
+          "raw": -10000,
           "tier": 0
         },
         "Booty Bay": {
           "name": "Neutral",
-          "raw": 2018,
+          "raw": 2218,
           "tier": 3
         },
         "Darkmoon Faire": {
@@ -38567,12 +38656,12 @@
         },
         "Everlook": {
           "name": "Neutral",
-          "raw": 1695,
+          "raw": 1795,
           "tier": 3
         },
         "Gadgetzan": {
           "name": "Neutral",
-          "raw": 1795,
+          "raw": 1895,
           "tier": 3
         },
         "Gnomeregan Exiles": {
@@ -38592,12 +38681,12 @@
         },
         "Powderfuse": {
           "name": "Neutral",
-          "raw": 1695,
+          "raw": 1795,
           "tier": 3
         },
         "Ratchet": {
           "name": "Neutral",
-          "raw": 2568,
+          "raw": 2668,
           "tier": 3
         },
         "Stormwind": {
@@ -38610,18 +38699,18 @@
       "stats": {
         "critters": 88,
         "deaths": 81,
-        "drinks": 1239,
-        "flights": 68,
-        "food": 189,
+        "drinks": 1273,
+        "flights": 69,
+        "food": 197,
         "health_potions": 57,
         "hearths": 29,
         "honorable_kills": 1,
-        "killing_blows": 2497,
+        "killing_blows": 2536,
         "mana_potions": 25,
-        "mobs": 5621,
-        "quests": 358
+        "mobs": 5678,
+        "quests": 361
       },
-      "xp": 46292
+      "xp": 65460
     }
   },
   "craft_board": {
@@ -38633,6 +38722,49 @@
   },
   "daily_digest": {
     "items": {
+      "eu:alto-belli": {
+        "c": {
+          "name": "Alto",
+          "region": "eu",
+          "surname": "Belli"
+        },
+        "lines": [
+          "🤝 **Wohlwollend** bei Darkspear"
+        ],
+        "snap": {
+          "class": "Paladin",
+          "level": 43
+        }
+      },
+      "eu:aya-nazume": {
+        "c": {
+          "name": "Aya",
+          "region": "eu",
+          "surname": "Nazume"
+        },
+        "lines": [
+          "🎖️ [Erkundet Durotar](https://www.wowhead.com/forever/de/achievement=728)"
+        ],
+        "snap": {
+          "class": "Warlock",
+          "level": 13
+        }
+      },
+      "eu:blck-jck": {
+        "c": {
+          "name": "Blck",
+          "region": "eu",
+          "surname": "Jck"
+        },
+        "lines": [
+          "🗝️ **[Hügel von Razorfen](https://www.wowhead.com/forever/de/search?q=H%C3%BCgel%20von%20Razorfen)** zum ersten Mal abgeschlossen",
+          "🤝 **Wohlwollend** bei Orgrimmar"
+        ],
+        "snap": {
+          "class": "Priest",
+          "level": 40
+        }
+      },
       "eu:kaya-dawnspirit": {
         "c": {
           "name": "Kaya",
@@ -38745,6 +38877,7 @@
     "Ancestral Boots": "Vorfahren-Stiefel",
     "Ancestral Knowledge": "Wissen der Ahnen",
     "Ancestral Orb": "Vorfahren-Kugel",
+    "Ancestral Robe": "Vorfahren-Robe",
     "Ancestral Tunic": "Vorfahren-Tunika",
     "Ancestral Woollies": "Vorfahren-Wollwäsche",
     "Ancient Crown of the Wolf": "Uralte Krone des Wolfs",
@@ -39104,6 +39237,7 @@
     "Cloud of Chained Essence": "Wolke der angeketteten Essenz",
     "Coal Miner Boots": "Kohlebergarbeiter Stiefel",
     "Coarse Sharpening Stone": "Grober Wetzstein",
+    "Coarse Weightstone": "Grober Gewichtsstein",
     "Cobalt Legguards": "Kobaltblaue Beinschützer",
     "Cobalt Ring of the Monkey": "Kobaltring des Affen",
     "Cobrahn's Grasp": "Kobrahns Griff",
@@ -39362,6 +39496,7 @@
     "Enchant Bracer - Minor Deflect": "Armschiene - Schwache Abwehr",
     "Enchant Bracer - Minor Intellect": "Armschiene - Schwache Intelligenz",
     "Enchant Bracer - Minor Stamina": "Armschiene - Schwache Ausdauer",
+    "Enchant Bracer - Minor Strength": "Armschiene - Schwache Stärke",
     "Enchant Bracer - Stamina": "Armschiene - Ausdauer",
     "Enchant Bracer - Strength": "Armschiene - Stärke",
     "Enchant Chest - Greater Intellect": "Brust - Große Intelligenz",
@@ -39590,6 +39725,7 @@
     "Gloves of the Moon": "Handschuhe des Mondes",
     "Gloves of the Pathfinder": "Handschuhe des Pfadfinders",
     "Glowing Copper Boots": "Leuchtende Kupferstiefel",
+    "Glowing Eye of Mordresh": "Glühendes Auge von Mordresh",
     "Glowing Green Talisman": "Leuchtender grüner Talisman",
     "Glowing Lizardscale Cloak": "Leuchtender Echsenschuppenumhang",
     "Glyphed Belt": "Glyphenverzierter Gürtel",
@@ -40499,6 +40635,7 @@
     "Shaper's Terrace": "Terrasse des Formers",
     "Sharp Arrow": "Scharfer Pfeil",
     "Sharpened Claws": "Geschärfte Klauen",
+    "Sharpened Letter Opener": "Geschärfter Brieföffner",
     "Shatter": "Zertrümmern",
     "Shen'dorei Skyseer's Belt": "Gürtel des Shen'dorei-Himmelsdeuters",
     "Shen'dorei Skyseer's Boots": "Stiefel des Shen'dorei-Himmelsdeuters",
@@ -40537,11 +40674,13 @@
     "Silk Headband": "Seidenes Stirnband",
     "Silk Mantle of Gamn": "Seidenmantel von Gamn",
     "Silk Wizard Hat": "Hexerseidenhut",
+    "Silky Spider Cape": "Seidenes Spinnencape",
     "Silvered Bronze Boots": "Bronzene Stiefel mit Versilberung",
     "Silvered Bronze Gauntlets": "Bronzene Stulpen mit Versilberung",
     "Silvered Bronze Shoulders": "Bronzene Schultern mit Versilberung",
     "Silverlaine's Family Seal": "Silverlaines Familiensiegel",
     "Silverwing Sentinels": "Schildwachen der Silverwing",
+    "Simple Gloves": "Einfache Handschuhe",
     "Simple Kilt": "Einfacher Kilt",
     "Simple Linen Pants": "Einfache Leinenhose",
     "Simple Robe": "Einfache Robe",
@@ -41126,7 +41265,8 @@
         "eu:alto-belli",
         "eu:lethian-helvegen",
         "eu:lazy-quinn",
-        "eu:khaladin-ronen"
+        "eu:khaladin-ronen",
+        "eu:blck-jck"
       ],
       "50": [
         "eu:krakmor-ci%C3%B3rdan",
@@ -42499,7 +42639,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1796342110,
+  "saved_at": 1796345761,
   "weekly": {
     "baseline": {
       "eu:aldric-crowood": {
