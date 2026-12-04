@@ -2103,7 +2103,7 @@
       },
       "ilvl": 22,
       "last_explored": "Teldrassil",
-      "last_login": 1796330741000,
+      "last_login": 1796389446000,
       "level": 35,
       "level_at": {
         "23": 1795383606,
@@ -2138,6 +2138,10 @@
           {
             "id": 1987,
             "name": "Solid Iron Maul"
+          },
+          {
+            "id": 1991,
+            "name": "Massive Iron Axe"
           },
           {
             "id": 1993,
@@ -2598,7 +2602,7 @@
         },
         "Darkspear Trolls": {
           "name": "Friendly",
-          "raw": 6906,
+          "raw": 7050,
           "tier": 4
         },
         "Durotar Supply and Logistics": {
@@ -2623,7 +2627,7 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 9900,
+          "raw": 10100,
           "tier": 5
         },
         "Powderfuse": {
@@ -2638,12 +2642,12 @@
         },
         "Thunder Bluff": {
           "name": "Friendly",
-          "raw": 6701,
+          "raw": 6770,
           "tier": 4
         },
         "Undercity": {
           "name": "Honored",
-          "raw": 19690,
+          "raw": 19758,
           "tier": 5
         }
       },
@@ -2652,16 +2656,16 @@
         "critters": 28,
         "deaths": 20,
         "drinks": 63,
-        "flights": 80,
+        "flights": 81,
         "food": 24,
         "health_potions": 48,
         "hearths": 40,
-        "killing_blows": 3157,
+        "killing_blows": 3253,
         "mana_potions": 8,
-        "mobs": 3688,
-        "quests": 313
+        "mobs": 3786,
+        "quests": 317
       },
-      "xp": 17766
+      "xp": 51635
     },
     "eu:aru-tai": {
       "achievements": {
@@ -2990,7 +2994,7 @@
       },
       "ilvl": null,
       "last_explored": "Thousand Needles",
-      "last_login": 1796377235000,
+      "last_login": 1796389748000,
       "level": 31,
       "level_at": {
         "30": 1796252188,
@@ -3127,9 +3131,19 @@
           "raw": 400,
           "tier": 3
         },
+        "Bloodsail Buccaneers": {
+          "name": "Hated",
+          "raw": -6650,
+          "tier": 0
+        },
         "Booty Bay": {
           "name": "Neutral",
-          "raw": 2020,
+          "raw": 2107,
+          "tier": 3
+        },
+        "Darkmoon Faire": {
+          "name": "Neutral",
+          "raw": 0,
           "tier": 3
         },
         "Darkspear Trolls": {
@@ -3144,10 +3158,20 @@
         },
         "Everlook": {
           "name": "Neutral",
-          "raw": 2020,
+          "raw": 2095,
           "tier": 3
         },
         "Gadgetzan": {
+          "name": "Neutral",
+          "raw": 2095,
+          "tier": 3
+        },
+        "Gelkis Clan Centaur": {
+          "name": "Neutral",
+          "raw": 1900,
+          "tier": 3
+        },
+        "Magram Clan Centaur": {
           "name": "Neutral",
           "raw": 2020,
           "tier": 3
@@ -3159,12 +3183,12 @@
         },
         "Powderfuse": {
           "name": "Neutral",
-          "raw": 2020,
+          "raw": 2095,
           "tier": 3
         },
         "Ratchet": {
           "name": "Friendly",
-          "raw": 3940,
+          "raw": 4077,
           "tier": 4
         },
         "Thunder Bluff": {
@@ -3181,19 +3205,19 @@
       "spec": "Frost",
       "stats": {
         "critters": 11,
-        "deaths": 81,
-        "drinks": 222,
-        "flights": 99,
-        "food": 114,
+        "deaths": 86,
+        "drinks": 230,
+        "flights": 102,
+        "food": 120,
         "health_potions": 17,
-        "hearths": 45,
+        "hearths": 47,
         "honorable_kills": 1,
-        "killing_blows": 1781,
+        "killing_blows": 1801,
         "mana_potions": 6,
-        "mobs": 3427,
-        "quests": 228
+        "mobs": 3452,
+        "quests": 235
       },
-      "xp": 10201
+      "xp": 28942
     },
     "eu:aya-nazume": {
       "achievements": {
@@ -39721,6 +39745,7 @@
     "Camper's Lure": "Köder des Lagerers",
     "Canvas Shoulderpads": "Segeltuchschulterpolster",
     "Cape of the Brotherhood": "Cape der Bruderschaft",
+    "Captain Rackmore's Tiller": "Käpt'n Rackmores Pinne",
     "Captain's Cloak of the Owl": "Hauptmanns-Umhang der Eule",
     "Carapace of Tuten'kash": "Knochenpanzer von Tuten'kash",
     "Careful Aim": "Sorgfältiges Zielen",
@@ -39800,6 +39825,7 @@
     "Concussion Blow": "Erschütternder Schlag",
     "Conjurer's Breeches of the Physician": "Herbeizauberer-Bundhosen des Heilers",
     "Conjurer's Cinch of the Channeler": "Herbeizauberer-Sattelgurt des Kanalisierers",
+    "Conjurer's Cloak of Strength": "Herbeizauberer-Umhang der Stärke",
     "Conjurer's Cloak of the Boar": "Herbeizauberer-Umhang des Ebers",
     "Conjurer's Cloak of the Monkey": "Herbeizauberer-Umhang des Affen",
     "Conjurer's Gloves of the Elder": "Herbeizauberer-Handschuhe des Ältesten",
@@ -40590,6 +40616,7 @@
     "Knife-Polishing Rag": "Messerpoliertuch",
     "Knucklebound Thimble": "Knöchelgebundener Fingerhut",
     "Kodo Hunter's Leggings": "Kodojäger-Gamaschen",
+    "Kodo Rustler Boots": "Stiefel eines Kodoviehdiebs",
     "Kodobone Necklace": "Kodoknochenhalskette",
     "Kolkar Bow": "Bogen der Kolkar",
     "Kolkar Hammer": "Hammer der Kolkar",
@@ -43205,7 +43232,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1796388230,
+  "saved_at": 1796390178,
   "weekly": {
     "baseline": {
       "eu:aldric-crowood": {
