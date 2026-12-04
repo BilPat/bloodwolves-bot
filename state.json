@@ -3232,30 +3232,47 @@
       },
       "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6841/211/171932371-avatar.jpg",
       "best_item": {
-        "id": 6527,
+        "id": 14149,
         "ilvl": null,
-        "name": "Ancestral Robe",
-        "quality": "UNCOMMON",
-        "slot": "Chest"
+        "name": "Subterranean Cape",
+        "quality": "RARE",
+        "slot": "Back"
       },
-      "boss_kills": {},
+      "boss_kills": {
+        "15027": {
+          "boss": "Bazzalan",
+          "count": 2,
+          "instance": "Ragefire Chasm"
+        }
+      },
       "class": "Warlock",
       "dungeons": {},
       "first_seen": 1796318366,
-      "gear": {},
+      "gear": {
+        "14149": {
+          "name": "Subterranean Cape",
+          "quality": "RARE"
+        },
+        "15444": {
+          "name": "Staff of Orgrimmar",
+          "quality": "RARE"
+        }
+      },
       "ilvl": null,
       "last_explored": "Durotar",
-      "last_login": 1796405839000,
-      "level": 14,
+      "last_login": 1796427834000,
+      "level": 15,
       "level_at": {
         "10": 1796318366,
         "13": 1796345759,
-        "14": 1796406029
+        "14": 1796406029,
+        "15": 1796428519
       },
       "professions": {
         "Cooking": 1,
-        "First Aid": 1,
-        "Herbalism": 35
+        "First Aid": 64,
+        "Fishing": 1,
+        "Herbalism": 39
       },
       "race": "Troll",
       "raids": {},
@@ -3284,8 +3301,22 @@
             "name": "Linen Bandage"
           },
           {
+            "id": 1839,
+            "name": "Heavy Linen Bandage"
+          },
+          {
+            "id": 52641,
+            "name": "First Aid Kit"
+          },
+          {
             "id": 54191,
             "name": "Minor Healing Potion"
+          }
+        ],
+        "Fishing": [
+          {
+            "id": 4344,
+            "name": "Fishing"
           }
         ],
         "Herbalism": [
@@ -3309,9 +3340,14 @@
           "raw": 830,
           "tier": 3
         },
+        "Darkmoon Faire": {
+          "name": "Neutral",
+          "raw": 0,
+          "tier": 3
+        },
         "Darkspear Trolls": {
           "name": "Friendly",
-          "raw": 8223,
+          "raw": 8423,
           "tier": 4
         },
         "Durotar Supply and Logistics": {
@@ -3331,7 +3367,7 @@
         },
         "Orgrimmar": {
           "name": "Friendly",
-          "raw": 8080,
+          "raw": 8673,
           "tier": 4
         },
         "Powderfuse": {
@@ -3346,27 +3382,28 @@
         },
         "Thunder Bluff": {
           "name": "Friendly",
-          "raw": 3318,
+          "raw": 3650,
           "tier": 4
         },
         "Undercity": {
           "name": "Neutral",
-          "raw": 718,
+          "raw": 993,
           "tier": 3
         }
       },
       "spec": "Affliction",
       "stats": {
-        "critters": 7,
+        "critters": 8,
         "deaths": 6,
+        "flights": 1,
         "food": 1,
         "health_potions": 4,
-        "hearths": 2,
-        "killing_blows": 446,
-        "mobs": 527,
-        "quests": 75
+        "hearths": 3,
+        "killing_blows": 475,
+        "mobs": 823,
+        "quests": 86
       },
-      "xp": 10074
+      "xp": 10552
     },
     "eu:barbariana-hunter": {
       "achievements": {
@@ -9377,11 +9414,11 @@
       },
       "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6841/117/139542133-avatar.jpg",
       "best_item": {
-        "id": 252430,
+        "id": 6461,
         "ilvl": null,
-        "name": "Defender's Leather Belt",
+        "name": "Slime-encrusted Pads",
         "quality": "RARE",
-        "slot": "Waist"
+        "slot": "Shoulders"
       },
       "boss_kills": {
         "15027": {
@@ -9391,7 +9428,7 @@
         },
         "15028": {
           "boss": "Mutanus the Devourer",
-          "count": 1,
+          "count": 2,
           "instance": "Wailing Caverns"
         }
       },
@@ -9399,6 +9436,10 @@
       "dungeons": {},
       "first_seen": 1796381696,
       "gear": {
+        "13245": {
+          "name": "Kresh's Back",
+          "quality": "RARE"
+        },
         "15424": {
           "name": "Axe of Orgrimmar",
           "quality": "RARE"
@@ -9407,8 +9448,16 @@
           "name": "Defender's Leather Belt",
           "quality": "RARE"
         },
+        "252501": {
+          "name": "Trapper's Leather Pants",
+          "quality": "RARE"
+        },
         "5183": {
           "name": "Pulsating Hydra Heart",
+          "quality": "RARE"
+        },
+        "6461": {
+          "name": "Slime-encrusted Pads",
           "quality": "RARE"
         },
         "6472": {
@@ -9418,7 +9467,7 @@
       },
       "ilvl": null,
       "last_explored": "Wetlands",
-      "last_login": 1796420084000,
+      "last_login": 1796427808000,
       "level": 24,
       "level_at": {
         "23": 1796381696,
@@ -9428,7 +9477,7 @@
         "Cooking": 97,
         "First Aid": 88,
         "Fishing": 150,
-        "Leatherworking": 96,
+        "Leatherworking": 101,
         "Skinning": 150
       },
       "race": "Troll",
@@ -9462,6 +9511,10 @@
           {
             "id": 3930,
             "name": "Strider Stew"
+          },
+          {
+            "id": 57200,
+            "name": "Journeyman Campfire"
           },
           {
             "id": 4353,
@@ -9525,6 +9578,10 @@
           }
         ],
         "Leatherworking": [
+          {
+            "id": 4419,
+            "name": "Deviate Scale Belt"
+          },
           {
             "id": 4420,
             "name": "Deviate Scale Cloak"
@@ -9638,6 +9695,14 @@
             "name": "Camp Tent"
           },
           {
+            "id": 55175,
+            "name": "Trapper's Leather Pants"
+          },
+          {
+            "id": 55195,
+            "name": "Defender's Leather Armor"
+          },
+          {
             "id": 55201,
             "name": "Defender's Leather Belt"
           },
@@ -9676,7 +9741,7 @@
       "reputations": {
         "Booty Bay": {
           "name": "Neutral",
-          "raw": 1983,
+          "raw": 2093,
           "tier": 3
         },
         "Darkspear Trolls": {
@@ -9691,12 +9756,12 @@
         },
         "Everlook": {
           "name": "Neutral",
-          "raw": 1983,
+          "raw": 2093,
           "tier": 3
         },
         "Gadgetzan": {
           "name": "Neutral",
-          "raw": 1983,
+          "raw": 2093,
           "tier": 3
         },
         "Orgrimmar": {
@@ -9706,12 +9771,12 @@
         },
         "Powderfuse": {
           "name": "Neutral",
-          "raw": 1983,
+          "raw": 2093,
           "tier": 3
         },
         "Ratchet": {
           "name": "Friendly",
-          "raw": 3867,
+          "raw": 4087,
           "tier": 4
         },
         "Thunder Bluff": {
@@ -9727,18 +9792,18 @@
       },
       "spec": "Enhancement",
       "stats": {
-        "critters": 37,
+        "critters": 42,
         "deaths": 8,
         "drinks": 2,
-        "flights": 49,
-        "food": 17,
+        "flights": 51,
+        "food": 18,
         "health_potions": 1,
         "hearths": 18,
-        "killing_blows": 1292,
-        "mobs": 2102,
-        "quests": 199
+        "killing_blows": 1380,
+        "mobs": 2417,
+        "quests": 203
       },
-      "xp": 3988
+      "xp": 22049
     },
     "eu:efrye-frostheal": {
       "achievements": {
@@ -16042,6 +16107,11 @@
           "count": 1,
           "instance": "Ragefire Chasm"
         },
+        "15028": {
+          "boss": "Mutanus the Devourer",
+          "count": 1,
+          "instance": "Wailing Caverns"
+        },
         "6137": {
           "boss": "Aku'mai",
           "count": 1,
@@ -16085,6 +16155,10 @@
           "name": "Seal of Sylvanas",
           "quality": "RARE"
         },
+        "6459": {
+          "name": "Savage Trodders",
+          "quality": "RARE"
+        },
         "6642": {
           "name": "Phantom Armor",
           "quality": "RARE"
@@ -16096,8 +16170,8 @@
       },
       "ilvl": null,
       "last_explored": "Silverpine Forest",
-      "last_login": 1796411573000,
-      "level": 25,
+      "last_login": 1796427816000,
+      "level": 26,
       "level_at": {
         "14": 1795904001,
         "15": 1795906481,
@@ -16109,14 +16183,15 @@
         "22": 1796244952,
         "23": 1796253579,
         "24": 1796340008,
-        "25": 1796378099
+        "25": 1796378099,
+        "26": 1796428519
       },
       "professions": {
         "Blacksmithing": 98,
         "Cooking": 22,
         "First Aid": 87,
         "Fishing": 31,
-        "Mining": 111
+        "Mining": 115
       },
       "race": "Undead",
       "raids": {},
@@ -16252,12 +16327,12 @@
         },
         "Booty Bay": {
           "name": "Neutral",
-          "raw": 1997,
+          "raw": 2060,
           "tier": 3
         },
         "Darkspear Trolls": {
           "name": "Friendly",
-          "raw": 4993,
+          "raw": 5056,
           "tier": 4
         },
         "Durotar Supply and Logistics": {
@@ -16272,55 +16347,55 @@
         },
         "Everlook": {
           "name": "Neutral",
-          "raw": 1997,
+          "raw": 2060,
           "tier": 3
         },
         "Gadgetzan": {
           "name": "Neutral",
-          "raw": 1997,
+          "raw": 2060,
           "tier": 3
         },
         "Orgrimmar": {
           "name": "Friendly",
-          "raw": 6568,
+          "raw": 6631,
           "tier": 4
         },
         "Powderfuse": {
           "name": "Neutral",
-          "raw": 1997,
+          "raw": 2060,
           "tier": 3
         },
         "Ratchet": {
           "name": "Friendly",
-          "raw": 3495,
+          "raw": 3620,
           "tier": 4
         },
         "Thunder Bluff": {
           "name": "Friendly",
-          "raw": 3765,
+          "raw": 4015,
           "tier": 4
         },
         "Undercity": {
           "name": "Honored",
-          "raw": 15227,
+          "raw": 15290,
           "tier": 5
         }
       },
       "spec": "Retribution",
       "stats": {
-        "critters": 26,
+        "critters": 31,
         "deaths": 13,
-        "drinks": 15,
-        "flights": 30,
-        "food": 24,
+        "drinks": 17,
+        "flights": 33,
+        "food": 26,
         "health_potions": 10,
         "hearths": 10,
-        "killing_blows": 1274,
-        "mana_potions": 3,
-        "mobs": 2301,
-        "quests": 224
+        "killing_blows": 1433,
+        "mana_potions": 4,
+        "mobs": 2627,
+        "quests": 229
       },
-      "xp": 24371
+      "xp": 13566
     },
     "eu:h%C3%A4uptling-blutmacht": {
       "achievements": {
@@ -27027,7 +27102,7 @@
       "boss_kills": {
         "15027": {
           "boss": "Bazzalan",
-          "count": 1,
+          "count": 2,
           "instance": "Ragefire Chasm"
         },
         "6139": {
@@ -27051,7 +27126,7 @@
       },
       "ilvl": 15,
       "last_explored": "Thousand Needles",
-      "last_login": 1796420986000,
+      "last_login": 1796427842000,
       "level": 36,
       "level_at": {
         "15": 1794866470,
@@ -27200,9 +27275,14 @@
           "raw": 3226,
           "tier": 4
         },
+        "Darkmoon Faire": {
+          "name": "Neutral",
+          "raw": 0,
+          "tier": 3
+        },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 11393,
+          "raw": 11431,
           "tier": 5
         },
         "Durotar Supply and Logistics": {
@@ -27237,7 +27317,7 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 15876,
+          "raw": 16026,
           "tier": 5
         },
         "Powderfuse": {
@@ -27252,12 +27332,12 @@
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 10051,
+          "raw": 10088,
           "tier": 5
         },
         "Undercity": {
           "name": "Friendly",
-          "raw": 5530,
+          "raw": 5567,
           "tier": 4
         }
       },
@@ -27266,16 +27346,16 @@
         "critters": 43,
         "deaths": 41,
         "drinks": 146,
-        "flights": 69,
+        "flights": 70,
         "food": 50,
         "health_potions": 24,
         "hearths": 18,
-        "killing_blows": 2896,
+        "killing_blows": 2923,
         "mana_potions": 4,
-        "mobs": 3422,
-        "quests": 320
+        "mobs": 3449,
+        "quests": 321
       },
-      "xp": 29284
+      "xp": 30027
     },
     "eu:palacetamol-sechshundert": {
       "achievements": {
@@ -36304,8 +36384,8 @@
       },
       "ilvl": 31,
       "last_explored": "Wetlands",
-      "last_login": 1796398218000,
-      "level": 38,
+      "last_login": 1796428012000,
+      "level": 39,
       "level_at": {
         "29": 1795218860,
         "30": 1795295607,
@@ -36316,12 +36396,13 @@
         "35": 1795666654,
         "36": 1795728365,
         "37": 1796020503,
-        "38": 1796239986
+        "38": 1796239986,
+        "39": 1796428519
       },
       "professions": {
         "Cooking": 29,
-        "Herbalism": 239,
-        "Skinning": 241
+        "Herbalism": 246,
+        "Skinning": 246
       },
       "race": "High Order Skyborne",
       "raids": {},
@@ -36406,12 +36487,12 @@
         },
         "Booty Bay": {
           "name": "Neutral",
-          "raw": 575,
+          "raw": 685,
           "tier": 3
         },
         "Brotherhood of the Horse": {
           "name": "Neutral",
-          "raw": 186,
+          "raw": 1561,
           "tier": 3
         },
         "Cenarion Circle": {
@@ -36426,12 +36507,12 @@
         },
         "Everlook": {
           "name": "Neutral",
-          "raw": 575,
+          "raw": 685,
           "tier": 3
         },
         "Gadgetzan": {
           "name": "Neutral",
-          "raw": 675,
+          "raw": 785,
           "tier": 3
         },
         "Gelkis Clan Centaur": {
@@ -36471,12 +36552,12 @@
         },
         "Powderfuse": {
           "name": "Neutral",
-          "raw": 575,
+          "raw": 795,
           "tier": 3
         },
         "Ratchet": {
           "name": "Neutral",
-          "raw": 651,
+          "raw": 761,
           "tier": 3
         },
         "Stormwind": {
@@ -36493,19 +36574,19 @@
       "spec": "Feral Combat",
       "stats": {
         "critters": 31,
-        "deaths": 66,
-        "drinks": 26,
+        "deaths": 71,
+        "drinks": 27,
         "flights": 74,
-        "food": 36,
-        "health_potions": 31,
+        "food": 37,
+        "health_potions": 41,
         "hearths": 45,
-        "honorable_kills": 1,
-        "killing_blows": 2687,
-        "mana_potions": 4,
-        "mobs": 4754,
-        "quests": 362
+        "honorable_kills": 2,
+        "killing_blows": 2862,
+        "mana_potions": 5,
+        "mobs": 4930,
+        "quests": 391
       },
-      "xp": 28954
+      "xp": 58348
     },
     "us:devil-latterday": {
       "achievements": {
@@ -39545,6 +39626,21 @@
           "level": 30
         }
       },
+      "eu:aya-nazume": {
+        "c": {
+          "name": "Aya",
+          "region": "eu",
+          "surname": "Nazume"
+        },
+        "lines": [
+          "📜 Neuer Beruf: **Angeln**",
+          "🔵 Erstes blaues Item: **[Unterirdisches Cape](https://www.wowhead.com/forever/de/item=14149)** (Back)"
+        ],
+        "snap": {
+          "class": "Warlock",
+          "level": 15
+        }
+      },
       "eu:finneck-bonewarden": {
         "c": {
           "name": "Finneck",
@@ -39580,6 +39676,7 @@
     "Abomination Bones": "Monstrositätenknochen",
     "Abomination Chain": "Monstrositätenkette",
     "Aboriginal Cape": "Ureinwohnercape",
+    "Aboriginal Footwraps of Stamina": "Ureinwohnerfußlappen der Ausdauer",
     "Aboriginal Gloves of the Sorcerer": "Ureinwohnerhandschuhe des Zauberers",
     "Accelerant": "Beschleuniger",
     "Acidproof Cloak": "Säurefester Umhang",
@@ -39714,6 +39811,7 @@
     "Barbaric Iron Helm": "Barbarischer Eisenhelm",
     "Barbaric Leggings": "Barbarische Gamaschen",
     "Barbaric Linen Vest": "Barbarische Leinenweste",
+    "Barbaric Loincloth": "Barbarischer Lendenschurz",
     "Barbaric Shoulders": "Barbarische Schultern",
     "Bard's Trousers of Healing": "Bardenhose der Heilung",
     "Bard's Trousers of the Owl": "Bardenhose der Eule",
@@ -40123,6 +40221,7 @@
     "Desertwalker Cane": "Stock des Wüstenläufers",
     "Destruction": "Zerstörung",
     "Deviate Scale Belt": "Deviatschuppengürtel",
+    "Deviate Scale Gloves": "Deviatschuppenhandschuhe",
     "Devout Belt": "Gürtel des Gläubigen",
     "Devout Bracers": "Armschienen des Gläubigen",
     "Devout Crown": "Krone des Gläubigen",
@@ -41385,6 +41484,7 @@
     "Shadow Magic": "Schattenmagie",
     "Shadow Mastery": "Schattenbeherrschung",
     "Shadow Resistance": "Schattenwiderstand",
+    "Shadow Wand": "Schattenzauberstab",
     "Shadowcraft Armor": "Rüstung der Schattenkunst",
     "Shadowcraft Belt": "Gürtel der Schattenkunst",
     "Shadowcraft Boots": "Stiefel der Schattenkunst",
@@ -43417,7 +43517,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1796427580,
+  "saved_at": 1796428521,
   "weekly": {
     "baseline": {
       "eu:aldric-crowood": {
