@@ -9379,6 +9379,11 @@
           "boss": "Bazzalan",
           "count": 1,
           "instance": "Ragefire Chasm"
+        },
+        "15028": {
+          "boss": "Mutanus the Devourer",
+          "count": 1,
+          "instance": "Wailing Caverns"
         }
       },
       "class": "Shaman",
@@ -9392,11 +9397,15 @@
         "252430": {
           "name": "Defender's Leather Belt",
           "quality": "RARE"
+        },
+        "6472": {
+          "name": "Stinging Viper",
+          "quality": "RARE"
         }
       },
       "ilvl": null,
       "last_explored": "Wetlands",
-      "last_login": 1796400290000,
+      "last_login": 1796414626000,
       "level": 23,
       "level_at": {
         "23": 1796381696
@@ -9405,7 +9414,7 @@
         "Cooking": 86,
         "First Aid": 88,
         "Fishing": 150,
-        "Leatherworking": 95,
+        "Leatherworking": 96,
         "Skinning": 150
       },
       "race": "Troll",
@@ -9502,6 +9511,14 @@
           }
         ],
         "Leatherworking": [
+          {
+            "id": 4420,
+            "name": "Deviate Scale Cloak"
+          },
+          {
+            "id": 4421,
+            "name": "Deviate Scale Gloves"
+          },
           {
             "id": 1353,
             "name": "Handstitched Leather Boots"
@@ -9696,18 +9713,18 @@
       },
       "spec": "Enhancement",
       "stats": {
-        "critters": 21,
+        "critters": 37,
         "deaths": 8,
         "drinks": 2,
         "flights": 44,
-        "food": 15,
+        "food": 17,
         "health_potions": 1,
-        "hearths": 17,
-        "killing_blows": 1235,
-        "mobs": 1854,
+        "hearths": 18,
+        "killing_blows": 1284,
+        "mobs": 2091,
         "quests": 197
       },
-      "xp": 15285
+      "xp": 23809
     },
     "eu:efrye-frostheal": {
       "achievements": {
@@ -17054,6 +17071,11 @@
           "count": 1,
           "instance": "Shadowfang Keep"
         },
+        "1093": {
+          "boss": "Scarlet Commander Mograine",
+          "count": 1,
+          "instance": "Scarlet Monastery"
+        },
         "15027": {
           "boss": "Bazzalan",
           "count": 1,
@@ -17088,6 +17110,11 @@
           "boss": "Shade of the Archmage",
           "count": 1,
           "instance": "City of Dalaran"
+        },
+        "6786": {
+          "boss": "High Inquisitor Whitemane",
+          "count": 1,
+          "instance": "Scarlet Monastery"
         }
       },
       "class": "Mage",
@@ -17129,11 +17156,12 @@
       },
       "ilvl": null,
       "last_explored": "Alterac Mountains",
-      "last_login": 1796319510000,
-      "level": 38,
+      "last_login": 1796414587000,
+      "level": 39,
       "level_at": {
         "36": 1795968947,
-        "38": 1795983962
+        "38": 1795983962,
+        "39": 1796415354
       },
       "professions": {
         "Cooking": 87,
@@ -17465,7 +17493,7 @@
         ],
         "Fishing": [
           {
-            "id": 4345,
+            "id": 4346,
             "name": "Fishing"
           },
           {
@@ -17721,7 +17749,7 @@
         },
         "Darkspear Trolls": {
           "name": "Friendly",
-          "raw": 5957,
+          "raw": 6007,
           "tier": 4
         },
         "Earthen Ring": {
@@ -17751,7 +17779,7 @@
         },
         "Orgrimmar": {
           "name": "Friendly",
-          "raw": 7151,
+          "raw": 7201,
           "tier": 4
         },
         "Powderfuse": {
@@ -17766,12 +17794,12 @@
         },
         "Thunder Bluff": {
           "name": "Friendly",
-          "raw": 6027,
+          "raw": 6077,
           "tier": 4
         },
         "Undercity": {
           "name": "Honored",
-          "raw": 18245,
+          "raw": 18445,
           "tier": 5
         }
       },
@@ -17779,16 +17807,17 @@
       "stats": {
         "critters": 82,
         "deaths": 36,
-        "drinks": 558,
-        "flights": 84,
-        "food": 238,
+        "drinks": 569,
+        "flights": 86,
+        "food": 240,
         "health_potions": 28,
-        "hearths": 24,
-        "killing_blows": 2087,
-        "mobs": 5259,
-        "quests": 290
+        "hearths": 26,
+        "honorable_kills": 1,
+        "killing_blows": 2098,
+        "mobs": 5339,
+        "quests": 292
       },
-      "xp": 76489
+      "xp": 28549
     },
     "eu:ignatius-glattsteyn": {
       "achievements": {},
@@ -39434,251 +39463,8 @@
     ]
   },
   "daily_digest": {
-    "items": {
-      "eu:alto-belli": {
-        "c": {
-          "name": "Alto",
-          "region": "eu",
-          "surname": "Belli"
-        },
-        "lines": [
-          "🤝 **Wohlwollend** bei Darkspear"
-        ],
-        "snap": {
-          "class": "Paladin",
-          "level": 43
-        }
-      },
-      "eu:aya-nazume": {
-        "c": {
-          "name": "Aya",
-          "region": "eu",
-          "surname": "Nazume"
-        },
-        "lines": [
-          "🎖️ [Erkundet Durotar](https://www.wowhead.com/forever/de/achievement=728)"
-        ],
-        "snap": {
-          "class": "Warlock",
-          "level": 13
-        }
-      },
-      "eu:baumora-axiom": {
-        "c": {
-          "name": "Baumora",
-          "region": "eu",
-          "surname": "Axiom"
-        },
-        "lines": [
-          "🤝 **Respektvoll** bei Argentumdämmerung"
-        ],
-        "snap": {
-          "class": "Druid",
-          "level": 60
-        }
-      },
-      "eu:blck-jck": {
-        "c": {
-          "name": "Blck",
-          "region": "eu",
-          "surname": "Jck"
-        },
-        "lines": [
-          "🗝️ **[Hügel von Razorfen](https://www.wowhead.com/forever/de/search?q=H%C3%BCgel%20von%20Razorfen)** zum ersten Mal abgeschlossen",
-          "🤝 **Wohlwollend** bei Orgrimmar"
-        ],
-        "snap": {
-          "class": "Priest",
-          "level": 40
-        }
-      },
-      "eu:fred-feuersturm": {
-        "c": {
-          "name": "Fred",
-          "region": "eu",
-          "surname": "Feuersturm"
-        },
-        "lines": [
-          "🛠️ **Verzauberkunst** auf 225",
-          "🎖️ [Expert Enchanter](https://www.wowhead.com/forever/de/achievement=62019)"
-        ],
-        "snap": {
-          "class": "Mage",
-          "level": 46
-        }
-      },
-      "eu:gnom-brecher": {
-        "c": {
-          "name": "Gnom",
-          "region": "eu",
-          "surname": "Brecher"
-        },
-        "lines": [
-          "🎖️ [Novice Paladin](https://www.wowhead.com/forever/de/achievement=61997)",
-          "🎖️ [Erkundet Silberwald](https://www.wowhead.com/forever/de/achievement=769)"
-        ],
-        "snap": {
-          "class": "Paladin",
-          "level": 25
-        }
-      },
-      "eu:kaya-dawnspirit": {
-        "c": {
-          "name": "Kaya",
-          "region": "eu",
-          "surname": "Dawnspirit"
-        },
-        "lines": [
-          "🛠️ **Lederverarbeitung** auf 150",
-          "🗝️ **[Blackfathom-Tiefe](https://www.wowhead.com/forever/de/search?q=Blackfathom-Tiefe)** zum ersten Mal abgeschlossen",
-          "🎖️ [Erkundet Tausend Nadeln](https://www.wowhead.com/forever/de/achievement=846)",
-          "🎖️ [Novice Shaman](https://www.wowhead.com/forever/de/achievement=62006)",
-          "🎖️ [Journeyman Leatherworker](https://www.wowhead.com/forever/de/achievement=62024)",
-          "🛠️ **Kochkunst** auf 75",
-          "🗝️ **[Kral von Razorfen](https://www.wowhead.com/forever/de/search?q=Kral%20von%20Razorfen)** zum ersten Mal abgeschlossen",
-          "⚔️ Erster Kill: **[Lyn der Ignorierte](https://www.wowhead.com/forever/de/search?q=Lyn%20der%20Ignorierte)** (City of Dalaran)",
-          "⚔️ Erster Kill: **[den Schemen des Erzmagiers](https://www.wowhead.com/forever/de/search?q=den%20Schemen%20des%20Erzmagiers)** (City of Dalaran)"
-        ],
-        "snap": {
-          "class": "Shaman",
-          "level": 32
-        }
-      },
-      "eu:krakmor-ci%C3%B3rdan": {
-        "c": {
-          "name": "Krakmor",
-          "region": "eu",
-          "surname": "Ciórdan"
-        },
-        "lines": [
-          "🤝 **Wohlwollend** bei Der Irdene Ring"
-        ],
-        "snap": {
-          "class": "Druid",
-          "level": 60
-        }
-      },
-      "eu:kreuzaua-scoops": {
-        "c": {
-          "name": "Kreuzaua",
-          "region": "eu",
-          "surname": "Scoops"
-        },
-        "lines": [
-          "🎖️ [Novice Rogue](https://www.wowhead.com/forever/de/achievement=62003)"
-        ],
-        "snap": {
-          "class": "Rogue",
-          "level": 26
-        }
-      },
-      "eu:lockendotter-bonechrusher": {
-        "c": {
-          "name": "Lockendotter",
-          "region": "eu",
-          "surname": "Bonechrusher"
-        },
-        "lines": [
-          "Neues Reittier: **[Schwarzer Wolf](https://www.wowhead.com/forever/de/search?q=Schwarzer%20Wolf)**",
-          "🎖️ [Erkundet Krater von Un'Goro](https://www.wowhead.com/forever/de/achievement=854)",
-          "🎖️ [Erkundet Mondlichtung](https://www.wowhead.com/forever/de/achievement=855)"
-        ],
-        "snap": {
-          "class": "Warlock",
-          "level": 10
-        }
-      },
-      "eu:lotiph-banane": {
-        "c": {
-          "name": "Lotiph",
-          "region": "eu",
-          "surname": "Banane"
-        },
-        "lines": [
-          "Neues Reittier: **[Himmelblaue Rudelkralle](https://www.wowhead.com/forever/de/search?q=Himmelblaue%20Rudelkralle)**",
-          "Neues Reittier: **[Treuer Gefährte des Abenteuerveteranen](https://www.wowhead.com/forever/de/search?q=Treuer%20Gef%C3%A4hrte%20des%20Abenteuerveteranen)**"
-        ],
-        "snap": {
-          "class": "Paladin",
-          "level": 20
-        }
-      },
-      "eu:mimisiku-meatshield": {
-        "c": {
-          "name": "Mimisiku",
-          "region": "eu",
-          "surname": "Meatshield"
-        },
-        "lines": [
-          "🗝️ **[Kral von Razorfen](https://www.wowhead.com/forever/de/search?q=Kral%20von%20Razorfen)** zum ersten Mal abgeschlossen"
-        ],
-        "snap": {
-          "class": "Warrior",
-          "level": 31
-        }
-      },
-      "eu:ogmar-donnerhammer": {
-        "c": {
-          "name": "Ogmar",
-          "region": "eu",
-          "surname": "Donnerhammer"
-        },
-        "lines": [
-          "🛠️ **Bergbau** auf 75"
-        ],
-        "snap": {
-          "class": "Shaman",
-          "level": 35
-        }
-      },
-      "eu:pfeil-gail": {
-        "c": {
-          "name": "Pfeil",
-          "rank_name": "Gildenmitglied",
-          "region": "eu",
-          "surname": "Gail"
-        },
-        "lines": [
-          "🛠️ **Kürschnerei** auf 150",
-          "🔵 Erstes blaues Item: **[Leuchtender Echsenschuppenumhang](https://www.wowhead.com/forever/de/item=6449)** (Back)"
-        ],
-        "snap": {
-          "class": "Hunter",
-          "level": 22
-        }
-      },
-      "eu:sloth-pride": {
-        "c": {
-          "name": "Sloth",
-          "region": "eu",
-          "surname": "Pride"
-        },
-        "lines": [
-          "🎖️ [Erkundet Mount Hyjal](https://www.wowhead.com/forever/de/achievement=62356)",
-          "🟣 Neu angelegt: **[Schädelflammenschild](https://www.wowhead.com/forever/de/item=1168)** (Off Hand)",
-          "🛠️ **Erste Hilfe** auf 300"
-        ],
-        "snap": {
-          "class": "Paladin",
-          "level": 60
-        }
-      },
-      "eu:vlad-impalar": {
-        "c": {
-          "name": "Vlad",
-          "region": "eu",
-          "surname": "Impalar"
-        },
-        "lines": [
-          "🤝 **Wohlwollend** bei Donnerfels"
-        ],
-        "snap": {
-          "class": "Paladin",
-          "level": 53
-        }
-      }
-    },
-    "last": "2026-12-03"
+    "items": {},
+    "last": "2026-12-04"
   },
   "de_names": {
     "Abomination Bones": "Monstrositätenknochen",
@@ -43521,7 +43307,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1796414130,
+  "saved_at": 1796415356,
   "weekly": {
     "baseline": {
       "eu:aldric-crowood": {
