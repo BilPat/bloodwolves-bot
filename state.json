@@ -27827,41 +27827,52 @@
         "847": "Explore Stonetalon Mountains",
         "855": "Explore Moonglade"
       },
-      "avatar": "https://render.worldofwarcraft.com/forever-eu/character/103/133291623-avatar.jpg",
+      "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6949/103/133291623-avatar.jpg",
       "best_item": {
-        "id": 4243,
+        "id": 6449,
         "ilvl": null,
-        "name": "Fine Leather Tunic",
-        "quality": "UNCOMMON",
-        "slot": "Chest"
+        "name": "Glowing Lizardscale Cloak",
+        "quality": "RARE",
+        "slot": "Back"
       },
       "boss_kills": {
         "15027": {
           "boss": "Bazzalan",
           "count": 1,
           "instance": "Ragefire Chasm"
+        },
+        "15028": {
+          "boss": "Mutanus the Devourer",
+          "count": 1,
+          "instance": "Wailing Caverns"
         }
       },
       "class": "Hunter",
       "dungeons": {},
       "first_seen": 1795721971,
-      "gear": {},
+      "gear": {
+        "6449": {
+          "name": "Glowing Lizardscale Cloak",
+          "quality": "RARE"
+        }
+      },
       "ilvl": null,
       "last_explored": "The Barrens",
-      "last_login": 1796238426000,
-      "level": 20,
+      "last_login": 1796402538000,
+      "level": 22,
       "level_at": {
         "11": 1795721971,
         "15": 1795802109,
         "16": 1795858819,
         "18": 1796152728,
-        "20": 1796239140
+        "20": 1796239140,
+        "22": 1796403362
       },
       "professions": {
         "Cooking": 1,
-        "First Aid": 91,
-        "Leatherworking": 106,
-        "Skinning": 142
+        "First Aid": 92,
+        "Leatherworking": 107,
+        "Skinning": 164
       },
       "race": "Troll",
       "raids": {},
@@ -27919,6 +27930,18 @@
           }
         ],
         "Leatherworking": [
+          {
+            "id": 4419,
+            "name": "Deviate Scale Belt"
+          },
+          {
+            "id": 4420,
+            "name": "Deviate Scale Cloak"
+          },
+          {
+            "id": 4421,
+            "name": "Deviate Scale Gloves"
+          },
           {
             "id": 1353,
             "name": "Handstitched Leather Boots"
@@ -28094,63 +28117,69 @@
       "reputations": {
         "Booty Bay": {
           "name": "Neutral",
-          "raw": 1988,
+          "raw": 2051,
           "tier": 3
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 9430,
+          "raw": 9566,
           "tier": 5
+        },
+        "Durotar Supply and Logistics": {
+          "name": "Neutral",
+          "raw": 2000,
+          "tier": 3
         },
         "Everlook": {
           "name": "Neutral",
-          "raw": 1988,
+          "raw": 2051,
           "tier": 3
         },
         "Gadgetzan": {
           "name": "Neutral",
-          "raw": 1988,
+          "raw": 2051,
           "tier": 3
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 10317,
+          "raw": 10510,
           "tier": 5
         },
         "Powderfuse": {
           "name": "Neutral",
-          "raw": 1988,
+          "raw": 2051,
           "tier": 3
         },
         "Ratchet": {
           "name": "Friendly",
-          "raw": 3877,
+          "raw": 4002,
           "tier": 4
         },
         "Thunder Bluff": {
           "name": "Friendly",
-          "raw": 4428,
+          "raw": 4805,
           "tier": 4
         },
         "Undercity": {
           "name": "Neutral",
-          "raw": 1678,
+          "raw": 1927,
           "tier": 3
         }
       },
       "spec": "Beast Mastery",
       "stats": {
-        "critters": 2,
+        "critters": 12,
         "deaths": 1,
-        "flights": 15,
-        "food": 6,
-        "health_potions": 3,
-        "hearths": 13,
-        "killing_blows": 800,
-        "mobs": 1027,
-        "quests": 118
+        "drinks": 1,
+        "flights": 20,
+        "food": 9,
+        "health_potions": 4,
+        "hearths": 16,
+        "killing_blows": 953,
+        "mobs": 1335,
+        "quests": 133
       },
-      "xp": 4592
+      "xp": 740
     },
     "eu:pippilotta-viktualiah": {
       "achievements": {
@@ -39478,6 +39507,22 @@
           "level": 35
         }
       },
+      "eu:pfeil-gail": {
+        "c": {
+          "name": "Pfeil",
+          "rank_name": "Gildenmitglied",
+          "region": "eu",
+          "surname": "Gail"
+        },
+        "lines": [
+          "🛠️ **Kürschnerei** auf 150",
+          "🔵 Erstes blaues Item: **[Leuchtender Echsenschuppenumhang](https://www.wowhead.com/forever/de/item=6449)** (Back)"
+        ],
+        "snap": {
+          "class": "Hunter",
+          "level": 22
+        }
+      },
       "eu:sloth-pride": {
         "c": {
           "name": "Sloth",
@@ -40733,6 +40778,7 @@
     "Larcenist's Belt": "Diebesgürtel",
     "Last Stand": "Letztes Gefecht",
     "Lavishly Jeweled Ring": "Reich mit Juwelen besetzter Ring",
+    "Lead Band of the Boar": "Bleiband des Ebers",
     "Lead Band of the Eagle": "Bleiband des Adlers",
     "Lead Band of the Tiger": "Bleiband des Tigers",
     "Leader of the Pack": "Rudelführer",
@@ -43329,7 +43375,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1796402423,
+  "saved_at": 1796403364,
   "weekly": {
     "baseline": {
       "eu:aldric-crowood": {
