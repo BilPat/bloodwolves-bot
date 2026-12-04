@@ -12509,15 +12509,20 @@
         "728": "Explore Durotar",
         "847": "Explore Stonetalon Mountains"
       },
-      "avatar": "https://render.worldofwarcraft.com/forever-eu/character/210/15452114-avatar.jpg",
+      "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6841/210/15452114-avatar.jpg",
       "best_item": {
-        "id": 271205,
+        "id": 6627,
         "ilvl": null,
-        "name": "Abomination Bones",
+        "name": "Mutant Scale Breastplate",
         "quality": "RARE",
         "slot": "Chest"
       },
       "boss_kills": {
+        "15028": {
+          "boss": "Mutanus the Devourer",
+          "count": 1,
+          "instance": "Wailing Caverns"
+        },
         "63571": {
           "boss": "Rath'mael",
           "count": 3,
@@ -12528,6 +12533,10 @@
       "dungeons": {},
       "first_seen": 1795904001,
       "gear": {
+        "13245": {
+          "name": "Kresh's Back",
+          "quality": "RARE"
+        },
         "271201": {
           "name": "Atrophic Girdle",
           "quality": "RARE"
@@ -12543,22 +12552,31 @@
         "271211": {
           "name": "Vilewalkers",
           "quality": "RARE"
+        },
+        "6627": {
+          "name": "Mutant Scale Breastplate",
+          "quality": "RARE"
+        },
+        "6629": {
+          "name": "Sporid Cape",
+          "quality": "RARE"
         }
       },
       "ilvl": 11,
       "last_explored": "Stonetalon Mountains",
-      "last_login": 1796233920000,
-      "level": 21,
+      "last_login": 1796424216000,
+      "level": 23,
       "level_at": {
         "19": 1795904001,
-        "21": 1795906481
+        "21": 1795906481,
+        "23": 1796426042
       },
       "professions": {
         "Blacksmithing": 35,
         "Cooking": 41,
         "First Aid": 14,
         "Fishing": 1,
-        "Mining": 72
+        "Mining": 75
       },
       "race": "Undead",
       "raids": {},
@@ -12716,40 +12734,65 @@
           "raw": 1050,
           "tier": 3
         },
+        "Booty Bay": {
+          "name": "Neutral",
+          "raw": 550,
+          "tier": 3
+        },
         "Darkspear Trolls": {
           "name": "Neutral",
-          "raw": 2772,
+          "raw": 2893,
+          "tier": 3
+        },
+        "Everlook": {
+          "name": "Neutral",
+          "raw": 550,
+          "tier": 3
+        },
+        "Gadgetzan": {
+          "name": "Neutral",
+          "raw": 550,
           "tier": 3
         },
         "Orgrimmar": {
           "name": "Neutral",
-          "raw": 2772,
+          "raw": 2893,
+          "tier": 3
+        },
+        "Powderfuse": {
+          "name": "Neutral",
+          "raw": 550,
+          "tier": 3
+        },
+        "Ratchet": {
+          "name": "Neutral",
+          "raw": 600,
           "tier": 3
         },
         "Thunder Bluff": {
           "name": "Neutral",
-          "raw": 1272,
+          "raw": 1682,
           "tier": 3
         },
         "Undercity": {
           "name": "Honored",
-          "raw": 12450,
+          "raw": 12646,
           "tier": 5
         }
       },
       "spec": "Protection",
       "stats": {
-        "critters": 2,
+        "critters": 33,
         "deaths": 5,
-        "flights": 3,
-        "food": 7,
+        "flights": 4,
+        "food": 10,
         "health_potions": 7,
         "hearths": 8,
-        "killing_blows": 920,
-        "mobs": 1790,
-        "quests": 126
+        "killing_blows": 1056,
+        "mobs": 2167,
+        "quests": 137
       },
-      "xp": 18868
+      "xp": 10584
     },
     "eu:fred-feuersturm": {
       "achievements": {
@@ -28341,7 +28384,7 @@
       },
       "ilvl": null,
       "last_explored": "Durotar",
-      "last_login": 1796328245000,
+      "last_login": 1796425857000,
       "level": 21,
       "level_at": {
         "16": 1795763831,
@@ -28355,7 +28398,7 @@
         "Cooking": 24,
         "First Aid": 53,
         "Leatherworking": 40,
-        "Skinning": 146
+        "Skinning": 148
       },
       "race": "Troll",
       "raids": {},
@@ -28497,68 +28540,63 @@
         },
         "Booty Bay": {
           "name": "Neutral",
-          "raw": 1614,
+          "raw": 1626,
           "tier": 3
         },
         "Darkspear Trolls": {
           "name": "Friendly",
-          "raw": 8710,
+          "raw": 8758,
           "tier": 4
         },
         "Everlook": {
           "name": "Neutral",
-          "raw": 1614,
+          "raw": 1626,
           "tier": 3
         },
         "Gadgetzan": {
           "name": "Neutral",
-          "raw": 1614,
+          "raw": 1626,
           "tier": 3
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 9878,
+          "raw": 10066,
           "tier": 5
         },
         "Powderfuse": {
           "name": "Neutral",
-          "raw": 1614,
+          "raw": 1626,
           "tier": 3
         },
         "Ratchet": {
           "name": "Neutral",
-          "raw": 2928,
+          "raw": 2953,
           "tier": 3
         },
         "Thunder Bluff": {
           "name": "Friendly",
-          "raw": 4330,
+          "raw": 4386,
           "tier": 4
         },
         "Undercity": {
           "name": "Neutral",
-          "raw": 2871,
-          "tier": 3
-        },
-        "Warsong Outriders": {
-          "name": "Neutral",
-          "raw": 0,
+          "raw": 2920,
           "tier": 3
         }
       },
       "spec": "Elemental Combat",
       "stats": {
         "critters": 41,
-        "deaths": 29,
-        "drinks": 60,
-        "flights": 8,
+        "deaths": 30,
+        "drinks": 65,
+        "flights": 9,
         "food": 29,
         "hearths": 2,
-        "killing_blows": 1256,
-        "mobs": 2189,
-        "quests": 136
+        "killing_blows": 1320,
+        "mobs": 2253,
+        "quests": 142
       },
-      "xp": 5621
+      "xp": 14655
     },
     "eu:quantino-pralino": {
       "achievements": {
@@ -32214,7 +32252,7 @@
       },
       "ilvl": null,
       "last_explored": "Mount Hyjal",
-      "last_login": 1796418102000,
+      "last_login": 1796423983000,
       "level": 60,
       "level_at": {
         "57": 1795968947,
@@ -32708,11 +32746,11 @@
         "flights": 186,
         "food": 30,
         "health_potions": 154,
-        "hearths": 57,
+        "hearths": 58,
         "killing_blows": 8029,
         "mana_potions": 81,
         "mobs": 10690,
-        "quests": 1070
+        "quests": 1071
       },
       "xp": 0
     },
@@ -38020,7 +38058,7 @@
       },
       "ilvl": 29,
       "last_explored": "Arathi Highlands",
-      "last_login": 1796423722000,
+      "last_login": 1796425173000,
       "level": 41,
       "level_at": {
         "31": 1794965196,
@@ -38669,7 +38707,7 @@
         "flights": 197,
         "food": 262,
         "health_potions": 56,
-        "hearths": 115,
+        "hearths": 116,
         "honorable_kills": 5,
         "killing_blows": 4363,
         "mobs": 10102,
@@ -39502,6 +39540,20 @@
           "level": 30
         }
       },
+      "eu:finneck-bonewarden": {
+        "c": {
+          "name": "Finneck",
+          "region": "eu",
+          "surname": "Bonewarden"
+        },
+        "lines": [
+          "🛠️ **Bergbau** auf 75"
+        ],
+        "snap": {
+          "class": "Warrior",
+          "level": 23
+        }
+      },
       "eu:garret-aschwind": {
         "c": {
           "name": "Garret",
@@ -40205,6 +40257,7 @@
     "Enchant Gloves - Agility": "Handschuhe - Beweglichkeit",
     "Enchant Gloves - Fishing": "Handschuhe - Angeln",
     "Enchant Shield - Greater Stamina": "Schild - Große Ausdauer",
+    "Enchant Shield - Minor Stamina": "Schild - Schwache Ausdauer",
     "Enchant Weapon - Fiery Weapon": "Waffe - Feurige Waffe",
     "Enchant Weapon - Insight": "Waffe - Einsicht",
     "Enchant Weapon - Lesser Beastslayer": "Waffe - Geringer Wildtiertöter",
@@ -40803,6 +40856,7 @@
     "Lorespinner": "Lehrenspinner",
     "Lower Blackrock Spire": "Untere Schwarzfelsspitze",
     "Lunar Leggings of the Sorcerer": "Lunargamaschen des Zauberers",
+    "Lupine Buckler of Spirit": "Werwolf-Rundschild der Willenskraft",
     "Lupine Cord of Frost Protection": "Werwolf-Kordel des Frostschutzes",
     "Lupine Cord of the Monkey": "Werwolf-Kordel des Affen",
     "Lupine Leggings of Nature Protection": "Werwolf-Gamaschen des Naturschutzes",
@@ -42464,6 +42518,10 @@
   "roster": {
     "left_log": [
       {
+        "name": "Humi Return",
+        "ts": 1796425938
+      },
+      {
         "name": "Elric Wolfsclan",
         "ts": 1795917185
       },
@@ -42533,7 +42591,6 @@
       "h%C3%A4uptling-blutmacht": "Häuptling Blutmacht",
       "howard-wolowitzard": "Howard Wolowitzard",
       "huli-muli": "Huli Muli",
-      "humi-return": "Humi Return",
       "ignatius-glattsteyn": "Ignatius Glattsteyn",
       "ivella-ezios": "Ivella Ezios",
       "kamah-suhtrah": "Kamah Suhtrah",
@@ -42750,7 +42807,7 @@
       {
         "class": null,
         "guild": true,
-        "level": 53,
+        "level": 54,
         "name": "Vlad",
         "rank": 5,
         "region": "eu",
@@ -42791,15 +42848,6 @@
         "rank": 5,
         "region": "eu",
         "surname": "Tirisfal"
-      },
-      {
-        "class": null,
-        "guild": true,
-        "level": 38,
-        "name": "Humi",
-        "rank": 6,
-        "region": "eu",
-        "surname": "Return"
       },
       {
         "class": null,
@@ -42912,7 +42960,7 @@
       {
         "class": null,
         "guild": true,
-        "level": 21,
+        "level": 23,
         "name": "Finneck",
         "rank": 6,
         "region": "eu",
@@ -43344,7 +43392,7 @@
       {
         "class": null,
         "guild": true,
-        "level": 14,
+        "level": 15,
         "name": "Aya",
         "rank": 6,
         "region": "eu",
@@ -43353,7 +43401,7 @@
       {
         "class": null,
         "guild": true,
-        "level": 23,
+        "level": 24,
         "name": "Doc",
         "rank": 6,
         "region": "eu",
@@ -43364,7 +43412,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1796424058,
+  "saved_at": 1796426044,
   "weekly": {
     "baseline": {
       "eu:aldric-crowood": {
