@@ -12713,6 +12713,7 @@
         "61994": "Novice Mage",
         "61995": "Experienced Mage",
         "62018": "Journeyman Enchanter",
+        "62019": "Expert Enchanter",
         "62028": "Journeyman Tailor",
         "62032": "Experienced Spelunker",
         "768": "Explore Tirisfal Glades",
@@ -12913,7 +12914,7 @@
       },
       "ilvl": 32,
       "last_explored": "Tirisfal Glades",
-      "last_login": 1796377739000,
+      "last_login": 1796402141000,
       "level": 46,
       "level_at": {
         "28": 1794866470,
@@ -12938,9 +12939,9 @@
       },
       "professions": {
         "Cooking": 225,
-        "Enchanting": 150,
+        "Enchanting": 225,
         "Fishing": 225,
-        "Tailoring": 197
+        "Tailoring": 207
       },
       "race": "Undead",
       "raids": {},
@@ -13049,6 +13050,10 @@
             "name": "Enchant Boots - Minor Stamina"
           },
           {
+            "id": 7523,
+            "name": "Enchant Chest - Greater Intellect"
+          },
+          {
             "id": 7422,
             "name": "Enchant Shield - Lesser Spirit"
           },
@@ -13081,8 +13086,28 @@
             "name": "Runed Golden Rod"
           },
           {
+            "id": 7505,
+            "name": "Enchant Boots - Lesser Agility"
+          },
+          {
+            "id": 7511,
+            "name": "Enchant Weapon - Lesser Beastslayer"
+          },
+          {
+            "id": 7512,
+            "name": "Enchant Weapon - Lesser Elemental Slayer"
+          },
+          {
             "id": 7426,
             "name": "Enchant Weapon - Lesser Striking"
+          },
+          {
+            "id": 7657,
+            "name": "Enchant Cloak - Greater Defense"
+          },
+          {
+            "id": 7661,
+            "name": "Enchant Bracer - Intellect"
           },
           {
             "id": 7999,
@@ -13095,6 +13120,10 @@
           {
             "id": 13137,
             "name": "Minor Wizard Oil"
+          },
+          {
+            "id": 13139,
+            "name": "Lesser Wizard Oil"
           },
           {
             "id": 4352,
@@ -13127,6 +13156,10 @@
           {
             "id": 4401,
             "name": "Enchant Cloak - Lesser Fire Resistance"
+          },
+          {
+            "id": 7533,
+            "name": "Runed Truesilver Rod"
           },
           {
             "id": 7316,
@@ -13489,6 +13522,10 @@
             "name": "Radiant Slippers"
           },
           {
+            "id": 55501,
+            "name": "Fiery Cord"
+          },
+          {
             "id": 55366,
             "name": "Linen Reagent Bag"
           },
@@ -13516,7 +13553,7 @@
         },
         "Booty Bay": {
           "name": "Friendly",
-          "raw": 4555,
+          "raw": 4642,
           "tier": 4
         },
         "Darkspear Trolls": {
@@ -13536,12 +13573,12 @@
         },
         "Everlook": {
           "name": "Friendly",
-          "raw": 3460,
+          "raw": 3547,
           "tier": 4
         },
         "Gadgetzan": {
           "name": "Friendly",
-          "raw": 4470,
+          "raw": 4645,
           "tier": 4
         },
         "Orgrimmar": {
@@ -13551,12 +13588,12 @@
         },
         "Powderfuse": {
           "name": "Friendly",
-          "raw": 3790,
+          "raw": 3877,
           "tier": 4
         },
         "Ratchet": {
           "name": "Friendly",
-          "raw": 3685,
+          "raw": 3772,
           "tier": 4
         },
         "Thunder Bluff": {
@@ -13574,18 +13611,18 @@
       "stats": {
         "critters": 108,
         "deaths": 28,
-        "drinks": 1085,
-        "flights": 75,
-        "food": 400,
+        "drinks": 1089,
+        "flights": 80,
+        "food": 402,
         "health_potions": 41,
         "hearths": 33,
         "honorable_kills": 6,
-        "killing_blows": 3415,
-        "mana_potions": 20,
-        "mobs": 8087,
-        "quests": 405
+        "killing_blows": 3449,
+        "mana_potions": 21,
+        "mobs": 8121,
+        "quests": 408
       },
-      "xp": 31911
+      "xp": 66600
     },
     "eu:freya-graufuss": {
       "achievements": {
@@ -39319,6 +39356,21 @@
           "level": 40
         }
       },
+      "eu:fred-feuersturm": {
+        "c": {
+          "name": "Fred",
+          "region": "eu",
+          "surname": "Feuersturm"
+        },
+        "lines": [
+          "🛠️ **Verzauberkunst** auf 225",
+          "🎖️ [Expert Enchanter](https://www.wowhead.com/forever/de/achievement=62019)"
+        ],
+        "snap": {
+          "class": "Mage",
+          "level": 46
+        }
+      },
       "eu:gnom-brecher": {
         "c": {
           "name": "Gnom",
@@ -43277,7 +43329,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1796401817,
+  "saved_at": 1796402423,
   "weekly": {
     "baseline": {
       "eu:aldric-crowood": {
