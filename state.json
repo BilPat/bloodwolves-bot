@@ -28491,15 +28491,16 @@
       },
       "ilvl": null,
       "last_explored": "Durotar",
-      "last_login": 1796431805000,
-      "level": 21,
+      "last_login": 1796434732000,
+      "level": 22,
       "level_at": {
         "16": 1795763831,
         "17": 1795830196,
         "18": 1795912769,
         "19": 1795970397,
         "20": 1796075686,
-        "21": 1796265145
+        "21": 1796265145,
+        "22": 1796435031
       },
       "professions": {
         "Cooking": 24,
@@ -28647,63 +28648,63 @@
         },
         "Booty Bay": {
           "name": "Neutral",
-          "raw": 1701,
+          "raw": 1789,
           "tier": 3
         },
         "Darkspear Trolls": {
           "name": "Friendly",
-          "raw": 8758,
+          "raw": 8777,
           "tier": 4
         },
         "Everlook": {
           "name": "Neutral",
-          "raw": 1701,
+          "raw": 1789,
           "tier": 3
         },
         "Gadgetzan": {
           "name": "Neutral",
-          "raw": 1701,
+          "raw": 1789,
           "tier": 3
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 10066,
+          "raw": 10085,
           "tier": 5
         },
         "Powderfuse": {
           "name": "Neutral",
-          "raw": 1701,
+          "raw": 1789,
           "tier": 3
         },
         "Ratchet": {
           "name": "Friendly",
-          "raw": 3103,
+          "raw": 3278,
           "tier": 4
         },
         "Thunder Bluff": {
           "name": "Friendly",
-          "raw": 4386,
+          "raw": 4461,
           "tier": 4
         },
         "Undercity": {
           "name": "Neutral",
-          "raw": 2920,
+          "raw": 2938,
           "tier": 3
         }
       },
       "spec": "Elemental Combat",
       "stats": {
         "critters": 41,
-        "deaths": 33,
+        "deaths": 35,
         "drinks": 69,
         "flights": 9,
         "food": 29,
         "hearths": 2,
-        "killing_blows": 1351,
-        "mobs": 2301,
-        "quests": 143
+        "killing_blows": 1366,
+        "mobs": 2345,
+        "quests": 146
       },
-      "xp": 20805
+      "xp": 2148
     },
     "eu:quantino-pralino": {
       "achievements": {
@@ -34939,6 +34940,7 @@
         "62032": "Experienced Spelunker",
         "63684": "Explore Shen'dralas",
         "768": "Explore Tirisfal Glades",
+        "773": "Explore The Hinterlands",
         "846": "Explore Thousand Needles",
         "854": "Explore Un'Goro Crater"
       },
@@ -35006,6 +35008,11 @@
           "count": 1,
           "instance": "Maraudon"
         },
+        "6144": {
+          "boss": "Shade of Eranikus",
+          "count": 1,
+          "instance": "Sunken Temple"
+        },
         "63570": {
           "boss": "Edwin VanCleef",
           "count": 1,
@@ -35047,6 +35054,10 @@
         },
         "10775": {
           "name": "Carapace of Tuten'kash",
+          "quality": "RARE"
+        },
+        "10803": {
+          "name": "Blade of the Wretched",
           "quality": "RARE"
         },
         "16886": {
@@ -35187,9 +35198,9 @@
         }
       },
       "ilvl": 37,
-      "last_explored": "Un'Goro Crater",
-      "last_login": 1796397848000,
-      "level": 53,
+      "last_explored": "The Hinterlands",
+      "last_login": 1796434622000,
+      "level": 55,
       "level_at": {
         "35": 1794866470,
         "36": 1794909306,
@@ -35207,14 +35218,15 @@
         "49": 1795774540,
         "51": 1795915030,
         "52": 1796115610,
-        "53": 1796322147
+        "53": 1796322147,
+        "55": 1796435031
       },
       "professions": {
         "Blacksmithing": 205,
         "Cooking": 300,
         "First Aid": 62,
         "Fishing": 163,
-        "Mining": 265
+        "Mining": 274
       },
       "race": "Undead",
       "raids": {},
@@ -35693,12 +35705,12 @@
         },
         "Cenarion Circle": {
           "name": "Neutral",
-          "raw": 150,
+          "raw": 160,
           "tier": 3
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 10060,
+          "raw": 10262,
           "tier": 5
         },
         "Durotar Supply and Logistics": {
@@ -35715,6 +35727,11 @@
           "name": "Friendly",
           "raw": 3287,
           "tier": 4
+        },
+        "Frostwolf Clan": {
+          "name": "Neutral",
+          "raw": 100,
+          "tier": 3
         },
         "Gadgetzan": {
           "name": "Friendly",
@@ -35733,7 +35750,7 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 10847,
+          "raw": 11350,
           "tier": 5
         },
         "Powderfuse": {
@@ -35746,32 +35763,37 @@
           "raw": 3762,
           "tier": 4
         },
+        "Thorium Brotherhood": {
+          "name": "Neutral",
+          "raw": 700,
+          "tier": 3
+        },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 9180,
+          "raw": 9390,
           "tier": 5
         },
         "Undercity": {
           "name": "Revered",
-          "raw": 22827,
+          "raw": 23330,
           "tier": 6
         }
       },
       "spec": "Protection",
       "stats": {
-        "critters": 127,
-        "deaths": 73,
+        "critters": 139,
+        "deaths": 74,
         "drinks": 59,
-        "flights": 152,
-        "food": 110,
-        "health_potions": 53,
-        "hearths": 63,
-        "killing_blows": 4719,
+        "flights": 159,
+        "food": 113,
+        "health_potions": 55,
+        "hearths": 64,
+        "killing_blows": 5015,
         "mana_potions": 6,
-        "mobs": 11067,
-        "quests": 634
+        "mobs": 11670,
+        "quests": 660
       },
-      "xp": 132206
+      "xp": 3134
     },
     "eu:zugzug-graufuss": {
       "achievements": {
@@ -39725,6 +39747,21 @@
           "class": "Paladin",
           "level": 48
         }
+      },
+      "eu:vlad-impalar": {
+        "c": {
+          "name": "Vlad",
+          "region": "eu",
+          "surname": "Impalar"
+        },
+        "lines": [
+          "🗝️ **[Versunkener Tempel](https://www.wowhead.com/forever/de/search?q=Versunkener%20Tempel)** zum ersten Mal abgeschlossen",
+          "🎖️ [Erkundet Hinterland](https://www.wowhead.com/forever/de/achievement=773)"
+        ],
+        "snap": {
+          "class": "Paladin",
+          "level": 55
+        }
       }
     },
     "last": "2026-12-04"
@@ -43587,7 +43624,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1796434011,
+  "saved_at": 1796435032,
   "weekly": {
     "baseline": {
       "eu:aldric-crowood": {
