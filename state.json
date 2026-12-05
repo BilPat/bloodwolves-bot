@@ -6276,6 +6276,11 @@
           "count": 1,
           "instance": "Blackfathom Deeps"
         },
+        "6139": {
+          "boss": "Charlga Razorflank",
+          "count": 1,
+          "instance": "Razorfen Kraul"
+        },
         "63571": {
           "boss": "Rath'mael",
           "count": 1,
@@ -6317,18 +6322,19 @@
       },
       "ilvl": null,
       "last_explored": "Thousand Needles",
-      "last_login": 1796474740000,
-      "level": 31,
+      "last_login": 1796509416000,
+      "level": 32,
       "level_at": {
         "30": 1796252188,
-        "31": 1796434010
+        "31": 1796434010,
+        "32": 1796510420
       },
       "professions": {
         "Blacksmithing": 150,
         "Cooking": 5,
         "First Aid": 66,
         "Fishing": 1,
-        "Mining": 129
+        "Mining": 130
       },
       "race": "Windshaper Skyborne",
       "raids": {},
@@ -6555,8 +6561,16 @@
             "name": "Glowing Copper Boots"
           },
           {
+            "id": 54711,
+            "name": "Guard's Chain Helm"
+          },
+          {
             "id": 54745,
             "name": "Hard Gold Cuirass"
+          },
+          {
+            "id": 54768,
+            "name": "Officer's Belt"
           },
           {
             "id": 54212,
@@ -6644,12 +6658,17 @@
         },
         "Booty Bay": {
           "name": "Neutral",
-          "raw": 1894,
+          "raw": 1969,
+          "tier": 3
+        },
+        "Darkmoon Faire": {
+          "name": "Neutral",
+          "raw": 0,
           "tier": 3
         },
         "Darkspear Trolls": {
           "name": "Friendly",
-          "raw": 5216,
+          "raw": 5310,
           "tier": 4
         },
         "Earthen Ring": {
@@ -6659,12 +6678,12 @@
         },
         "Everlook": {
           "name": "Neutral",
-          "raw": 1894,
+          "raw": 1969,
           "tier": 3
         },
         "Gadgetzan": {
           "name": "Neutral",
-          "raw": 1894,
+          "raw": 1969,
           "tier": 3
         },
         "Nightclaw Druids": {
@@ -6674,27 +6693,27 @@
         },
         "Orgrimmar": {
           "name": "Friendly",
-          "raw": 7417,
+          "raw": 7530,
           "tier": 4
         },
         "Powderfuse": {
           "name": "Neutral",
-          "raw": 1894,
+          "raw": 1969,
           "tier": 3
         },
         "Ratchet": {
           "name": "Friendly",
-          "raw": 3288,
+          "raw": 3438,
           "tier": 4
         },
         "Thunder Bluff": {
           "name": "Friendly",
-          "raw": 8338,
+          "raw": 8582,
           "tier": 4
         },
         "Undercity": {
           "name": "Friendly",
-          "raw": 5260,
+          "raw": 5466,
           "tier": 4
         },
         "Windshapers": {
@@ -6705,18 +6724,19 @@
       },
       "spec": "Fury",
       "stats": {
-        "critters": 55,
+        "critters": 56,
         "deaths": 78,
         "drinks": 11,
-        "flights": 58,
-        "food": 61,
+        "flights": 65,
+        "food": 64,
         "health_potions": 17,
-        "hearths": 9,
-        "killing_blows": 1847,
-        "mobs": 2968,
-        "quests": 255
+        "hearths": 10,
+        "honorable_kills": 1,
+        "killing_blows": 1881,
+        "mobs": 3164,
+        "quests": 262
       },
-      "xp": 8258
+      "xp": 6644
     },
     "eu:blut-leiche": {
       "achievements": {
@@ -40427,6 +40447,20 @@
           "level": 60
         }
       },
+      "eu:bloodkaiser-nachtj%C3%A4ger": {
+        "c": {
+          "name": "Bloodkaiser",
+          "region": "eu",
+          "surname": "Nachtjäger"
+        },
+        "lines": [
+          "🗝️ **[Kral von Razorfen](https://www.wowhead.com/forever/de/search?q=Kral%20von%20Razorfen)** zum ersten Mal abgeschlossen"
+        ],
+        "snap": {
+          "class": "Warrior",
+          "level": 32
+        }
+      },
       "eu:lockendotter-bonechrusher": {
         "c": {
           "name": "Lockendotter",
@@ -44351,7 +44385,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1796508860,
+  "saved_at": 1796510421,
   "weekly": {
     "baseline": {
       "eu:aldric-crowood": {
