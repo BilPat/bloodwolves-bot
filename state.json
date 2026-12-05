@@ -3798,9 +3798,9 @@
       },
       "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6937/86/5697366-avatar.jpg",
       "best_item": {
-        "id": 226784,
+        "id": 226802,
         "ilvl": null,
-        "name": "Feralheart Gauntlets",
+        "name": "Feralheart Grips",
         "quality": "EPIC",
         "slot": "Hands"
       },
@@ -3887,7 +3887,7 @@
         },
         "6145": {
           "boss": "Overlord Wyrmthalak",
-          "count": 6,
+          "count": 9,
           "instance": "Lower Blackrock Spire"
         },
         "6146": {
@@ -3947,6 +3947,10 @@
           "name": "Featherskin Cape",
           "quality": "RARE"
         },
+        "11809": {
+          "name": "Flame Wrath",
+          "quality": "RARE"
+        },
         "11821": {
           "name": "Warstrife Leggings",
           "quality": "RARE"
@@ -3979,6 +3983,10 @@
           "name": "Sandals of the Insurgent",
           "quality": "RARE"
         },
+        "13177": {
+          "name": "Talisman of Evasion",
+          "quality": "RARE"
+        },
         "13184": {
           "name": "Fallbrush Handgrips",
           "quality": "RARE"
@@ -3989,6 +3997,26 @@
         },
         "13208": {
           "name": "Bleak Howler Armguards",
+          "quality": "RARE"
+        },
+        "13209": {
+          "name": "Seal of the Dawn",
+          "quality": "RARE"
+        },
+        "13213": {
+          "name": "Smolderweb's Eye",
+          "quality": "RARE"
+        },
+        "13378": {
+          "name": "Songbird Blouse",
+          "quality": "RARE"
+        },
+        "13404": {
+          "name": "Mask of the Unforgiven",
+          "quality": "RARE"
+        },
+        "14503": {
+          "name": "Death's Clutch",
           "quality": "RARE"
         },
         "16690": {
@@ -4075,6 +4103,22 @@
           "name": "Feralheart Gauntlets",
           "quality": "EPIC"
         },
+        "226796": {
+          "name": "Feralheart Wristguards",
+          "quality": "RARE"
+        },
+        "226797": {
+          "name": "Feralheart Waistguard",
+          "quality": "RARE"
+        },
+        "226802": {
+          "name": "Feralheart Grips",
+          "quality": "EPIC"
+        },
+        "23198": {
+          "name": "Idol of Brutality",
+          "quality": "RARE"
+        },
         "252532": {
           "name": "Skycaller's Leather Shoes",
           "quality": "RARE"
@@ -4117,6 +4161,10 @@
         },
         "275043": {
           "name": "Bloodmaster's Ring",
+          "quality": "RARE"
+        },
+        "276396": {
+          "name": "Ezra's Seal of Authenticity",
           "quality": "RARE"
         },
         "276744": {
@@ -4170,7 +4218,7 @@
       },
       "ilvl": 50,
       "last_explored": "Thousand Needles",
-      "last_login": 1796487979000,
+      "last_login": 1796502119000,
       "level": 60,
       "level_at": {
         "38": 1794866470,
@@ -4902,19 +4950,19 @@
           "tier": 4
         }
       },
-      "spec": "Restoration",
+      "spec": "Feral Combat",
       "stats": {
-        "critters": 1106,
+        "critters": 1135,
         "deaths": 115,
-        "drinks": 1514,
-        "flights": 195,
+        "drinks": 1525,
+        "flights": 197,
         "food": 278,
         "health_potions": 83,
-        "hearths": 69,
-        "killing_blows": 4830,
+        "hearths": 71,
+        "killing_blows": 4943,
         "mana_potions": 58,
-        "mobs": 26711,
-        "quests": 624
+        "mobs": 27474,
+        "quests": 623
       },
       "xp": 0
     },
@@ -39872,7 +39920,22 @@
     ]
   },
   "daily_digest": {
-    "items": {},
+    "items": {
+      "eu:baumora-axiom": {
+        "c": {
+          "name": "Baumora",
+          "region": "eu",
+          "surname": "Axiom"
+        },
+        "lines": [
+          "🟣 Neu angelegt: **[Handschutz des ungezähmten Herzens](https://www.wowhead.com/forever/de/item=226802)** (Hands)"
+        ],
+        "snap": {
+          "class": "Druid",
+          "level": 60
+        }
+      }
+    },
     "last": "2026-12-05"
   },
   "de_names": {
@@ -40379,6 +40442,7 @@
     "Death Prophet Spine": "Wirbelsäule des Todespropheten",
     "Death Speaker Robes": "Todessprecher-Roben",
     "Death Wish": "Todeswunsch",
+    "Death's Clutch": "Todesklammer",
     "Deaths": "Tode",
     "Deaths from drowning": "Tode durch Ertrinken",
     "Deaths from falling": "Tode durch Stürze",
@@ -40610,6 +40674,7 @@
     "Explorers' League Commendation": "Forscherliga-Empfehlung",
     "Eye of the Storm": "Auge des Sturms",
     "Eyepoker": "Augenschüreisen",
+    "Ezra's Seal of Authenticity": "Ezras Echtheitssiegel",
     "Fade": "Verblassen",
     "Faerie Dragon's Skin": "Haut des Feendrachen",
     "Faerleia's Shield": "Faerleias Schild",
@@ -40648,11 +40713,14 @@
     "Feralheart Cord": "Kordel des ungezähmten Herzens",
     "Feralheart Gauntlets": "Stulpen des ungezähmten Herzens",
     "Feralheart Gloves": "Handschuhe des ungezähmten Herzens",
+    "Feralheart Grips": "Handschutz des ungezähmten Herzens",
     "Feralheart Helm": "Helm des ungezähmten Herzens",
     "Feralheart Legs": "Beinteile des ungezähmten Herzens",
     "Feralheart Raiment": "Ungezähmtes Herz",
     "Feralheart Shoulders": "Schulterteile des ungezähmten Herzens",
     "Feralheart Waist": "Hüftschutz des ungezähmten Herzens",
+    "Feralheart Waistguard": "Taillenschutz des ungezähmten Herzens",
+    "Feralheart Wristguards": "Handgelenksschützer des ungezähmten Herzens",
     "Ferine Leggings": "Ferinen-Gamaschen",
     "Ferocity": "Wildheit",
     "Field Plate Helmet of the Beast": "Feldplattenhelm der Bestie",
@@ -40693,6 +40761,7 @@
     "Fist Weapon": "Faustwaffe",
     "Flame Charged": "Flammengeladen",
     "Flame Throwing": "Flammenwerfen",
+    "Flame Wrath": "Flammenzorn",
     "Flamefist Grips": "Handschutz der Flammenfaust",
     "Flamestrike": "Flammenstoß",
     "Flanged Mace": "Gebördelter Streitkolben",
@@ -40995,6 +41064,7 @@
     "Ice Lance": "Eislanze",
     "Ice Shards": "Eissplitter",
     "Idol": "Götze",
+    "Idol of Brutality": "Götze der Unmenschlichkeit",
     "Idol of Shifting Tides": "Götze der wandelnden Gezeiten",
     "Idol of Synthesis": "Götze der Synthese",
     "Ignite": "Entzünden",
@@ -41223,6 +41293,7 @@
     "Mark of the Pack Leader": "Mal des Rudelführers",
     "Marksmanship": "Treffsicherheit",
     "Marshdweller's Pants": "Hose des Sumpfbewohners",
+    "Mask of the Unforgiven": "Maske des Unverziehenen",
     "Masons Fraternity Ring": "Masons Bruderschaftsring",
     "Master Demonologist": "Meister der Dämonologie",
     "Master Hunter's Wand": "Zauberstab des Meisterjägers",
@@ -41275,6 +41346,7 @@
     "Most Horde factions at Exalted": "Meiste Hordefraktionen auf Ehrfürchtig",
     "Most factions at Honored or higher": "Höchste Anzahl Fraktionen auf Wohlwollend oder höher",
     "Most factions at Revered or higher": "Höchste Anzahl Fraktionen auf Respektvoll oder höher",
+    "Mother's Watch": "Mütterlicher Blick",
     "Mount Speed": "Reittiertempo",
     "Mounts owned": "Reittiere besessen",
     "Mugg's Jabber": "Muggs Seitenhieb",
@@ -41509,6 +41581,7 @@
     "Redeemed by paladins": "Erlösungen durch Paladine",
     "Redemption": "Erlösung",
     "Redoubt": "Verschanzen",
+    "Reduced Maul and Swipe Cost": "Verringerte Kosten von 'Zermalmen' und 'Prankenhieb'",
     "Reflection": "Reflexion",
     "Refractory Scaleguards": "Lichtbrechende Schuppengamaschen",
     "Regal Cloak of the Prophet": "Königlicher Umhang des Propheten",
@@ -41670,6 +41743,7 @@
     "Seal of Command": "Siegel des Befehls",
     "Seal of Sylvanas": "Siegel von Sylvanas",
     "Seal of Wrynn": "Siegel von Wrynn",
+    "Seal of the Dawn": "Siegel der Dämmerung",
     "Searing Wound": "Sengende Wunde",
     "Seasoned Fighter's Cloak": "Erfahrener Kämpfer-Umhang",
     "Secondary Skills": "Sekundäre Fertigkeiten",
@@ -41801,6 +41875,7 @@
     "Smelting Recipes learned": "Erlernte Verhüttungsmethoden",
     "Smite's Reaver": "Smites Häscher",
     "Smith's Trousers": "Hose des Schmieds",
+    "Smolderweb's Eye": "Glimmernetz' Auge",
     "Smotts' Compass": "Smotts' Kompass",
     "Snake Eye Kaleidoscope": "Schlangenaugenkaleidoskop",
     "Snake Hoop": "Natternreifen",
@@ -41818,6 +41893,7 @@
     "Solid Sharpening Stone": "Robuster Wetzstein",
     "Solid Shot": "Robustes Geschoss",
     "Solid Weightstone": "Robuster Gewichtsstein",
+    "Songbird Blouse": "Singvogelbluse",
     "Sorcerer Bracelets of the Elder": "Zauberhexerarmreifen des Ältesten",
     "Sorcerer Collar": "Zaubererhalsband",
     "Sorcerer Gloves of the Sorcerer": "Zauberhexerhandschuhe des Zauberers",
@@ -41934,6 +42010,7 @@
     "Tabitha's Cuffs": "Tabithas Manschetten",
     "Tailoring Patterns learned": "Erlernte Schnittmuster",
     "Talbar Mantle": "Talbar-Mantel",
+    "Talisman of Evasion": "Talisman des Entrinnens",
     "Talvash's Gold Ring": "Talvashs Goldring",
     "Tanned Shoulderpads": "Gegerbte Schulterpolster",
     "Tattered Mittens": "Zerfledderte Fäustlinge",
@@ -43747,7 +43824,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1796501727,
+  "saved_at": 1796502340,
   "weekly": {
     "baseline": {
       "eu:aldric-crowood": {
