@@ -27513,16 +27513,18 @@
       "gear": {},
       "ilvl": null,
       "last_explored": "Feralas",
-      "last_login": 1796331255000,
-      "level": 11,
+      "last_login": 1796468199000,
+      "level": 12,
       "level_at": {
-        "11": 1796340008
+        "11": 1796340008,
+        "12": 1796469186
       },
       "professions": {
         "Cooking": 1,
         "Engineering": 44,
         "First Aid": 47,
-        "Mining": 12
+        "Fishing": 1,
+        "Mining": 20
       },
       "race": "Undead",
       "raids": {},
@@ -27565,8 +27567,18 @@
             "name": "Linen Bandage"
           },
           {
+            "id": 52641,
+            "name": "First Aid Kit"
+          },
+          {
             "id": 54191,
             "name": "Minor Healing Potion"
+          }
+        ],
+        "Fishing": [
+          {
+            "id": 4344,
+            "name": "Fishing"
           }
         ],
         "Mining": [
@@ -27603,7 +27615,7 @@
         },
         "Undercity": {
           "name": "Friendly",
-          "raw": 7610,
+          "raw": 7710,
           "tier": 4
         }
       },
@@ -27611,13 +27623,14 @@
       "stats": {
         "deaths": 1,
         "drinks": 1,
+        "food": 1,
         "health_potions": 4,
-        "hearths": 1,
-        "killing_blows": 282,
-        "mobs": 282,
-        "quests": 49
+        "hearths": 2,
+        "killing_blows": 343,
+        "mobs": 342,
+        "quests": 51
       },
-      "xp": 4029
+      "xp": 1600
     },
     "eu:palad%C3%ADrne-mageshard": {
       "achievements": {
@@ -39874,6 +39887,20 @@
           "level": 33
         }
       },
+      "eu:palacetamol-sechshundert": {
+        "c": {
+          "name": "Palacetamol",
+          "region": "eu",
+          "surname": "Sechshundert"
+        },
+        "lines": [
+          "📜 Neuer Beruf: **Angeln**"
+        ],
+        "snap": {
+          "class": "Paladin",
+          "level": 12
+        }
+      },
       "eu:vlad-impalar": {
         "c": {
           "name": "Vlad",
@@ -43784,7 +43811,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1796468162,
+  "saved_at": 1796469188,
   "weekly": {
     "baseline": {
       "eu:aldric-crowood": {
