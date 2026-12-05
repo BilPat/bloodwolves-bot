@@ -18492,9 +18492,9 @@
       },
       "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/66/25290562-avatar.jpg",
       "best_item": {
-        "id": 6627,
+        "id": 2870,
         "ilvl": null,
-        "name": "Mutant Scale Breastplate",
+        "name": "Shining Silver Breastplate",
         "quality": "RARE",
         "slot": "Chest"
       },
@@ -18567,6 +18567,10 @@
           "name": "Death Bindings",
           "quality": "RARE"
         },
+        "2870": {
+          "name": "Shining Silver Breastplate",
+          "quality": "RARE"
+        },
         "5193": {
           "name": "Cape of the Brotherhood",
           "quality": "RARE"
@@ -18590,7 +18594,7 @@
       },
       "ilvl": 22,
       "last_explored": "Thousand Needles",
-      "last_login": 1796456333000,
+      "last_login": 1796457634000,
       "level": 33,
       "level_at": {
         "28": 1794866470,
@@ -18601,11 +18605,11 @@
         "33": 1796296819
       },
       "professions": {
-        "Blacksmithing": 123,
+        "Blacksmithing": 127,
         "Cooking": 122,
         "First Aid": 90,
         "Fishing": 141,
-        "Mining": 125
+        "Mining": 127
       },
       "race": "Undead",
       "raids": {},
@@ -18614,6 +18618,10 @@
           {
             "id": 1984,
             "name": "Big Bronze Knife"
+          },
+          {
+            "id": 7836,
+            "name": "Golden Rod"
           },
           {
             "id": 1798,
@@ -18678,6 +18686,10 @@
           {
             "id": 1865,
             "name": "Silvered Bronze Gauntlets"
+          },
+          {
+            "id": 1866,
+            "name": "Green Iron Boots"
           },
           {
             "id": 1868,
@@ -18764,6 +18776,10 @@
             "name": "Bronze Shortsword"
           },
           {
+            "id": 4847,
+            "name": "Iron Buckle"
+          },
+          {
             "id": 4389,
             "name": "Rough Bronze Boots"
           },
@@ -18774,6 +18790,10 @@
           {
             "id": 11183,
             "name": "Silver Skeleton Key"
+          },
+          {
+            "id": 11184,
+            "name": "Golden Skeleton Key"
           },
           {
             "id": 3972,
@@ -38897,6 +38917,7 @@
       "achievements": {
         "61994": "Novice Mage",
         "62018": "Journeyman Enchanter",
+        "62028": "Journeyman Tailor",
         "62031": "Novice Spelunker",
         "776": "Explore Elwynn Forest",
         "780": "Explore Redridge Mountains",
@@ -39064,8 +39085,8 @@
       },
       "ilvl": 25,
       "last_explored": "Redridge Mountains",
-      "last_login": 1796445876000,
-      "level": 38,
+      "last_login": 1796457808000,
+      "level": 39,
       "level_at": {
         "28": 1794965196,
         "29": 1795061895,
@@ -39077,13 +39098,14 @@
         "35": 1795821218,
         "36": 1796082932,
         "37": 1796312219,
-        "38": 1796357809
+        "38": 1796357809,
+        "39": 1796458659
       },
       "professions": {
         "Cooking": 65,
         "Enchanting": 206,
         "First Aid": 80,
-        "Tailoring": 149
+        "Tailoring": 150
       },
       "race": "Human",
       "raids": {},
@@ -39628,7 +39650,7 @@
         },
         "Brotherhood of the Horse": {
           "name": "Neutral",
-          "raw": 396,
+          "raw": 1626,
           "tier": 3
         },
         "Darkmoon Faire": {
@@ -39684,20 +39706,20 @@
       },
       "spec": "Fire",
       "stats": {
-        "critters": 89,
-        "deaths": 81,
-        "drinks": 1350,
+        "critters": 90,
+        "deaths": 84,
+        "drinks": 1390,
         "flights": 73,
-        "food": 223,
+        "food": 237,
         "health_potions": 57,
         "hearths": 29,
         "honorable_kills": 1,
-        "killing_blows": 2673,
+        "killing_blows": 2756,
         "mana_potions": 25,
-        "mobs": 5856,
-        "quests": 374
+        "mobs": 5952,
+        "quests": 392
       },
-      "xp": 41926
+      "xp": 20074
     }
   },
   "craft_board": {
@@ -39807,6 +39829,21 @@
         "snap": {
           "class": "Hunter",
           "level": 35
+        }
+      },
+      "us:whizz-aard": {
+        "c": {
+          "name": "whizz",
+          "region": "us",
+          "surname": "aard"
+        },
+        "lines": [
+          "🛠️ **Schneiderei** auf 150",
+          "🎖️ [Journeyman Tailor](https://www.wowhead.com/forever/de/achievement=62028)"
+        ],
+        "snap": {
+          "class": "Mage",
+          "level": 39
         }
       }
     },
@@ -43673,7 +43710,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1796457308,
+  "saved_at": 1796458660,
   "weekly": {
     "baseline": {
       "eu:aldric-crowood": {
