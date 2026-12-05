@@ -3790,6 +3790,7 @@
         "62025": "Expert Leatherworker",
         "62031": "Novice Spelunker",
         "62032": "Experienced Spelunker",
+        "62033": "Master Spelunker",
         "728": "Explore Durotar",
         "846": "Explore Thousand Needles",
         "847": "Explore Stonetalon Mountains",
@@ -3826,7 +3827,7 @@
         },
         "1096": {
           "boss": "General Drakkisath",
-          "count": 7,
+          "count": 9,
           "instance": "Upper Blackrock Spire"
         },
         "15027": {
@@ -3881,7 +3882,7 @@
         },
         "6144": {
           "boss": "Shade of Eranikus",
-          "count": 1,
+          "count": 2,
           "instance": "Sunken Temple"
         },
         "6145": {
@@ -3908,6 +3909,11 @@
           "boss": "Shade of the Archmage",
           "count": 3,
           "instance": "City of Dalaran"
+        },
+        "63574": {
+          "boss": "Nanaya",
+          "count": 1,
+          "instance": "Shaper's Terrace"
         },
         "63575": {
           "boss": "Blazeroar",
@@ -3991,6 +3997,10 @@
         },
         "16695": {
           "name": "Devout Mantle",
+          "quality": "RARE"
+        },
+        "16706": {
+          "name": "Wildheart Vest",
           "quality": "RARE"
         },
         "16715": {
@@ -4077,6 +4087,10 @@
           "name": "Blessed Band of Light",
           "quality": "RARE"
         },
+        "272429": {
+          "name": "Idol of Synthesis",
+          "quality": "RARE"
+        },
         "273643": {
           "name": "Worgenbane Talisman",
           "quality": "RARE"
@@ -4156,7 +4170,7 @@
       },
       "ilvl": 50,
       "last_explored": "Thousand Needles",
-      "last_login": 1796430314000,
+      "last_login": 1796487979000,
       "level": 60,
       "level_at": {
         "38": 1794866470,
@@ -4874,7 +4888,7 @@
         },
         "Timbermaw Hold": {
           "name": "Unfriendly",
-          "raw": -1667,
+          "raw": -220,
           "tier": 2
         },
         "Undercity": {
@@ -4890,17 +4904,17 @@
       },
       "spec": "Restoration",
       "stats": {
-        "critters": 1093,
-        "deaths": 113,
-        "drinks": 1450,
-        "flights": 191,
+        "critters": 1106,
+        "deaths": 115,
+        "drinks": 1514,
+        "flights": 195,
         "food": 278,
         "health_potions": 83,
-        "hearths": 66,
-        "killing_blows": 4739,
+        "hearths": 69,
+        "killing_blows": 4830,
         "mana_potions": 58,
-        "mobs": 25606,
-        "quests": 622
+        "mobs": 26711,
+        "quests": 624
       },
       "xp": 0
     },
@@ -39836,6 +39850,21 @@
           "level": 16
         }
       },
+      "eu:baumora-axiom": {
+        "c": {
+          "name": "Baumora",
+          "region": "eu",
+          "surname": "Axiom"
+        },
+        "lines": [
+          "⚔️ Erster Kill: **[Nanaya](https://www.wowhead.com/forever/de/search?q=Nanaya)** (Shaper's Terrace)",
+          "🎖️ [Master Spelunker](https://www.wowhead.com/forever/de/achievement=62033)"
+        ],
+        "snap": {
+          "class": "Druid",
+          "level": 60
+        }
+      },
       "eu:beast-eye": {
         "c": {
           "name": "Beast",
@@ -41085,6 +41114,7 @@
     "Ice Shards": "Eissplitter",
     "Idol": "Götze",
     "Idol of Shifting Tides": "Götze der wandelnden Gezeiten",
+    "Idol of Synthesis": "Götze der Synthese",
     "Ignite": "Entzünden",
     "Illusionary Rod": "Illusionäre Rute",
     "Impact": "Einschlag",
@@ -42010,6 +42040,7 @@
     "Sweeping Strikes": "Weitreichende Stöße",
     "Swift Judgement": "Schnelles Richturteil",
     "Swiftmend": "Rasche Heilung",
+    "Swiftmend Cooldown Reduction": "Verringerte Abklingzeit für 'Rasche Heilung'",
     "Swinetusk Shank": "Keilerhauer",
     "Sword": "Schwert",
     "Sword of Corruption": "Schwert der Verderbnis",
@@ -43832,7 +43863,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1796487948,
+  "saved_at": 1796488827,
   "weekly": {
     "baseline": {
       "eu:aldric-crowood": {
