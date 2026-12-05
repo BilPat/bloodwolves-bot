@@ -3006,7 +3006,7 @@
       },
       "ilvl": null,
       "last_explored": "Thousand Needles",
-      "last_login": 1796411647000,
+      "last_login": 1796431652000,
       "level": 31,
       "level_at": {
         "30": 1796252188,
@@ -3017,7 +3017,7 @@
         "Cooking": 4,
         "First Aid": 90,
         "Fishing": 38,
-        "Herbalism": 109
+        "Herbalism": 110
       },
       "race": "Troll",
       "raids": {},
@@ -3155,7 +3155,7 @@
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 11952,
+          "raw": 12002,
           "tier": 5
         },
         "Earthen Ring": {
@@ -3185,7 +3185,7 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 13646,
+          "raw": 13752,
           "tier": 5
         },
         "Powderfuse": {
@@ -3200,31 +3200,31 @@
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 9605,
+          "raw": 9748,
           "tier": 5
         },
         "Undercity": {
           "name": "Friendly",
-          "raw": 3713,
+          "raw": 3763,
           "tier": 4
         }
       },
       "spec": "Frost",
       "stats": {
         "critters": 11,
-        "deaths": 87,
+        "deaths": 88,
         "drinks": 231,
-        "flights": 105,
+        "flights": 111,
         "food": 121,
         "health_potions": 17,
-        "hearths": 48,
+        "hearths": 49,
         "honorable_kills": 1,
-        "killing_blows": 1843,
+        "killing_blows": 1844,
         "mana_potions": 6,
-        "mobs": 3534,
-        "quests": 237
+        "mobs": 3535,
+        "quests": 247
       },
-      "xp": 33452
+      "xp": 43482
     },
     "eu:aya-nazume": {
       "achievements": {
@@ -28478,7 +28478,7 @@
       },
       "ilvl": null,
       "last_explored": "Durotar",
-      "last_login": 1796425857000,
+      "last_login": 1796431805000,
       "level": 21,
       "level_at": {
         "16": 1795763831,
@@ -28634,7 +28634,7 @@
         },
         "Booty Bay": {
           "name": "Neutral",
-          "raw": 1626,
+          "raw": 1701,
           "tier": 3
         },
         "Darkspear Trolls": {
@@ -28644,12 +28644,12 @@
         },
         "Everlook": {
           "name": "Neutral",
-          "raw": 1626,
+          "raw": 1701,
           "tier": 3
         },
         "Gadgetzan": {
           "name": "Neutral",
-          "raw": 1626,
+          "raw": 1701,
           "tier": 3
         },
         "Orgrimmar": {
@@ -28659,13 +28659,13 @@
         },
         "Powderfuse": {
           "name": "Neutral",
-          "raw": 1626,
+          "raw": 1701,
           "tier": 3
         },
         "Ratchet": {
-          "name": "Neutral",
-          "raw": 2953,
-          "tier": 3
+          "name": "Friendly",
+          "raw": 3103,
+          "tier": 4
         },
         "Thunder Bluff": {
           "name": "Friendly",
@@ -28681,16 +28681,16 @@
       "spec": "Elemental Combat",
       "stats": {
         "critters": 41,
-        "deaths": 30,
-        "drinks": 65,
+        "deaths": 33,
+        "drinks": 69,
         "flights": 9,
         "food": 29,
         "hearths": 2,
-        "killing_blows": 1320,
-        "mobs": 2253,
-        "quests": 142
+        "killing_blows": 1351,
+        "mobs": 2301,
+        "quests": 143
       },
-      "xp": 14655
+      "xp": 20805
     },
     "eu:quantino-pralino": {
       "achievements": {
@@ -38153,7 +38153,7 @@
       },
       "ilvl": 29,
       "last_explored": "Arathi Highlands",
-      "last_login": 1796425173000,
+      "last_login": 1796431164000,
       "level": 41,
       "level_at": {
         "31": 1794965196,
@@ -38169,7 +38169,7 @@
         "41": 1796046906
       },
       "professions": {
-        "Blacksmithing": 175,
+        "Blacksmithing": 185,
         "Cooking": 300,
         "First Aid": 232,
         "Fishing": 236,
@@ -38210,6 +38210,10 @@
           {
             "id": 7836,
             "name": "Golden Rod"
+          },
+          {
+            "id": 7837,
+            "name": "Truesilver Rod"
           },
           {
             "id": 1798,
@@ -38386,6 +38390,18 @@
           {
             "id": 3972,
             "name": "Pearl-handled Dagger"
+          },
+          {
+            "id": 5312,
+            "name": "Solid Sharpening Stone"
+          },
+          {
+            "id": 5313,
+            "name": "Solid Weightstone"
+          },
+          {
+            "id": 5314,
+            "name": "Solid Grinding Stone"
           },
           {
             "id": 4206,
@@ -38738,6 +38754,11 @@
           "raw": 1454,
           "tier": 3
         },
+        "Brotherhood of the Horse": {
+          "name": "Neutral",
+          "raw": 186,
+          "tier": 3
+        },
         "Darnassus": {
           "name": "Honored",
           "raw": 18125,
@@ -38797,18 +38818,18 @@
       "spec": "Protection",
       "stats": {
         "critters": 224,
-        "deaths": 39,
-        "drinks": 18,
-        "flights": 197,
-        "food": 262,
+        "deaths": 40,
+        "drinks": 19,
+        "flights": 199,
+        "food": 263,
         "health_potions": 56,
-        "hearths": 116,
+        "hearths": 117,
         "honorable_kills": 5,
-        "killing_blows": 4363,
-        "mobs": 10102,
-        "quests": 386
+        "killing_blows": 4370,
+        "mobs": 10109,
+        "quests": 393
       },
-      "xp": 59039
+      "xp": 78505
     },
     "us:whizz-aard": {
       "achievements": {
@@ -43541,7 +43562,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1796430966,
+  "saved_at": 1796432073,
   "weekly": {
     "baseline": {
       "eu:aldric-crowood": {
