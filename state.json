@@ -175,6 +175,7 @@
     "eu:alto-belli": {
       "achievements": {
         "61997": "Novice Paladin",
+        "61998": "Experienced Paladin",
         "62006": "Novice Shaman",
         "62012": "Journeyman Alchemist",
         "62015": "Journeyman Blacksmith",
@@ -364,12 +365,28 @@
           "name": "Maw of Min'loth",
           "quality": "RARE"
         },
+        "275000": {
+          "name": "Zarmok's Plated Signet",
+          "quality": "RARE"
+        },
+        "275005": {
+          "name": "Krol'dok Warplate Chest",
+          "quality": "RARE"
+        },
         "279842": {
           "name": "Battle Spaulders",
           "quality": "RARE"
         },
+        "286430": {
+          "name": "Toofbreaker",
+          "quality": "RARE"
+        },
         "2870": {
           "name": "Shining Silver Breastplate",
+          "quality": "RARE"
+        },
+        "287014": {
+          "name": "Krol'dok Warplate Pauldrons",
           "quality": "RARE"
         },
         "3844": {
@@ -411,8 +428,8 @@
       },
       "ilvl": 29,
       "last_explored": "Thousand Needles",
-      "last_login": 1796474567000,
-      "level": 44,
+      "last_login": 1796514824000,
+      "level": 46,
       "level_at": {
         "26": 1794866470,
         "27": 1794957233,
@@ -431,7 +448,8 @@
         "41": 1796169332,
         "42": 1796309238,
         "43": 1796345759,
-        "44": 1796464477
+        "44": 1796464477,
+        "46": 1796514918
       },
       "professions": {
         "Blacksmithing": 200,
@@ -852,18 +870,18 @@
           "tier": 0
         },
         "Bolder'ok Clan": {
-          "name": "Neutral",
-          "raw": 2001,
-          "tier": 3
+          "name": "Friendly",
+          "raw": 3861,
+          "tier": 4
         },
         "Booty Bay": {
           "name": "Friendly",
-          "raw": 3002,
+          "raw": 3700,
           "tier": 4
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 9103,
+          "raw": 9106,
           "tier": 5
         },
         "Durotar Supply and Logistics": {
@@ -878,56 +896,56 @@
         },
         "Everlook": {
           "name": "Neutral",
-          "raw": 1995,
+          "raw": 2692,
           "tier": 3
         },
         "Gadgetzan": {
           "name": "Neutral",
-          "raw": 2007,
+          "raw": 2705,
           "tier": 3
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 9817,
+          "raw": 9827,
           "tier": 5
         },
         "Powderfuse": {
-          "name": "Neutral",
-          "raw": 1945,
-          "tier": 3
+          "name": "Friendly",
+          "raw": 3340,
+          "tier": 4
         },
         "Ratchet": {
           "name": "Neutral",
-          "raw": 2220,
+          "raw": 2917,
           "tier": 3
         },
         "Thunder Bluff": {
           "name": "Friendly",
-          "raw": 7905,
+          "raw": 7907,
           "tier": 4
         },
         "Undercity": {
           "name": "Revered",
-          "raw": 21441,
+          "raw": 21443,
           "tier": 6
         }
       },
       "spec": "Protection",
       "stats": {
         "critters": 168,
-        "deaths": 51,
-        "drinks": 180,
-        "flights": 90,
+        "deaths": 52,
+        "drinks": 187,
+        "flights": 92,
         "food": 15,
         "health_potions": 25,
-        "hearths": 40,
+        "hearths": 42,
         "honorable_kills": 15,
-        "killing_blows": 3862,
+        "killing_blows": 4034,
         "mana_potions": 14,
-        "mobs": 8656,
-        "quests": 429
+        "mobs": 9013,
+        "quests": 455
       },
-      "xp": 103356
+      "xp": 10821
     },
     "eu:anna-graufuss": {
       "achievements": {
@@ -40442,6 +40460,20 @@
   },
   "daily_digest": {
     "items": {
+      "eu:alto-belli": {
+        "c": {
+          "name": "Alto",
+          "region": "eu",
+          "surname": "Belli"
+        },
+        "lines": [
+          "🎖️ [Experienced Paladin](https://www.wowhead.com/forever/de/achievement=61998)"
+        ],
+        "snap": {
+          "class": "Paladin",
+          "level": 46
+        }
+      },
       "eu:baumora-axiom": {
         "c": {
           "name": "Baumora",
@@ -42573,6 +42605,7 @@
     "Templar's Bulwark": "Bollwerk des Templers",
     "Thallium Choker of Power": "Thalliumhalsschmuck der Macht",
     "Thallium Choker of the Tiger": "Thalliumhalsschmuck des Tigers",
+    "Thallium Hoop of the Gorilla": "Thalliumreifen des Gorillas",
     "Thaurissan's Royal Scepter": "Thaurissans königliches Szepter",
     "The Defilers": "Die Entweihten",
     "The Desert Rose": "Die Wüstenrose",
@@ -42609,6 +42642,8 @@
     "Tim's Lost Rib": "Tims verlorene Rippe",
     "Timbermaw Hold": "Holzschlundfeste",
     "Times camped": "Ruhezeiten im Lager",
+    "Toofbreak": "Zahnbrecher",
+    "Toofbreaker": "Zahnbrecher",
     "Torture": "Folter",
     "Torturing Poker": "Quälerschüreisen",
     "Total 10-player raids entered": "10-Spieler-Schlachtzügen beigetreten",
@@ -44396,7 +44431,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1796514050,
+  "saved_at": 1796514919,
   "weekly": {
     "baseline": {
       "eu:aldric-crowood": {
