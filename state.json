@@ -3016,7 +3016,7 @@
       },
       "ilvl": null,
       "last_explored": "Thousand Needles",
-      "last_login": 1796431652000,
+      "last_login": 1796467744000,
       "level": 31,
       "level_at": {
         "30": 1796252188,
@@ -3165,7 +3165,7 @@
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 12002,
+          "raw": 12027,
           "tier": 5
         },
         "Earthen Ring": {
@@ -3195,7 +3195,7 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 13752,
+          "raw": 13777,
           "tier": 5
         },
         "Powderfuse": {
@@ -3210,12 +3210,12 @@
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 9748,
+          "raw": 9848,
           "tier": 5
         },
         "Undercity": {
           "name": "Friendly",
-          "raw": 3763,
+          "raw": 3788,
           "tier": 4
         }
       },
@@ -3224,7 +3224,7 @@
         "critters": 11,
         "deaths": 88,
         "drinks": 231,
-        "flights": 111,
+        "flights": 112,
         "food": 121,
         "health_potions": 17,
         "hearths": 49,
@@ -3232,9 +3232,9 @@
         "killing_blows": 1844,
         "mana_potions": 6,
         "mobs": 3535,
-        "quests": 247
+        "quests": 248
       },
-      "xp": 43482
+      "xp": 45082
     },
     "eu:aya-nazume": {
       "achievements": {
@@ -9436,6 +9436,7 @@
       "achievements": {
         "61502": "Novice Druid",
         "61989": "Novice Hunter",
+        "62006": "Novice Shaman",
         "62024": "Journeyman Leatherworker",
         "728": "Explore Durotar",
         "776": "Explore Elwynn Forest",
@@ -9485,6 +9486,10 @@
           "name": "Trapper's Leather Pants",
           "quality": "RARE"
         },
+        "270018": {
+          "name": "Hammerbone",
+          "quality": "RARE"
+        },
         "5183": {
           "name": "Pulsating Hydra Heart",
           "quality": "RARE"
@@ -9500,14 +9505,15 @@
       },
       "ilvl": null,
       "last_explored": "Wetlands",
-      "last_login": 1796427808000,
-      "level": 24,
+      "last_login": 1796467891000,
+      "level": 25,
       "level_at": {
         "23": 1796381696,
-        "24": 1796420463
+        "24": 1796420463,
+        "25": 1796468161
       },
       "professions": {
-        "Cooking": 97,
+        "Cooking": 128,
         "First Aid": 88,
         "Fishing": 150,
         "Leatherworking": 101,
@@ -9542,8 +9548,16 @@
             "name": "Coyote Steak"
           },
           {
+            "id": 3927,
+            "name": "Scorpid Surprise"
+          },
+          {
             "id": 3930,
             "name": "Strider Stew"
+          },
+          {
+            "id": 3932,
+            "name": "Crispy Lizard Tail"
           },
           {
             "id": 57200,
@@ -9562,6 +9576,10 @@
             "name": "Longjaw Mud Snapper"
           },
           {
+            "id": 4391,
+            "name": "Rainbow Fin Albacore"
+          },
+          {
             "id": 3964,
             "name": "Boiled Clams"
           },
@@ -9576,6 +9594,10 @@
           {
             "id": 52640,
             "name": "Basic Campfire"
+          },
+          {
+            "id": 56882,
+            "name": "Pincer Bites"
           }
         ],
         "First Aid": [
@@ -9728,6 +9750,10 @@
             "name": "Camp Tent"
           },
           {
+            "id": 55168,
+            "name": "Defender's Leather Hood"
+          },
+          {
             "id": 55175,
             "name": "Trapper's Leather Pants"
           },
@@ -9762,7 +9788,7 @@
         ],
         "Skinning": [
           {
-            "id": 4767,
+            "id": 4768,
             "name": "Skinning"
           },
           {
@@ -9774,12 +9800,12 @@
       "reputations": {
         "Booty Bay": {
           "name": "Neutral",
-          "raw": 2093,
+          "raw": 2256,
           "tier": 3
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 10087,
+          "raw": 10250,
           "tier": 5
         },
         "Durotar Supply and Logistics": {
@@ -9789,37 +9815,37 @@
         },
         "Everlook": {
           "name": "Neutral",
-          "raw": 2093,
+          "raw": 2256,
           "tier": 3
         },
         "Gadgetzan": {
           "name": "Neutral",
-          "raw": 2093,
+          "raw": 2256,
           "tier": 3
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 11807,
+          "raw": 11970,
           "tier": 5
         },
         "Powderfuse": {
           "name": "Neutral",
-          "raw": 2093,
+          "raw": 2256,
           "tier": 3
         },
         "Ratchet": {
           "name": "Friendly",
-          "raw": 4087,
+          "raw": 4412,
           "tier": 4
         },
         "Thunder Bluff": {
           "name": "Friendly",
-          "raw": 5965,
+          "raw": 6277,
           "tier": 4
         },
         "Undercity": {
           "name": "Friendly",
-          "raw": 4522,
+          "raw": 4797,
           "tier": 4
         }
       },
@@ -9828,15 +9854,15 @@
         "critters": 42,
         "deaths": 8,
         "drinks": 2,
-        "flights": 51,
-        "food": 18,
+        "flights": 56,
+        "food": 19,
         "health_potions": 1,
-        "hearths": 18,
-        "killing_blows": 1380,
-        "mobs": 2417,
-        "quests": 203
+        "hearths": 19,
+        "killing_blows": 1414,
+        "mobs": 2451,
+        "quests": 209
       },
-      "xp": 22049
+      "xp": 3863
     },
     "eu:efrye-frostheal": {
       "achievements": {
@@ -39792,6 +39818,20 @@
           "level": 33
         }
       },
+      "eu:doc-samedi": {
+        "c": {
+          "name": "Doc",
+          "region": "eu",
+          "surname": "Samedi"
+        },
+        "lines": [
+          "🎖️ [Novice Shaman](https://www.wowhead.com/forever/de/achievement=62006)"
+        ],
+        "snap": {
+          "class": "Shaman",
+          "level": 25
+        }
+      },
       "eu:finneck-bonewarden": {
         "c": {
           "name": "Finneck",
@@ -43744,7 +43784,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1796467205,
+  "saved_at": 1796468162,
   "weekly": {
     "baseline": {
       "eu:aldric-crowood": {
