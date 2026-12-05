@@ -3265,19 +3265,20 @@
       },
       "ilvl": null,
       "last_explored": "Durotar",
-      "last_login": 1796427834000,
-      "level": 15,
+      "last_login": 1796478151000,
+      "level": 16,
       "level_at": {
         "10": 1796318366,
         "13": 1796345759,
         "14": 1796406029,
-        "15": 1796428519
+        "15": 1796428519,
+        "16": 1796478867
       },
       "professions": {
         "Cooking": 1,
-        "First Aid": 64,
+        "First Aid": 77,
         "Fishing": 1,
-        "Herbalism": 39
+        "Herbalism": 43
       },
       "race": "Troll",
       "raids": {},
@@ -3316,6 +3317,10 @@
           {
             "id": 54191,
             "name": "Minor Healing Potion"
+          },
+          {
+            "id": 54192,
+            "name": "Lesser Healing Potion"
           }
         ],
         "Fishing": [
@@ -3345,20 +3350,10 @@
           "raw": 830,
           "tier": 3
         },
-        "Darkmoon Faire": {
-          "name": "Neutral",
-          "raw": 0,
-          "tier": 3
-        },
         "Darkspear Trolls": {
           "name": "Friendly",
-          "raw": 8423,
+          "raw": 8523,
           "tier": 4
-        },
-        "Durotar Supply and Logistics": {
-          "name": "Neutral",
-          "raw": 0,
-          "tier": 3
         },
         "Everlook": {
           "name": "Neutral",
@@ -3372,7 +3367,7 @@
         },
         "Orgrimmar": {
           "name": "Friendly",
-          "raw": 8673,
+          "raw": 8773,
           "tier": 4
         },
         "Powderfuse": {
@@ -3399,16 +3394,16 @@
       "spec": "Affliction",
       "stats": {
         "critters": 8,
-        "deaths": 6,
+        "deaths": 7,
         "flights": 1,
         "food": 1,
         "health_potions": 4,
-        "hearths": 3,
-        "killing_blows": 475,
-        "mobs": 823,
-        "quests": 86
+        "hearths": 4,
+        "killing_blows": 503,
+        "mobs": 851,
+        "quests": 89
       },
-      "xp": 10552
+      "xp": 622
     },
     "eu:barbariana-hunter": {
       "achievements": {
@@ -28202,13 +28197,18 @@
       },
       "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6949/103/133291623-avatar.jpg",
       "best_item": {
-        "id": 6449,
+        "id": 6414,
         "ilvl": null,
-        "name": "Glowing Lizardscale Cloak",
+        "name": "Seal of Sylvanas",
         "quality": "RARE",
-        "slot": "Back"
+        "slot": "Ring 1"
       },
       "boss_kills": {
+        "1092": {
+          "boss": "Archmage Arugal",
+          "count": 1,
+          "instance": "Shadowfang Keep"
+        },
         "15027": {
           "boss": "Bazzalan",
           "count": 1,
@@ -28216,7 +28216,7 @@
         },
         "15028": {
           "boss": "Mutanus the Devourer",
-          "count": 1,
+          "count": 2,
           "instance": "Wailing Caverns"
         }
       },
@@ -28224,28 +28224,37 @@
       "dungeons": {},
       "first_seen": 1795721971,
       "gear": {
+        "6414": {
+          "name": "Seal of Sylvanas",
+          "quality": "RARE"
+        },
         "6449": {
           "name": "Glowing Lizardscale Cloak",
+          "quality": "RARE"
+        },
+        "6505": {
+          "name": "Crescent Staff",
           "quality": "RARE"
         }
       },
       "ilvl": null,
       "last_explored": "The Barrens",
-      "last_login": 1796402538000,
-      "level": 22,
+      "last_login": 1796478201000,
+      "level": 24,
       "level_at": {
         "11": 1795721971,
         "15": 1795802109,
         "16": 1795858819,
         "18": 1796152728,
         "20": 1796239140,
-        "22": 1796403362
+        "22": 1796403362,
+        "24": 1796478867
       },
       "professions": {
         "Cooking": 1,
-        "First Aid": 92,
+        "First Aid": 93,
         "Leatherworking": 107,
-        "Skinning": 164
+        "Skinning": 180
       },
       "race": "Troll",
       "raids": {},
@@ -28448,6 +28457,10 @@
             "name": "Camp Tent"
           },
           {
+            "id": 55176,
+            "name": "Brawler's Leather Pants"
+          },
+          {
             "id": 55184,
             "name": "Forceful Medium Armor Kit"
           },
@@ -28490,12 +28503,12 @@
       "reputations": {
         "Booty Bay": {
           "name": "Neutral",
-          "raw": 2051,
+          "raw": 2326,
           "tier": 3
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 9566,
+          "raw": 9997,
           "tier": 5
         },
         "Durotar Supply and Logistics": {
@@ -28505,54 +28518,54 @@
         },
         "Everlook": {
           "name": "Neutral",
-          "raw": 2051,
+          "raw": 2326,
           "tier": 3
         },
         "Gadgetzan": {
           "name": "Neutral",
-          "raw": 2051,
+          "raw": 2326,
           "tier": 3
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 10510,
+          "raw": 11297,
           "tier": 5
         },
         "Powderfuse": {
           "name": "Neutral",
-          "raw": 2051,
+          "raw": 2326,
           "tier": 3
         },
         "Ratchet": {
           "name": "Friendly",
-          "raw": 4002,
+          "raw": 4552,
           "tier": 4
         },
         "Thunder Bluff": {
           "name": "Friendly",
-          "raw": 4805,
+          "raw": 5423,
           "tier": 4
         },
         "Undercity": {
           "name": "Neutral",
-          "raw": 1927,
+          "raw": 2583,
           "tier": 3
         }
       },
       "spec": "Beast Mastery",
       "stats": {
-        "critters": 12,
-        "deaths": 1,
+        "critters": 33,
+        "deaths": 2,
         "drinks": 1,
-        "flights": 20,
-        "food": 9,
-        "health_potions": 4,
-        "hearths": 16,
-        "killing_blows": 953,
-        "mobs": 1335,
-        "quests": 133
+        "flights": 27,
+        "food": 12,
+        "health_potions": 6,
+        "hearths": 20,
+        "killing_blows": 1178,
+        "mobs": 1808,
+        "quests": 154
       },
-      "xp": 740
+      "xp": 16676
     },
     "eu:pippilotta-viktualiah": {
       "achievements": {
@@ -30628,7 +30641,7 @@
         "847": "Explore Stonetalon Mountains",
         "855": "Explore Moonglade"
       },
-      "avatar": "https://render.worldofwarcraft.com/forever-eu/character/20/8976148-avatar.jpg",
+      "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6949/20/8976148-avatar.jpg",
       "best_item": {
         "id": 270043,
         "ilvl": null,
@@ -30710,7 +30723,7 @@
       },
       "ilvl": 23,
       "last_explored": "The Barrens",
-      "last_login": 1796064915000,
+      "last_login": 1796478360000,
       "level": 36,
       "level_at": {
         "25": 1794866470,
@@ -39802,11 +39815,12 @@
         },
         "lines": [
           "📜 Neuer Beruf: **Angeln**",
-          "🔵 Erstes blaues Item: **[Unterirdisches Cape](https://www.wowhead.com/forever/de/item=14149)** (Back)"
+          "🔵 Erstes blaues Item: **[Unterirdisches Cape](https://www.wowhead.com/forever/de/item=14149)** (Back)",
+          "🛠️ **Erste Hilfe** auf 75"
         ],
         "snap": {
           "class": "Warlock",
-          "level": 15
+          "level": 16
         }
       },
       "eu:beast-eye": {
@@ -43804,7 +43818,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1796478026,
+  "saved_at": 1796478868,
   "weekly": {
     "baseline": {
       "eu:aldric-crowood": {
