@@ -5527,6 +5527,7 @@
       "achievements": {
         "61989": "Novice Hunter",
         "62000": "Novice Priest",
+        "62028": "Journeyman Tailor",
         "62031": "Novice Spelunker",
         "736": "Explore Mulgore",
         "760": "Explore Alterac Mountains",
@@ -5536,11 +5537,11 @@
       },
       "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6937/251/6748923-avatar.jpg",
       "best_item": {
-        "id": 10769,
+        "id": 7720,
         "ilvl": null,
-        "name": "Glowing Eye of Mordresh",
+        "name": "Whitemane's Chapeau",
         "quality": "RARE",
-        "slot": "Neck"
+        "slot": "Head"
       },
       "boss_kills": {
         "1092": {
@@ -5550,7 +5551,7 @@
         },
         "1093": {
           "boss": "Scarlet Commander Mograine",
-          "count": 2,
+          "count": 8,
           "instance": "Scarlet Monastery"
         },
         "15027": {
@@ -5572,6 +5573,11 @@
           "boss": "Charlga Razorflank",
           "count": 1,
           "instance": "Razorfen Kraul"
+        },
+        "6140": {
+          "boss": "Mekgineer Thermaplugg",
+          "count": 1,
+          "instance": "Gnomeregan"
         },
         "6141": {
           "boss": "Amnennar the Coldbringer",
@@ -5600,7 +5606,7 @@
         },
         "6786": {
           "boss": "High Inquisitor Whitemane",
-          "count": 2,
+          "count": 8,
           "instance": "Scarlet Monastery"
         }
       },
@@ -5610,6 +5616,14 @@
       "gear": {
         "10769": {
           "name": "Glowing Eye of Mordresh",
+          "quality": "RARE"
+        },
+        "19507": {
+          "name": "Inquisitor's Shawl",
+          "quality": "RARE"
+        },
+        "270081": {
+          "name": "Purified Ring",
           "quality": "RARE"
         },
         "271719": {
@@ -5671,12 +5685,16 @@
         "7713": {
           "name": "Illusionary Rod",
           "quality": "RARE"
+        },
+        "7720": {
+          "name": "Whitemane's Chapeau",
+          "quality": "RARE"
         }
       },
       "ilvl": 27,
       "last_explored": "Alterac Mountains",
-      "last_login": 1796342513000,
-      "level": 40,
+      "last_login": 1796524060000,
+      "level": 41,
       "level_at": {
         "25": 1794884198,
         "26": 1794959691,
@@ -5690,14 +5708,15 @@
         "37": 1796002228,
         "38": 1796086316,
         "39": 1796258907,
-        "40": 1796345759
+        "40": 1796345759,
+        "41": 1796524881
       },
       "professions": {
         "Cooking": 150,
         "Enchanting": 115,
         "First Aid": 41,
-        "Fishing": 90,
-        "Tailoring": 146
+        "Fishing": 91,
+        "Tailoring": 165
       },
       "race": "Undead",
       "raids": {},
@@ -5746,6 +5765,10 @@
           {
             "id": 4353,
             "name": "Brilliant Smallfish"
+          },
+          {
+            "id": 4354,
+            "name": "Slitherskin Mackerel"
           },
           {
             "id": 4355,
@@ -5924,12 +5947,20 @@
             "name": "Azure Silk Cloak"
           },
           {
+            "id": 4871,
+            "name": "Crimson Silk Cloak"
+          },
+          {
             "id": 55423,
             "name": "Novice Arcanist's Sash"
           },
           {
             "id": 6576,
             "name": "Simple Linen Pants"
+          },
+          {
+            "id": 2399,
+            "name": "Spider Belt"
           },
           {
             "id": 2401,
@@ -6084,6 +6115,10 @@
             "name": "Spidersilk Boots"
           },
           {
+            "id": 2393,
+            "name": "Enchanter's Cowl"
+          },
+          {
             "id": 2395,
             "name": "Azure Silk Vest"
           },
@@ -6164,6 +6199,30 @@
             "name": "Filigreed Silky Circlet"
           },
           {
+            "id": 55481,
+            "name": "Gilded Slippers"
+          },
+          {
+            "id": 55482,
+            "name": "Frothing Slippers"
+          },
+          {
+            "id": 55483,
+            "name": "Fiery Slippers"
+          },
+          {
+            "id": 55484,
+            "name": "Black Slippers"
+          },
+          {
+            "id": 55485,
+            "name": "Golden Slippers"
+          },
+          {
+            "id": 55486,
+            "name": "Radiant Slippers"
+          },
+          {
             "id": 55366,
             "name": "Linen Reagent Bag"
           },
@@ -6181,17 +6240,22 @@
         },
         "Bloodsail Buccaneers": {
           "name": "Hated",
-          "raw": -7750,
+          "raw": -8250,
           "tier": 0
         },
         "Booty Bay": {
           "name": "Neutral",
-          "raw": 1644,
+          "raw": 1744,
+          "tier": 3
+        },
+        "Darkmoon Faire": {
+          "name": "Neutral",
+          "raw": 0,
           "tier": 3
         },
         "Darkspear Trolls": {
           "name": "Friendly",
-          "raw": 8597,
+          "raw": 8847,
           "tier": 4
         },
         "Durotar Supply and Logistics": {
@@ -6201,61 +6265,61 @@
         },
         "Earthen Ring": {
           "name": "Neutral",
-          "raw": 1200,
+          "raw": 1500,
           "tier": 3
         },
         "Everlook": {
           "name": "Neutral",
-          "raw": 1469,
+          "raw": 1519,
           "tier": 3
         },
         "Gadgetzan": {
           "name": "Neutral",
-          "raw": 1469,
+          "raw": 1519,
           "tier": 3
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 9011,
+          "raw": 9411,
           "tier": 5
         },
         "Powderfuse": {
           "name": "Neutral",
-          "raw": 1419,
+          "raw": 1469,
           "tier": 3
         },
         "Ratchet": {
           "name": "Neutral",
-          "raw": 2013,
+          "raw": 2063,
           "tier": 3
         },
         "Thunder Bluff": {
           "name": "Friendly",
-          "raw": 7661,
+          "raw": 7948,
           "tier": 4
         },
         "Undercity": {
           "name": "Honored",
-          "raw": 19991,
+          "raw": 20278,
           "tier": 5
         }
       },
       "spec": "Holy",
       "stats": {
-        "critters": 139,
-        "deaths": 108,
-        "drinks": 146,
-        "flights": 62,
-        "food": 98,
-        "health_potions": 26,
-        "hearths": 53,
+        "critters": 141,
+        "deaths": 114,
+        "drinks": 163,
+        "flights": 66,
+        "food": 103,
+        "health_potions": 27,
+        "hearths": 55,
         "honorable_kills": 7,
-        "killing_blows": 2035,
-        "mana_potions": 21,
-        "mobs": 7050,
-        "quests": 327
+        "killing_blows": 2147,
+        "mana_potions": 24,
+        "mobs": 7817,
+        "quests": 342
       },
-      "xp": 62953
+      "xp": 76719
     },
     "eu:bloodkaiser-nachtj%C3%A4ger": {
       "achievements": {
@@ -40693,6 +40757,22 @@
           "level": 60
         }
       },
+      "eu:blck-jck": {
+        "c": {
+          "name": "Blck",
+          "region": "eu",
+          "surname": "Jck"
+        },
+        "lines": [
+          "🛠️ **Schneiderei** auf 150",
+          "🗝️ **[Gnomeregan](https://www.wowhead.com/forever/de/search?q=Gnomeregan)** zum ersten Mal abgeschlossen",
+          "🎖️ [Journeyman Tailor](https://www.wowhead.com/forever/de/achievement=62028)"
+        ],
+        "snap": {
+          "class": "Priest",
+          "level": 41
+        }
+      },
       "eu:bloodkaiser-nachtj%C3%A4ger": {
         "c": {
           "name": "Bloodkaiser",
@@ -40840,6 +40920,7 @@
     "Attack Power Vs Humanoids": "Angriffskraft gegen Humanoide",
     "Attack Power Vs Undead": "Angriffskraft gegen Untote",
     "Aurora Bracers": "Auroraarmschienen",
+    "Aurora Pants": "Aurorahose",
     "Authority": "Autorität",
     "Average quests completed per day": "Durchschnittlich abgeschlossene Quests pro Tag",
     "Axe": "Axt",
@@ -42283,6 +42364,7 @@
     "Polished Skullcap": "Polierte Schädelkappe",
     "Ponderous Orb": "Schwerfällige Kugel",
     "Poor": "Schlecht",
+    "Prayer of Mending": "Gebet der Besserung",
     "Precision": "Präzision",
     "Precision Bow": "Präzisionsbogen",
     "Predatory Discipline": "Disziplin des Raubtiers",
@@ -44669,7 +44751,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1796523714,
+  "saved_at": 1796524883,
   "weekly": {
     "baseline": {
       "eu:aldric-crowood": {
