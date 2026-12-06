@@ -16708,6 +16708,7 @@
       "achievements": {
         "61499": "Novice Warrior",
         "61500": "Experienced Warrior",
+        "61501": "Master Warrior",
         "62356": "Explore Mount Hyjal",
         "773": "Explore The Hinterlands",
         "846": "Explore Thousand Needles",
@@ -16718,9 +16719,9 @@
       },
       "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6937/97/4873569-avatar.jpg",
       "best_item": {
-        "id": 19159,
+        "id": 275736,
         "ilvl": null,
-        "name": "Woven Ivy Necklace",
+        "name": "Horn of Ve'han",
         "quality": "RARE",
         "slot": "Neck"
       },
@@ -16849,6 +16850,10 @@
           "name": "Ogre Horn Ring",
           "quality": "RARE"
         },
+        "275736": {
+          "name": "Horn of Ve'han",
+          "quality": "RARE"
+        },
         "276742": {
           "name": "Girdle of Extracted Answers",
           "quality": "RARE"
@@ -16876,8 +16881,8 @@
       },
       "ilvl": 46,
       "last_explored": "Mount Hyjal",
-      "last_login": 1796550210000,
-      "level": 59,
+      "last_login": 1796571130000,
+      "level": 60,
       "level_at": {
         "42": 1794866470,
         "44": 1794878167,
@@ -16891,13 +16896,14 @@
         "55": 1795926638,
         "56": 1795976990,
         "58": 1796254450,
-        "59": 1796504159
+        "59": 1796504159,
+        "60": 1796571576
       },
       "professions": {
         "Cooking": 300,
         "First Aid": 300,
         "Fishing": 225,
-        "Mining": 262,
+        "Mining": 283,
         "Skinning": 300
       },
       "race": "Tauren",
@@ -17170,12 +17176,12 @@
         },
         "Cenarion Circle": {
           "name": "Neutral",
-          "raw": 35,
+          "raw": 185,
           "tier": 3
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 14481,
+          "raw": 14583,
           "tier": 5
         },
         "Earthen Ring": {
@@ -17195,12 +17201,12 @@
         },
         "Guardians of Hyjal": {
           "name": "Neutral",
-          "raw": 150,
+          "raw": 650,
           "tier": 3
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 18097,
+          "raw": 18132,
           "tier": 5
         },
         "Powderfuse": {
@@ -17215,7 +17221,7 @@
         },
         "Thunder Bluff": {
           "name": "Revered",
-          "raw": 22723,
+          "raw": 22751,
           "tier": 6
         },
         "Timbermaw Hold": {
@@ -17225,24 +17231,24 @@
         },
         "Undercity": {
           "name": "Honored",
-          "raw": 12695,
+          "raw": 12722,
           "tier": 5
         }
       },
       "spec": "Protection",
       "stats": {
         "critters": 144,
-        "deaths": 97,
+        "deaths": 100,
         "drinks": 2,
-        "flights": 166,
-        "food": 235,
-        "health_potions": 191,
-        "hearths": 46,
-        "killing_blows": 5928,
-        "mobs": 10138,
-        "quests": 892
+        "flights": 168,
+        "food": 237,
+        "health_potions": 194,
+        "hearths": 48,
+        "killing_blows": 5954,
+        "mobs": 10170,
+        "quests": 904
       },
-      "xp": 161060
+      "xp": 0
     },
     "eu:howard-wolowitzard": {
       "achievements": {
@@ -41020,6 +41026,21 @@
           "level": 47
         }
       },
+      "eu:h%C3%A4uptling-blutmacht": {
+        "c": {
+          "name": "Häuptling",
+          "rank_name": "Gildenmeister",
+          "region": "eu",
+          "surname": "Blutmacht"
+        },
+        "lines": [
+          "🎖️ [Master Warrior](https://www.wowhead.com/forever/de/achievement=61501)"
+        ],
+        "snap": {
+          "class": "Warrior",
+          "level": 60
+        }
+      },
       "eu:lockendotter-bonechrusher": {
         "c": {
           "name": "Lockendotter",
@@ -43657,7 +43678,8 @@
       "60": [
         "eu:krakmor-ci%C3%B3rdan",
         "eu:baumora-axiom",
-        "eu:sloth-pride"
+        "eu:sloth-pride",
+        "eu:h%C3%A4uptling-blutmacht"
       ]
     }
   },
@@ -45057,7 +45079,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1796570782,
+  "saved_at": 1796571578,
   "weekly": {
     "baseline": {
       "eu:aldric-crowood": {
