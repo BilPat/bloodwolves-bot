@@ -29518,9 +29518,11 @@
       "achievements": {
         "61502": "Novice Druid",
         "61997": "Novice Paladin",
+        "62021": "Journeyman Engineer",
         "62024": "Journeyman Leatherworker",
         "728": "Explore Durotar",
         "736": "Explore Mulgore",
+        "750": "Explore The Barrens",
         "846": "Explore Thousand Needles",
         "847": "Explore Stonetalon Mountains",
         "855": "Explore Moonglade"
@@ -29538,6 +29540,11 @@
           "boss": "Archmage Arugal",
           "count": 1,
           "instance": "Shadowfang Keep"
+        },
+        "1093": {
+          "boss": "Scarlet Commander Mograine",
+          "count": 1,
+          "instance": "Scarlet Monastery"
         },
         "15027": {
           "boss": "Bazzalan",
@@ -29563,6 +29570,16 @@
           "boss": "Mekgineer Thermaplugg",
           "count": 1,
           "instance": "Gnomeregan"
+        },
+        "6141": {
+          "boss": "Amnennar the Coldbringer",
+          "count": 1,
+          "instance": "Razorfen Downs"
+        },
+        "6786": {
+          "boss": "High Inquisitor Whitemane",
+          "count": 1,
+          "instance": "Scarlet Monastery"
         }
       },
       "class": "Druid",
@@ -29635,9 +29652,9 @@
         }
       },
       "ilvl": 29,
-      "last_explored": "Durotar",
-      "last_login": 1796423782000,
-      "level": 41,
+      "last_explored": "The Barrens",
+      "last_login": 1796572846000,
+      "level": 43,
       "level_at": {
         "28": 1795369205,
         "31": 1795372085,
@@ -29648,13 +29665,14 @@
         "38": 1795731292,
         "39": 1795807491,
         "40": 1795883986,
-        "41": 1795963208
+        "41": 1795963208,
+        "43": 1796573688
       },
       "professions": {
         "Cooking": 4,
         "Fishing": 9,
-        "Leatherworking": 166,
-        "Skinning": 258
+        "Leatherworking": 168,
+        "Skinning": 262
       },
       "race": "Tauren",
       "raids": {},
@@ -29937,6 +29955,10 @@
             "name": "Defender's Leather Tunic"
           },
           {
+            "id": 55175,
+            "name": "Trapper's Leather Pants"
+          },
+          {
             "id": 55184,
             "name": "Forceful Medium Armor Kit"
           },
@@ -29987,9 +30009,14 @@
           "raw": -8900,
           "tier": 0
         },
+        "Bolder'ok Clan": {
+          "name": "Neutral",
+          "raw": 401,
+          "tier": 3
+        },
         "Booty Bay": {
           "name": "Friendly",
-          "raw": 3045,
+          "raw": 3278,
           "tier": 4
         },
         "Cenarion Circle": {
@@ -29999,7 +30026,7 @@
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 9768,
+          "raw": 9821,
           "tier": 5
         },
         "Durotar Supply and Logistics": {
@@ -30014,12 +30041,12 @@
         },
         "Everlook": {
           "name": "Neutral",
-          "raw": 2695,
+          "raw": 2928,
           "tier": 3
         },
         "Gadgetzan": {
           "name": "Neutral",
-          "raw": 2695,
+          "raw": 2928,
           "tier": 3
         },
         "Gelkis Clan Centaur": {
@@ -30034,46 +30061,46 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 12851,
+          "raw": 12911,
           "tier": 5
         },
         "Powderfuse": {
-          "name": "Neutral",
-          "raw": 2670,
-          "tier": 3
+          "name": "Friendly",
+          "raw": 3135,
+          "tier": 4
         },
         "Ratchet": {
           "name": "Friendly",
-          "raw": 4416,
+          "raw": 4648,
           "tier": 4
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 18736,
+          "raw": 18788,
           "tier": 5
         },
         "Undercity": {
           "name": "Honored",
-          "raw": 9218,
+          "raw": 9421,
           "tier": 5
         }
       },
       "spec": "Feral Combat",
       "stats": {
-        "critters": 86,
+        "critters": 100,
         "deaths": 25,
-        "drinks": 9,
-        "flights": 87,
+        "drinks": 11,
+        "flights": 93,
         "food": 5,
-        "health_potions": 23,
-        "hearths": 22,
+        "health_potions": 24,
+        "hearths": 24,
         "honorable_kills": 1,
-        "killing_blows": 3452,
+        "killing_blows": 3698,
         "mana_potions": 4,
-        "mobs": 5228,
-        "quests": 413
+        "mobs": 5788,
+        "quests": 436
       },
-      "xp": 56252
+      "xp": 24312
     },
     "eu:radiesschen-z%C3%A4hler": {
       "achievements": {
@@ -41069,6 +41096,23 @@
           "level": 22
         }
       },
+      "eu:quantino-pralino": {
+        "c": {
+          "name": "Quantino",
+          "region": "eu",
+          "surname": "Pralino"
+        },
+        "lines": [
+          "🗝️ **[Hügel von Razorfen](https://www.wowhead.com/forever/de/search?q=H%C3%BCgel%20von%20Razorfen)** zum ersten Mal abgeschlossen",
+          "🗝️ **[Scarlet Monastery: Cathedral](https://www.wowhead.com/forever/de/search?q=Scarlet%20Monastery%3A%20Cathedral)** zum ersten Mal abgeschlossen",
+          "🎖️ [Erkundet Brachland](https://www.wowhead.com/forever/de/achievement=750)",
+          "🎖️ [Journeyman Engineer](https://www.wowhead.com/forever/de/achievement=62021)"
+        ],
+        "snap": {
+          "class": "Druid",
+          "level": 43
+        }
+      },
       "eu:rama-dingdong": {
         "c": {
           "name": "Rama",
@@ -45079,7 +45123,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1796572490,
+  "saved_at": 1796573689,
   "weekly": {
     "baseline": {
       "eu:aldric-crowood": {
