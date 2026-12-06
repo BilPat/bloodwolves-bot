@@ -15126,7 +15126,7 @@
         },
         "6142": {
           "boss": "Archaedas",
-          "count": 3,
+          "count": 4,
           "instance": "Uldaman"
         },
         "63571": {
@@ -15273,7 +15273,7 @@
       },
       "ilvl": 32,
       "last_explored": "Tirisfal Glades",
-      "last_login": 1796552343000,
+      "last_login": 1796597285000,
       "level": 47,
       "level_at": {
         "28": 1794866470,
@@ -15298,10 +15298,10 @@
         "47": 1796546433
       },
       "professions": {
-        "Cooking": 225,
-        "Enchanting": 225,
+        "Cooking": 279,
+        "Enchanting": 256,
         "Fishing": 225,
-        "Tailoring": 236
+        "Tailoring": 237
       },
       "race": "Undead",
       "raids": {},
@@ -15314,6 +15314,10 @@
           {
             "id": 8616,
             "name": "Crispy Bat Wing"
+          },
+          {
+            "id": 12236,
+            "name": "Tender Wolf Steak"
           },
           {
             "id": 1901,
@@ -15466,8 +15470,20 @@
             "name": "Enchant Cloak - Greater Defense"
           },
           {
+            "id": 7658,
+            "name": "Enchant Cloak - Resistance"
+          },
+          {
             "id": 7661,
             "name": "Enchant Bracer - Intellect"
+          },
+          {
+            "id": 7673,
+            "name": "Enchant Chest - Superior Intellect"
+          },
+          {
+            "id": 7682,
+            "name": "Enchant Weapon - Greater Striking"
           },
           {
             "id": 7999,
@@ -15484,6 +15500,14 @@
           {
             "id": 13139,
             "name": "Lesser Wizard Oil"
+          },
+          {
+            "id": 9597,
+            "name": "Enchanted Leather"
+          },
+          {
+            "id": 9598,
+            "name": "Enchanted Thorium"
           },
           {
             "id": 4352,
@@ -15520,6 +15544,14 @@
           {
             "id": 7533,
             "name": "Runed Truesilver Rod"
+          },
+          {
+            "id": 7659,
+            "name": "Enchant Gloves - Agility"
+          },
+          {
+            "id": 7679,
+            "name": "Enchant 2H Weapon - Greater Impact"
           },
           {
             "id": 7316,
@@ -15976,11 +16008,6 @@
           "raw": 3847,
           "tier": 4
         },
-        "Thorium Brotherhood": {
-          "name": "Neutral",
-          "raw": 0,
-          "tier": 3
-        },
         "Thunder Bluff": {
           "name": "Friendly",
           "raw": 5657,
@@ -15996,18 +16023,18 @@
       "stats": {
         "critters": 108,
         "deaths": 29,
-        "drinks": 1096,
-        "flights": 84,
-        "food": 407,
+        "drinks": 1115,
+        "flights": 87,
+        "food": 408,
         "health_potions": 46,
-        "hearths": 33,
+        "hearths": 34,
         "honorable_kills": 6,
-        "killing_blows": 3516,
+        "killing_blows": 3605,
         "mana_potions": 21,
-        "mobs": 8238,
-        "quests": 421
+        "mobs": 8485,
+        "quests": 422
       },
-      "xp": 37057
+      "xp": 59691
     },
     "eu:freya-graufuss": {
       "achievements": {
@@ -24712,6 +24739,7 @@
         "62354": "Explore Riverglades",
         "728": "Explore Durotar",
         "750": "Explore The Barrens",
+        "761": "Explore Arathi Highlands",
         "765": "Explore Badlands",
         "773": "Explore The Hinterlands",
         "782": "Explore Swamp of Sorrows",
@@ -24994,8 +25022,8 @@
         }
       },
       "ilvl": 53,
-      "last_explored": "Feralas",
-      "last_login": 1796581445000,
+      "last_explored": "Arathi Highlands",
+      "last_login": 1796596994000,
       "level": 60,
       "level_at": {
         "45": 1794866470,
@@ -43905,6 +43933,20 @@
           "class": "Shaman",
           "level": 33
         }
+      },
+      "eu:krakmor-ci%C3%B3rdan": {
+        "c": {
+          "name": "Krakmor",
+          "region": "eu",
+          "surname": "Ciórdan"
+        },
+        "lines": [
+          "🎖️ [Erkundet Arathihochland](https://www.wowhead.com/forever/de/achievement=761)"
+        ],
+        "snap": {
+          "class": "Druid",
+          "level": 60
+        }
       }
     },
     "last": "2026-12-06"
@@ -48065,7 +48107,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1796596877,
+  "saved_at": 1796597714,
   "weekly": {
     "baseline": {
       "eu:aldric-crowood": {
