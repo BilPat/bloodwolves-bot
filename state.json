@@ -37312,6 +37312,11 @@
           "count": 1,
           "instance": "Shadowfang Keep"
         },
+        "1093": {
+          "boss": "Scarlet Commander Mograine",
+          "count": 1,
+          "instance": "Scarlet Monastery"
+        },
         "15027": {
           "boss": "Bazzalan",
           "count": 1,
@@ -37346,6 +37351,11 @@
           "boss": "Durgen Dirgehammer",
           "count": 1,
           "instance": "Hall of Thanes"
+        },
+        "6786": {
+          "boss": "High Inquisitor Whitemane",
+          "count": 1,
+          "instance": "Scarlet Monastery"
         }
       },
       "class": "Druid",
@@ -37404,6 +37414,10 @@
           "name": "Black Wolf Bracers",
           "quality": "RARE"
         },
+        "7723": {
+          "name": "Mograine's Might",
+          "quality": "RARE"
+        },
         "7746": {
           "name": "Explorers' League Commendation",
           "quality": "RARE"
@@ -37415,7 +37429,7 @@
       },
       "ilvl": 31,
       "last_explored": "Wetlands",
-      "last_login": 1796533674000,
+      "last_login": 1796536134000,
       "level": 40,
       "level_at": {
         "29": 1795218860,
@@ -37605,20 +37619,20 @@
       },
       "spec": "Feral Combat",
       "stats": {
-        "critters": 31,
-        "deaths": 71,
-        "drinks": 27,
+        "critters": 33,
+        "deaths": 72,
+        "drinks": 29,
         "flights": 78,
         "food": 37,
         "health_potions": 41,
-        "hearths": 47,
+        "hearths": 48,
         "honorable_kills": 2,
-        "killing_blows": 2974,
+        "killing_blows": 2986,
         "mana_potions": 5,
-        "mobs": 5057,
+        "mobs": 5127,
         "quests": 404
       },
-      "xp": 25239
+      "xp": 34636
     },
     "us:devil-latterday": {
       "achievements": {
@@ -40810,6 +40824,20 @@
           "class": "Shaman",
           "level": 22
         }
+      },
+      "us:aeri-moonglow": {
+        "c": {
+          "name": "aeri",
+          "region": "us",
+          "surname": "moonglow"
+        },
+        "lines": [
+          "🗝️ **[Scarlet Monastery: Cathedral](https://www.wowhead.com/forever/de/search?q=Scarlet%20Monastery%3A%20Cathedral)** zum ersten Mal abgeschlossen"
+        ],
+        "snap": {
+          "class": "Druid",
+          "level": 40
+        }
       }
     },
     "last": "2026-12-05"
@@ -42214,6 +42242,7 @@
     "Missile Barrage": "Geschosssalve",
     "Mistscape Bracers": "Blaunebelarmschienen",
     "Mogra's Friendship Bracelet": "Mogras Freundschaftsband",
+    "Mograine's Might": "Mograines Macht",
     "Monkey Ring": "Affenring",
     "Moon and Stars": "Mond und Sterne",
     "Moonglow": "Mondschein",
@@ -44747,7 +44776,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1796535665,
+  "saved_at": 1796536525,
   "weekly": {
     "baseline": {
       "eu:aldric-crowood": {
