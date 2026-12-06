@@ -13085,6 +13085,7 @@
         "62018": "Journeyman Enchanter",
         "62019": "Expert Enchanter",
         "62028": "Journeyman Tailor",
+        "62029": "Expert Tailor",
         "62032": "Experienced Spelunker",
         "768": "Explore Tirisfal Glades",
         "769": "Explore Silverpine Forest"
@@ -13284,8 +13285,8 @@
       },
       "ilvl": 32,
       "last_explored": "Tirisfal Glades",
-      "last_login": 1796402141000,
-      "level": 46,
+      "last_login": 1796546182000,
+      "level": 47,
       "level_at": {
         "28": 1794866470,
         "29": 1794907721,
@@ -13305,13 +13306,14 @@
         "43": 1796060416,
         "44": 1796206862,
         "45": 1796295412,
-        "46": 1796365510
+        "46": 1796365510,
+        "47": 1796546433
       },
       "professions": {
         "Cooking": 225,
         "Enchanting": 225,
         "Fishing": 225,
-        "Tailoring": 207
+        "Tailoring": 226
       },
       "race": "Undead",
       "raids": {},
@@ -13624,6 +13626,10 @@
             "name": "Simple Linen Pants"
           },
           {
+            "id": 6623,
+            "name": "Dreamweave Circlet"
+          },
+          {
             "id": 2397,
             "name": "Long Silken Cloak"
           },
@@ -13658,6 +13664,10 @@
           {
             "id": 6582,
             "name": "Black Mageweave Robe"
+          },
+          {
+            "id": 6601,
+            "name": "Dreamweave Vest"
           },
           {
             "id": 4848,
@@ -13804,6 +13814,14 @@
             "name": "Azure Silk Vest"
           },
           {
+            "id": 10396,
+            "name": "Bolt of Runecloth"
+          },
+          {
+            "id": 10397,
+            "name": "Runecloth Belt"
+          },
+          {
             "id": 3973,
             "name": "Pearl-clasped Cloak"
           },
@@ -13913,7 +13931,7 @@
         },
         "Bloodsail Buccaneers": {
           "name": "Hated",
-          "raw": -15825,
+          "raw": -16575,
           "tier": 0
         },
         "Bolder'ok Clan": {
@@ -13923,12 +13941,17 @@
         },
         "Booty Bay": {
           "name": "Friendly",
-          "raw": 4642,
+          "raw": 4792,
           "tier": 4
+        },
+        "Darkmoon Faire": {
+          "name": "Neutral",
+          "raw": 0,
+          "tier": 3
         },
         "Darkspear Trolls": {
           "name": "Friendly",
-          "raw": 6757,
+          "raw": 6932,
           "tier": 4
         },
         "Durotar Supply and Logistics": {
@@ -13943,37 +13966,37 @@
         },
         "Everlook": {
           "name": "Friendly",
-          "raw": 3547,
+          "raw": 3622,
           "tier": 4
         },
         "Gadgetzan": {
           "name": "Friendly",
-          "raw": 4645,
+          "raw": 4720,
           "tier": 4
         },
         "Orgrimmar": {
           "name": "Friendly",
-          "raw": 6651,
+          "raw": 6826,
           "tier": 4
         },
         "Powderfuse": {
           "name": "Friendly",
-          "raw": 3877,
+          "raw": 3952,
           "tier": 4
         },
         "Ratchet": {
           "name": "Friendly",
-          "raw": 3772,
+          "raw": 3847,
           "tier": 4
         },
         "Thunder Bluff": {
           "name": "Friendly",
-          "raw": 5557,
+          "raw": 5657,
           "tier": 4
         },
         "Undercity": {
           "name": "Honored",
-          "raw": 18068,
+          "raw": 18318,
           "tier": 5
         }
       },
@@ -13981,18 +14004,18 @@
       "stats": {
         "critters": 108,
         "deaths": 28,
-        "drinks": 1089,
-        "flights": 80,
-        "food": 402,
-        "health_potions": 41,
+        "drinks": 1095,
+        "flights": 83,
+        "food": 406,
+        "health_potions": 45,
         "hearths": 33,
         "honorable_kills": 6,
-        "killing_blows": 3449,
+        "killing_blows": 3516,
         "mana_potions": 21,
-        "mobs": 8121,
-        "quests": 408
+        "mobs": 8238,
+        "quests": 420
       },
-      "xp": 66600
+      "xp": 29147
     },
     "eu:freya-graufuss": {
       "achievements": {
@@ -14646,7 +14669,7 @@
       },
       "ilvl": 27,
       "last_explored": "Arathi Highlands",
-      "last_login": 1796542625000,
+      "last_login": 1796545991000,
       "level": 41,
       "level_at": {
         "27": 1794866470,
@@ -15258,16 +15281,16 @@
         "deaths": 54,
         "drinks": 72,
         "flights": 90,
-        "food": 219,
+        "food": 220,
         "health_potions": 37,
         "hearths": 44,
         "honorable_kills": 71,
-        "killing_blows": 3352,
+        "killing_blows": 3353,
         "mana_potions": 3,
-        "mobs": 4441,
+        "mobs": 4442,
         "quests": 387
       },
-      "xp": 75226
+      "xp": 75656
     },
     "eu:garret-aschwind": {
       "achievements": {
@@ -33085,7 +33108,7 @@
       },
       "ilvl": null,
       "last_explored": "Mount Hyjal",
-      "last_login": 1796495658000,
+      "last_login": 1796545805000,
       "level": 60,
       "level_at": {
         "57": 1795968947,
@@ -33095,7 +33118,7 @@
       },
       "professions": {
         "Alchemy": 288,
-        "Cooking": 96,
+        "Cooking": 101,
         "First Aid": 300,
         "Fishing": 1,
         "Herbalism": 300
@@ -40811,6 +40834,21 @@
           "level": 32
         }
       },
+      "eu:fred-feuersturm": {
+        "c": {
+          "name": "Fred",
+          "region": "eu",
+          "surname": "Feuersturm"
+        },
+        "lines": [
+          "🛠️ **Schneiderei** auf 225",
+          "🎖️ [Expert Tailor](https://www.wowhead.com/forever/de/achievement=62029)"
+        ],
+        "snap": {
+          "class": "Mage",
+          "level": 47
+        }
+      },
       "eu:lockendotter-bonechrusher": {
         "c": {
           "name": "Lockendotter",
@@ -44819,7 +44857,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1796545794,
+  "saved_at": 1796546435,
   "weekly": {
     "baseline": {
       "eu:aldric-crowood": {
