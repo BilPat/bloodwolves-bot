@@ -30010,11 +30010,11 @@
         "846": "Explore Thousand Needles",
         "847": "Explore Stonetalon Mountains"
       },
-      "avatar": "https://render.worldofwarcraft.com/forever-eu/character/242/19276786-avatar.jpg",
+      "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6939/242/19276786-avatar.jpg",
       "best_item": {
-        "id": 6241,
+        "id": 2582,
         "ilvl": null,
-        "name": "White Linen Robe",
+        "name": "Green Woolen Vest",
         "quality": "UNCOMMON",
         "slot": "Chest"
       },
@@ -30025,22 +30025,27 @@
       "gear": {},
       "ilvl": null,
       "last_explored": "Thousand Needles",
-      "last_login": 1795906327000,
-      "level": 15,
+      "last_login": 1796546973000,
+      "level": 16,
       "level_at": {
         "14": 1795904001,
-        "15": 1795906481
+        "15": 1795906481,
+        "16": 1796547297
       },
       "professions": {
-        "Alchemy": 37,
+        "Alchemy": 50,
         "Cooking": 22,
-        "First Aid": 15,
-        "Herbalism": 71
+        "First Aid": 50,
+        "Herbalism": 73
       },
       "race": "Undead",
       "raids": {},
       "recipes": {
         "Alchemy": [
+          {
+            "id": 2907,
+            "name": "Minor Discolored Healing Potion"
+          },
           {
             "id": 1832,
             "name": "Minor Troll's Blood Elixir"
@@ -30050,12 +30055,32 @@
             "name": "Elixir of Minor Strength"
           },
           {
+            "id": 1379,
+            "name": "Minor Mana Potion"
+          },
+          {
+            "id": 1380,
+            "name": "Minor Rejuvenation Potion"
+          },
+          {
+            "id": 1382,
+            "name": "Elixir of Minor Fortitude"
+          },
+          {
             "id": 4178,
             "name": "Elixir of Minor Defense"
           },
           {
             "id": 52646,
             "name": "Mana Well"
+          },
+          {
+            "id": 54453,
+            "name": "Cerulean Dye"
+          },
+          {
+            "id": 54456,
+            "name": "Sulfuric Acid"
           },
           {
             "id": 54210,
@@ -30090,22 +30115,30 @@
             "name": "Linen Bandage"
           },
           {
+            "id": 1839,
+            "name": "Heavy Linen Bandage"
+          },
+          {
+            "id": 52641,
+            "name": "First Aid Kit"
+          },
+          {
             "id": 54191,
             "name": "Minor Healing Potion"
           }
         ],
         "Herbalism": [
           {
-            "id": 54114,
+            "id": 1419,
+            "name": "Herbalism"
+          },
+          {
+            "id": 54115,
             "name": "Herbalism"
           },
           {
             "id": 52642,
             "name": "Incense Candle"
-          },
-          {
-            "id": 56960,
-            "name": "Herbalism"
           }
         ]
       },
@@ -30117,22 +30150,22 @@
         },
         "Darkspear Trolls": {
           "name": "Neutral",
-          "raw": 2300,
+          "raw": 2337,
           "tier": 3
         },
         "Orgrimmar": {
           "name": "Neutral",
-          "raw": 2300,
+          "raw": 2450,
           "tier": 3
         },
         "Thunder Bluff": {
           "name": "Neutral",
-          "raw": 800,
+          "raw": 837,
           "tier": 3
         },
         "Undercity": {
           "name": "Honored",
-          "raw": 10085,
+          "raw": 10122,
           "tier": 5
         }
       },
@@ -30141,14 +30174,14 @@
         "critters": 2,
         "deaths": 4,
         "drinks": 2,
-        "flights": 2,
+        "flights": 5,
         "food": 1,
-        "hearths": 4,
-        "killing_blows": 419,
-        "mobs": 831,
-        "quests": 88
+        "hearths": 5,
+        "killing_blows": 435,
+        "mobs": 864,
+        "quests": 90
       },
-      "xp": 11393
+      "xp": 246
     },
     "eu:ragnar-lodhoof": {
       "achievements": {
@@ -31795,16 +31828,17 @@
       },
       "ilvl": null,
       "last_explored": "Stonetalon Mountains",
-      "last_login": 1796493659000,
-      "level": 15,
+      "last_login": 1796546607000,
+      "level": 16,
       "level_at": {
         "14": 1795904001,
-        "15": 1795906481
+        "15": 1795906481,
+        "16": 1796547297
       },
       "professions": {
         "Cooking": 44,
-        "Enchanting": 32,
-        "Tailoring": 88
+        "Enchanting": 39,
+        "Tailoring": 90
       },
       "race": "Undead",
       "raids": {},
@@ -31951,6 +31985,10 @@
             "name": "Green Woolen Vest"
           },
           {
+            "id": 2373,
+            "name": "Woolen Boots"
+          },
+          {
             "id": 2378,
             "name": "Heavy Linen Gloves"
           },
@@ -31973,6 +32011,18 @@
           {
             "id": 2383,
             "name": "Soft-soled Linen Boots"
+          },
+          {
+            "id": 2385,
+            "name": "Double-stitched Woolen Shoulders"
+          },
+          {
+            "id": 2387,
+            "name": "Heavy Woolen Pants"
+          },
+          {
+            "id": 3973,
+            "name": "Pearl-clasped Cloak"
           },
           {
             "id": 4000,
@@ -32020,22 +32070,22 @@
         },
         "Darkspear Trolls": {
           "name": "Neutral",
-          "raw": 2262,
+          "raw": 2300,
           "tier": 3
         },
         "Orgrimmar": {
           "name": "Neutral",
-          "raw": 2262,
+          "raw": 2412,
           "tier": 3
         },
         "Thunder Bluff": {
           "name": "Neutral",
-          "raw": 762,
+          "raw": 800,
           "tier": 3
         },
         "Undercity": {
           "name": "Honored",
-          "raw": 9860,
+          "raw": 9897,
           "tier": 5
         }
       },
@@ -32043,16 +32093,16 @@
       "stats": {
         "critters": 2,
         "deaths": 2,
-        "drinks": 29,
-        "flights": 3,
+        "drinks": 30,
+        "flights": 4,
         "food": 11,
         "health_potions": 1,
-        "hearths": 5,
-        "killing_blows": 412,
-        "mobs": 830,
-        "quests": 87
+        "hearths": 6,
+        "killing_blows": 430,
+        "mobs": 862,
+        "quests": 89
       },
-      "xp": 11581
+      "xp": 308
     },
     "eu:senor-nefando": {
       "achievements": {
@@ -41882,6 +41932,7 @@
     "Green Leather Bracers": "Grüne Lederarmschienen",
     "Green Linen Bracers": "Grüne Leinenarmschienen",
     "Green Silk Armor": "Grüne Seidenrüstung",
+    "Green Woolen Vest": "Grüne Wollweste",
     "Greenleaf Handwraps": "Grünblatthandlappen",
     "Greenstone Talisman of Agility": "Grünsteintalisman der Beweglichkeit",
     "Greenstone Talisman of the Beast": "Grünsteintalisman der Bestie",
@@ -44857,7 +44908,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1796546435,
+  "saved_at": 1796547299,
   "weekly": {
     "baseline": {
       "eu:aldric-crowood": {
