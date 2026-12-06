@@ -10652,15 +10652,16 @@
     },
     "eu:devastator-vane": {
       "achievements": {
+        "62009": "Novice Warlock",
         "728": "Explore Durotar"
       },
-      "avatar": "https://render.worldofwarcraft.com/forever-eu/character/14/37527822-avatar.jpg",
+      "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6841/14/37527822-avatar.jpg",
       "best_item": {
-        "id": 1748,
-        "ilvl": 22,
-        "name": "Linked Chain Bracers",
-        "quality": "POOR",
-        "slot": "Wrist"
+        "id": 3306,
+        "ilvl": null,
+        "name": "Brackwater Vest",
+        "quality": "UNCOMMON",
+        "slot": "Chest"
       },
       "boss_kills": {
         "15028": {
@@ -10675,16 +10676,17 @@
       "gear": {},
       "ilvl": 8,
       "last_explored": "Durotar",
-      "last_login": 1795286337000,
-      "level": 18,
+      "last_login": 1796598071000,
+      "level": 20,
       "level_at": {
-        "18": 1795289063
+        "18": 1795289063,
+        "20": 1796598811
       },
       "professions": {
         "Blacksmithing": 7,
         "Cooking": 15,
-        "First Aid": 41,
-        "Mining": 22
+        "First Aid": 47,
+        "Mining": 44
       },
       "race": "Orc",
       "raids": {},
@@ -10713,12 +10715,8 @@
         ],
         "Cooking": [
           {
-            "id": 4786,
-            "name": "Herb Baked Egg"
-          },
-          {
-            "id": 52640,
-            "name": "Basic Campfire"
+            "id": 1535,
+            "name": "Charred Wolf Meat"
           },
           {
             "id": 1536,
@@ -10729,32 +10727,36 @@
             "name": "Roasted Boar Meat"
           },
           {
-            "id": 1535,
-            "name": "Charred Wolf Meat"
+            "id": 4786,
+            "name": "Herb Baked Egg"
+          },
+          {
+            "id": 52640,
+            "name": "Basic Campfire"
           }
         ],
         "First Aid": [
           {
-            "id": 54191,
-            "name": "Minor Healing Potion"
+            "id": 1838,
+            "name": "Linen Bandage"
           },
           {
             "id": 52641,
             "name": "First Aid Kit"
           },
           {
-            "id": 1838,
-            "name": "Linen Bandage"
+            "id": 54191,
+            "name": "Minor Healing Potion"
           }
         ],
         "Mining": [
           {
-            "id": 3324,
-            "name": "Smelt Copper"
-          },
-          {
             "id": 1569,
             "name": "Mining"
+          },
+          {
+            "id": 3324,
+            "name": "Smelt Copper"
           },
           {
             "id": 52643,
@@ -10765,62 +10767,62 @@
       "reputations": {
         "Booty Bay": {
           "name": "Neutral",
-          "raw": 1628,
+          "raw": 1873,
           "tier": 3
         },
         "Darkspear Trolls": {
           "name": "Friendly",
-          "raw": 7861,
+          "raw": 8082,
           "tier": 4
         },
         "Everlook": {
           "name": "Neutral",
-          "raw": 1628,
+          "raw": 1873,
           "tier": 3
         },
         "Gadgetzan": {
           "name": "Neutral",
-          "raw": 1628,
+          "raw": 1873,
           "tier": 3
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 9898,
+          "raw": 10783,
           "tier": 5
         },
         "Powderfuse": {
           "name": "Neutral",
-          "raw": 1628,
+          "raw": 1873,
           "tier": 3
         },
         "Ratchet": {
           "name": "Friendly",
-          "raw": 3156,
+          "raw": 3646,
           "tier": 4
         },
         "Thunder Bluff": {
           "name": "Friendly",
-          "raw": 3822,
+          "raw": 4043,
           "tier": 4
         },
         "Undercity": {
           "name": "Neutral",
-          "raw": 1091,
+          "raw": 1312,
           "tier": 3
         }
       },
       "spec": "Protection",
       "stats": {
         "critters": 14,
-        "deaths": 8,
-        "flights": 7,
-        "food": 6,
-        "health_potions": 3,
-        "killing_blows": 670,
-        "mobs": 1166,
-        "quests": 93
+        "deaths": 9,
+        "flights": 10,
+        "food": 11,
+        "health_potions": 6,
+        "killing_blows": 787,
+        "mobs": 1311,
+        "quests": 106
       },
-      "xp": 10900
+      "xp": 3204
     },
     "eu:doc-samedi": {
       "achievements": {
@@ -40868,7 +40870,7 @@
       },
       "ilvl": 23,
       "last_explored": "Duskwood",
-      "last_login": 1796537512000,
+      "last_login": 1796597632000,
       "level": 36,
       "level_at": {
         "18": 1795149590,
@@ -41327,17 +41329,17 @@
         "critters": 185,
         "deaths": 39,
         "drinks": 89,
-        "flights": 44,
+        "flights": 45,
         "food": 62,
         "health_potions": 14,
-        "hearths": 21,
+        "hearths": 22,
         "honorable_kills": 110,
-        "killing_blows": 3152,
+        "killing_blows": 3156,
         "mana_potions": 1,
-        "mobs": 5415,
+        "mobs": 5417,
         "quests": 283
       },
-      "xp": 53098
+      "xp": 53854
     },
     "us:pwanage-ownage": {
       "achievements": {
@@ -43875,6 +43877,20 @@
           "level": 60
         }
       },
+      "eu:devastator-vane": {
+        "c": {
+          "name": "Devastator",
+          "region": "eu",
+          "surname": "Vane"
+        },
+        "lines": [
+          "🎖️ [Novice Warlock](https://www.wowhead.com/forever/de/achievement=62009)"
+        ],
+        "snap": {
+          "class": "Warrior",
+          "level": 20
+        }
+      },
       "eu:dokhan-eisenfaust": {
         "c": {
           "name": "Dokhan",
@@ -46307,6 +46323,7 @@
     "Veteran Adventurer's Shoulderpads": "Schulterpolster des erfahrenen Abenteurers",
     "Veteran Armor": "Veteranen-Rüstung",
     "Veteran Cloak": "Veteranen-Mantel",
+    "Veteran Gloves": "Veteranen-Handschuhe",
     "Veteran Leggings": "Veteranen-Gamaschen",
     "Veteran's Chain Helm": "Kettenhelm des Veteranen",
     "Veteran's Silvered Chain Helm": "Versilberter Kettenhelm des Veteranen",
@@ -46552,7 +46569,8 @@
         "eu:pandora-snow",
         "eu:gnom-brecher",
         "eu:pfeil-gail",
-        "eu:lotiph-banane"
+        "eu:lotiph-banane",
+        "eu:devastator-vane"
       ],
       "30": [
         "eu:fred-feuersturm",
@@ -48107,7 +48125,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1796597714,
+  "saved_at": 1796598813,
   "weekly": {
     "baseline": {
       "eu:aldric-crowood": {
