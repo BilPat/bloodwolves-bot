@@ -5003,17 +5003,22 @@
       },
       "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6947/165/133032357-avatar.jpg",
       "best_item": {
-        "id": 5404,
+        "id": 270032,
         "ilvl": null,
-        "name": "Serpent's Shoulders",
+        "name": "Cultist's Armguards",
         "quality": "RARE",
-        "slot": "Shoulders"
+        "slot": "Wrist"
       },
       "boss_kills": {
         "1092": {
           "boss": "Archmage Arugal",
           "count": 1,
           "instance": "Shadowfang Keep"
+        },
+        "1093": {
+          "boss": "Scarlet Commander Mograine",
+          "count": 1,
+          "instance": "Scarlet Monastery"
         },
         "15027": {
           "boss": "Bazzalan",
@@ -5044,6 +5049,11 @@
           "boss": "Lyn the Ignored",
           "count": 1,
           "instance": "City of Dalaran"
+        },
+        "6786": {
+          "boss": "High Inquisitor Whitemane",
+          "count": 1,
+          "instance": "Scarlet Monastery"
         }
       },
       "class": "Hunter",
@@ -5090,6 +5100,10 @@
           "name": "Venomstrike",
           "quality": "RARE"
         },
+        "6802": {
+          "name": "Sword of Omen",
+          "quality": "RARE"
+        },
         "7756": {
           "name": "Dog Training Gloves",
           "quality": "RARE"
@@ -5097,8 +5111,8 @@
       },
       "ilvl": null,
       "last_explored": "Durotar",
-      "last_login": 1796484410000,
-      "level": 34,
+      "last_login": 1796562897000,
+      "level": 35,
       "level_at": {
         "21": 1795806742,
         "24": 1795818303,
@@ -5111,13 +5125,14 @@
         "31": 1796225715,
         "32": 1796305639,
         "33": 1796430964,
-        "34": 1796485213
+        "34": 1796485213,
+        "35": 1796563585
       },
       "professions": {
         "Cooking": 182,
         "Enchanting": 225,
         "First Aid": 150,
-        "Herbalism": 106
+        "Herbalism": 114
       },
       "race": "Orc",
       "raids": {},
@@ -5190,6 +5205,10 @@
           {
             "id": 54504,
             "name": "Tasty Raptor Bites"
+          },
+          {
+            "id": 54475,
+            "name": "Root Tea"
           }
         ],
         "Enchanting": [
@@ -5228,6 +5247,10 @@
           {
             "id": 7496,
             "name": "Enchant Chest - Intellect"
+          },
+          {
+            "id": 7499,
+            "name": "Enchant Gloves - Fishing"
           },
           {
             "id": 7500,
@@ -5453,7 +5476,7 @@
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 10663,
+          "raw": 10813,
           "tier": 5
         },
         "Earthen Ring": {
@@ -5473,7 +5496,7 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 14146,
+          "raw": 14296,
           "tier": 5
         },
         "Powderfuse": {
@@ -5493,12 +5516,12 @@
         },
         "Thunder Bluff": {
           "name": "Friendly",
-          "raw": 8361,
+          "raw": 8623,
           "tier": 4
         },
         "Undercity": {
           "name": "Friendly",
-          "raw": 5575,
+          "raw": 6062,
           "tier": 4
         },
         "Warsong Outriders": {
@@ -5511,18 +5534,18 @@
       "stats": {
         "critters": 50,
         "deaths": 59,
-        "drinks": 169,
-        "flights": 41,
-        "food": 140,
-        "health_potions": 23,
+        "drinks": 193,
+        "flights": 43,
+        "food": 152,
+        "health_potions": 24,
         "hearths": 13,
         "honorable_kills": 446,
-        "killing_blows": 2755,
+        "killing_blows": 2873,
         "mana_potions": 4,
-        "mobs": 3720,
-        "quests": 219
+        "mobs": 4009,
+        "quests": 225
       },
-      "xp": 22935
+      "xp": 9668
     },
     "eu:blck-jck": {
       "achievements": {
@@ -15473,7 +15496,7 @@
       },
       "ilvl": 43,
       "last_explored": "Moonglade",
-      "last_login": 1796549386000,
+      "last_login": 1796562949000,
       "level": 49,
       "level_at": {
         "40": 1794866470,
@@ -16068,7 +16091,7 @@
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 9827,
+          "raw": 10015,
           "tier": 5
         },
         "Durotar Supply and Logistics": {
@@ -16103,7 +16126,7 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 12998,
+          "raw": 13223,
           "tier": 5
         },
         "Powderfuse": {
@@ -16118,12 +16141,12 @@
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 9686,
+          "raw": 9798,
           "tier": 5
         },
         "Undercity": {
           "name": "Honored",
-          "raw": 20490,
+          "raw": 20752,
           "tier": 5
         }
       },
@@ -16131,18 +16154,18 @@
       "stats": {
         "critters": 107,
         "deaths": 12,
-        "drinks": 128,
-        "flights": 88,
+        "drinks": 131,
+        "flights": 90,
         "food": 123,
-        "health_potions": 40,
-        "hearths": 35,
-        "honorable_kills": 1,
-        "killing_blows": 4406,
-        "mana_potions": 2,
-        "mobs": 7050,
-        "quests": 599
+        "health_potions": 41,
+        "hearths": 36,
+        "honorable_kills": 2,
+        "killing_blows": 4503,
+        "mana_potions": 4,
+        "mobs": 7310,
+        "quests": 606
       },
-      "xp": 33797
+      "xp": 134867
     },
     "eu:gaul-jin": {
       "achievements": {},
@@ -40897,6 +40920,20 @@
           "level": 60
         }
       },
+      "eu:beast-eye": {
+        "c": {
+          "name": "Beast",
+          "region": "eu",
+          "surname": "Eye"
+        },
+        "lines": [
+          "🗝️ **[Scarlet Monastery: Cathedral](https://www.wowhead.com/forever/de/search?q=Scarlet%20Monastery%3A%20Cathedral)** zum ersten Mal abgeschlossen"
+        ],
+        "snap": {
+          "class": "Hunter",
+          "level": 35
+        }
+      },
       "eu:blck-jck": {
         "c": {
           "name": "Blck",
@@ -42227,6 +42264,7 @@
     "Inscribed Leather Boots": "Gravierte Lederstiefel",
     "Insect Swarm": "Insektenschwarm",
     "Insignia Cap": "Insignien-Kappe",
+    "Insignia Mantle": "Insignien-Mantel",
     "Instant Poison": "Sofort wirkendes Gift",
     "Instant Poison II": "Sofort wirkendes Gift II",
     "Instant Poison III": "Sofort wirkendes Gift III",
@@ -42404,6 +42442,7 @@
     "Merc Sword of Healing": "Söldnerschwert der Heilung",
     "Merc Sword of Holy Wrath": "Söldnerschwert des heiligen Zorns",
     "Merc Sword of Stamina": "Söldnerschwert der Ausdauer",
+    "Mercenary Blade of the Monkey": "Söldnerklinge des Affen",
     "Mercenary Leggings": "Söldnergamaschen",
     "Meteor Shard": "Meteorsplitter",
     "Migi's Friendship Bracelet": "Migis Freundschaftsband",
@@ -44957,7 +44996,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1796562807,
+  "saved_at": 1796563587,
   "weekly": {
     "baseline": {
       "eu:aldric-crowood": {
