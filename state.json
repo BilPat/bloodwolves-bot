@@ -11275,18 +11275,19 @@
       },
       "ilvl": null,
       "last_explored": "Durotar",
-      "last_login": 1796580012000,
-      "level": 18,
+      "last_login": 1796589455000,
+      "level": 19,
       "level_at": {
         "17": 1796577188,
-        "18": 1796581007
+        "18": 1796581007,
+        "19": 1796589594
       },
       "professions": {
         "Blacksmithing": 86,
         "Cooking": 73,
-        "First Aid": 73,
+        "First Aid": 97,
         "Fishing": 1,
-        "Mining": 111
+        "Mining": 116
       },
       "race": "Orc",
       "raids": {},
@@ -11493,12 +11494,20 @@
         ],
         "First Aid": [
           {
+            "id": 4417,
+            "name": "Anti-Venom"
+          },
+          {
             "id": 1838,
             "name": "Linen Bandage"
           },
           {
             "id": 1839,
             "name": "Heavy Linen Bandage"
+          },
+          {
+            "id": 1840,
+            "name": "Wool Bandage"
           },
           {
             "id": 52641,
@@ -11549,12 +11558,12 @@
       "reputations": {
         "Booty Bay": {
           "name": "Neutral",
-          "raw": 600,
+          "raw": 1215,
           "tier": 3
         },
         "Darkspear Trolls": {
           "name": "Friendly",
-          "raw": 7928,
+          "raw": 8100,
           "tier": 4
         },
         "Durotar Supply and Logistics": {
@@ -11564,53 +11573,53 @@
         },
         "Everlook": {
           "name": "Neutral",
-          "raw": 600,
+          "raw": 1215,
           "tier": 3
         },
         "Gadgetzan": {
           "name": "Neutral",
-          "raw": 600,
+          "raw": 1215,
           "tier": 3
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 10480,
+          "raw": 11063,
           "tier": 5
         },
         "Powderfuse": {
           "name": "Neutral",
-          "raw": 600,
+          "raw": 1215,
           "tier": 3
         },
         "Ratchet": {
           "name": "Neutral",
-          "raw": 1100,
+          "raw": 2330,
           "tier": 3
         },
         "Thunder Bluff": {
           "name": "Friendly",
-          "raw": 3977,
+          "raw": 4250,
           "tier": 4
         },
         "Undercity": {
           "name": "Neutral",
-          "raw": 1190,
+          "raw": 1361,
           "tier": 3
         }
       },
       "spec": "Protection",
       "stats": {
         "critters": 1,
-        "deaths": 2,
-        "flights": 3,
-        "food": 14,
-        "health_potions": 15,
-        "hearths": 8,
-        "killing_blows": 729,
-        "mobs": 980,
-        "quests": 92
+        "deaths": 3,
+        "flights": 7,
+        "food": 18,
+        "health_potions": 19,
+        "hearths": 9,
+        "killing_blows": 809,
+        "mobs": 1090,
+        "quests": 110
       },
-      "xp": 4921
+      "xp": 14412
     },
     "eu:dumdidirm-derbins": {
       "achievements": {
@@ -42257,7 +42266,7 @@
       },
       "ilvl": 29,
       "last_explored": "Arathi Highlands",
-      "last_login": 1796580938000,
+      "last_login": 1796589104000,
       "level": 44,
       "level_at": {
         "31": 1794965196,
@@ -42280,7 +42289,7 @@
         "Cooking": 300,
         "First Aid": 255,
         "Fishing": 236,
-        "Mining": 249
+        "Mining": 255
       },
       "race": "Night Elf",
       "raids": {},
@@ -42876,7 +42885,7 @@
         },
         "Darnassus": {
           "name": "Honored",
-          "raw": 18418,
+          "raw": 18462,
           "tier": 5
         },
         "Everlook": {
@@ -42896,12 +42905,12 @@
         },
         "Gnomeregan Exiles": {
           "name": "Friendly",
-          "raw": 8778,
+          "raw": 8822,
           "tier": 4
         },
         "Ironforge": {
           "name": "Honored",
-          "raw": 9983,
+          "raw": 10158,
           "tier": 5
         },
         "Kirin Tor": {
@@ -42926,7 +42935,7 @@
         },
         "Stormwind": {
           "name": "Honored",
-          "raw": 13348,
+          "raw": 13392,
           "tier": 5
         }
       },
@@ -42934,17 +42943,17 @@
       "stats": {
         "critters": 290,
         "deaths": 43,
-        "drinks": 21,
-        "flights": 212,
+        "drinks": 22,
+        "flights": 214,
         "food": 267,
         "health_potions": 59,
-        "hearths": 125,
+        "hearths": 126,
         "honorable_kills": 5,
-        "killing_blows": 4777,
-        "mobs": 11197,
-        "quests": 434
+        "killing_blows": 4878,
+        "mobs": 11319,
+        "quests": 437
       },
-      "xp": 45661
+      "xp": 70705
     },
     "us:whizz-aard": {
       "achievements": {
@@ -43763,7 +43772,22 @@
     ]
   },
   "daily_digest": {
-    "items": {},
+    "items": {
+      "eu:dokhan-eisenfaust": {
+        "c": {
+          "name": "Dokhan",
+          "region": "eu",
+          "surname": "Eisenfaust"
+        },
+        "lines": [
+          "🛠️ **Erste Hilfe** auf 75"
+        ],
+        "snap": {
+          "class": "Warrior",
+          "level": 19
+        }
+      }
+    },
     "last": "2026-12-06"
   },
   "de_names": {
@@ -44590,6 +44614,7 @@
     "Ferocity": "Wildheit",
     "Field Plate Helmet of the Beast": "Feldplattenhelm der Bestie",
     "Field Plate Pauldrons of the Gorilla": "Feldplattenschulterstücke des Gorillas",
+    "Fiery Blaze Enchantment": "Feuerverzauberung",
     "Fighter Broadsword of the Elder": "Kämpferbreitschwert des Ältesten",
     "Filigreed Shining Circlet": "Filigraner glänzender Reif",
     "Fine Leather Belt": "Feiner Ledergürtel",
@@ -45214,6 +45239,7 @@
     "Mercenary Blade of the Monkey": "Söldnerklinge des Affen",
     "Mercenary Leggings": "Söldnergamaschen",
     "Meteor Shard": "Meteorsplitter",
+    "Mighty Chain Pants": "Mächtige Kettenhose",
     "Migi's Friendship Bracelet": "Migis Freundschaftsband",
     "Militant Shortsword of Nature Protection": "Militantes Kurzschwert des Naturschutzes",
     "Mind-numbing Poison": "Gedankenbenebelndes Gift",
@@ -47890,7 +47916,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1796588828,
+  "saved_at": 1796589597,
   "weekly": {
     "baseline": {
       "eu:aldric-crowood": {
