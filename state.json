@@ -13092,9 +13092,9 @@
       },
       "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6937/15/12989711-avatar.jpg",
       "best_item": {
-        "id": 270099,
+        "id": 10041,
         "ilvl": null,
-        "name": "Magister Cowl",
+        "name": "Dreamweave Circlet",
         "quality": "RARE",
         "slot": "Head"
       },
@@ -13178,6 +13178,10 @@
           "name": "Dreamweave Gloves",
           "quality": "RARE"
         },
+        "10041": {
+          "name": "Dreamweave Circlet",
+          "quality": "RARE"
+        },
         "11118": {
           "name": "Archaedic Stone of Intellect",
           "quality": "RARE"
@@ -13188,6 +13192,10 @@
         },
         "1716": {
           "name": "Robe of the Magi",
+          "quality": "RARE"
+        },
+        "221344": {
+          "name": "Personal Spellbook",
           "quality": "RARE"
         },
         "2277": {
@@ -13285,7 +13293,7 @@
       },
       "ilvl": 32,
       "last_explored": "Tirisfal Glades",
-      "last_login": 1796546182000,
+      "last_login": 1796552343000,
       "level": 47,
       "level_at": {
         "28": 1794866470,
@@ -13313,7 +13321,7 @@
         "Cooking": 225,
         "Enchanting": 225,
         "Fishing": 225,
-        "Tailoring": 226
+        "Tailoring": 236
       },
       "race": "Undead",
       "raids": {},
@@ -13822,6 +13830,10 @@
             "name": "Runecloth Belt"
           },
           {
+            "id": 10487,
+            "name": "Mooncloth"
+          },
+          {
             "id": 3973,
             "name": "Pearl-clasped Cloak"
           },
@@ -13944,11 +13956,6 @@
           "raw": 4792,
           "tier": 4
         },
-        "Darkmoon Faire": {
-          "name": "Neutral",
-          "raw": 0,
-          "tier": 3
-        },
         "Darkspear Trolls": {
           "name": "Friendly",
           "raw": 6932,
@@ -13989,6 +13996,11 @@
           "raw": 3847,
           "tier": 4
         },
+        "Thorium Brotherhood": {
+          "name": "Neutral",
+          "raw": 0,
+          "tier": 3
+        },
         "Thunder Bluff": {
           "name": "Friendly",
           "raw": 5657,
@@ -14003,19 +14015,19 @@
       "spec": "Fire",
       "stats": {
         "critters": 108,
-        "deaths": 28,
-        "drinks": 1095,
-        "flights": 83,
-        "food": 406,
-        "health_potions": 45,
+        "deaths": 29,
+        "drinks": 1096,
+        "flights": 84,
+        "food": 407,
+        "health_potions": 46,
         "hearths": 33,
         "honorable_kills": 6,
         "killing_blows": 3516,
         "mana_potions": 21,
         "mobs": 8238,
-        "quests": 420
+        "quests": 421
       },
-      "xp": 29147
+      "xp": 37057
     },
     "eu:freya-graufuss": {
       "achievements": {
@@ -41582,6 +41594,7 @@
     "Drape of Shifting Energy": "Tuch der veränderlichen Energie",
     "Dreadfrost Saber": "Schreckensfrostsäbel",
     "Dreamer's Chestguard": "Brustschutz des Träumers",
+    "Dreamweave Circlet": "Traumzwirnreif",
     "Dreamweave Gloves": "Traumzwirnhandschuhe",
     "Dredgemire Leggings": "Gamaschen des Sumpfgräbers",
     "Driftmire Shield": "Schild des Moornebels",
@@ -42512,6 +42525,7 @@
     "Peacekeeper Wand": "Stab des Friedensbewahrers",
     "Pendant of Myzrael": "Anhänger von Myzrael",
     "Permafrost": "Dauerfrost",
+    "Personal Spellbook": "Persönliches Zauberbuch",
     "Phalanx Cloak of the Hierophant": "Phalanx-Umhang des Hierophanten",
     "Phantom Armor": "Phantom-Rüstung",
     "Physical": "Körperlich",
@@ -44919,7 +44933,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1796552129,
+  "saved_at": 1796552848,
   "weekly": {
     "baseline": {
       "eu:aldric-crowood": {
