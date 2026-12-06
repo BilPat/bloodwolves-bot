@@ -3423,18 +3423,20 @@
     "eu:ayahuas-ca": {
       "achievements": {
         "62006": "Novice Shaman",
+        "62007": "Experienced Shaman",
         "62024": "Journeyman Leatherworker",
         "62031": "Novice Spelunker",
+        "62032": "Experienced Spelunker",
         "62354": "Explore Riverglades",
         "728": "Explore Durotar"
       },
       "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6841/46/12572974-avatar.jpg",
       "best_item": {
-        "id": 10330,
+        "id": 275002,
         "ilvl": null,
-        "name": "Scarlet Leggings",
+        "name": "War Handler's Gaze",
         "quality": "RARE",
-        "slot": "Legs"
+        "slot": "Head"
       },
       "boss_kills": {
         "1092": {
@@ -3476,6 +3478,11 @@
           "boss": "Amnennar the Coldbringer",
           "count": 1,
           "instance": "Razorfen Downs"
+        },
+        "6142": {
+          "boss": "Archaedas",
+          "count": 2,
+          "instance": "Uldaman"
         },
         "63570": {
           "boss": "Edwin VanCleef",
@@ -3523,24 +3530,37 @@
           "name": "Cursed Murloc Eye",
           "quality": "RARE"
         },
+        "275002": {
+          "name": "War Handler's Gaze",
+          "quality": "RARE"
+        },
+        "275044": {
+          "name": "Bloodsport Band",
+          "quality": "RARE"
+        },
         "7717": {
           "name": "Ravager",
+          "quality": "RARE"
+        },
+        "9413": {
+          "name": "The Rockpounder",
           "quality": "RARE"
         }
       },
       "ilvl": null,
       "last_explored": "Riverglades",
-      "last_login": 1796558690000,
-      "level": 44,
+      "last_login": 1796585860000,
+      "level": 46,
       "level_at": {
-        "44": 1796577188
+        "44": 1796577188,
+        "46": 1796586002
       },
       "professions": {
         "Cooking": 225,
-        "First Aid": 251,
-        "Fishing": 119,
-        "Leatherworking": 171,
-        "Skinning": 267
+        "First Aid": 264,
+        "Fishing": 122,
+        "Leatherworking": 198,
+        "Skinning": 275
       },
       "race": "Orc",
       "raids": {},
@@ -3813,6 +3833,10 @@
             "name": "Fine Leather Tunic"
           },
           {
+            "id": 5672,
+            "name": "Turtle Scale Breastplate"
+          },
+          {
             "id": 4987,
             "name": "Handstitched Leather Cloak"
           },
@@ -3859,6 +3883,10 @@
           {
             "id": 5053,
             "name": "Dusky Bracers"
+          },
+          {
+            "id": 5055,
+            "name": "Dusky Belt"
           },
           {
             "id": 2172,
@@ -3925,6 +3953,10 @@
             "name": "Heavy Leather"
           },
           {
+            "id": 11758,
+            "name": "Thick Leather"
+          },
+          {
             "id": 4010,
             "name": "Barbaric Harness"
           },
@@ -3935,6 +3967,26 @@
           {
             "id": 5049,
             "name": "Dusky Leather Leggings"
+          },
+          {
+            "id": 5666,
+            "name": "Cured Thick Hide"
+          },
+          {
+            "id": 5667,
+            "name": "Thick Armor Kit"
+          },
+          {
+            "id": 5669,
+            "name": "Nightscape Tunic"
+          },
+          {
+            "id": 5670,
+            "name": "Nightscape Headband"
+          },
+          {
+            "id": 5674,
+            "name": "Turtle Scale Bracers"
           },
           {
             "id": 5050,
@@ -4040,22 +4092,27 @@
         },
         "Bloodsail Buccaneers": {
           "name": "Hated",
-          "raw": -6875,
+          "raw": -7625,
           "tier": 0
         },
         "Bolder'ok Clan": {
-          "name": "Neutral",
-          "raw": 1951,
-          "tier": 3
+          "name": "Friendly",
+          "raw": 3961,
+          "tier": 4
         },
         "Booty Bay": {
           "name": "Friendly",
-          "raw": 3051,
+          "raw": 3206,
           "tier": 4
+        },
+        "Darkmoon Faire": {
+          "name": "Neutral",
+          "raw": 0,
+          "tier": 3
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 13656,
+          "raw": 13803,
           "tier": 5
         },
         "Durotar Supply and Logistics": {
@@ -4069,14 +4126,14 @@
           "tier": 3
         },
         "Everlook": {
-          "name": "Neutral",
-          "raw": 2963,
-          "tier": 3
+          "name": "Friendly",
+          "raw": 3043,
+          "tier": 4
         },
         "Gadgetzan": {
-          "name": "Neutral",
-          "raw": 2963,
-          "tier": 3
+          "name": "Friendly",
+          "raw": 3043,
+          "tier": 4
         },
         "Gelkis Clan Centaur": {
           "name": "Friendly",
@@ -4090,27 +4147,27 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 17891,
+          "raw": 18068,
           "tier": 5
         },
         "Powderfuse": {
           "name": "Friendly",
-          "raw": 3891,
+          "raw": 3976,
           "tier": 4
         },
         "Ratchet": {
           "name": "Friendly",
-          "raw": 4512,
+          "raw": 4592,
           "tier": 4
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 11201,
+          "raw": 11266,
           "tier": 5
         },
         "Undercity": {
           "name": "Friendly",
-          "raw": 7851,
+          "raw": 7916,
           "tier": 4
         },
         "Warsong Outriders": {
@@ -4121,20 +4178,20 @@
       },
       "spec": "Enhancement",
       "stats": {
-        "critters": 146,
-        "deaths": 31,
-        "drinks": 155,
-        "flights": 100,
-        "food": 172,
+        "critters": 151,
+        "deaths": 32,
+        "drinks": 188,
+        "flights": 105,
+        "food": 183,
         "health_potions": 23,
         "hearths": 18,
         "honorable_kills": 50,
-        "killing_blows": 3429,
+        "killing_blows": 3703,
         "mana_potions": 3,
-        "mobs": 5719,
-        "quests": 471
+        "mobs": 6464,
+        "quests": 492
       },
-      "xp": 52423
+      "xp": 7004
     },
     "eu:barbariana-hunter": {
       "achievements": {
@@ -9024,7 +9081,7 @@
       },
       "ilvl": null,
       "last_explored": "Badlands",
-      "last_login": 1796558616000,
+      "last_login": 1796585682000,
       "level": 60,
       "level_at": {
         "60": 1796577188
@@ -9182,13 +9239,13 @@
       "reputations": {
         "Argent Dawn": {
           "name": "Neutral",
-          "raw": 615,
+          "raw": 640,
           "tier": 3
         },
         "Barkskin Burrow": {
-          "name": "Hostile",
-          "raw": -3180,
-          "tier": 1
+          "name": "Unfriendly",
+          "raw": -2550,
+          "tier": 2
         },
         "Bloodsail Buccaneers": {
           "name": "Hated",
@@ -9204,6 +9261,11 @@
           "name": "Honored",
           "raw": 11373,
           "tier": 5
+        },
+        "Cenarion Circle": {
+          "name": "Neutral",
+          "raw": 0,
+          "tier": 3
         },
         "Darkspear Trolls": {
           "name": "Honored",
@@ -9235,6 +9297,11 @@
           "raw": 2420,
           "tier": 3
         },
+        "Guardians of Hyjal": {
+          "name": "Neutral",
+          "raw": 0,
+          "tier": 3
+        },
         "Magram Clan Centaur": {
           "name": "Unfriendly",
           "raw": -100,
@@ -9255,6 +9322,11 @@
           "raw": 11555,
           "tier": 5
         },
+        "Shen'dralar": {
+          "name": "Neutral",
+          "raw": 0,
+          "tier": 3
+        },
         "Thunder Bluff": {
           "name": "Honored",
           "raw": 17081,
@@ -9271,19 +9343,19 @@
           "tier": 5
         }
       },
-      "spec": "Fury",
+      "spec": "Protection",
       "stats": {
         "critters": 135,
-        "deaths": 62,
+        "deaths": 68,
         "drinks": 6,
-        "flights": 177,
-        "food": 322,
-        "health_potions": 86,
-        "hearths": 50,
+        "flights": 183,
+        "food": 328,
+        "health_potions": 87,
+        "hearths": 53,
         "honorable_kills": 5,
-        "killing_blows": 8280,
-        "mobs": 12535,
-        "quests": 884
+        "killing_blows": 8490,
+        "mobs": 13044,
+        "quests": 899
       },
       "xp": 0
     },
@@ -34180,7 +34252,7 @@
       },
       "ilvl": 23,
       "last_explored": "The Barrens",
-      "last_login": 1796568631000,
+      "last_login": 1796585261000,
       "level": 37,
       "level_at": {
         "25": 1794866470,
@@ -34198,15 +34270,19 @@
         "37": 1796568928
       },
       "professions": {
-        "Alchemy": 201,
+        "Alchemy": 218,
         "Cooking": 212,
         "Fishing": 75,
-        "Herbalism": 199
+        "Herbalism": 208
       },
       "race": "Tauren",
       "raids": {},
       "recipes": {
         "Alchemy": [
+          {
+            "id": 12322,
+            "name": "Draught of Greater Water Breathing"
+          },
           {
             "id": 1814,
             "name": "Elixir of Wisdom"
@@ -34268,6 +34344,26 @@
             "name": "Elixir of Agility"
           },
           {
+            "id": 5998,
+            "name": "Elixir of Defense"
+          },
+          {
+            "id": 5999,
+            "name": "Oil of Immolation"
+          },
+          {
+            "id": 6000,
+            "name": "Greater Mana Potion"
+          },
+          {
+            "id": 6002,
+            "name": "Magic Resistance Potion"
+          },
+          {
+            "id": 6848,
+            "name": "Catseye Draught"
+          },
+          {
             "id": 4393,
             "name": "Blackmouth Oil"
           },
@@ -34322,6 +34418,10 @@
           {
             "id": 54454,
             "name": "Magenta Dye"
+          },
+          {
+            "id": 54455,
+            "name": "Viridian Dye"
           },
           {
             "id": 54456,
@@ -34430,6 +34530,14 @@
             "name": "Lean Venison"
           },
           {
+            "id": 4353,
+            "name": "Brilliant Smallfish"
+          },
+          {
+            "id": 4354,
+            "name": "Slitherskin Mackerel"
+          },
+          {
             "id": 4355,
             "name": "Longjaw Mud Snapper"
           },
@@ -34499,7 +34607,7 @@
         },
         "Booty Bay": {
           "name": "Neutral",
-          "raw": 2406,
+          "raw": 2411,
           "tier": 3
         },
         "Cenarion Circle": {
@@ -34509,7 +34617,7 @@
         },
         "Darkspear Trolls": {
           "name": "Friendly",
-          "raw": 8376,
+          "raw": 8668,
           "tier": 4
         },
         "Durotar Supply and Logistics": {
@@ -34524,12 +34632,12 @@
         },
         "Everlook": {
           "name": "Neutral",
-          "raw": 2406,
+          "raw": 2411,
           "tier": 3
         },
         "Gadgetzan": {
           "name": "Neutral",
-          "raw": 2406,
+          "raw": 2411,
           "tier": 3
         },
         "Gelkis Clan Centaur": {
@@ -34544,45 +34652,45 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 10620,
+          "raw": 10833,
           "tier": 5
         },
         "Powderfuse": {
           "name": "Neutral",
-          "raw": 2406,
+          "raw": 2416,
           "tier": 3
         },
         "Ratchet": {
           "name": "Friendly",
-          "raw": 4312,
+          "raw": 4317,
           "tier": 4
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 16168,
+          "raw": 16292,
           "tier": 5
         },
         "Undercity": {
           "name": "Friendly",
-          "raw": 7351,
+          "raw": 7587,
           "tier": 4
         }
       },
       "spec": "Feral Combat",
       "stats": {
-        "critters": 20,
+        "critters": 24,
         "deaths": 29,
         "drinks": 17,
-        "flights": 67,
-        "food": 53,
-        "health_potions": 13,
+        "flights": 69,
+        "food": 56,
+        "health_potions": 14,
         "hearths": 39,
-        "killing_blows": 2158,
+        "killing_blows": 2189,
         "mana_potions": 1,
-        "mobs": 3662,
-        "quests": 292
+        "mobs": 3866,
+        "quests": 305
       },
-      "xp": 952
+      "xp": 64322
     },
     "eu:satarion-zed": {
       "achievements": {
@@ -41336,7 +41444,7 @@
       },
       "ilvl": 28,
       "last_explored": "Arathi Highlands",
-      "last_login": 1796580197000,
+      "last_login": 1796585230000,
       "level": 43,
       "level_at": {
         "26": 1794965196,
@@ -41362,7 +41470,7 @@
         "Cooking": 206,
         "First Aid": 236,
         "Fishing": 115,
-        "Herbalism": 265
+        "Herbalism": 266
       },
       "race": "Night Elf",
       "raids": {},
@@ -41799,7 +41907,7 @@
         },
         "Darnassus": {
           "name": "Honored",
-          "raw": 17562,
+          "raw": 17587,
           "tier": 5
         },
         "Everlook": {
@@ -41819,12 +41927,12 @@
         },
         "Gnomeregan Exiles": {
           "name": "Honored",
-          "raw": 9163,
+          "raw": 9188,
           "tier": 5
         },
         "Ironforge": {
           "name": "Friendly",
-          "raw": 8962,
+          "raw": 8987,
           "tier": 4
         },
         "Kirin Tor": {
@@ -41849,7 +41957,7 @@
         },
         "Stormwind": {
           "name": "Honored",
-          "raw": 13870,
+          "raw": 13970,
           "tier": 5
         }
       },
@@ -41858,17 +41966,17 @@
         "critters": 143,
         "deaths": 66,
         "drinks": 190,
-        "flights": 105,
-        "food": 96,
+        "flights": 106,
+        "food": 97,
         "health_potions": 95,
-        "hearths": 45,
+        "hearths": 46,
         "honorable_kills": 5,
-        "killing_blows": 1886,
+        "killing_blows": 1891,
         "mana_potions": 77,
-        "mobs": 6569,
-        "quests": 459
+        "mobs": 6574,
+        "quests": 460
       },
-      "xp": 62314
+      "xp": 65655
     },
     "us:steel-appeal": {
       "achievements": {
@@ -43683,6 +43791,22 @@
           "level": 16
         }
       },
+      "eu:ayahuas-ca": {
+        "c": {
+          "name": "Ayahuas",
+          "region": "eu",
+          "surname": "Ca"
+        },
+        "lines": [
+          "🗝️ **[Uldaman](https://www.wowhead.com/forever/de/search?q=Uldaman)** zum ersten Mal abgeschlossen",
+          "🎖️ [Experienced Shaman](https://www.wowhead.com/forever/de/achievement=62007)",
+          "🎖️ [Experienced Spelunker](https://www.wowhead.com/forever/de/achievement=62032)"
+        ],
+        "snap": {
+          "class": "Shaman",
+          "level": 46
+        }
+      },
       "eu:baumora-axiom": {
         "c": {
           "name": "Baumora",
@@ -44240,6 +44364,7 @@
     "Butcher's Slicer": "Schlächterschnitzler",
     "Buzz Saw": "Kreissäge",
     "CHUG! CHUG! CHUG! CHUG!": "GLUCK, GLUCK, GLUCK!",
+    "Cabalist Cloak of the Boar": "Kabalisten-Umhang des Ebers",
     "Cadet Belt": "Kadettengürtel",
     "Cadet Leggings": "Kadettengamaschen",
     "Cadet Leggings of Strength": "Kadettengamaschen der Stärke",
@@ -44465,6 +44590,7 @@
     "Dense Weightstone": "Verdichteter Gewichtsstein",
     "Depleted Ritual Band": "Ausgelaugter Ritualring",
     "Dervish Belt": "Derwischgürtel",
+    "Dervish Boots": "Derwischstiefel",
     "Dervish Spaulders of Nature's Wrath": "Derwischschiftung des Naturzorns",
     "Dervish Spaulders of the Wolf": "Derwischschiftung des Wolfs",
     "Dervish Tunic of the Bandit": "Derwischtunika des Banditen",
@@ -44743,6 +44869,7 @@
     "Fishing Skill": "Angelfertigkeit",
     "Fishing skill": "Angelfertigkeit",
     "Fist Weapon": "Faustwaffe",
+    "Fists of Impending Doom": "Fäuste der drohenden Verdammnis",
     "Flame Charged": "Flammengeladen",
     "Flame Throwing": "Flammenwerfen",
     "Flame Wrath": "Flammenzorn",
@@ -44848,6 +44975,7 @@
     "Glowing Lizardscale Cloak": "Leuchtender Echsenschuppenumhang",
     "Glyphed Belt": "Glyphenverzierter Gürtel",
     "Gnarled Necromancer's Staff": "Knorriger Stab des Totenbeschwörers",
+    "Gnoll Crusher Leggings": "Gamaschen des Gnollbrechers",
     "Gnoll Shackles": "Gnollfesseln",
     "Gnollhide Pants": "Gnollfellhose",
     "Gnomebot Operating Boots": "Gnombot-Betriebs-Stiefel",
@@ -45166,6 +45294,7 @@
     "Jade Serpentblade": "Jadeschlangenklinge",
     "Jagged Dagger": "Gezackter Dolch",
     "Jarkal's Enhancing Necklace": "Jarkals intensivierende Halskette",
+    "Jazeraint Belt of Strength": "Jazeraintgürtel der Stärke",
     "Jazeraint Shield of the Elder": "Jazeraintschild des Ältesten",
     "Jet Chain of the Monkey": "Jettkette des Affen",
     "Jewel of the Guard Captain": "Juwel des Wachbefehlshabers",
@@ -45416,6 +45545,7 @@
     "Nimble Leather Gloves": "Behände Lederhandschuhe",
     "Nocturnal Sash of the Bandit": "Nächtliche Schärpe des Banditen",
     "Nogg's Gold Ring": "Noggs Goldring",
+    "Nomad Bands": "Reisebänder",
     "Nomad Gloves": "Reisehandschuhe",
     "Nomad Sash": "Reiseschärpe",
     "Nomad Trousers": "Reisebeinkleider",
@@ -46066,6 +46196,7 @@
     "The Defilers": "Die Entweihten",
     "The Desert Rose": "Die Wüstenrose",
     "The League of Arathor": "Der Bund von Arathor",
+    "The Rockpounder": "Der Felstrommler",
     "Theka's Last Breath": "Thekas letzter Atemzug",
     "Thendal Novice's Shirt": "Hemd des Novizen von Thendal",
     "Thendal Survivalist's Shirt": "Hemd des Überlebenskünstlers von Thendal",
@@ -48003,7 +48134,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1796585199,
+  "saved_at": 1796586004,
   "weekly": {
     "baseline": {
       "eu:aldric-crowood": {
