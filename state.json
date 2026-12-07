@@ -5902,7 +5902,7 @@
       },
       "ilvl": null,
       "last_explored": "Durotar",
-      "last_login": 1796642621000,
+      "last_login": 1796658422000,
       "level": 37,
       "level_at": {
         "21": 1795806742,
@@ -5925,7 +5925,7 @@
         "Cooking": 182,
         "Enchanting": 225,
         "First Aid": 150,
-        "Herbalism": 149
+        "Herbalism": 152
       },
       "race": "Orc",
       "raids": {},
@@ -6279,12 +6279,12 @@
         },
         "Bloodsail Buccaneers": {
           "name": "Hated",
-          "raw": -6625,
+          "raw": -7125,
           "tier": 0
         },
         "Booty Bay": {
           "name": "Neutral",
-          "raw": 1313,
+          "raw": 1413,
           "tier": 3
         },
         "Darkspear Trolls": {
@@ -6299,12 +6299,12 @@
         },
         "Everlook": {
           "name": "Neutral",
-          "raw": 1285,
+          "raw": 1335,
           "tier": 3
         },
         "Gadgetzan": {
           "name": "Neutral",
-          "raw": 1285,
+          "raw": 1335,
           "tier": 3
         },
         "Orgrimmar": {
@@ -6314,12 +6314,12 @@
         },
         "Powderfuse": {
           "name": "Neutral",
-          "raw": 1285,
+          "raw": 1335,
           "tier": 3
         },
         "Ratchet": {
           "name": "Neutral",
-          "raw": 2443,
+          "raw": 2493,
           "tier": 3
         },
         "The Defilers": {
@@ -6347,18 +6347,18 @@
       "stats": {
         "critters": 50,
         "deaths": 60,
-        "drinks": 232,
-        "flights": 45,
-        "food": 175,
-        "health_potions": 25,
+        "drinks": 233,
+        "flights": 46,
+        "food": 176,
+        "health_potions": 26,
         "hearths": 14,
         "honorable_kills": 446,
-        "killing_blows": 3317,
+        "killing_blows": 3327,
         "mana_potions": 7,
-        "mobs": 4564,
-        "quests": 248
+        "mobs": 4575,
+        "quests": 255
       },
-      "xp": 558
+      "xp": 16563
     },
     "eu:blck-jck": {
       "achievements": {
@@ -23319,15 +23319,16 @@
         "62354": "Explore Riverglades",
         "728": "Explore Durotar",
         "750": "Explore The Barrens",
+        "768": "Explore Tirisfal Glades",
         "846": "Explore Thousand Needles"
       },
       "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6939/161/11928737-avatar.jpg",
       "best_item": {
-        "id": 10824,
+        "id": 270099,
         "ilvl": null,
-        "name": "Amberglow Talisman",
+        "name": "Magister Cowl",
         "quality": "RARE",
-        "slot": "Neck"
+        "slot": "Head"
       },
       "boss_kills": {
         "1092": {
@@ -23339,6 +23340,11 @@
           "boss": "Scarlet Commander Mograine",
           "count": 1,
           "instance": "Scarlet Monastery"
+        },
+        "1094": {
+          "boss": "Chief Ukorz Sandscalp",
+          "count": 1,
+          "instance": "Zul'Farrak"
         },
         "15027": {
           "boss": "Bazzalan",
@@ -23360,6 +23366,11 @@
           "count": 1,
           "instance": "Razorfen Downs"
         },
+        "6142": {
+          "boss": "Archaedas",
+          "count": 2,
+          "instance": "Uldaman"
+        },
         "63572": {
           "boss": "Shade of the Archmage",
           "count": 1,
@@ -23377,6 +23388,10 @@
       "gear": {
         "10824": {
           "name": "Amberglow Talisman",
+          "quality": "RARE"
+        },
+        "270099": {
+          "name": "Magister Cowl",
           "quality": "RARE"
         },
         "275043": {
@@ -23401,15 +23416,16 @@
         }
       },
       "ilvl": null,
-      "last_explored": "Riverglades",
-      "last_login": 1796621624000,
-      "level": 50,
+      "last_explored": "Tirisfal Glades",
+      "last_login": 1796658408000,
+      "level": 51,
       "level_at": {
-        "50": 1796649522
+        "50": 1796649522,
+        "51": 1796658923
       },
       "professions": {
         "Cooking": 284,
-        "Enchanting": 225,
+        "Enchanting": 250,
         "First Aid": 126,
         "Fishing": 225,
         "Tailoring": 204
@@ -24239,6 +24255,10 @@
             "name": "Radiant Slippers"
           },
           {
+            "id": 55502,
+            "name": "Black Cord"
+          },
+          {
             "id": 55366,
             "name": "Linen Reagent Bag"
           },
@@ -24251,7 +24271,7 @@
       "reputations": {
         "Argent Dawn": {
           "name": "Neutral",
-          "raw": 950,
+          "raw": 960,
           "tier": 3
         },
         "Bloodsail Buccaneers": {
@@ -24266,17 +24286,17 @@
         },
         "Booty Bay": {
           "name": "Friendly",
-          "raw": 7694,
+          "raw": 8141,
           "tier": 4
         },
         "Darkmoon Faire": {
           "name": "Neutral",
-          "raw": 0,
+          "raw": 50,
           "tier": 3
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 10302,
+          "raw": 10500,
           "tier": 5
         },
         "Durotar Supply and Logistics": {
@@ -24286,17 +24306,17 @@
         },
         "Earthen Ring": {
           "name": "Neutral",
-          "raw": 1050,
+          "raw": 1350,
           "tier": 3
         },
         "Everlook": {
           "name": "Friendly",
-          "raw": 6201,
+          "raw": 6649,
           "tier": 4
         },
         "Gadgetzan": {
           "name": "Friendly",
-          "raw": 7201,
+          "raw": 8096,
           "tier": 4
         },
         "Gelkis Clan Centaur": {
@@ -24311,45 +24331,45 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 14550,
+          "raw": 14642,
           "tier": 5
         },
         "Powderfuse": {
           "name": "Friendly",
-          "raw": 7204,
+          "raw": 7651,
           "tier": 4
         },
         "Ratchet": {
           "name": "Friendly",
-          "raw": 8058,
+          "raw": 8505,
           "tier": 4
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 11405,
+          "raw": 11617,
           "tier": 5
         },
         "Undercity": {
           "name": "Honored",
-          "raw": 19446,
+          "raw": 19538,
           "tier": 5
         }
       },
       "spec": "Affliction",
       "stats": {
         "critters": 34,
-        "deaths": 68,
-        "drinks": 309,
-        "flights": 149,
-        "food": 305,
-        "health_potions": 87,
-        "hearths": 53,
-        "killing_blows": 5783,
+        "deaths": 76,
+        "drinks": 368,
+        "flights": 158,
+        "food": 336,
+        "health_potions": 91,
+        "hearths": 56,
+        "killing_blows": 6168,
         "mana_potions": 46,
-        "mobs": 7629,
-        "quests": 610
+        "mobs": 8791,
+        "quests": 632
       },
-      "xp": 13855
+      "xp": 24809
     },
     "eu:keta-f%C3%A4se": {
       "achievements": {
@@ -27021,7 +27041,7 @@
       },
       "ilvl": 14,
       "last_explored": "Thousand Needles",
-      "last_login": 1796657989000,
+      "last_login": 1796658468000,
       "level": 27,
       "level_at": {
         "23": 1794866470,
@@ -27218,7 +27238,7 @@
       "stats": {
         "critters": 79,
         "deaths": 12,
-        "flights": 69,
+        "flights": 70,
         "food": 5,
         "health_potions": 12,
         "hearths": 26,
@@ -42803,7 +42823,7 @@
       },
       "ilvl": 23,
       "last_explored": "Duskwood",
-      "last_login": 1796618504000,
+      "last_login": 1796658691000,
       "level": 36,
       "level_at": {
         "18": 1795149590,
@@ -44291,7 +44311,7 @@
       },
       "ilvl": 29,
       "last_explored": "Arathi Highlands",
-      "last_login": 1796652341000,
+      "last_login": 1796658215000,
       "level": 44,
       "level_at": {
         "31": 1794965196,
@@ -44969,7 +44989,7 @@
         "critters": 290,
         "deaths": 43,
         "drinks": 22,
-        "flights": 214,
+        "flights": 215,
         "food": 267,
         "health_potions": 59,
         "hearths": 127,
@@ -45827,6 +45847,20 @@
           "level": 33
         }
       },
+      "eu:beast-eye": {
+        "c": {
+          "name": "Beast",
+          "region": "eu",
+          "surname": "Eye"
+        },
+        "lines": [
+          "🛠️ **Kräuterkunde** auf 150"
+        ],
+        "snap": {
+          "class": "Hunter",
+          "level": 37
+        }
+      },
       "eu:blck-jck": {
         "c": {
           "name": "Blck",
@@ -45944,6 +45978,22 @@
         "snap": {
           "class": "Shaman",
           "level": 34
+        }
+      },
+      "eu:kellki-h%C3%B6llenhorst": {
+        "c": {
+          "name": "Kellki",
+          "region": "eu",
+          "surname": "Höllenhorst"
+        },
+        "lines": [
+          "🗝️ **[Uldaman](https://www.wowhead.com/forever/de/search?q=Uldaman)** zum ersten Mal abgeschlossen",
+          "🗝️ **[Zul'Farrak](https://www.wowhead.com/forever/de/search?q=Zul%27Farrak)** zum ersten Mal abgeschlossen",
+          "🎖️ [Erkundet Tirisfal](https://www.wowhead.com/forever/de/achievement=768)"
+        ],
+        "snap": {
+          "class": "Warlock",
+          "level": 51
         }
       },
       "eu:krakmor-ci%C3%B3rdan": {
@@ -46764,6 +46814,7 @@
     "Enchant Boots - Lesser Agility": "Stiefel - Geringe Beweglichkeit",
     "Enchant Boots - Lesser Stamina": "Stiefel - Geringe Ausdauer",
     "Enchant Boots - Minor Stamina": "Stiefel - Schwache Ausdauer",
+    "Enchant Boots - Stamina": "Stiefel - Ausdauer",
     "Enchant Bracer - Greater Stamina": "Armschiene - Große Ausdauer",
     "Enchant Bracer - Inferior Stamina": "Armschiene - Minderwertige Ausdauer",
     "Enchant Bracer - Intellect": "Armschiene - Intelligenz",
@@ -46787,6 +46838,7 @@
     "Enchant Chest - Minor Stats": "Brust - Schwache Werte",
     "Enchant Chest - Stamina": "Brust - Ausdauer",
     "Enchant Chest - Superior Intellect": "Brust - Überragende Intelligenz",
+    "Enchant Chest - Superior Stamina": "Brust - Überragende Ausdauer",
     "Enchant Cloak - Defense": "Umhang - Verteidigung",
     "Enchant Cloak - Greater Defense": "Umhang - Große Verteidigung",
     "Enchant Cloak - Lesser Protection": "Umhang - Geringer Schutz",
@@ -47056,6 +47108,7 @@
     "Greater Firestone": "Großer Feuerstein",
     "Greater Magic Wand": "Großer Magiezauberstab",
     "Greater Mystic Wand": "Großer Mystikerzauberstab",
+    "Greater Spellstone": "Großer Zauberstein",
     "Greatflank Flayer": "Großflankenschinder",
     "Greaves of the People's Militia": "Schienbeinschützer der Volksmiliz",
     "Greed rolls made on loot": "Würfe für Gier bei Plünderungen",
@@ -50275,7 +50328,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1796658093,
+  "saved_at": 1796658924,
   "weekly": {
     "baseline": {
       "eu:aldric-crowood": {
