@@ -3490,7 +3490,7 @@
         },
         "6142": {
           "boss": "Archaedas",
-          "count": 2,
+          "count": 3,
           "instance": "Uldaman"
         },
         "63570": {
@@ -3558,7 +3558,7 @@
       },
       "ilvl": null,
       "last_explored": "Riverglades",
-      "last_login": 1796585860000,
+      "last_login": 1796664071000,
       "level": 46,
       "level_at": {
         "44": 1796577188,
@@ -3569,7 +3569,7 @@
         "First Aid": 264,
         "Fishing": 122,
         "Leatherworking": 198,
-        "Skinning": 275
+        "Skinning": 276
       },
       "race": "Orc",
       "raids": {},
@@ -3578,6 +3578,10 @@
           {
             "id": 8617,
             "name": "Lean Wolf Steak"
+          },
+          {
+            "id": 8618,
+            "name": "Roast Raptor"
           },
           {
             "id": 1875,
@@ -3622,6 +3626,10 @@
           {
             "id": 1545,
             "name": "Dry Pork Ribs"
+          },
+          {
+            "id": 8621,
+            "name": "Carrion Surprise"
           },
           {
             "id": 3927,
@@ -4111,17 +4119,17 @@
         },
         "Booty Bay": {
           "name": "Friendly",
-          "raw": 3206,
+          "raw": 3281,
           "tier": 4
         },
         "Darkmoon Faire": {
           "name": "Neutral",
-          "raw": 0,
+          "raw": 50,
           "tier": 3
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 13803,
+          "raw": 14002,
           "tier": 5
         },
         "Durotar Supply and Logistics": {
@@ -4136,12 +4144,12 @@
         },
         "Everlook": {
           "name": "Friendly",
-          "raw": 3043,
+          "raw": 3118,
           "tier": 4
         },
         "Gadgetzan": {
           "name": "Friendly",
-          "raw": 3043,
+          "raw": 3193,
           "tier": 4
         },
         "Gelkis Clan Centaur": {
@@ -4156,27 +4164,27 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 18068,
+          "raw": 18230,
           "tier": 5
         },
         "Powderfuse": {
           "name": "Friendly",
-          "raw": 3976,
+          "raw": 4051,
           "tier": 4
         },
         "Ratchet": {
           "name": "Friendly",
-          "raw": 4592,
+          "raw": 4667,
           "tier": 4
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 11266,
+          "raw": 11517,
           "tier": 5
         },
         "Undercity": {
           "name": "Friendly",
-          "raw": 7916,
+          "raw": 8171,
           "tier": 4
         },
         "Warsong Outriders": {
@@ -4189,18 +4197,18 @@
       "stats": {
         "critters": 151,
         "deaths": 32,
-        "drinks": 188,
-        "flights": 105,
-        "food": 183,
-        "health_potions": 23,
+        "drinks": 192,
+        "flights": 110,
+        "food": 184,
+        "health_potions": 24,
         "hearths": 18,
         "honorable_kills": 50,
-        "killing_blows": 3703,
+        "killing_blows": 3759,
         "mana_potions": 3,
-        "mobs": 6464,
-        "quests": 492
+        "mobs": 6722,
+        "quests": 503
       },
-      "xp": 7004
+      "xp": 39362
     },
     "eu:barbariana-hunter": {
       "achievements": {
@@ -23417,7 +23425,7 @@
       },
       "ilvl": null,
       "last_explored": "Tirisfal Glades",
-      "last_login": 1796658408000,
+      "last_login": 1796663869000,
       "level": 51,
       "level_at": {
         "50": 1796649522,
@@ -24296,7 +24304,7 @@
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 10500,
+          "raw": 10525,
           "tier": 5
         },
         "Durotar Supply and Logistics": {
@@ -24331,7 +24339,7 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 14642,
+          "raw": 14667,
           "tier": 5
         },
         "Powderfuse": {
@@ -24346,12 +24354,12 @@
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 11617,
+          "raw": 11642,
           "tier": 5
         },
         "Undercity": {
           "name": "Honored",
-          "raw": 19538,
+          "raw": 19638,
           "tier": 5
         }
       },
@@ -24360,16 +24368,16 @@
         "critters": 34,
         "deaths": 76,
         "drinks": 368,
-        "flights": 158,
+        "flights": 159,
         "food": 336,
         "health_potions": 91,
         "hearths": 56,
-        "killing_blows": 6168,
+        "killing_blows": 6206,
         "mana_potions": 46,
-        "mobs": 8791,
-        "quests": 632
+        "mobs": 8828,
+        "quests": 634
       },
-      "xp": 24809
+      "xp": 35080
     },
     "eu:keta-f%C3%A4se": {
       "achievements": {
@@ -27041,19 +27049,20 @@
       },
       "ilvl": 14,
       "last_explored": "Thousand Needles",
-      "last_login": 1796658468000,
-      "level": 27,
+      "last_login": 1796664104000,
+      "level": 28,
       "level_at": {
         "23": 1794866470,
         "24": 1795006536,
         "26": 1796348213,
-        "27": 1796658091
+        "27": 1796658091,
+        "28": 1796664402
       },
       "professions": {
         "Cooking": 69,
         "First Aid": 80,
         "Fishing": 2,
-        "Leatherworking": 1,
+        "Leatherworking": 23,
         "Skinning": 150
       },
       "race": "Troll",
@@ -27190,7 +27199,7 @@
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 10178,
+          "raw": 10272,
           "tier": 5
         },
         "Earthen Ring": {
@@ -27210,7 +27219,7 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 12022,
+          "raw": 12116,
           "tier": 5
         },
         "Powderfuse": {
@@ -27225,28 +27234,28 @@
         },
         "Thunder Bluff": {
           "name": "Friendly",
-          "raw": 5591,
+          "raw": 5685,
           "tier": 4
         },
         "Undercity": {
           "name": "Friendly",
-          "raw": 4583,
+          "raw": 4958,
           "tier": 4
         }
       },
       "spec": "Assassination",
       "stats": {
-        "critters": 79,
+        "critters": 80,
         "deaths": 12,
-        "flights": 70,
+        "flights": 73,
         "food": 5,
-        "health_potions": 12,
-        "hearths": 26,
-        "killing_blows": 1898,
-        "mobs": 3309,
-        "quests": 174
+        "health_potions": 13,
+        "hearths": 27,
+        "killing_blows": 1936,
+        "mobs": 3382,
+        "quests": 178
       },
-      "xp": 38383
+      "xp": 14241
     },
     "eu:lagertha-graufuss": {
       "achievements": {
@@ -40478,7 +40487,7 @@
       },
       "ilvl": null,
       "last_explored": "Swamp of Sorrows",
-      "last_login": 1796633275000,
+      "last_login": 1796663824000,
       "level": 50,
       "level_at": {
         "50": 1796663720
@@ -40986,7 +40995,7 @@
         },
         "Booty Bay": {
           "name": "Friendly",
-          "raw": 7657,
+          "raw": 7987,
           "tier": 4
         },
         "Darkspear Trolls": {
@@ -41006,12 +41015,12 @@
         },
         "Everlook": {
           "name": "Friendly",
-          "raw": 6204,
+          "raw": 6534,
           "tier": 4
         },
         "Gadgetzan": {
           "name": "Friendly",
-          "raw": 7004,
+          "raw": 7664,
           "tier": 4
         },
         "Gelkis Clan Centaur": {
@@ -41031,13 +41040,13 @@
         },
         "Powderfuse": {
           "name": "Friendly",
-          "raw": 7437,
+          "raw": 7767,
           "tier": 4
         },
         "Ratchet": {
-          "name": "Friendly",
-          "raw": 8823,
-          "tier": 4
+          "name": "Honored",
+          "raw": 9153,
+          "tier": 5
         },
         "Thunder Bluff": {
           "name": "Honored",
@@ -41057,14 +41066,14 @@
         "drinks": 346,
         "flights": 291,
         "food": 301,
-        "health_potions": 47,
+        "health_potions": 49,
         "hearths": 41,
-        "killing_blows": 7534,
+        "killing_blows": 7600,
         "mana_potions": 16,
-        "mobs": 8670,
-        "quests": 556
+        "mobs": 8735,
+        "quests": 560
       },
-      "xp": 60698
+      "xp": 89120
     },
     "eu:viego-heigari": {
       "achievements": {
@@ -46794,6 +46803,20 @@
           "level": 48
         }
       },
+      "eu:upsi-gepullt": {
+        "c": {
+          "name": "Upsi",
+          "region": "eu",
+          "surname": "Gepullt"
+        },
+        "lines": [
+          "🤝 **Wohlwollend** bei Ratchet"
+        ],
+        "snap": {
+          "class": "Hunter",
+          "level": 50
+        }
+      },
       "eu:vlad-impalar": {
         "c": {
           "name": "Vlad",
@@ -46887,6 +46910,7 @@
     "Ancient Crown of the Wolf": "Uralte Krone des Wolfs",
     "Ancient Greaves of the Bandit": "Uralte Schienbeinschützer des Banditen",
     "Ancient Heirloom": "Uraltes Erbstück",
+    "Ancient Legguards of the Falcon": "Uralte Beinschützer des Falken",
     "Ancient Legguards of the Monkey": "Uralte Beinschützer des Affen",
     "Anger Management": "Aggressionskontrolle",
     "Animated Chain Necklace": "Animiertes Kettenhalsband",
@@ -47992,6 +48016,7 @@
     "Hidden Cloak": "Versteckter Umhang",
     "Hidden Gloves": "Versteckte Handschuhe",
     "Hidden Helm": "Versteckter Helm",
+    "Hidden Pants": "Versteckte Hosen",
     "Hidden Shirt": "Verstecktes Hemd",
     "Hidden Shoulder": "Versteckte Schulter",
     "Hidden Tabard": "Versteckter Wappenrock",
@@ -48144,6 +48169,7 @@
     "Intrepid Explorer's Chainmail": "Kettenhemd des furchtlosen Entdeckers",
     "Inventor's Focal Sword": "Fokusschwert des Erfinders",
     "Inventor's League Ring": "Erfinderliga-Ring",
+    "Iridium Circle of the Gorilla": "Iridiumreif des Gorillas",
     "Iron Creed": "Eiserner Glaube",
     "Iron Shield Spike": "Eisenschildstachel",
     "Iron Star": "Eiserner Stern",
@@ -51106,7 +51132,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1796663722,
+  "saved_at": 1796664404,
   "weekly": {
     "baseline": {
       "eu:aldric-crowood": {
