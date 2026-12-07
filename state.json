@@ -10889,6 +10889,7 @@
         "62006": "Novice Shaman",
         "62024": "Journeyman Leatherworker",
         "728": "Explore Durotar",
+        "769": "Explore Silverpine Forest",
         "776": "Explore Elwynn Forest",
         "778": "Explore Duskwood",
         "780": "Explore Redridge Mountains",
@@ -10905,6 +10906,11 @@
         "slot": "Head"
       },
       "boss_kills": {
+        "1092": {
+          "boss": "Archmage Arugal",
+          "count": 1,
+          "instance": "Shadowfang Keep"
+        },
         "15027": {
           "boss": "Bazzalan",
           "count": 1,
@@ -10914,6 +10920,11 @@
           "boss": "Mutanus the Devourer",
           "count": 2,
           "instance": "Wailing Caverns"
+        },
+        "63571": {
+          "boss": "Rath'mael",
+          "count": 1,
+          "instance": "Ruins of Lordaeron"
         }
       },
       "class": "Shaman",
@@ -10948,8 +10959,20 @@
           "name": "Hammerbone",
           "quality": "RARE"
         },
+        "271202": {
+          "name": "Witherbite Bracers",
+          "quality": "RARE"
+        },
+        "3191": {
+          "name": "Arced War Axe",
+          "quality": "RARE"
+        },
         "5183": {
           "name": "Pulsating Hydra Heart",
+          "quality": "RARE"
+        },
+        "6414": {
+          "name": "Seal of Sylvanas",
           "quality": "RARE"
         },
         "6461": {
@@ -10962,21 +10985,22 @@
         }
       },
       "ilvl": null,
-      "last_explored": "Wetlands",
-      "last_login": 1796639972000,
-      "level": 26,
+      "last_explored": "Silverpine Forest",
+      "last_login": 1796665407000,
+      "level": 27,
       "level_at": {
         "23": 1796381696,
         "24": 1796420463,
         "25": 1796468161,
-        "26": 1796640095
+        "26": 1796640095,
+        "27": 1796666112
       },
       "professions": {
         "Cooking": 128,
-        "First Aid": 88,
+        "First Aid": 91,
         "Fishing": 150,
         "Leatherworking": 104,
-        "Skinning": 160
+        "Skinning": 169
       },
       "race": "Troll",
       "raids": {},
@@ -11285,7 +11309,7 @@
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 10525,
+          "raw": 10737,
           "tier": 5
         },
         "Durotar Supply and Logistics": {
@@ -11305,7 +11329,7 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 12188,
+          "raw": 12401,
           "tier": 5
         },
         "Powderfuse": {
@@ -11320,29 +11344,29 @@
         },
         "Thunder Bluff": {
           "name": "Friendly",
-          "raw": 6533,
+          "raw": 6746,
           "tier": 4
         },
         "Undercity": {
           "name": "Friendly",
-          "raw": 4922,
+          "raw": 6222,
           "tier": 4
         }
       },
       "spec": "Enhancement",
       "stats": {
-        "critters": 43,
-        "deaths": 9,
+        "critters": 52,
+        "deaths": 10,
         "drinks": 2,
-        "flights": 62,
-        "food": 22,
+        "flights": 66,
+        "food": 25,
         "health_potions": 1,
-        "hearths": 20,
-        "killing_blows": 1539,
-        "mobs": 2625,
-        "quests": 222
+        "hearths": 22,
+        "killing_blows": 1696,
+        "mobs": 2985,
+        "quests": 242
       },
-      "xp": 63
+      "xp": 35128
     },
     "eu:dokhan-eisenfaust": {
       "achievements": {
@@ -36234,6 +36258,7 @@
     "eu:redbully-badbully": {
       "achievements": {
         "61502": "Novice Druid",
+        "61989": "Novice Hunter",
         "62012": "Journeyman Alchemist",
         "728": "Explore Durotar",
         "750": "Explore The Barrens",
@@ -36322,8 +36347,8 @@
       },
       "ilvl": 23,
       "last_explored": "The Barrens",
-      "last_login": 1796585261000,
-      "level": 37,
+      "last_login": 1796665362000,
+      "level": 38,
       "level_at": {
         "25": 1794866470,
         "26": 1794994743,
@@ -36337,13 +36362,14 @@
         "34": 1795894772,
         "35": 1795954801,
         "36": 1796066045,
-        "37": 1796568928
+        "37": 1796568928,
+        "38": 1796666112
       },
       "professions": {
         "Alchemy": 218,
         "Cooking": 212,
         "Fishing": 75,
-        "Herbalism": 208
+        "Herbalism": 213
       },
       "race": "Tauren",
       "raids": {},
@@ -36687,7 +36713,7 @@
         },
         "Darkspear Trolls": {
           "name": "Friendly",
-          "raw": 8668,
+          "raw": 8787,
           "tier": 4
         },
         "Durotar Supply and Logistics": {
@@ -36722,7 +36748,7 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 10833,
+          "raw": 11196,
           "tier": 5
         },
         "Powderfuse": {
@@ -36737,12 +36763,12 @@
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 16292,
+          "raw": 16561,
           "tier": 5
         },
         "Undercity": {
           "name": "Friendly",
-          "raw": 7587,
+          "raw": 7818,
           "tier": 4
         }
       },
@@ -36751,16 +36777,16 @@
         "critters": 24,
         "deaths": 29,
         "drinks": 17,
-        "flights": 69,
-        "food": 56,
+        "flights": 71,
+        "food": 58,
         "health_potions": 14,
-        "hearths": 39,
-        "killing_blows": 2189,
+        "hearths": 41,
+        "killing_blows": 2247,
         "mana_potions": 1,
-        "mobs": 3866,
-        "quests": 305
+        "mobs": 3927,
+        "quests": 313
       },
-      "xp": 64322
+      "xp": 27368
     },
     "eu:satarion-zed": {
       "achievements": {
@@ -46641,6 +46667,20 @@
           "level": 20
         }
       },
+      "eu:doc-samedi": {
+        "c": {
+          "name": "Doc",
+          "region": "eu",
+          "surname": "Samedi"
+        },
+        "lines": [
+          "🎖️ [Erkundet Silberwald](https://www.wowhead.com/forever/de/achievement=769)"
+        ],
+        "snap": {
+          "class": "Shaman",
+          "level": 27
+        }
+      },
       "eu:dokhan-eisenfaust": {
         "c": {
           "name": "Dokhan",
@@ -46773,6 +46813,21 @@
         "snap": {
           "class": "Hunter",
           "level": 25
+        }
+      },
+      "eu:redbully-badbully": {
+        "c": {
+          "name": "Redbully",
+          "rank_name": "Gildenmitglied",
+          "region": "eu",
+          "surname": "Badbully"
+        },
+        "lines": [
+          "🎖️ [Novice Hunter](https://www.wowhead.com/forever/de/achievement=61989)"
+        ],
+        "snap": {
+          "class": "Druid",
+          "level": 38
         }
       },
       "eu:sloth-pride": {
@@ -51134,7 +51189,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1796665290,
+  "saved_at": 1796666113,
   "weekly": {
     "baseline": {
       "eu:aldric-crowood": {
