@@ -19653,7 +19653,7 @@
       },
       "ilvl": 46,
       "last_explored": "Winterspring",
-      "last_login": 1796665092000,
+      "last_login": 1796685551000,
       "level": 60,
       "level_at": {
         "42": 1794866470,
@@ -19931,7 +19931,7 @@
       "reputations": {
         "Argent Dawn": {
           "name": "Neutral",
-          "raw": 370,
+          "raw": 1486,
           "tier": 3
         },
         "Barkskin Burrow": {
@@ -19961,7 +19961,7 @@
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 14623,
+          "raw": 14957,
           "tier": 5
         },
         "Earthen Ring": {
@@ -19986,7 +19986,7 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 18172,
+          "raw": 18506,
           "tier": 5
         },
         "Powderfuse": {
@@ -20001,7 +20001,7 @@
         },
         "Thunder Bluff": {
           "name": "Revered",
-          "raw": 22791,
+          "raw": 23125,
           "tier": 6
         },
         "Timbermaw Hold": {
@@ -20011,22 +20011,22 @@
         },
         "Undercity": {
           "name": "Honored",
-          "raw": 12882,
+          "raw": 13767,
           "tier": 5
         }
       },
       "spec": "Protection",
       "stats": {
-        "critters": 144,
-        "deaths": 102,
+        "critters": 145,
+        "deaths": 105,
         "drinks": 2,
-        "flights": 172,
-        "food": 237,
-        "health_potions": 201,
+        "flights": 174,
+        "food": 240,
+        "health_potions": 207,
         "hearths": 51,
-        "killing_blows": 6170,
-        "mobs": 11147,
-        "quests": 914
+        "killing_blows": 6320,
+        "mobs": 11305,
+        "quests": 940
       },
       "xp": 0
     },
@@ -43877,6 +43877,8 @@
         "62024": "Journeyman Leatherworker",
         "62028": "Journeyman Tailor",
         "62031": "Novice Spelunker",
+        "62032": "Experienced Spelunker",
+        "62354": "Explore Riverglades",
         "841": "Explore Wetlands",
         "842": "Explore Teldrassil",
         "844": "Explore Darkshore",
@@ -43986,6 +43988,10 @@
           "name": "Thorncursed Grips",
           "quality": "RARE"
         },
+        "275009": {
+          "name": "Emblem of Slamming",
+          "quality": "RARE"
+        },
         "281319": {
           "name": "Golem War Cloak",
           "quality": "RARE"
@@ -44012,9 +44018,9 @@
         }
       },
       "ilvl": 31,
-      "last_explored": "Wetlands",
-      "last_login": 1796606142000,
-      "level": 41,
+      "last_explored": "Riverglades",
+      "last_login": 1796685442000,
+      "level": 42,
       "level_at": {
         "29": 1795218860,
         "30": 1795295607,
@@ -44028,12 +44034,13 @@
         "38": 1796239986,
         "39": 1796428519,
         "40": 1796437218,
-        "41": 1796592345
+        "41": 1796592345,
+        "42": 1796685995
       },
       "professions": {
         "Cooking": 29,
-        "Herbalism": 258,
-        "Skinning": 255
+        "Herbalism": 259,
+        "Skinning": 256
       },
       "race": "High Order Skyborne",
       "raids": {},
@@ -44118,13 +44125,13 @@
         },
         "Booty Bay": {
           "name": "Neutral",
-          "raw": 838,
+          "raw": 1035,
           "tier": 3
         },
         "Brotherhood of the Horse": {
-          "name": "Neutral",
-          "raw": 2771,
-          "tier": 3
+          "name": "Friendly",
+          "raw": 3956,
+          "tier": 4
         },
         "Cenarion Circle": {
           "name": "Neutral",
@@ -44133,17 +44140,17 @@
         },
         "Darnassus": {
           "name": "Friendly",
-          "raw": 8427,
+          "raw": 8640,
           "tier": 4
         },
         "Everlook": {
           "name": "Neutral",
-          "raw": 838,
+          "raw": 1035,
           "tier": 3
         },
         "Gadgetzan": {
           "name": "Neutral",
-          "raw": 938,
+          "raw": 1135,
           "tier": 3
         },
         "Gelkis Clan Centaur": {
@@ -44153,7 +44160,7 @@
         },
         "Gnomeregan Exiles": {
           "name": "Friendly",
-          "raw": 6557,
+          "raw": 6770,
           "tier": 4
         },
         "High Order": {
@@ -44163,12 +44170,12 @@
         },
         "Ironforge": {
           "name": "Friendly",
-          "raw": 8521,
+          "raw": 8733,
           "tier": 4
         },
         "Kirin Tor": {
           "name": "Friendly",
-          "raw": 5822,
+          "raw": 6072,
           "tier": 4
         },
         "Magram Clan Centaur": {
@@ -44183,17 +44190,17 @@
         },
         "Powderfuse": {
           "name": "Neutral",
-          "raw": 1100,
+          "raw": 1495,
           "tier": 3
         },
         "Ratchet": {
           "name": "Neutral",
-          "raw": 913,
+          "raw": 1111,
           "tier": 3
         },
         "Stormwind": {
           "name": "Honored",
-          "raw": 9921,
+          "raw": 10771,
           "tier": 5
         },
         "Wildhammer Clan": {
@@ -44205,19 +44212,19 @@
       "spec": "Feral Combat",
       "stats": {
         "critters": 42,
-        "deaths": 74,
-        "drinks": 30,
-        "flights": 85,
-        "food": 41,
-        "health_potions": 41,
-        "hearths": 50,
+        "deaths": 77,
+        "drinks": 31,
+        "flights": 87,
+        "food": 45,
+        "health_potions": 44,
+        "hearths": 52,
         "honorable_kills": 2,
-        "killing_blows": 3209,
+        "killing_blows": 3372,
         "mana_potions": 5,
-        "mobs": 5527,
-        "quests": 418
+        "mobs": 5885,
+        "quests": 442
       },
-      "xp": 28039
+      "xp": 58598
     },
     "us:devil-latterday": {
       "achievements": {
@@ -47473,6 +47480,21 @@
         "snap": {
           "class": "Paladin",
           "level": 27
+        }
+      },
+      "us:aeri-moonglow": {
+        "c": {
+          "name": "aeri",
+          "region": "us",
+          "surname": "moonglow"
+        },
+        "lines": [
+          "🎖️ [Experienced Spelunker](https://www.wowhead.com/forever/de/achievement=62032)",
+          "🎖️ [Erkundet Riverglades](https://www.wowhead.com/forever/de/achievement=62354)"
+        ],
+        "snap": {
+          "class": "Druid",
+          "level": 42
         }
       },
       "us:devil-latterday": {
@@ -51818,7 +51840,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1796685311,
+  "saved_at": 1796685997,
   "weekly": {
     "baseline": {
       "eu:aldric-crowood": {
