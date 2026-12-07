@@ -3035,18 +3035,19 @@
       },
       "ilvl": null,
       "last_explored": "Thousand Needles",
-      "last_login": 1796588431000,
-      "level": 32,
+      "last_login": 1796610134000,
+      "level": 33,
       "level_at": {
         "30": 1796252188,
         "31": 1796341425,
-        "32": 1796556352
+        "32": 1796556352,
+        "33": 1796611310
       },
       "professions": {
         "Alchemy": 79,
         "Cooking": 4,
         "First Aid": 90,
-        "Fishing": 38,
+        "Fishing": 49,
         "Herbalism": 110
       },
       "race": "Troll",
@@ -3183,9 +3184,14 @@
           "raw": 2107,
           "tier": 3
         },
+        "Darkmoon Faire": {
+          "name": "Neutral",
+          "raw": 0,
+          "tier": 3
+        },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 12033,
+          "raw": 12152,
           "tier": 5
         },
         "Earthen Ring": {
@@ -3205,17 +3211,17 @@
         },
         "Gelkis Clan Centaur": {
           "name": "Hated",
-          "raw": -6100,
+          "raw": -40750,
           "tier": 0
         },
         "Magram Clan Centaur": {
-          "name": "Friendly",
-          "raw": 3600,
-          "tier": 4
+          "name": "Honored",
+          "raw": 10510,
+          "tier": 5
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 13802,
+          "raw": 14277,
           "tier": 5
         },
         "Powderfuse": {
@@ -3230,31 +3236,31 @@
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 9855,
+          "raw": 9973,
           "tier": 5
         },
         "Undercity": {
           "name": "Friendly",
-          "raw": 3795,
+          "raw": 3913,
           "tier": 4
         }
       },
       "spec": "Frost",
       "stats": {
         "critters": 11,
-        "deaths": 88,
-        "drinks": 237,
-        "flights": 113,
-        "food": 126,
+        "deaths": 96,
+        "drinks": 247,
+        "flights": 117,
+        "food": 136,
         "health_potions": 17,
-        "hearths": 49,
+        "hearths": 50,
         "honorable_kills": 1,
-        "killing_blows": 1887,
+        "killing_blows": 1963,
         "mana_potions": 6,
-        "mobs": 3615,
-        "quests": 250
+        "mobs": 3783,
+        "quests": 261
       },
-      "xp": 14922
+      "xp": 2846
     },
     "eu:aya-nazume": {
       "achievements": {
@@ -43988,6 +43994,20 @@
           "level": 46
         }
       },
+      "eu:at-ze": {
+        "c": {
+          "name": "At",
+          "region": "eu",
+          "surname": "Ze"
+        },
+        "lines": [
+          "🤝 **Wohlwollend** bei Magramklan"
+        ],
+        "snap": {
+          "class": "Mage",
+          "level": 33
+        }
+      },
       "eu:blck-jck": {
         "c": {
           "name": "Blck",
@@ -45349,6 +45369,7 @@
     "Improved Channeling": "Verbesserte Kanalisierung",
     "Improved Charge": "Verbesserter Sturmangriff",
     "Improved Concussive Shot": "Verbesserter erschütternder Schuss",
+    "Improved Cone of Cold": "Verbesserter Kältekegel",
     "Improved Corruption": "Verbesserte Verderbnis",
     "Improved Drains": "Verbessertes Entziehen",
     "Improved Entangling Roots": "Verbesserte Wucherwurzeln",
@@ -46039,6 +46060,7 @@
     "Scouting Trousers of the Tiger": "Späherhose des Tigers",
     "Scoutmaster's Eyepatch": "Augenklappe des Spähmeisters",
     "Screecher Belt": "Kreischergürtel",
+    "Scroll of Imbue Accuracy": "Schriftrolle der Durchdringung: Präzision",
     "Scroll of Imbue Baleflame": "Schriftrolle der Durchdringung: Unheilsflamme",
     "Scroll of Imbue Balefrost": "Schriftrolle der Durchdringung: Unheilsfrost",
     "Scroll of Imbue Flame": "Schriftrolle der Durchdringung: Flamme",
@@ -48306,7 +48328,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1796610138,
+  "saved_at": 1796611312,
   "weekly": {
     "baseline": {
       "eu:aldric-crowood": {
