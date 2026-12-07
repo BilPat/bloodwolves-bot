@@ -11509,11 +11509,11 @@
       },
       "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6945/155/76305051-avatar.jpg",
       "best_item": {
-        "id": 250514,
+        "id": 250530,
         "ilvl": null,
-        "name": "Guard's Chain Belt",
+        "name": "Protector's Silvered Chain Helm",
         "quality": "RARE",
-        "slot": "Waist"
+        "slot": "Head"
       },
       "boss_kills": {
         "15027": {
@@ -11538,6 +11538,10 @@
           "name": "Guard's Chain Belt",
           "quality": "RARE"
         },
+        "250530": {
+          "name": "Protector's Silvered Chain Helm",
+          "quality": "RARE"
+        },
         "273005": {
           "name": "Satyrskin Cloak",
           "quality": "RARE"
@@ -11545,7 +11549,7 @@
       },
       "ilvl": null,
       "last_explored": "Durotar",
-      "last_login": 1796678946000,
+      "last_login": 1796683676000,
       "level": 20,
       "level_at": {
         "17": 1796577188,
@@ -11554,7 +11558,7 @@
         "20": 1796603891
       },
       "professions": {
-        "Blacksmithing": 121,
+        "Blacksmithing": 122,
         "Cooking": 73,
         "First Aid": 97,
         "Fishing": 1,
@@ -11781,6 +11785,10 @@
             "name": "Guard's Chain Belt"
           },
           {
+            "id": 54742,
+            "name": "Protector's Silvered Chain Helm"
+          },
+          {
             "id": 54212,
             "name": "Copper Rod"
           },
@@ -11946,15 +11954,15 @@
       "stats": {
         "critters": 2,
         "deaths": 3,
-        "flights": 8,
+        "flights": 10,
         "food": 19,
         "health_potions": 20,
-        "hearths": 11,
-        "killing_blows": 954,
-        "mobs": 1239,
+        "hearths": 12,
+        "killing_blows": 969,
+        "mobs": 1254,
         "quests": 126
       },
-      "xp": 19010
+      "xp": 19140
     },
     "eu:dumdidirm-derbins": {
       "achievements": {
@@ -38897,7 +38905,7 @@
       },
       "ilvl": null,
       "last_explored": "Mount Hyjal",
-      "last_login": 1796682943000,
+      "last_login": 1796683806000,
       "level": 60,
       "level_at": {
         "57": 1795968947,
@@ -38907,7 +38915,7 @@
       },
       "professions": {
         "Alchemy": 288,
-        "Cooking": 225,
+        "Cooking": 270,
         "First Aid": 300,
         "Fishing": 1,
         "Herbalism": 300
@@ -41281,7 +41289,7 @@
       },
       "ilvl": null,
       "last_explored": "Swamp of Sorrows",
-      "last_login": 1796672181000,
+      "last_login": 1796683669000,
       "level": 50,
       "level_at": {
         "50": 1796663720
@@ -41779,7 +41787,7 @@
         },
         "Bloodsail Buccaneers": {
           "name": "Hated",
-          "raw": -18200,
+          "raw": -18700,
           "tier": 0
         },
         "Bolder'ok Clan": {
@@ -41789,7 +41797,7 @@
         },
         "Booty Bay": {
           "name": "Friendly",
-          "raw": 8112,
+          "raw": 8212,
           "tier": 4
         },
         "Darkspear Trolls": {
@@ -41809,12 +41817,12 @@
         },
         "Everlook": {
           "name": "Friendly",
-          "raw": 6659,
+          "raw": 6709,
           "tier": 4
         },
         "Gadgetzan": {
           "name": "Friendly",
-          "raw": 7914,
+          "raw": 7964,
           "tier": 4
         },
         "Gelkis Clan Centaur": {
@@ -41834,13 +41842,18 @@
         },
         "Powderfuse": {
           "name": "Friendly",
-          "raw": 7892,
+          "raw": 7942,
           "tier": 4
         },
         "Ratchet": {
           "name": "Honored",
-          "raw": 9278,
+          "raw": 9328,
           "tier": 5
+        },
+        "Thorium Brotherhood": {
+          "name": "Neutral",
+          "raw": 0,
+          "tier": 3
         },
         "Thunder Bluff": {
           "name": "Honored",
@@ -41856,18 +41869,18 @@
       "spec": "Beast Mastery",
       "stats": {
         "critters": 26,
-        "deaths": 81,
+        "deaths": 82,
         "drinks": 346,
-        "flights": 296,
+        "flights": 300,
         "food": 301,
-        "health_potions": 49,
+        "health_potions": 51,
         "hearths": 41,
-        "killing_blows": 7603,
+        "killing_blows": 7607,
         "mana_potions": 16,
-        "mobs": 8738,
-        "quests": 565
+        "mobs": 8742,
+        "quests": 568
       },
-      "xp": 109510
+      "xp": 122542
     },
     "eu:viego-heigari": {
       "achievements": {
@@ -49191,6 +49204,7 @@
     "Prospector's Pads": "Polster des Ausgrabungsleiters",
     "Prospector's Sash": "Schärpe des Ausgrabungsleiters",
     "Protection": "Schutz",
+    "Protector's Silvered Chain Helm": "Versilberter Kettenhelm des Beschützers",
     "Protector's Silvered Chain Leggings": "Versilberte Kettengamaschen des Beschützers",
     "Prowler's Leather Belt": "Ledergürtel des Streuners",
     "Puk's Friendship Bracelet": "Puks Freundschaftsband",
@@ -51786,7 +51800,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1796683215,
+  "saved_at": 1796684095,
   "weekly": {
     "baseline": {
       "eu:aldric-crowood": {
