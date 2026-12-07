@@ -433,7 +433,7 @@
       },
       "ilvl": 29,
       "last_explored": "Thousand Needles",
-      "last_login": 1796637047000,
+      "last_login": 1796653547000,
       "level": 47,
       "level_at": {
         "26": 1794866470,
@@ -944,14 +944,14 @@
         "flights": 103,
         "food": 15,
         "health_potions": 25,
-        "hearths": 43,
+        "hearths": 44,
         "honorable_kills": 15,
-        "killing_blows": 4253,
+        "killing_blows": 4299,
         "mana_potions": 14,
-        "mobs": 9494,
-        "quests": 483
+        "mobs": 9540,
+        "quests": 486
       },
-      "xp": 27295
+      "xp": 33550
     },
     "eu:anna-graufuss": {
       "achievements": {
@@ -30509,19 +30509,20 @@
       },
       "ilvl": null,
       "last_explored": null,
-      "last_login": 1796629944000,
-      "level": 17,
+      "last_login": 1796653521000,
+      "level": 18,
       "level_at": {
         "15": 1796577188,
         "16": 1796583314,
-        "17": 1796628133
+        "17": 1796628133,
+        "18": 1796653776
       },
       "professions": {
         "Cooking": 44,
-        "First Aid": 71,
+        "First Aid": 78,
         "Fishing": 4,
-        "Leatherworking": 85,
-        "Skinning": 137
+        "Leatherworking": 91,
+        "Skinning": 141
       },
       "race": "Undead",
       "raids": {},
@@ -30546,6 +30547,10 @@
           {
             "id": 52640,
             "name": "Basic Campfire"
+          },
+          {
+            "id": 54504,
+            "name": "Tasty Raptor Bites"
           }
         ],
         "First Aid": [
@@ -30594,6 +30599,14 @@
             "name": "Fine Leather Gloves"
           },
           {
+            "id": 1367,
+            "name": "Medium Armor Kit"
+          },
+          {
+            "id": 1370,
+            "name": "Dark Leather Cloak"
+          },
+          {
             "id": 1708,
             "name": "Light Leather"
           },
@@ -30634,6 +30647,10 @@
             "name": "Cured Light Hide"
           },
           {
+            "id": 2196,
+            "name": "Cured Medium Hide"
+          },
+          {
             "id": 11756,
             "name": "Medium Leather"
           },
@@ -30669,64 +30686,64 @@
         },
         "Booty Bay": {
           "name": "Neutral",
-          "raw": 877,
+          "raw": 1117,
           "tier": 3
         },
         "Darkspear Trolls": {
-          "name": "Neutral",
-          "raw": 2873,
-          "tier": 3
+          "name": "Friendly",
+          "raw": 3105,
+          "tier": 4
         },
         "Everlook": {
           "name": "Neutral",
-          "raw": 877,
+          "raw": 1117,
           "tier": 3
         },
         "Gadgetzan": {
           "name": "Neutral",
-          "raw": 877,
+          "raw": 1117,
           "tier": 3
         },
         "Orgrimmar": {
           "name": "Friendly",
-          "raw": 3398,
+          "raw": 4098,
           "tier": 4
         },
         "Powderfuse": {
           "name": "Neutral",
-          "raw": 877,
+          "raw": 1117,
           "tier": 3
         },
         "Ratchet": {
           "name": "Neutral",
-          "raw": 1255,
+          "raw": 1735,
           "tier": 3
         },
         "Thunder Bluff": {
           "name": "Neutral",
-          "raw": 1280,
+          "raw": 1586,
           "tier": 3
         },
         "Undercity": {
           "name": "Honored",
-          "raw": 10123,
+          "raw": 10430,
           "tier": 5
         }
       },
       "spec": "Combat",
       "stats": {
         "critters": 2,
-        "deaths": 13,
-        "flights": 11,
-        "food": 28,
+        "deaths": 14,
+        "flights": 16,
+        "food": 29,
         "health_potions": 9,
-        "hearths": 10,
+        "hearths": 11,
         "honorable_kills": 9,
-        "killing_blows": 657,
-        "mobs": 655,
-        "quests": 111
+        "killing_blows": 711,
+        "mobs": 720,
+        "quests": 126
       },
-      "xp": 6128
+      "xp": 6369
     },
     "eu:mia-graufuss": {
       "achievements": {
@@ -45941,6 +45958,20 @@
           "level": 60
         }
       },
+      "eu:mendias-blutwurst": {
+        "c": {
+          "name": "Mendias",
+          "region": "eu",
+          "surname": "Blutwurst"
+        },
+        "lines": [
+          "🛠️ **Erste Hilfe** auf 75"
+        ],
+        "snap": {
+          "class": "Rogue",
+          "level": 18
+        }
+      },
       "eu:pfeil-gail": {
         "c": {
           "name": "Pfeil",
@@ -50235,7 +50266,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1796653130,
+  "saved_at": 1796653777,
   "weekly": {
     "baseline": {
       "eu:aldric-crowood": {
