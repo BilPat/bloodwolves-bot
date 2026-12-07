@@ -21678,24 +21678,39 @@
         "quality": "RARE",
         "slot": "Feet"
       },
-      "boss_kills": {},
+      "boss_kills": {
+        "15027": {
+          "boss": "Bazzalan",
+          "count": 1,
+          "instance": "Ragefire Chasm"
+        }
+      },
       "class": "Paladin",
       "dungeons": {},
       "first_seen": 1795569430,
       "gear": {
+        "14147": {
+          "name": "Cavedweller Bracers",
+          "quality": "RARE"
+        },
         "250482": {
           "name": "Glowing Copper Boots",
+          "quality": "RARE"
+        },
+        "273005": {
+          "name": "Satyrskin Cloak",
           "quality": "RARE"
         }
       },
       "ilvl": 4,
       "last_explored": null,
-      "last_login": 1796344315000,
-      "level": 13,
+      "last_login": 1796682076000,
+      "level": 14,
       "level_at": {
         "10": 1795569430,
         "12": 1795744493,
-        "13": 1795991160
+        "13": 1795991160,
+        "14": 1796682393
       },
       "professions": {
         "Blacksmithing": 62,
@@ -21901,15 +21916,15 @@
       "spec": "Protection",
       "stats": {
         "deaths": 11,
-        "drinks": 1,
-        "flights": 4,
+        "drinks": 2,
+        "flights": 5,
         "food": 5,
         "hearths": 9,
-        "killing_blows": 350,
-        "mobs": 469,
-        "quests": 74
+        "killing_blows": 372,
+        "mobs": 584,
+        "quests": 76
       },
-      "xp": 9207
+      "xp": 10138
     },
     "eu:ivella-ezios": {
       "achievements": {
@@ -47847,6 +47862,7 @@
     "Celestial Pauldrons of the Elder": "Himmlische Schulterstücke des Ältesten",
     "Cenarion Circle": "Zirkel des Cenarius",
     "Ceranium Rod": "Ceraniumrute",
+    "Ceremonial Buckler": "Zeremonieller Rundschild",
     "Ceremonial Gown": "Zeremonielles Kleid",
     "Ceremonial Leather Ankleguards": "Zeremonieller Lederknöchelschutz",
     "Ceremonial Leather Bracers": "Zeremonielle Lederarmschienen",
@@ -49931,6 +49947,7 @@
     "War Paint Cloak": "Kriegsbemalungsumhang",
     "War Paint Legguards": "Kriegsbemalungsbeinschützer",
     "War Torn Greaves": "Gebrauchter Schienbeinschützer",
+    "War Torn Pants of the Gorilla": "Gebrauchte Hose des Gorillas",
     "War Torn Pants of the Tiger": "Gebrauchte Hose des Tigers",
     "War Torn Tunic of the Falcon": "Gebrauchte Tunika des Falken",
     "Ward of Zum'rah": "Zauberschutz von Zum'rah",
@@ -51768,7 +51785,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1796681726,
+  "saved_at": 1796682394,
   "weekly": {
     "baseline": {
       "eu:aldric-crowood": {
