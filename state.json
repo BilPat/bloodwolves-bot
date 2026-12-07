@@ -17626,7 +17626,7 @@
       },
       "ilvl": 43,
       "last_explored": "Moonglade",
-      "last_login": 1796586193000,
+      "last_login": 1796661136000,
       "level": 49,
       "level_at": {
         "40": 1794866470,
@@ -29540,6 +29540,11 @@
         "slot": "Chest"
       },
       "boss_kills": {
+        "1092": {
+          "boss": "Archmage Arugal",
+          "count": 1,
+          "instance": "Shadowfang Keep"
+        },
         "15027": {
           "boss": "Bazzalan",
           "count": 2,
@@ -29547,12 +29552,22 @@
         },
         "15028": {
           "boss": "Mutanus the Devourer",
-          "count": 1,
+          "count": 2,
           "instance": "Wailing Caverns"
+        },
+        "6137": {
+          "boss": "Aku'mai",
+          "count": 1,
+          "instance": "Blackfathom Deeps"
+        },
+        "63570": {
+          "boss": "Edwin VanCleef",
+          "count": 1,
+          "instance": "Deadmines"
         },
         "63571": {
           "boss": "Rath'mael",
-          "count": 3,
+          "count": 4,
           "instance": "Ruins of Lordaeron"
         }
       },
@@ -29584,26 +29599,47 @@
           "name": "Satyrskin Cloak",
           "quality": "RARE"
         },
+        "273646": {
+          "name": "Half-Eaten Boots",
+          "quality": "RARE"
+        },
+        "6321": {
+          "name": "Silverlaine's Family Seal",
+          "quality": "RARE"
+        },
+        "6414": {
+          "name": "Seal of Sylvanas",
+          "quality": "RARE"
+        },
         "6459": {
           "name": "Savage Trodders",
+          "quality": "RARE"
+        },
+        "6902": {
+          "name": "Bands of Serra'kis",
+          "quality": "RARE"
+        },
+        "7230": {
+          "name": "Smite's Mighty Hammer",
           "quality": "RARE"
         }
       },
       "ilvl": null,
       "last_explored": "Durotar",
-      "last_login": 1796335896000,
-      "level": 20,
+      "last_login": 1796661390000,
+      "level": 24,
       "level_at": {
         "16": 1795999214,
         "18": 1796002228,
         "19": 1796051759,
-        "20": 1796240786
+        "20": 1796240786,
+        "24": 1796661616
       },
       "professions": {
         "Blacksmithing": 37,
         "Cooking": 16,
         "First Aid": 1,
-        "Mining": 54
+        "Mining": 58
       },
       "race": "Undead",
       "raids": {},
@@ -29679,41 +29715,71 @@
           "raw": 1050,
           "tier": 3
         },
-        "Darkspear Trolls": {
+        "Booty Bay": {
           "name": "Neutral",
-          "raw": 2747,
+          "raw": 550,
+          "tier": 3
+        },
+        "Darkspear Trolls": {
+          "name": "Friendly",
+          "raw": 3197,
+          "tier": 4
+        },
+        "Earthen Ring": {
+          "name": "Neutral",
+          "raw": 200,
+          "tier": 3
+        },
+        "Everlook": {
+          "name": "Neutral",
+          "raw": 550,
+          "tier": 3
+        },
+        "Gadgetzan": {
+          "name": "Neutral",
+          "raw": 550,
           "tier": 3
         },
         "Orgrimmar": {
           "name": "Friendly",
-          "raw": 3160,
+          "raw": 3478,
           "tier": 4
+        },
+        "Powderfuse": {
+          "name": "Neutral",
+          "raw": 550,
+          "tier": 3
+        },
+        "Ratchet": {
+          "name": "Neutral",
+          "raw": 600,
+          "tier": 3
         },
         "Thunder Bluff": {
           "name": "Neutral",
-          "raw": 1247,
+          "raw": 1828,
           "tier": 3
         },
         "Undercity": {
           "name": "Honored",
-          "raw": 11537,
+          "raw": 12418,
           "tier": 5
         }
       },
-      "spec": "Protection",
+      "spec": "Retribution",
       "stats": {
-        "critters": 14,
-        "deaths": 8,
-        "drinks": 5,
-        "flights": 11,
-        "food": 23,
+        "critters": 35,
+        "deaths": 10,
+        "drinks": 19,
+        "flights": 24,
+        "food": 24,
         "health_potions": 3,
-        "hearths": 10,
-        "killing_blows": 847,
-        "mobs": 1707,
-        "quests": 126
+        "hearths": 15,
+        "killing_blows": 1094,
+        "mobs": 2656,
+        "quests": 151
       },
-      "xp": 14461
+      "xp": 16890
     },
     "eu:mamulo-sham%C3%A4sich": {
       "achievements": {
@@ -47186,6 +47252,7 @@
     "Gun": "Schusswaffe",
     "Hack and Slash": "Niedermetzeln",
     "Hakkari Breastplate": "Hakkaribrustplatte",
+    "Half-Eaten Boots": "Halbgefressene Stiefel",
     "Hall of Thanes": "Halle der Thanen",
     "Hamhock's Cleaver": "Hamhocks Spaltbeil",
     "Hammerbone": "Hammerknochen",
@@ -48187,6 +48254,7 @@
     "Slitherwrap Girdle": "Schlitterwickelgurt",
     "Small Throwing Knife": "Kleines Wurfmesser",
     "Smelting Recipes learned": "Erlernte Verhüttungsmethoden",
+    "Smite's Mighty Hammer": "Smites mächtiger Hammer",
     "Smite's Reaver": "Smites Häscher",
     "Smith's Trousers": "Hose des Schmieds",
     "Smolderweb's Eye": "Glimmernetz' Auge",
@@ -48515,6 +48583,7 @@
     "Vile Protector": "Grässlicher Beschützer",
     "Vileblood Scimitar": "Ekelblutkrummsäbel",
     "Vilewalkers": "Übelgänger",
+    "Vindication": "Rechtschaffene Schwächung",
     "Vine Pruner's Cloak": "Umhang des Rebenschneiders",
     "Violet Sash": "Violette Schärpe",
     "Violet Scale Armor": "Violette Schuppenrüstung",
@@ -50347,7 +50416,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1796660957,
+  "saved_at": 1796661617,
   "weekly": {
     "baseline": {
       "eu:aldric-crowood": {
