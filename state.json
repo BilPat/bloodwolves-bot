@@ -9515,8 +9515,8 @@
       },
       "ilvl": 19,
       "last_explored": "Thousand Needles",
-      "last_login": 1796588381000,
-      "level": 35,
+      "last_login": 1796642973000,
+      "level": 36,
       "level_at": {
         "21": 1794866470,
         "22": 1794947955,
@@ -9532,13 +9532,14 @@
         "32": 1796133397,
         "33": 1796225715,
         "34": 1796240786,
-        "35": 1796562806
+        "35": 1796562806,
+        "36": 1796643623
       },
       "professions": {
         "Cooking": 98,
-        "First Aid": 207,
+        "First Aid": 214,
         "Fishing": 28,
-        "Leatherworking": 156,
+        "Leatherworking": 157,
         "Skinning": 225
       },
       "race": "Tauren",
@@ -9630,6 +9631,10 @@
           {
             "id": 1841,
             "name": "Heavy Wool Bandage"
+          },
+          {
+            "id": 5767,
+            "name": "Mageweave Bandage"
           },
           {
             "id": 52641,
@@ -9974,17 +9979,22 @@
       "reputations": {
         "Bloodsail Buccaneers": {
           "name": "Hated",
-          "raw": -8375,
+          "raw": -9375,
           "tier": 0
         },
         "Booty Bay": {
           "name": "Friendly",
-          "raw": 3027,
+          "raw": 3402,
           "tier": 4
+        },
+        "Darkmoon Faire": {
+          "name": "Neutral",
+          "raw": 0,
+          "tier": 3
         },
         "Darkspear Trolls": {
           "name": "Friendly",
-          "raw": 7665,
+          "raw": 7765,
           "tier": 4
         },
         "Durotar Supply and Logistics": {
@@ -9998,38 +10008,38 @@
           "tier": 3
         },
         "Everlook": {
-          "name": "Neutral",
-          "raw": 2839,
-          "tier": 3
+          "name": "Friendly",
+          "raw": 3027,
+          "tier": 4
         },
         "Gadgetzan": {
-          "name": "Neutral",
-          "raw": 2839,
-          "tier": 3
+          "name": "Friendly",
+          "raw": 3027,
+          "tier": 4
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 10747,
+          "raw": 10772,
           "tier": 5
         },
         "Powderfuse": {
-          "name": "Neutral",
-          "raw": 2839,
-          "tier": 3
+          "name": "Friendly",
+          "raw": 3027,
+          "tier": 4
         },
         "Ratchet": {
           "name": "Friendly",
-          "raw": 4991,
+          "raw": 5179,
           "tier": 4
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 16716,
+          "raw": 16741,
           "tier": 5
         },
         "Undercity": {
           "name": "Friendly",
-          "raw": 4915,
+          "raw": 4940,
           "tier": 4
         }
       },
@@ -10037,17 +10047,17 @@
       "stats": {
         "critters": 20,
         "deaths": 17,
-        "drinks": 171,
-        "flights": 72,
-        "food": 163,
-        "health_potions": 54,
+        "drinks": 177,
+        "flights": 74,
+        "food": 164,
+        "health_potions": 55,
         "hearths": 45,
-        "killing_blows": 2321,
+        "killing_blows": 2361,
         "mana_potions": 24,
-        "mobs": 3008,
-        "quests": 327
+        "mobs": 3047,
+        "quests": 330
       },
-      "xp": 54628
+      "xp": 8451
     },
     "eu:damien-thoorn": {
       "achievements": {
@@ -45490,6 +45500,7 @@
     "Hunting Tunic": "Jagdtunika",
     "Huntsman's Armor of the Beast": "Jägersmann-Rüstung der Bestie",
     "Huntsman's Bands of the Tiger": "Jägersmann-Bänder des Tigers",
+    "Huntsman's Boots of the Gorilla": "Jägersmann-Stiefel des Gorillas",
     "Huntsman's Cape of Healing": "Jägersmann-Cape der Heilung",
     "Hydra Leather Legs": "Hydralederbeinlinge",
     "Hypnotic Blade": "Hypnoseklinge",
@@ -48482,7 +48493,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1796642861,
+  "saved_at": 1796643624,
   "weekly": {
     "baseline": {
       "eu:aldric-crowood": {
