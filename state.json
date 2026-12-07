@@ -5805,6 +5805,7 @@
         "62021": "Journeyman Engineer",
         "62024": "Journeyman Leatherworker",
         "62031": "Novice Spelunker",
+        "62032": "Experienced Spelunker",
         "728": "Explore Durotar",
         "760": "Explore Alterac Mountains",
         "780": "Explore Redridge Mountains",
@@ -5843,6 +5844,11 @@
           "boss": "Aku'mai",
           "count": 1,
           "instance": "Blackfathom Deeps"
+        },
+        "6140": {
+          "boss": "Mekgineer Thermaplugg",
+          "count": 1,
+          "instance": "Gnomeregan"
         },
         "63571": {
           "boss": "Rath'mael",
@@ -5924,11 +5930,15 @@
         "7756": {
           "name": "Dog Training Gloves",
           "quality": "RARE"
+        },
+        "9624": {
+          "name": "Triprunner Dungarees",
+          "quality": "RARE"
         }
       },
       "ilvl": null,
       "last_explored": "Durotar",
-      "last_login": 1796658422000,
+      "last_login": 1796675353000,
       "level": 37,
       "level_at": {
         "21": 1795806742,
@@ -5948,7 +5958,7 @@
         "37": 1796642859
       },
       "professions": {
-        "Cooking": 182,
+        "Cooking": 208,
         "Enchanting": 225,
         "First Aid": 150,
         "Herbalism": 152
@@ -5972,6 +5982,10 @@
           {
             "id": 1904,
             "name": "Soothing Turtle Bisque"
+          },
+          {
+            "id": 11873,
+            "name": "Mithril Headed Trout"
           },
           {
             "id": 13344,
@@ -6002,8 +6016,16 @@
             "name": "Dry Pork Ribs"
           },
           {
+            "id": 11997,
+            "name": "Spider Sausage"
+          },
+          {
             "id": 8620,
             "name": "Jungle Stew"
+          },
+          {
+            "id": 13375,
+            "name": "Sagefish Delight"
           },
           {
             "id": 3931,
@@ -6022,6 +6044,10 @@
             "name": "Rainbow Fin Albacore"
           },
           {
+            "id": 4392,
+            "name": "Rockscale Cod"
+          },
+          {
             "id": 3963,
             "name": "Goblin Deviled Clams"
           },
@@ -6032,6 +6058,10 @@
           {
             "id": 4786,
             "name": "Herb Baked Egg"
+          },
+          {
+            "id": 4204,
+            "name": "Giant Clam Scorcho"
           },
           {
             "id": 52640,
@@ -6315,7 +6345,7 @@
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 11313,
+          "raw": 11363,
           "tier": 5
         },
         "Earthen Ring": {
@@ -6335,7 +6365,7 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 14946,
+          "raw": 15146,
           "tier": 5
         },
         "Powderfuse": {
@@ -6355,12 +6385,12 @@
         },
         "Thunder Bluff": {
           "name": "Friendly",
-          "raw": 8898,
+          "raw": 8948,
           "tier": 4
         },
         "Undercity": {
           "name": "Friendly",
-          "raw": 6562,
+          "raw": 6612,
           "tier": 4
         },
         "Warsong Outriders": {
@@ -6373,18 +6403,18 @@
       "stats": {
         "critters": 50,
         "deaths": 60,
-        "drinks": 233,
+        "drinks": 243,
         "flights": 46,
-        "food": 176,
+        "food": 181,
         "health_potions": 26,
-        "hearths": 14,
+        "hearths": 15,
         "honorable_kills": 446,
-        "killing_blows": 3327,
-        "mana_potions": 7,
-        "mobs": 4575,
-        "quests": 255
+        "killing_blows": 3394,
+        "mana_potions": 8,
+        "mobs": 4882,
+        "quests": 261
       },
-      "xp": 16563
+      "xp": 45909
     },
     "eu:blck-jck": {
       "achievements": {
@@ -24477,17 +24507,19 @@
         "61989": "Novice Hunter",
         "62003": "Novice Rogue",
         "62009": "Novice Warlock",
+        "62012": "Journeyman Alchemist",
         "62018": "Journeyman Enchanter",
         "62019": "Expert Enchanter",
         "62021": "Journeyman Engineer",
         "62024": "Journeyman Leatherworker",
         "62031": "Novice Spelunker",
+        "62032": "Experienced Spelunker",
         "728": "Explore Durotar",
         "760": "Explore Alterac Mountains",
         "780": "Explore Redridge Mountains",
         "846": "Explore Thousand Needles"
       },
-      "avatar": "https://render.worldofwarcraft.com/forever-eu/character/119/36572535-avatar.jpg",
+      "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6947/119/36572535-avatar.jpg",
       "best_item": {
         "id": 252504,
         "ilvl": null,
@@ -24655,7 +24687,7 @@
       },
       "ilvl": 35,
       "last_explored": "Durotar",
-      "last_login": 1796046380000,
+      "last_login": 1796675470000,
       "level": 42,
       "level_at": {
         "25": 1794866470,
@@ -39598,6 +39630,11 @@
           "count": 2,
           "instance": "Scarlet Monastery"
         },
+        "1094": {
+          "boss": "Chief Ukorz Sandscalp",
+          "count": 1,
+          "instance": "Zul'Farrak"
+        },
         "15027": {
           "boss": "Bazzalan",
           "count": 3,
@@ -39758,8 +39795,8 @@
       },
       "ilvl": 36,
       "last_explored": "Stonetalon Mountains",
-      "last_login": 1796659085000,
-      "level": 48,
+      "last_login": 1796675213000,
+      "level": 50,
       "level_at": {
         "38": 1795221303,
         "40": 1795287308,
@@ -39770,14 +39807,15 @@
         "45": 1796060416,
         "46": 1796242909,
         "47": 1796496079,
-        "48": 1796552127
+        "48": 1796552127,
+        "50": 1796676068
       },
       "professions": {
         "Cooking": 225,
         "First Aid": 34,
         "Fishing": 183,
         "Leatherworking": 200,
-        "Skinning": 291
+        "Skinning": 292
       },
       "race": "Windshaper Skyborne",
       "raids": {},
@@ -40379,7 +40417,7 @@
         },
         "Booty Bay": {
           "name": "Friendly",
-          "raw": 7972,
+          "raw": 8645,
           "tier": 4
         },
         "Cenarion Circle": {
@@ -40389,7 +40427,7 @@
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 10111,
+          "raw": 10280,
           "tier": 5
         },
         "Durotar Supply and Logistics": {
@@ -40399,17 +40437,17 @@
         },
         "Earthen Ring": {
           "name": "Neutral",
-          "raw": 2050,
+          "raw": 2350,
           "tier": 3
         },
         "Everlook": {
           "name": "Friendly",
-          "raw": 6232,
+          "raw": 6905,
           "tier": 4
         },
         "Gadgetzan": {
           "name": "Friendly",
-          "raw": 6970,
+          "raw": 8315,
           "tier": 4
         },
         "Nightclaw Druids": {
@@ -40419,27 +40457,27 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 12462,
+          "raw": 12518,
           "tier": 5
         },
         "Powderfuse": {
           "name": "Friendly",
-          "raw": 7330,
+          "raw": 8002,
           "tier": 4
         },
         "Ratchet": {
           "name": "Friendly",
-          "raw": 8090,
+          "raw": 8762,
           "tier": 4
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 13668,
+          "raw": 13725,
           "tier": 5
         },
         "Undercity": {
           "name": "Honored",
-          "raw": 9337,
+          "raw": 9450,
           "tier": 5
         },
         "Windshapers": {
@@ -40452,17 +40490,17 @@
       "stats": {
         "critters": 73,
         "deaths": 21,
-        "drinks": 51,
-        "flights": 214,
-        "food": 130,
+        "drinks": 53,
+        "flights": 220,
+        "food": 138,
         "health_potions": 22,
-        "hearths": 58,
-        "killing_blows": 5233,
+        "hearths": 60,
+        "killing_blows": 5381,
         "mana_potions": 5,
-        "mobs": 9682,
-        "quests": 635
+        "mobs": 10074,
+        "quests": 654
       },
-      "xp": 105775
+      "xp": 1679
     },
     "eu:thorandir-unberogen": {
       "achievements": {
@@ -46776,7 +46814,52 @@
     ]
   },
   "daily_digest": {
-    "items": {},
+    "items": {
+      "eu:beast-eye": {
+        "c": {
+          "name": "Beast",
+          "region": "eu",
+          "surname": "Eye"
+        },
+        "lines": [
+          "🗝️ **[Gnomeregan](https://www.wowhead.com/forever/de/search?q=Gnomeregan)** zum ersten Mal abgeschlossen",
+          "🎖️ [Experienced Spelunker](https://www.wowhead.com/forever/de/achievement=62032)"
+        ],
+        "snap": {
+          "class": "Hunter",
+          "level": 37
+        }
+      },
+      "eu:keta-f%C3%A4se": {
+        "c": {
+          "name": "Keta",
+          "region": "eu",
+          "surname": "Fäse"
+        },
+        "lines": [
+          "🎖️ [Journeyman Alchemist](https://www.wowhead.com/forever/de/achievement=62012)",
+          "🎖️ [Experienced Spelunker](https://www.wowhead.com/forever/de/achievement=62032)"
+        ],
+        "snap": {
+          "class": "Rogue",
+          "level": 42
+        }
+      },
+      "eu:thalia-mondrabe": {
+        "c": {
+          "name": "Thalia",
+          "region": "eu",
+          "surname": "Mondrabe"
+        },
+        "lines": [
+          "🗝️ **[Zul'Farrak](https://www.wowhead.com/forever/de/search?q=Zul%27Farrak)** zum ersten Mal abgeschlossen"
+        ],
+        "snap": {
+          "class": "Druid",
+          "level": 50
+        }
+      }
+    },
     "last": "2026-12-07"
   },
   "de_names": {
@@ -47309,6 +47392,7 @@
     "Dal'Rend's Arms": "Dal'Rends Waffen",
     "Dal'Rend's Sacred Charge": "Dal'Rends hochheilige Attacke",
     "Dal'Rend's Tribal Guardian": "Dal'Rends Stammeswächter",
+    "Dank Shoulderpads": "Feuchte Schulterpolster",
     "Dark Golem Breastplate": "Dunkelgolembrustplatte",
     "Dark Hearted Hammer": "Boshafter Hammer",
     "Dark Iron Signet": "Abzeichen der Dunkeleisen",
@@ -48723,6 +48807,7 @@
     "Scholarly Robes": "Gelehrtenroben",
     "Scorching Sash": "Versengerschärpe",
     "Scorching Wand": "Zauberstab des Versengens",
+    "Scout": "Späher",
     "Scouting Gloves of the Monkey": "Späherhandschuhe des Affen",
     "Scouting Gloves of the Tiger": "Späherhandschuhe des Tigers",
     "Scouting Spaulders": "Späherschiftung",
@@ -49501,7 +49586,8 @@
         "eu:krakmor-ci%C3%B3rdan",
         "eu:baumora-axiom",
         "eu:h%C3%A4uptling-blutmacht",
-        "eu:vlad-impalar"
+        "eu:vlad-impalar",
+        "eu:thalia-mondrabe"
       ],
       "60": [
         "eu:krakmor-ci%C3%B3rdan",
@@ -51062,7 +51148,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1796675174,
+  "saved_at": 1796676070,
   "weekly": {
     "baseline": {
       "eu:aldric-crowood": {
