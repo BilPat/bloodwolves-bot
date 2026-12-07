@@ -10318,19 +10318,20 @@
       },
       "ilvl": null,
       "last_explored": "The Barrens",
-      "last_login": 1796673676000,
-      "level": 26,
+      "last_login": 1796680135000,
+      "level": 27,
       "level_at": {
         "24": 1795983333,
         "25": 1796057671,
-        "26": 1796122614
+        "26": 1796122614,
+        "27": 1796680492
       },
       "professions": {
         "Blacksmithing": 154,
         "Cooking": 150,
         "First Aid": 31,
         "Fishing": 1,
-        "Mining": 150
+        "Mining": 160
       },
       "race": "Windshaper Skyborne",
       "raids": {},
@@ -10690,7 +10691,7 @@
         },
         "Darkspear Trolls": {
           "name": "Friendly",
-          "raw": 3780,
+          "raw": 3986,
           "tier": 4
         },
         "Durotar Supply and Logistics": {
@@ -10720,7 +10721,7 @@
         },
         "Orgrimmar": {
           "name": "Friendly",
-          "raw": 6075,
+          "raw": 6281,
           "tier": 4
         },
         "Powderfuse": {
@@ -10735,12 +10736,12 @@
         },
         "Thunder Bluff": {
           "name": "Friendly",
-          "raw": 5856,
+          "raw": 6681,
           "tier": 4
         },
         "Undercity": {
           "name": "Neutral",
-          "raw": 2223,
+          "raw": 2430,
           "tier": 3
         },
         "Windshapers": {
@@ -10752,16 +10753,16 @@
       "spec": "Protection",
       "stats": {
         "critters": 58,
-        "deaths": 28,
-        "flights": 71,
+        "deaths": 29,
+        "flights": 72,
         "food": 32,
-        "health_potions": 14,
+        "health_potions": 15,
         "hearths": 46,
-        "killing_blows": 3322,
-        "mobs": 5315,
-        "quests": 204
+        "killing_blows": 3352,
+        "mobs": 5467,
+        "quests": 214
       },
-      "xp": 12728
+      "xp": 16544
     },
     "eu:devastator-vane": {
       "achievements": {
@@ -21882,10 +21883,11 @@
       },
       "ilvl": null,
       "last_explored": "Moonglade",
-      "last_login": 1796330454000,
-      "level": 25,
+      "last_login": 1796680041000,
+      "level": 26,
       "level_at": {
-        "25": 1796252188
+        "25": 1796252188,
+        "26": 1796680492
       },
       "professions": {
         "Alchemy": 82,
@@ -22006,7 +22008,7 @@
         },
         "Darkspear Trolls": {
           "name": "Friendly",
-          "raw": 3536,
+          "raw": 3742,
           "tier": 4
         },
         "Durotar Supply and Logistics": {
@@ -22036,7 +22038,7 @@
         },
         "Orgrimmar": {
           "name": "Friendly",
-          "raw": 5325,
+          "raw": 5531,
           "tier": 4
         },
         "Powderfuse": {
@@ -22051,12 +22053,12 @@
         },
         "Thunder Bluff": {
           "name": "Friendly",
-          "raw": 5687,
+          "raw": 6512,
           "tier": 4
         },
         "Undercity": {
           "name": "Neutral",
-          "raw": 2055,
+          "raw": 2261,
           "tier": 3
         },
         "Windshapers": {
@@ -22068,18 +22070,18 @@
       "spec": "Restoration",
       "stats": {
         "critters": 51,
-        "deaths": 3,
-        "drinks": 47,
+        "deaths": 6,
+        "drinks": 49,
         "flights": 31,
         "food": 8,
         "health_potions": 3,
-        "hearths": 13,
-        "killing_blows": 724,
-        "mana_potions": 13,
-        "mobs": 3023,
-        "quests": 199
+        "hearths": 14,
+        "killing_blows": 746,
+        "mana_potions": 16,
+        "mobs": 3174,
+        "quests": 209
       },
-      "xp": 19219
+      "xp": 26352
     },
     "eu:kamah-forever": {
       "achievements": {
@@ -27631,7 +27633,7 @@
       },
       "ilvl": 14,
       "last_explored": "Thousand Needles",
-      "last_login": 1796668778000,
+      "last_login": 1796680118000,
       "level": 28,
       "level_at": {
         "23": 1794866470,
@@ -27645,7 +27647,7 @@
         "First Aid": 80,
         "Fishing": 2,
         "Leatherworking": 115,
-        "Skinning": 150
+        "Skinning": 152
       },
       "race": "Troll",
       "raids": {},
@@ -27874,6 +27876,11 @@
           "raw": 3286,
           "tier": 4
         },
+        "Ravenholdt": {
+          "name": "Neutral",
+          "raw": 0,
+          "tier": 3
+        },
         "Thunder Bluff": {
           "name": "Friendly",
           "raw": 5685,
@@ -27889,15 +27896,15 @@
       "stats": {
         "critters": 80,
         "deaths": 12,
-        "flights": 73,
-        "food": 5,
+        "flights": 77,
+        "food": 6,
         "health_potions": 13,
         "hearths": 27,
-        "killing_blows": 1936,
-        "mobs": 3382,
-        "quests": 178
+        "killing_blows": 2064,
+        "mobs": 3509,
+        "quests": 179
       },
-      "xp": 14241
+      "xp": 20054
     },
     "eu:lagertha-graufuss": {
       "achievements": {
@@ -40960,7 +40967,9 @@
       "achievements": {
         "61997": "Novice Paladin",
         "62006": "Novice Shaman",
-        "728": "Explore Durotar"
+        "728": "Explore Durotar",
+        "736": "Explore Mulgore",
+        "855": "Explore Moonglade"
       },
       "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6855/151/105895063-avatar.jpg",
       "best_item": {
@@ -40976,11 +40985,12 @@
       "first_seen": 1796252188,
       "gear": {},
       "ilvl": null,
-      "last_explored": "Durotar",
-      "last_login": 1796329546000,
-      "level": 26,
+      "last_explored": "Mulgore",
+      "last_login": 1796680086000,
+      "level": 27,
       "level_at": {
-        "26": 1796252188
+        "26": 1796252188,
+        "27": 1796680492
       },
       "professions": {
         "Cooking": 1,
@@ -41058,7 +41068,7 @@
         },
         "Darkspear Trolls": {
           "name": "Friendly",
-          "raw": 4860,
+          "raw": 5066,
           "tier": 4
         },
         "Everlook": {
@@ -41073,7 +41083,7 @@
         },
         "Orgrimmar": {
           "name": "Friendly",
-          "raw": 6660,
+          "raw": 6866,
           "tier": 4
         },
         "Powderfuse": {
@@ -41088,12 +41098,12 @@
         },
         "Thunder Bluff": {
           "name": "Friendly",
-          "raw": 4605,
+          "raw": 5430,
           "tier": 4
         },
         "Undercity": {
           "name": "Honored",
-          "raw": 14375,
+          "raw": 14581,
           "tier": 5
         }
       },
@@ -41101,16 +41111,16 @@
       "stats": {
         "critters": 2,
         "deaths": 24,
-        "drinks": 5,
+        "drinks": 8,
         "flights": 28,
         "food": 2,
-        "hearths": 5,
-        "killing_blows": 1811,
+        "hearths": 6,
+        "killing_blows": 1844,
         "mana_potions": 2,
-        "mobs": 2088,
-        "quests": 212
+        "mobs": 2240,
+        "quests": 222
       },
-      "xp": 19170
+      "xp": 24622
     },
     "eu:upsi-gepullt": {
       "achievements": {
@@ -41832,18 +41842,19 @@
       },
       "ilvl": null,
       "last_explored": "Durotar",
-      "last_login": 1796580016000,
-      "level": 26,
+      "last_login": 1796680144000,
+      "level": 27,
       "level_at": {
         "25": 1795983333,
-        "26": 1796247388
+        "26": 1796247388,
+        "27": 1796680492
       },
       "professions": {
         "Cooking": 50,
         "First Aid": 131,
         "Fishing": 3,
         "Leatherworking": 118,
-        "Skinning": 185
+        "Skinning": 190
       },
       "race": "Windshaper Skyborne",
       "raids": {},
@@ -42079,7 +42090,7 @@
         },
         "Darkspear Trolls": {
           "name": "Friendly",
-          "raw": 3933,
+          "raw": 4140,
           "tier": 4
         },
         "Durotar Supply and Logistics": {
@@ -42109,7 +42120,7 @@
         },
         "Orgrimmar": {
           "name": "Friendly",
-          "raw": 6041,
+          "raw": 6247,
           "tier": 4
         },
         "Powderfuse": {
@@ -42129,12 +42140,12 @@
         },
         "Thunder Bluff": {
           "name": "Friendly",
-          "raw": 6202,
+          "raw": 7027,
           "tier": 4
         },
         "Undercity": {
           "name": "Neutral",
-          "raw": 2277,
+          "raw": 2483,
           "tier": 3
         },
         "Windshapers": {
@@ -42146,17 +42157,17 @@
       "spec": "Combat",
       "stats": {
         "critters": 51,
-        "deaths": 29,
-        "drinks": 4,
+        "deaths": 30,
+        "drinks": 6,
         "flights": 89,
         "food": 13,
-        "health_potions": 12,
-        "hearths": 25,
-        "killing_blows": 2037,
-        "mobs": 3077,
-        "quests": 218
+        "health_potions": 13,
+        "hearths": 27,
+        "killing_blows": 2101,
+        "mobs": 3229,
+        "quests": 228
       },
-      "xp": 12000
+      "xp": 14980
     },
     "eu:vlad-impalar": {
       "achievements": {
@@ -47313,6 +47324,21 @@
           "level": 50
         }
       },
+      "eu:thorandir-unberogen": {
+        "c": {
+          "name": "Thorandir",
+          "region": "eu",
+          "surname": "Unberogen"
+        },
+        "lines": [
+          "🎖️ [Erkundet Mulgore](https://www.wowhead.com/forever/de/achievement=736)",
+          "🎖️ [Erkundet Mondlichtung](https://www.wowhead.com/forever/de/achievement=855)"
+        ],
+        "snap": {
+          "class": "Paladin",
+          "level": 27
+        }
+      },
       "us:devil-latterday": {
         "c": {
           "name": "devil",
@@ -47652,6 +47678,7 @@
     "Brawler's Leather Helm": "Lederhelm des Grubenkämpfers",
     "Brawler's Leather Hood": "Lederkapuze des Grubenkämpfers",
     "Brawler's Leather Tunic": "Ledertunika des Grubenkämpfers",
+    "Brawnhide Armor": "Rüstung der inneren Kraft",
     "Breastplate of Valor": "Brustplatte der Ehre",
     "Brigade Breastplate of the Bandit": "Brigadebrustplatte des Banditen",
     "Brigade Breastplate of the Gorilla": "Brigadebrustplatte des Gorillas",
@@ -48975,6 +49002,7 @@
     "Padded Lamellar Boots": "Gefütterte Lamellenstiefel",
     "Pads of the Dread Wolf": "Polster des Schreckenwolfs",
     "Painwalker Buckler": "Rundschild des Schmerzschreiters",
+    "Palestrider Gloves": "Bleichschreiter-Handschuhe",
     "Pandemic": "Pandemie",
     "Panther Armor": "Panther-Rüstung",
     "Panther Hunter Leggings": "Pantherjäger-Gamaschen",
@@ -51646,7 +51674,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1796679640,
+  "saved_at": 1796680494,
   "weekly": {
     "baseline": {
       "eu:aldric-crowood": {
