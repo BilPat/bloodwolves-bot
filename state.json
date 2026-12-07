@@ -10889,11 +10889,11 @@
       },
       "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6841/117/139542133-avatar.jpg",
       "best_item": {
-        "id": 6461,
+        "id": 252447,
         "ilvl": null,
-        "name": "Slime-encrusted Pads",
+        "name": "Defender's Leather Hood",
         "quality": "RARE",
-        "slot": "Shoulders"
+        "slot": "Head"
       },
       "boss_kills": {
         "15027": {
@@ -10923,6 +10923,14 @@
           "name": "Defender's Leather Belt",
           "quality": "RARE"
         },
+        "252442": {
+          "name": "Totemic Leather Boots",
+          "quality": "RARE"
+        },
+        "252447": {
+          "name": "Defender's Leather Hood",
+          "quality": "RARE"
+        },
         "252501": {
           "name": "Trapper's Leather Pants",
           "quality": "RARE"
@@ -10946,19 +10954,20 @@
       },
       "ilvl": null,
       "last_explored": "Wetlands",
-      "last_login": 1796467891000,
-      "level": 25,
+      "last_login": 1796639972000,
+      "level": 26,
       "level_at": {
         "23": 1796381696,
         "24": 1796420463,
-        "25": 1796468161
+        "25": 1796468161,
+        "26": 1796640095
       },
       "professions": {
         "Cooking": 128,
         "First Aid": 88,
         "Fishing": 150,
-        "Leatherworking": 101,
-        "Skinning": 150
+        "Leatherworking": 104,
+        "Skinning": 160
       },
       "race": "Troll",
       "raids": {},
@@ -11043,12 +11052,20 @@
         ],
         "First Aid": [
           {
+            "id": 4417,
+            "name": "Anti-Venom"
+          },
+          {
             "id": 1838,
             "name": "Linen Bandage"
           },
           {
             "id": 1839,
             "name": "Heavy Linen Bandage"
+          },
+          {
+            "id": 1840,
+            "name": "Wool Bandage"
           },
           {
             "id": 52641,
@@ -11199,6 +11216,10 @@
             "name": "Trapper's Leather Pants"
           },
           {
+            "id": 55179,
+            "name": "Totemic Leather Boots"
+          },
+          {
             "id": 55195,
             "name": "Defender's Leather Armor"
           },
@@ -11235,18 +11256,27 @@
           {
             "id": 52644,
             "name": "Camp Chair"
+          },
+          {
+            "id": 57017,
+            "name": "Field Guide"
           }
         ]
       },
       "reputations": {
         "Booty Bay": {
           "name": "Neutral",
-          "raw": 2256,
+          "raw": 2468,
+          "tier": 3
+        },
+        "Darkmoon Faire": {
+          "name": "Neutral",
+          "raw": 50,
           "tier": 3
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 10250,
+          "raw": 10525,
           "tier": 5
         },
         "Durotar Supply and Logistics": {
@@ -11256,54 +11286,54 @@
         },
         "Everlook": {
           "name": "Neutral",
-          "raw": 2256,
+          "raw": 2468,
           "tier": 3
         },
         "Gadgetzan": {
           "name": "Neutral",
-          "raw": 2256,
+          "raw": 2468,
           "tier": 3
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 11970,
+          "raw": 12188,
           "tier": 5
         },
         "Powderfuse": {
           "name": "Neutral",
-          "raw": 2256,
+          "raw": 2468,
           "tier": 3
         },
         "Ratchet": {
           "name": "Friendly",
-          "raw": 4412,
+          "raw": 4837,
           "tier": 4
         },
         "Thunder Bluff": {
           "name": "Friendly",
-          "raw": 6277,
+          "raw": 6533,
           "tier": 4
         },
         "Undercity": {
           "name": "Friendly",
-          "raw": 4797,
+          "raw": 4922,
           "tier": 4
         }
       },
       "spec": "Enhancement",
       "stats": {
-        "critters": 42,
-        "deaths": 8,
+        "critters": 43,
+        "deaths": 9,
         "drinks": 2,
-        "flights": 56,
-        "food": 19,
+        "flights": 62,
+        "food": 22,
         "health_potions": 1,
-        "hearths": 19,
-        "killing_blows": 1414,
-        "mobs": 2451,
-        "quests": 209
+        "hearths": 20,
+        "killing_blows": 1539,
+        "mobs": 2625,
+        "quests": 222
       },
-      "xp": 3863
+      "xp": 63
     },
     "eu:dokhan-eisenfaust": {
       "achievements": {
@@ -40389,8 +40419,8 @@
       },
       "ilvl": 27,
       "last_explored": "Thousand Needles",
-      "last_login": 1796579344000,
-      "level": 34,
+      "last_login": 1796639601000,
+      "level": 35,
       "level_at": {
         "21": 1794866470,
         "22": 1794918057,
@@ -40405,7 +40435,8 @@
         "31": 1795521318,
         "32": 1795682529,
         "33": 1795973155,
-        "34": 1796126259
+        "34": 1796126259,
+        "35": 1796640095
       },
       "professions": {
         "Alchemy": 70,
@@ -40482,7 +40513,7 @@
       "reputations": {
         "Argent Dawn": {
           "name": "Neutral",
-          "raw": 850,
+          "raw": 950,
           "tier": 3
         },
         "Booty Bay": {
@@ -40492,7 +40523,7 @@
         },
         "Darkspear Trolls": {
           "name": "Friendly",
-          "raw": 5430,
+          "raw": 5667,
           "tier": 4
         },
         "Durotar Supply and Logistics": {
@@ -40527,7 +40558,7 @@
         },
         "Orgrimmar": {
           "name": "Friendly",
-          "raw": 6023,
+          "raw": 6111,
           "tier": 4
         },
         "Powderfuse": {
@@ -40542,30 +40573,30 @@
         },
         "Thunder Bluff": {
           "name": "Friendly",
-          "raw": 5255,
+          "raw": 5417,
           "tier": 4
         },
         "Undercity": {
           "name": "Honored",
-          "raw": 15130,
+          "raw": 15255,
           "tier": 5
         }
       },
       "spec": "Fire",
       "stats": {
-        "critters": 81,
+        "critters": 82,
         "deaths": 20,
-        "drinks": 1539,
+        "drinks": 1568,
         "flights": 35,
-        "food": 466,
-        "health_potions": 15,
-        "hearths": 37,
-        "killing_blows": 2185,
+        "food": 488,
+        "health_potions": 16,
+        "hearths": 38,
+        "killing_blows": 2245,
         "mana_potions": 26,
-        "mobs": 3712,
-        "quests": 230
+        "mobs": 3770,
+        "quests": 237
       },
-      "xp": 38920
+      "xp": 9127
     },
     "us:aeri-moonglow": {
       "achievements": {
@@ -46501,6 +46532,7 @@
     "Total waves": "Anzahl /winken",
     "Totem of Charged Flames": "Totem der Geladenen Flammen",
     "Totemic Clan Ring": "Totemikerklanring",
+    "Totemic Leather Boots": "Totemikerlederstiefel",
     "Totemic Leather Hood": "Totemikerlederkapuze",
     "Totemic Leather Tunic": "Totemikerledertunika",
     "Tough Leather Shoulderpads": "Feste Lederschulterpolster",
@@ -48410,7 +48442,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1796639335,
+  "saved_at": 1796640096,
   "weekly": {
     "baseline": {
       "eu:aldric-crowood": {
