@@ -5911,7 +5911,7 @@
       },
       "ilvl": null,
       "last_explored": "Durotar",
-      "last_login": 1796590986000,
+      "last_login": 1796628550000,
       "level": 36,
       "level_at": {
         "21": 1795806742,
@@ -5933,12 +5933,20 @@
         "Cooking": 182,
         "Enchanting": 225,
         "First Aid": 150,
-        "Herbalism": 135
+        "Herbalism": 138
       },
       "race": "Orc",
       "raids": {},
       "recipes": {
         "Cooking": [
+          {
+            "id": 8618,
+            "name": "Roast Raptor"
+          },
+          {
+            "id": 1875,
+            "name": "Curiously Tasty Omelet"
+          },
           {
             "id": 1902,
             "name": "Hot Lion Chops"
@@ -5974,6 +5982,10 @@
           {
             "id": 1545,
             "name": "Dry Pork Ribs"
+          },
+          {
+            "id": 8620,
+            "name": "Jungle Stew"
           },
           {
             "id": 3931,
@@ -6254,7 +6266,11 @@
             "name": "Herbalism"
           },
           {
-            "id": 54115,
+            "id": 2041,
+            "name": "Herbalism"
+          },
+          {
+            "id": 54116,
             "name": "Herbalism"
           },
           {
@@ -6276,12 +6292,7 @@
         },
         "Booty Bay": {
           "name": "Neutral",
-          "raw": 1283,
-          "tier": 3
-        },
-        "Darkmoon Faire": {
-          "name": "Neutral",
-          "raw": 0,
+          "raw": 1313,
           "tier": 3
         },
         "Darkspear Trolls": {
@@ -6296,12 +6307,12 @@
         },
         "Everlook": {
           "name": "Neutral",
-          "raw": 1270,
+          "raw": 1285,
           "tier": 3
         },
         "Gadgetzan": {
           "name": "Neutral",
-          "raw": 1270,
+          "raw": 1285,
           "tier": 3
         },
         "Orgrimmar": {
@@ -6311,12 +6322,12 @@
         },
         "Powderfuse": {
           "name": "Neutral",
-          "raw": 1270,
+          "raw": 1285,
           "tier": 3
         },
         "Ratchet": {
           "name": "Neutral",
-          "raw": 2428,
+          "raw": 2443,
           "tier": 3
         },
         "The Defilers": {
@@ -6344,18 +6355,18 @@
       "stats": {
         "critters": 50,
         "deaths": 60,
-        "drinks": 219,
+        "drinks": 223,
         "flights": 45,
-        "food": 168,
+        "food": 171,
         "health_potions": 25,
         "hearths": 14,
         "honorable_kills": 446,
-        "killing_blows": 3100,
+        "killing_blows": 3138,
         "mana_potions": 6,
-        "mobs": 4352,
+        "mobs": 4390,
         "quests": 233
       },
-      "xp": 1464
+      "xp": 14119
     },
     "eu:blck-jck": {
       "achievements": {
@@ -15267,6 +15278,10 @@
           "name": "Dreamweave Gloves",
           "quality": "RARE"
         },
+        "10021": {
+          "name": "Dreamweave Vest",
+          "quality": "RARE"
+        },
         "10041": {
           "name": "Dreamweave Circlet",
           "quality": "RARE"
@@ -15382,7 +15397,7 @@
       },
       "ilvl": 32,
       "last_explored": "Tirisfal Glades",
-      "last_login": 1796597285000,
+      "last_login": 1796628771000,
       "level": 47,
       "level_at": {
         "28": 1794866470,
@@ -15408,7 +15423,7 @@
       },
       "professions": {
         "Cooking": 279,
-        "Enchanting": 256,
+        "Enchanting": 265,
         "Fishing": 225,
         "Tailoring": 237
       },
@@ -15661,6 +15676,10 @@
           {
             "id": 7679,
             "name": "Enchant 2H Weapon - Greater Impact"
+          },
+          {
+            "id": 7683,
+            "name": "Enchant Bracer - Greater Stamina"
           },
           {
             "id": 7316,
@@ -44847,6 +44866,7 @@
     "Dreamer's Chestguard": "Brustschutz des Träumers",
     "Dreamweave Circlet": "Traumzwirnreif",
     "Dreamweave Gloves": "Traumzwirnhandschuhe",
+    "Dreamweave Vest": "Traumzwirnweste",
     "Dredgemire Leggings": "Gamaschen des Sumpfgräbers",
     "Driftmire Shield": "Schild des Moornebels",
     "Druid": "Druide",
@@ -44916,6 +44936,7 @@
     "Enchant Boots - Lesser Agility": "Stiefel - Geringe Beweglichkeit",
     "Enchant Boots - Lesser Stamina": "Stiefel - Geringe Ausdauer",
     "Enchant Boots - Minor Stamina": "Stiefel - Schwache Ausdauer",
+    "Enchant Bracer - Greater Stamina": "Armschiene - Große Ausdauer",
     "Enchant Bracer - Inferior Stamina": "Armschiene - Minderwertige Ausdauer",
     "Enchant Bracer - Intellect": "Armschiene - Intelligenz",
     "Enchant Bracer - Lesser Intellect": "Armschiene - Geringe Intelligenz",
@@ -48379,7 +48400,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1796628136,
+  "saved_at": 1796629334,
   "weekly": {
     "baseline": {
       "eu:aldric-crowood": {
