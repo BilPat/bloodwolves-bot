@@ -3031,7 +3031,7 @@
       },
       "ilvl": null,
       "last_explored": "Thousand Needles",
-      "last_login": 1796673444000,
+      "last_login": 1796680700000,
       "level": 33,
       "level_at": {
         "30": 1796252188,
@@ -3043,7 +3043,7 @@
         "Alchemy": 79,
         "Cooking": 4,
         "First Aid": 90,
-        "Fishing": 49,
+        "Fishing": 50,
         "Herbalism": 110
       },
       "race": "Troll",
@@ -3180,12 +3180,12 @@
         },
         "Bloodsail Buccaneers": {
           "name": "Hated",
-          "raw": -6650,
+          "raw": -7925,
           "tier": 0
         },
         "Booty Bay": {
           "name": "Neutral",
-          "raw": 2142,
+          "raw": 2393,
           "tier": 3
         },
         "Darkmoon Faire": {
@@ -3195,7 +3195,7 @@
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 12265,
+          "raw": 12365,
           "tier": 5
         },
         "Earthen Ring": {
@@ -3205,12 +3205,12 @@
         },
         "Everlook": {
           "name": "Neutral",
-          "raw": 2112,
+          "raw": 2238,
           "tier": 3
         },
         "Gadgetzan": {
           "name": "Neutral",
-          "raw": 2112,
+          "raw": 2238,
           "tier": 3
         },
         "Gelkis Clan Centaur": {
@@ -3225,46 +3225,46 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 14352,
+          "raw": 14377,
           "tier": 5
         },
         "Powderfuse": {
           "name": "Neutral",
-          "raw": 2112,
+          "raw": 2238,
           "tier": 3
         },
         "Ratchet": {
           "name": "Friendly",
-          "raw": 4095,
+          "raw": 4220,
           "tier": 4
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 10011,
+          "raw": 10036,
           "tier": 5
         },
         "Undercity": {
           "name": "Friendly",
-          "raw": 3951,
+          "raw": 3976,
           "tier": 4
         }
       },
       "spec": "Frost",
       "stats": {
         "critters": 11,
-        "deaths": 98,
+        "deaths": 99,
         "drinks": 248,
-        "flights": 121,
+        "flights": 126,
         "food": 144,
         "health_potions": 17,
-        "hearths": 51,
+        "hearths": 52,
         "honorable_kills": 1,
-        "killing_blows": 1992,
+        "killing_blows": 1996,
         "mana_potions": 6,
-        "mobs": 3812,
-        "quests": 265
+        "mobs": 3816,
+        "quests": 272
       },
-      "xp": 15678
+      "xp": 23891
     },
     "eu:aya-nazume": {
       "achievements": {
@@ -9070,6 +9070,7 @@
         "765": "Explore Badlands",
         "846": "Explore Thousand Needles",
         "847": "Explore Stonetalon Mountains",
+        "855": "Explore Moonglade",
         "857": "Explore Winterspring"
       },
       "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6841/86/12565078-avatar.jpg",
@@ -9128,7 +9129,7 @@
         },
         "6144": {
           "boss": "Shade of Eranikus",
-          "count": 1,
+          "count": 2,
           "instance": "Sunken Temple"
         },
         "63571": {
@@ -9140,6 +9141,11 @@
           "boss": "Shade of the Archmage",
           "count": 1,
           "instance": "City of Dalaran"
+        },
+        "63574": {
+          "boss": "Nanaya",
+          "count": 1,
+          "instance": "Shaper's Terrace"
         },
         "63575": {
           "boss": "Blazeroar",
@@ -9218,8 +9224,8 @@
         }
       },
       "ilvl": null,
-      "last_explored": "Badlands",
-      "last_login": 1796669166000,
+      "last_explored": "Moonglade",
+      "last_login": 1796681065000,
       "level": 60,
       "level_at": {
         "60": 1796577188
@@ -9400,6 +9406,11 @@
           "raw": 11373,
           "tier": 5
         },
+        "Cenarion Circle": {
+          "name": "Neutral",
+          "raw": 0,
+          "tier": 3
+        },
         "Darkspear Trolls": {
           "name": "Honored",
           "raw": 18630,
@@ -9457,7 +9468,7 @@
         },
         "Timbermaw Hold": {
           "name": "Unfriendly",
-          "raw": -1795,
+          "raw": -1640,
           "tier": 2
         },
         "Undercity": {
@@ -9468,17 +9479,17 @@
       },
       "spec": "Protection",
       "stats": {
-        "critters": 139,
-        "deaths": 69,
+        "critters": 150,
+        "deaths": 70,
         "drinks": 6,
-        "flights": 189,
-        "food": 329,
+        "flights": 197,
+        "food": 332,
         "health_potions": 87,
-        "hearths": 53,
+        "hearths": 54,
         "honorable_kills": 5,
-        "killing_blows": 8520,
-        "mobs": 13259,
-        "quests": 902
+        "killing_blows": 8560,
+        "mobs": 13453,
+        "quests": 906
       },
       "xp": 0
     },
@@ -10999,8 +11010,16 @@
           "name": "Defender's Leather Belt",
           "quality": "RARE"
         },
+        "252435": {
+          "name": "Totemic Leather Armor",
+          "quality": "RARE"
+        },
         "252442": {
           "name": "Totemic Leather Boots",
+          "quality": "RARE"
+        },
+        "252446": {
+          "name": "Totemic Leather Pants",
           "quality": "RARE"
         },
         "252447": {
@@ -11042,21 +11061,22 @@
       },
       "ilvl": null,
       "last_explored": "Silverpine Forest",
-      "last_login": 1796665407000,
-      "level": 27,
+      "last_login": 1796681548000,
+      "level": 28,
       "level_at": {
         "23": 1796381696,
         "24": 1796420463,
         "25": 1796468161,
         "26": 1796640095,
-        "27": 1796666112
+        "27": 1796666112,
+        "28": 1796681725
       },
       "professions": {
-        "Cooking": 128,
-        "First Aid": 91,
-        "Fishing": 150,
-        "Leatherworking": 104,
-        "Skinning": 169
+        "Cooking": 136,
+        "First Aid": 127,
+        "Fishing": 152,
+        "Leatherworking": 108,
+        "Skinning": 177
       },
       "race": "Troll",
       "raids": {},
@@ -11157,6 +11177,10 @@
             "name": "Wool Bandage"
           },
           {
+            "id": 1841,
+            "name": "Heavy Wool Bandage"
+          },
+          {
             "id": 52641,
             "name": "First Aid Kit"
           },
@@ -11167,6 +11191,18 @@
           {
             "id": 54192,
             "name": "Lesser Healing Potion"
+          },
+          {
+            "id": 54193,
+            "name": "Healing Potion"
+          },
+          {
+            "id": 55743,
+            "name": "Woolen Tourniquet"
+          },
+          {
+            "id": 55747,
+            "name": "Simple Poultice"
           }
         ],
         "Fishing": [
@@ -11225,8 +11261,16 @@
             "name": "Medium Armor Kit"
           },
           {
+            "id": 1368,
+            "name": "Toughened Leather Armor"
+          },
+          {
             "id": 1369,
             "name": "Gray Leather Boots"
+          },
+          {
+            "id": 1370,
+            "name": "Dark Leather Cloak"
           },
           {
             "id": 1708,
@@ -11247,6 +11291,10 @@
           {
             "id": 2170,
             "name": "Fine Leather Tunic"
+          },
+          {
+            "id": 2171,
+            "name": "Hillman's Leather Vest"
           },
           {
             "id": 4987,
@@ -11273,8 +11321,24 @@
             "name": "Light Leather Pants"
           },
           {
+            "id": 4996,
+            "name": "Nimble Leather Gloves"
+          },
+          {
+            "id": 5026,
+            "name": "Fletcher's Gloves"
+          },
+          {
             "id": 2172,
             "name": "Fine Leather Belt"
+          },
+          {
+            "id": 2175,
+            "name": "Dark Leather Belt"
+          },
+          {
+            "id": 2177,
+            "name": "Hillman's Shoulders"
           },
           {
             "id": 2195,
@@ -11293,6 +11357,10 @@
             "name": "Handstitched Leather Vest"
           },
           {
+            "id": 4159,
+            "name": "Dark Leather Pants"
+          },
+          {
             "id": 52647,
             "name": "Camp Tent"
           },
@@ -11301,12 +11369,20 @@
             "name": "Defender's Leather Hood"
           },
           {
+            "id": 55173,
+            "name": "Totemic Leather Pants"
+          },
+          {
             "id": 55175,
             "name": "Trapper's Leather Pants"
           },
           {
             "id": 55179,
             "name": "Totemic Leather Boots"
+          },
+          {
+            "id": 55194,
+            "name": "Totemic Leather Armor"
           },
           {
             "id": 55195,
@@ -11365,7 +11441,7 @@
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 10737,
+          "raw": 11037,
           "tier": 5
         },
         "Durotar Supply and Logistics": {
@@ -11385,7 +11461,7 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 12401,
+          "raw": 12926,
           "tier": 5
         },
         "Powderfuse": {
@@ -11400,29 +11476,29 @@
         },
         "Thunder Bluff": {
           "name": "Friendly",
-          "raw": 6746,
+          "raw": 7271,
           "tier": 4
         },
         "Undercity": {
           "name": "Friendly",
-          "raw": 6222,
+          "raw": 6447,
           "tier": 4
         }
       },
       "spec": "Enhancement",
       "stats": {
-        "critters": 52,
+        "critters": 57,
         "deaths": 10,
         "drinks": 2,
-        "flights": 66,
+        "flights": 77,
         "food": 25,
         "health_potions": 1,
-        "hearths": 22,
-        "killing_blows": 1696,
-        "mobs": 2985,
-        "quests": 242
+        "hearths": 24,
+        "killing_blows": 1837,
+        "mobs": 3183,
+        "quests": 252
       },
-      "xp": 35128
+      "xp": 8635
     },
     "eu:dokhan-eisenfaust": {
       "achievements": {
@@ -23978,7 +24054,7 @@
       },
       "ilvl": null,
       "last_explored": "Tirisfal Glades",
-      "last_login": 1796674059000,
+      "last_login": 1796680779000,
       "level": 51,
       "level_at": {
         "50": 1796649522,
@@ -23989,7 +24065,7 @@
         "Enchanting": 250,
         "First Aid": 126,
         "Fishing": 225,
-        "Tailoring": 205
+        "Tailoring": 216
       },
       "race": "Undead",
       "raids": {},
@@ -24861,7 +24937,7 @@
         },
         "Bloodsail Buccaneers": {
           "name": "Hated",
-          "raw": -19375,
+          "raw": -19875,
           "tier": 0
         },
         "Bolder'ok Clan": {
@@ -24871,7 +24947,7 @@
         },
         "Booty Bay": {
           "name": "Friendly",
-          "raw": 8141,
+          "raw": 8241,
           "tier": 4
         },
         "Darkmoon Faire": {
@@ -24881,7 +24957,7 @@
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 10687,
+          "raw": 10712,
           "tier": 5
         },
         "Durotar Supply and Logistics": {
@@ -24896,12 +24972,12 @@
         },
         "Everlook": {
           "name": "Friendly",
-          "raw": 6649,
+          "raw": 6699,
           "tier": 4
         },
         "Gadgetzan": {
           "name": "Friendly",
-          "raw": 8096,
+          "raw": 8146,
           "tier": 4
         },
         "Gelkis Clan Centaur": {
@@ -24916,27 +24992,27 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 14867,
+          "raw": 14892,
           "tier": 5
         },
         "Powderfuse": {
           "name": "Friendly",
-          "raw": 7651,
+          "raw": 7701,
           "tier": 4
         },
         "Ratchet": {
           "name": "Friendly",
-          "raw": 8505,
+          "raw": 8555,
           "tier": 4
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 11730,
+          "raw": 11755,
           "tier": 5
         },
         "Undercity": {
           "name": "Honored",
-          "raw": 19801,
+          "raw": 19901,
           "tier": 5
         }
       },
@@ -24944,18 +25020,18 @@
       "stats": {
         "critters": 34,
         "deaths": 77,
-        "drinks": 375,
-        "flights": 161,
+        "drinks": 380,
+        "flights": 162,
         "food": 336,
         "health_potions": 94,
         "hearths": 57,
         "honorable_kills": 1,
-        "killing_blows": 6361,
+        "killing_blows": 6446,
         "mana_potions": 47,
-        "mobs": 8973,
-        "quests": 642
+        "mobs": 9077,
+        "quests": 650
       },
-      "xp": 84933
+      "xp": 136262
     },
     "eu:keta-f%C3%A4se": {
       "achievements": {
@@ -47295,6 +47371,21 @@
           "level": 37
         }
       },
+      "eu:broxer-vandalson": {
+        "c": {
+          "name": "Broxer",
+          "region": "eu",
+          "surname": "Vandalson"
+        },
+        "lines": [
+          "⚔️ Erster Kill: **[Nanaya](https://www.wowhead.com/forever/de/search?q=Nanaya)** (Shaper's Terrace)",
+          "🎖️ [Erkundet Mondlichtung](https://www.wowhead.com/forever/de/achievement=855)"
+        ],
+        "snap": {
+          "class": "Warrior",
+          "level": 60
+        }
+      },
       "eu:keta-f%C3%A4se": {
         "c": {
           "name": "Keta",
@@ -47410,6 +47501,7 @@
     "Anger Management": "Aggressionskontrolle",
     "Animated Chain Necklace": "Animiertes Kettenhalsband",
     "Anticipation": "Vorahnung",
+    "Antiquated Nobleman's Tunic": "Antiquierte Adligentunika",
     "Apothecary Gloves": "Apotheker-Handschuhe",
     "Apprentice Sash": "Lehrlingsschärpe",
     "Apprentice Sorcerer's Slacks": "Beinkleider des Zauberlehrlings",
@@ -49692,8 +49784,10 @@
     "Totem of Charged Flames": "Totem der Geladenen Flammen",
     "Totemic Clan Ring": "Totemikerklanring",
     "Totemic Focus": "Totemfokus",
+    "Totemic Leather Armor": "Totemikerlederrüstung",
     "Totemic Leather Boots": "Totemikerlederstiefel",
     "Totemic Leather Hood": "Totemikerlederkapuze",
+    "Totemic Leather Pants": "Totemikerlederhose",
     "Totemic Leather Tunic": "Totemikerledertunika",
     "Tough Leather Shoulderpads": "Feste Lederschulterpolster",
     "Tough Love": "Harte Hand",
@@ -51674,7 +51768,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1796680494,
+  "saved_at": 1796681726,
   "weekly": {
     "baseline": {
       "eu:aldric-crowood": {
