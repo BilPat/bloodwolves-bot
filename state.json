@@ -9510,7 +9510,7 @@
       },
       "ilvl": 19,
       "last_explored": "Thousand Needles",
-      "last_login": 1796651305000,
+      "last_login": 1796659818000,
       "level": 36,
       "level_at": {
         "21": 1794866470,
@@ -9532,7 +9532,7 @@
       },
       "professions": {
         "Cooking": 98,
-        "First Aid": 214,
+        "First Aid": 215,
         "Fishing": 28,
         "Leatherworking": 157,
         "Skinning": 225
@@ -9984,7 +9984,7 @@
         },
         "Darkspear Trolls": {
           "name": "Friendly",
-          "raw": 7765,
+          "raw": 7908,
           "tier": 4
         },
         "Durotar Supply and Logistics": {
@@ -10009,7 +10009,7 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 10772,
+          "raw": 10972,
           "tier": 5
         },
         "Powderfuse": {
@@ -10024,30 +10024,30 @@
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 16741,
+          "raw": 16810,
           "tier": 5
         },
         "Undercity": {
           "name": "Friendly",
-          "raw": 4940,
+          "raw": 5008,
           "tier": 4
         }
       },
       "spec": "Enhancement",
       "stats": {
         "critters": 20,
-        "deaths": 18,
-        "drinks": 178,
-        "flights": 74,
+        "deaths": 22,
+        "drinks": 181,
+        "flights": 76,
         "food": 164,
-        "health_potions": 57,
-        "hearths": 45,
-        "killing_blows": 2394,
-        "mana_potions": 24,
-        "mobs": 3081,
-        "quests": 332
+        "health_potions": 60,
+        "hearths": 47,
+        "killing_blows": 2417,
+        "mana_potions": 25,
+        "mobs": 3111,
+        "quests": 341
       },
-      "xp": 23727
+      "xp": 50131
     },
     "eu:damien-thoorn": {
       "achievements": {
@@ -39290,6 +39290,7 @@
     },
     "eu:thalia-mondrabe": {
       "achievements": {
+        "61499": "Novice Warrior",
         "61502": "Novice Druid",
         "61503": "Experienced Druid",
         "62006": "Novice Shaman",
@@ -39482,7 +39483,7 @@
       },
       "ilvl": 36,
       "last_explored": "Stonetalon Mountains",
-      "last_login": 1796584118000,
+      "last_login": 1796659085000,
       "level": 48,
       "level_at": {
         "38": 1795221303,
@@ -39780,6 +39781,10 @@
           {
             "id": 5673,
             "name": "Nightscape Shoulders"
+          },
+          {
+            "id": 5679,
+            "name": "Tough Scorpid Bracers"
           },
           {
             "id": 5680,
@@ -45172,7 +45177,7 @@
       },
       "ilvl": 25,
       "last_explored": "Redridge Mountains",
-      "last_login": 1796653990000,
+      "last_login": 1796659233000,
       "level": 39,
       "level_at": {
         "28": 1794965196,
@@ -45732,12 +45737,12 @@
         },
         "Booty Bay": {
           "name": "Neutral",
-          "raw": 2218,
+          "raw": 2423,
           "tier": 3
         },
         "Brotherhood of the Horse": {
           "name": "Neutral",
-          "raw": 2011,
+          "raw": 2161,
           "tier": 3
         },
         "Darkmoon Faire": {
@@ -45752,12 +45757,12 @@
         },
         "Everlook": {
           "name": "Neutral",
-          "raw": 1795,
+          "raw": 2000,
           "tier": 3
         },
         "Gadgetzan": {
           "name": "Neutral",
-          "raw": 1895,
+          "raw": 2100,
           "tier": 3
         },
         "Gnomeregan Exiles": {
@@ -45777,12 +45782,12 @@
         },
         "Powderfuse": {
           "name": "Neutral",
-          "raw": 1795,
+          "raw": 2205,
           "tier": 3
         },
         "Ratchet": {
           "name": "Neutral",
-          "raw": 2668,
+          "raw": 2873,
           "tier": 3
         },
         "Stormwind": {
@@ -45795,18 +45800,18 @@
       "stats": {
         "critters": 90,
         "deaths": 86,
-        "drinks": 1427,
+        "drinks": 1458,
         "flights": 73,
-        "food": 251,
+        "food": 268,
         "health_potions": 57,
         "hearths": 29,
         "honorable_kills": 1,
-        "killing_blows": 2814,
+        "killing_blows": 2856,
         "mana_potions": 25,
-        "mobs": 6011,
-        "quests": 399
+        "mobs": 6052,
+        "quests": 405
       },
-      "xp": 51744
+      "xp": 75417
     }
   },
   "craft_board": {
@@ -46052,6 +46057,20 @@
         "snap": {
           "class": "Paladin",
           "level": 60
+        }
+      },
+      "eu:thalia-mondrabe": {
+        "c": {
+          "name": "Thalia",
+          "region": "eu",
+          "surname": "Mondrabe"
+        },
+        "lines": [
+          "🎖️ [Novice Warrior](https://www.wowhead.com/forever/de/achievement=61499)"
+        ],
+        "snap": {
+          "class": "Druid",
+          "level": 48
         }
       },
       "eu:vlad-impalar": {
@@ -47827,7 +47846,7 @@
     "Raincaster Drape": "Regenzauberertuch",
     "Rainstrider Leggings": "Regenschreitergamaschen",
     "Rambling Boots": "Stromer-Stiefel",
-    "Ranged": "Distanz",
+    "Ranged": "Distanzwaffe",
     "Ranged Weapon Specialization": "Distanzwaffen-Spezialisierung",
     "Ranger Wristguards of the Sorcerer": "Waldläuferhandgelenksschutz des Zauberers",
     "Rapid Killing": "Schneller Tod",
@@ -50328,7 +50347,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1796658924,
+  "saved_at": 1796660313,
   "weekly": {
     "baseline": {
       "eu:aldric-crowood": {
