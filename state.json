@@ -446,7 +446,7 @@
       },
       "ilvl": 29,
       "last_explored": "Thousand Needles",
-      "last_login": 1796688212000,
+      "last_login": 1796724435000,
       "level": 48,
       "level_at": {
         "26": 1794866470,
@@ -474,7 +474,7 @@
       "professions": {
         "Blacksmithing": 200,
         "Cooking": 12,
-        "Mining": 233
+        "Mining": 235
       },
       "race": "Undead",
       "raids": {},
@@ -869,6 +869,10 @@
             "name": "Smelt Copper"
           },
           {
+            "id": 5386,
+            "name": "Smelt Truesilver"
+          },
+          {
             "id": 5387,
             "name": "Smelt Mithril"
           },
@@ -901,7 +905,7 @@
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 9802,
+          "raw": 10002,
           "tier": 5
         },
         "Durotar Supply and Logistics": {
@@ -926,7 +930,7 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 10298,
+          "raw": 11098,
           "tier": 5
         },
         "Powderfuse": {
@@ -941,12 +945,12 @@
         },
         "Thunder Bluff": {
           "name": "Friendly",
-          "raw": 8367,
+          "raw": 8567,
           "tier": 4
         },
         "Undercity": {
           "name": "Revered",
-          "raw": 22196,
+          "raw": 22396,
           "tier": 6
         }
       },
@@ -954,18 +958,18 @@
       "stats": {
         "critters": 168,
         "deaths": 52,
-        "drinks": 218,
+        "drinks": 219,
         "flights": 109,
         "food": 15,
         "health_potions": 25,
-        "hearths": 45,
-        "honorable_kills": 15,
-        "killing_blows": 4407,
+        "hearths": 46,
+        "honorable_kills": 17,
+        "killing_blows": 4549,
         "mana_potions": 14,
-        "mobs": 10156,
-        "quests": 495
+        "mobs": 10306,
+        "quests": 507
       },
-      "xp": 36793
+      "xp": 89992
     },
     "eu:anna-graufuss": {
       "achievements": {
@@ -19253,8 +19257,8 @@
       },
       "ilvl": null,
       "last_explored": "Silverpine Forest",
-      "last_login": 1796687821000,
-      "level": 29,
+      "last_login": 1796724700000,
+      "level": 30,
       "level_at": {
         "14": 1795904001,
         "15": 1795906481,
@@ -19270,7 +19274,8 @@
         "26": 1796428519,
         "27": 1796574334,
         "28": 1796599583,
-        "29": 1796690138
+        "29": 1796690138,
+        "30": 1796724969
       },
       "professions": {
         "Blacksmithing": 108,
@@ -19435,7 +19440,7 @@
         },
         "Darkspear Trolls": {
           "name": "Friendly",
-          "raw": 6056,
+          "raw": 6181,
           "tier": 4
         },
         "Durotar Supply and Logistics": {
@@ -19460,7 +19465,7 @@
         },
         "Orgrimmar": {
           "name": "Friendly",
-          "raw": 7931,
+          "raw": 8056,
           "tier": 4
         },
         "Powderfuse": {
@@ -19475,30 +19480,30 @@
         },
         "Thunder Bluff": {
           "name": "Friendly",
-          "raw": 5540,
+          "raw": 5777,
           "tier": 4
         },
         "Undercity": {
           "name": "Honored",
-          "raw": 17640,
+          "raw": 18027,
           "tier": 5
         }
       },
       "spec": "Retribution",
       "stats": {
         "critters": 32,
-        "deaths": 18,
-        "drinks": 20,
-        "flights": 48,
-        "food": 29,
-        "health_potions": 11,
+        "deaths": 19,
+        "drinks": 21,
+        "flights": 51,
+        "food": 30,
+        "health_potions": 12,
         "hearths": 13,
-        "killing_blows": 2007,
+        "killing_blows": 2093,
         "mana_potions": 5,
-        "mobs": 3314,
-        "quests": 288
+        "mobs": 3425,
+        "quests": 293
       },
-      "xp": 20731
+      "xp": 1786
     },
     "eu:h%C3%A4uptling-blutmacht": {
       "achievements": {
@@ -48207,6 +48212,7 @@
     "Cold Snap": "Kälteeinbruch",
     "Cold Steel Gauntlets": "Kaltstahlstulpen",
     "Combat": "Kampf",
+    "Combat Cloak": "Gefechtsumhang",
     "Combustion": "Verbrennung",
     "Commander's Crest": "Wappen des Kommandanten",
     "Common": "Verbreitet",
@@ -50490,7 +50496,8 @@
         "eu:ogmar-donnerhammer",
         "eu:beast-eye",
         "eu:mimisiku-meatshield",
-        "eu:kaya-dawnspirit"
+        "eu:kaya-dawnspirit",
+        "eu:gnom-brecher"
       ],
       "40": [
         "eu:baumora-axiom",
@@ -51269,6 +51276,15 @@
       {
         "class": null,
         "guild": true,
+        "level": 50,
+        "name": "Upsi",
+        "rank": 6,
+        "region": "eu",
+        "surname": "Gepullt"
+      },
+      {
+        "class": null,
+        "guild": true,
         "level": 10,
         "name": "Lockendotter",
         "rank": 5,
@@ -51409,6 +51425,15 @@
         "rank": 5,
         "region": "eu",
         "surname": "Tirisfal"
+      },
+      {
+        "class": null,
+        "guild": true,
+        "level": 52,
+        "name": "Kellki",
+        "rank": 6,
+        "region": "eu",
+        "surname": "Höllenhorst"
       },
       {
         "class": null,
@@ -51710,6 +51735,15 @@
       {
         "class": null,
         "guild": true,
+        "level": 35,
+        "name": "Rammsie",
+        "rank": 5,
+        "region": "eu",
+        "surname": "Durchdiewand"
+      },
+      {
+        "class": null,
+        "guild": true,
         "level": 34,
         "name": "Kamah",
         "rank": 5,
@@ -51742,6 +51776,15 @@
         "rank": 6,
         "region": "eu",
         "surname": "Vane"
+      },
+      {
+        "class": null,
+        "guild": true,
+        "level": 50,
+        "name": "Gamweis",
+        "rank": 6,
+        "region": "eu",
+        "surname": "Samdschie"
       },
       {
         "class": null,
@@ -51935,7 +51978,7 @@
       {
         "class": null,
         "guild": true,
-        "level": 37,
+        "level": 38,
         "name": "Beast",
         "rank": 5,
         "region": "eu",
@@ -51980,7 +52023,7 @@
       {
         "class": null,
         "guild": true,
-        "level": 29,
+        "level": 30,
         "name": "Gnom",
         "rank": 5,
         "region": "eu",
@@ -52025,7 +52068,7 @@
       {
         "class": null,
         "guild": true,
-        "level": 19,
+        "level": 20,
         "name": "Mendias",
         "rank": 5,
         "region": "eu",
@@ -52048,49 +52091,13 @@
         "rank": 6,
         "region": "eu",
         "surname": "Sturmbrecher"
-      },
-      {
-        "class": null,
-        "guild": true,
-        "level": 35,
-        "name": "Rammsie",
-        "rank": 5,
-        "region": "eu",
-        "surname": "Durchdiewand"
-      },
-      {
-        "class": null,
-        "guild": true,
-        "level": 51,
-        "name": "Kellki",
-        "rank": 6,
-        "region": "eu",
-        "surname": "Höllenhorst"
-      },
-      {
-        "class": null,
-        "guild": true,
-        "level": 50,
-        "name": "Upsi",
-        "rank": 6,
-        "region": "eu",
-        "surname": "Gepullt"
-      },
-      {
-        "class": null,
-        "guild": true,
-        "level": 50,
-        "name": "Gamweis",
-        "rank": 6,
-        "region": "eu",
-        "surname": "Samdschie"
       }
     ],
     "message_ids": [
       "1572047649069207714"
     ]
   },
-  "saved_at": 1796723771,
+  "saved_at": 1796724970,
   "weekly": {
     "baseline": {
       "eu:aldric-crowood": {
