@@ -9141,6 +9141,7 @@
         "61499": "Novice Warrior",
         "61500": "Experienced Warrior",
         "61501": "Master Warrior",
+        "62356": "Explore Mount Hyjal",
         "728": "Explore Durotar",
         "750": "Explore The Barrens",
         "765": "Explore Badlands",
@@ -9286,6 +9287,10 @@
           "name": "Bloodsport Band",
           "quality": "RARE"
         },
+        "275736": {
+          "name": "Horn of Ve'han",
+          "quality": "RARE"
+        },
         "276740": {
           "name": "Sentimental Locket",
           "quality": "RARE"
@@ -9300,8 +9305,8 @@
         }
       },
       "ilvl": null,
-      "last_explored": "Moonglade",
-      "last_login": 1796681065000,
+      "last_explored": "Mount Hyjal",
+      "last_login": 1796765022000,
       "level": 60,
       "level_at": {
         "60": 1796577188
@@ -9459,7 +9464,7 @@
       "reputations": {
         "Argent Dawn": {
           "name": "Neutral",
-          "raw": 640,
+          "raw": 675,
           "tier": 3
         },
         "Barkskin Burrow": {
@@ -9483,6 +9488,11 @@
           "tier": 5
         },
         "Cenarion Circle": {
+          "name": "Neutral",
+          "raw": 150,
+          "tier": 3
+        },
+        "Darkmoon Faire": {
           "name": "Neutral",
           "raw": 0,
           "tier": 3
@@ -9517,6 +9527,11 @@
           "raw": 2420,
           "tier": 3
         },
+        "Guardians of Hyjal": {
+          "name": "Neutral",
+          "raw": 650,
+          "tier": 3
+        },
         "Magram Clan Centaur": {
           "name": "Unfriendly",
           "raw": -100,
@@ -9537,6 +9552,11 @@
           "raw": 11555,
           "tier": 5
         },
+        "Shen'dralar": {
+          "name": "Neutral",
+          "raw": 0,
+          "tier": 3
+        },
         "Thunder Bluff": {
           "name": "Honored",
           "raw": 17081,
@@ -9555,17 +9575,17 @@
       },
       "spec": "Protection",
       "stats": {
-        "critters": 150,
-        "deaths": 70,
+        "critters": 152,
+        "deaths": 74,
         "drinks": 6,
-        "flights": 197,
-        "food": 332,
-        "health_potions": 87,
-        "hearths": 54,
+        "flights": 201,
+        "food": 342,
+        "health_potions": 88,
+        "hearths": 57,
         "honorable_kills": 5,
-        "killing_blows": 8560,
-        "mobs": 13453,
-        "quests": 906
+        "killing_blows": 8651,
+        "mobs": 13811,
+        "quests": 933
       },
       "xp": 0
     },
@@ -41633,6 +41653,10 @@
           "name": "Stalker's Mail Shoulders",
           "quality": "RARE"
         },
+        "252584": {
+          "name": "Stalker's Mail Gauntlets",
+          "quality": "RARE"
+        },
         "277254": {
           "name": "Truthseeker's Bow",
           "quality": "RARE"
@@ -41640,7 +41664,7 @@
       },
       "ilvl": null,
       "last_explored": "Swamp of Sorrows",
-      "last_login": 1796760739000,
+      "last_login": 1796765038000,
       "level": 51,
       "level_at": {
         "50": 1796663720,
@@ -42024,6 +42048,10 @@
             "name": "Camp Tent"
           },
           {
+            "id": 55050,
+            "name": "Stalker's Mail Gauntlets"
+          },
+          {
             "id": 55068,
             "name": "Stalker's Mail Shoulders"
           },
@@ -42223,16 +42251,16 @@
         "critters": 26,
         "deaths": 83,
         "drinks": 364,
-        "flights": 304,
+        "flights": 309,
         "food": 318,
         "health_potions": 56,
         "hearths": 41,
         "killing_blows": 7744,
         "mana_potions": 17,
         "mobs": 8879,
-        "quests": 577
+        "quests": 580
       },
-      "xp": 67000
+      "xp": 72800
     },
     "eu:viego-heigari": {
       "achievements": {
@@ -47881,7 +47909,22 @@
     ]
   },
   "daily_digest": {
-    "items": {},
+    "items": {
+      "eu:broxer-vandalson": {
+        "c": {
+          "name": "Broxer",
+          "region": "eu",
+          "surname": "Vandalson"
+        },
+        "lines": [
+          "🎖️ [Erkundet Mount Hyjal](https://www.wowhead.com/forever/de/achievement=62356)"
+        ],
+        "snap": {
+          "class": "Warrior",
+          "level": 60
+        }
+      }
+    },
     "last": "2026-12-08"
   },
   "de_names": {
@@ -50141,6 +50184,7 @@
     "Staff of Orgrimmar": "Stab von Orgrimmar",
     "Staff of Westfall": "Stab von Westfall",
     "Stalker's Mail Boots": "Panzerstiefel des Pirschers",
+    "Stalker's Mail Gauntlets": "Panzerstulpen des Pirschers",
     "Stalker's Mail Shoulders": "Panzerschultern des Pirschers",
     "Stalking Pants": "Pirsch-Hose",
     "Stamina": "Ausdauer",
@@ -52283,7 +52327,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1796764510,
+  "saved_at": 1796765173,
   "weekly": {
     "baseline": {
       "eu:aldric-crowood": {
