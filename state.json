@@ -22689,6 +22689,7 @@
         "62018": "Journeyman Enchanter",
         "62021": "Journeyman Engineer",
         "62024": "Journeyman Leatherworker",
+        "62028": "Journeyman Tailor",
         "62031": "Novice Spelunker",
         "728": "Explore Durotar",
         "736": "Explore Mulgore",
@@ -22809,8 +22810,8 @@
       },
       "ilvl": 22,
       "last_explored": "Thousand Needles",
-      "last_login": 1796503302000,
-      "level": 34,
+      "last_login": 1796751130000,
+      "level": 35,
       "level_at": {
         "28": 1794866470,
         "29": 1795007756,
@@ -22818,14 +22819,15 @@
         "31": 1795371435,
         "32": 1795624353,
         "33": 1796296819,
-        "34": 1796471697
+        "34": 1796471697,
+        "35": 1796751650
       },
       "professions": {
         "Blacksmithing": 129,
         "Cooking": 123,
         "First Aid": 90,
-        "Fishing": 141,
-        "Mining": 129
+        "Fishing": 148,
+        "Mining": 142
       },
       "race": "Undead",
       "raids": {},
@@ -23064,6 +23066,10 @@
             "name": "Sterling Silver Boots"
           },
           {
+            "id": 54711,
+            "name": "Guard's Chain Helm"
+          },
+          {
             "id": 54713,
             "name": "Acolyte's Chain Helm"
           },
@@ -23084,6 +23090,10 @@
           {
             "id": 1901,
             "name": "Big Bear Steak"
+          },
+          {
+            "id": 13344,
+            "name": "Smoked Sagefish"
           },
           {
             "id": 1535,
@@ -23253,7 +23263,7 @@
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 9600,
+          "raw": 9856,
           "tier": 5
         },
         "Durotar Supply and Logistics": {
@@ -23278,7 +23288,7 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 12525,
+          "raw": 12725,
           "tier": 5
         },
         "Powderfuse": {
@@ -23292,32 +23302,32 @@
           "tier": 4
         },
         "Thunder Bluff": {
-          "name": "Friendly",
-          "raw": 8916,
-          "tier": 4
+          "name": "Honored",
+          "raw": 9097,
+          "tier": 5
         },
         "Undercity": {
           "name": "Honored",
-          "raw": 10623,
+          "raw": 11255,
           "tier": 5
         }
       },
       "spec": "Protection",
       "stats": {
-        "critters": 61,
+        "critters": 68,
         "deaths": 14,
-        "drinks": 33,
-        "flights": 69,
+        "drinks": 47,
+        "flights": 73,
         "food": 94,
-        "health_potions": 34,
-        "hearths": 41,
+        "health_potions": 35,
+        "hearths": 43,
         "honorable_kills": 1,
-        "killing_blows": 3352,
-        "mana_potions": 2,
-        "mobs": 5626,
-        "quests": 286
+        "killing_blows": 3574,
+        "mana_potions": 4,
+        "mobs": 5982,
+        "quests": 297
       },
-      "xp": 31326
+      "xp": 41571
     },
     "eu:kaya-dawnspirit": {
       "achievements": {
@@ -24174,6 +24184,10 @@
           "name": "Magister Cowl",
           "quality": "RARE"
         },
+        "274998": {
+          "name": "Shadowlight Athame",
+          "quality": "RARE"
+        },
         "275043": {
           "name": "Bloodmaster's Ring",
           "quality": "RARE"
@@ -24201,7 +24215,7 @@
       },
       "ilvl": null,
       "last_explored": "Tirisfal Glades",
-      "last_login": 1796744667000,
+      "last_login": 1796751303000,
       "level": 53,
       "level_at": {
         "50": 1796649522,
@@ -25109,7 +25123,7 @@
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 11431,
+          "raw": 11567,
           "tier": 5
         },
         "Durotar Supply and Logistics": {
@@ -25144,7 +25158,7 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 16961,
+          "raw": 17412,
           "tier": 5
         },
         "Powderfuse": {
@@ -25159,31 +25173,36 @@
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 12417,
+          "raw": 12535,
           "tier": 5
+        },
+        "Timbermaw Hold": {
+          "name": "Hostile",
+          "raw": -3175,
+          "tier": 1
         },
         "Undercity": {
           "name": "Honored",
-          "raw": 20663,
+          "raw": 20781,
           "tier": 5
         }
       },
       "spec": "Affliction",
       "stats": {
         "critters": 34,
-        "deaths": 80,
-        "drinks": 400,
-        "flights": 172,
-        "food": 340,
-        "health_potions": 98,
-        "hearths": 61,
+        "deaths": 81,
+        "drinks": 410,
+        "flights": 177,
+        "food": 346,
+        "health_potions": 100,
+        "hearths": 62,
         "honorable_kills": 1,
-        "killing_blows": 6643,
+        "killing_blows": 6682,
         "mana_potions": 48,
-        "mobs": 9342,
-        "quests": 688
+        "mobs": 9380,
+        "quests": 704
       },
-      "xp": 41265
+      "xp": 111133
     },
     "eu:keta-f%C3%A4se": {
       "achievements": {
@@ -47823,6 +47842,21 @@
           "level": 36
         }
       },
+      "eu:kamah-suhtrah": {
+        "c": {
+          "name": "Kamah",
+          "region": "eu",
+          "surname": "Suhtrah"
+        },
+        "lines": [
+          "🤝 **Wohlwollend** bei Donnerfels",
+          "🎖️ [Journeyman Tailor](https://www.wowhead.com/forever/de/achievement=62028)"
+        ],
+        "snap": {
+          "class": "Paladin",
+          "level": 35
+        }
+      },
       "eu:kaya-dawnspirit": {
         "c": {
           "name": "Kaya",
@@ -49514,6 +49548,7 @@
     "Magistrate's Pantaloons": "Pantalons des Magistrats",
     "Magram Clan Centaur": "Magramklan",
     "Mail": "Schwere Rüstung",
+    "Mail Combat Boots": "Gepanzerte Gefechtsstiefel",
     "Main Hand": "Waffenhand",
     "Makeshift Belt": "Behelfsmäßiger Gürtel",
     "Makeshift Stormcaller": "Behelfsmäßiger Sturmrufer",
@@ -49793,6 +49828,7 @@
     "Purified Ring": "Geläuterter Ring",
     "Purifying Power": "Reinigende Macht",
     "Pursuit of Justice": "Streben nach Gerechtigkeit",
+    "Pyrestone Orb": "Pyrosteinkugel",
     "Pyrewood Signet Ring": "Siegelring von Pyrewood",
     "Pyroblast": "Pyroschlag",
     "Quagmire Galoshes": "Morastgaloschen",
@@ -52401,7 +52437,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1796750808,
+  "saved_at": 1796751652,
   "weekly": {
     "baseline": {
       "eu:aldric-crowood": {
