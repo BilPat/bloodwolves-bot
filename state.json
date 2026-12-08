@@ -5075,7 +5075,7 @@
       },
       "ilvl": 50,
       "last_explored": "Thousand Needles",
-      "last_login": 1796740609000,
+      "last_login": 1796747568000,
       "level": 60,
       "level_at": {
         "38": 1794866470,
@@ -5100,7 +5100,7 @@
         "Cooking": 193,
         "First Aid": 1,
         "Fishing": 30,
-        "Leatherworking": 251,
+        "Leatherworking": 295,
         "Skinning": 300
       },
       "race": "Windshaper Skyborne",
@@ -5282,6 +5282,10 @@
             "name": "Cured Rugged Hide"
           },
           {
+            "id": 10778,
+            "name": "Runic Leather Belt"
+          },
+          {
             "id": 12196,
             "name": "Rugged Leather"
           },
@@ -5340,6 +5344,10 @@
           {
             "id": 10757,
             "name": "Rugged Armor Kit"
+          },
+          {
+            "id": 10801,
+            "name": "Runic Leather Pants"
           },
           {
             "id": 2162,
@@ -5594,6 +5602,10 @@
             "name": "Forceful Rugged Armor Kit"
           },
           {
+            "id": 55041,
+            "name": "Charged Scorpid Bracers"
+          },
+          {
             "id": 55072,
             "name": "Stalker's Mail Boots"
           },
@@ -5819,7 +5831,7 @@
         "killing_blows": 5004,
         "mana_potions": 58,
         "mobs": 28202,
-        "quests": 626
+        "quests": 625
       },
       "xp": 0
     },
@@ -9599,6 +9611,10 @@
           "name": "Faerie Dragon's Skin",
           "quality": "RARE"
         },
+        "3456": {
+          "name": "Dog Whistle",
+          "quality": "RARE"
+        },
         "4253": {
           "name": "Toughened Leather Gloves",
           "quality": "RARE"
@@ -9606,12 +9622,16 @@
         "6472": {
           "name": "Stinging Viper",
           "quality": "RARE"
+        },
+        "7686": {
+          "name": "Ironspine's Eye",
+          "quality": "RARE"
         }
       },
       "ilvl": 19,
       "last_explored": "Thousand Needles",
-      "last_login": 1796740550000,
-      "level": 36,
+      "last_login": 1796748023000,
+      "level": 37,
       "level_at": {
         "21": 1794866470,
         "22": 1794947955,
@@ -9628,7 +9648,8 @@
         "33": 1796225715,
         "34": 1796240786,
         "35": 1796562806,
-        "36": 1796643623
+        "36": 1796643623,
+        "37": 1796748216
       },
       "professions": {
         "Cooking": 150,
@@ -10090,17 +10111,17 @@
       "reputations": {
         "Bloodsail Buccaneers": {
           "name": "Hated",
-          "raw": -9375,
+          "raw": -9875,
           "tier": 0
         },
         "Booty Bay": {
           "name": "Friendly",
-          "raw": 3402,
+          "raw": 3502,
           "tier": 4
         },
         "Darkspear Trolls": {
           "name": "Friendly",
-          "raw": 8027,
+          "raw": 8265,
           "tier": 4
         },
         "Durotar Supply and Logistics": {
@@ -10115,55 +10136,55 @@
         },
         "Everlook": {
           "name": "Friendly",
-          "raw": 3027,
+          "raw": 3077,
           "tier": 4
         },
         "Gadgetzan": {
           "name": "Friendly",
-          "raw": 3027,
+          "raw": 3077,
           "tier": 4
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 11072,
+          "raw": 11272,
           "tier": 5
         },
         "Powderfuse": {
           "name": "Friendly",
-          "raw": 3027,
+          "raw": 3077,
           "tier": 4
         },
         "Ratchet": {
           "name": "Friendly",
-          "raw": 5179,
+          "raw": 5229,
           "tier": 4
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 16853,
+          "raw": 16941,
           "tier": 5
         },
         "Undercity": {
           "name": "Friendly",
-          "raw": 5052,
+          "raw": 5140,
           "tier": 4
         }
       },
       "spec": "Enhancement",
       "stats": {
-        "critters": 20,
-        "deaths": 22,
-        "drinks": 182,
-        "flights": 76,
-        "food": 165,
-        "health_potions": 60,
+        "critters": 30,
+        "deaths": 23,
+        "drinks": 189,
+        "flights": 79,
+        "food": 169,
+        "health_potions": 62,
         "hearths": 47,
-        "killing_blows": 2434,
-        "mana_potions": 27,
-        "mobs": 3128,
-        "quests": 342
+        "killing_blows": 2523,
+        "mana_potions": 29,
+        "mobs": 3306,
+        "quests": 347
       },
-      "xp": 61669
+      "xp": 12575
     },
     "eu:damien-thoorn": {
       "achievements": {
@@ -42755,8 +42776,8 @@
       },
       "ilvl": 37,
       "last_explored": "Moonglade",
-      "last_login": 1796655993000,
-      "level": 55,
+      "last_login": 1796747742000,
+      "level": 56,
       "level_at": {
         "35": 1794866470,
         "36": 1794909306,
@@ -42775,14 +42796,15 @@
         "51": 1795915030,
         "52": 1796115610,
         "53": 1796322147,
-        "55": 1796435031
+        "55": 1796435031,
+        "56": 1796748216
       },
       "professions": {
         "Blacksmithing": 212,
         "Cooking": 300,
         "First Aid": 62,
         "Fishing": 163,
-        "Mining": 284
+        "Mining": 285
       },
       "race": "Undead",
       "raids": {},
@@ -43264,7 +43286,7 @@
         },
         "Booty Bay": {
           "name": "Friendly",
-          "raw": 4142,
+          "raw": 4217,
           "tier": 4
         },
         "Cenarion Circle": {
@@ -43294,7 +43316,7 @@
         },
         "Everlook": {
           "name": "Friendly",
-          "raw": 3437,
+          "raw": 3512,
           "tier": 4
         },
         "Frostwolf Clan": {
@@ -43304,7 +43326,7 @@
         },
         "Gadgetzan": {
           "name": "Friendly",
-          "raw": 3632,
+          "raw": 3782,
           "tier": 4
         },
         "Gelkis Clan Centaur": {
@@ -43324,12 +43346,12 @@
         },
         "Powderfuse": {
           "name": "Friendly",
-          "raw": 4475,
+          "raw": 4550,
           "tier": 4
         },
         "Ratchet": {
           "name": "Friendly",
-          "raw": 3887,
+          "raw": 3962,
           "tier": 4
         },
         "Thorium Brotherhood": {
@@ -43358,16 +43380,16 @@
         "critters": 142,
         "deaths": 75,
         "drinks": 59,
-        "flights": 172,
+        "flights": 175,
         "food": 113,
-        "health_potions": 59,
-        "hearths": 66,
-        "killing_blows": 5193,
+        "health_potions": 60,
+        "hearths": 67,
+        "killing_blows": 5216,
         "mana_potions": 6,
-        "mobs": 11854,
-        "quests": 689
+        "mobs": 11879,
+        "quests": 690
       },
-      "xp": 171263
+      "xp": 11044
     },
     "eu:yun-ary": {
       "achievements": {
@@ -49351,6 +49373,7 @@
     "Ironaya's Bracers of the Knight": "Ironayas Armschienen des Ritters",
     "Ironhide Legguards of the Physician": "Eisenhautbeinschützer des Heilers",
     "Ironpatch Blade": "Verzahnte Klinge",
+    "Ironspine's Eye": "Eisenrückenauge",
     "Irradiated Shield": "Bestrahlter Schild",
     "Items disenchanted": "Entzauberte Gegenstände",
     "Ivory Band of the Tiger": "Elfenbeinband des Tigers",
@@ -52370,7 +52393,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1796747406,
+  "saved_at": 1796748218,
   "weekly": {
     "baseline": {
       "eu:aldric-crowood": {
