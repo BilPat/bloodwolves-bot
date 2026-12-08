@@ -2789,6 +2789,10 @@
           "name": "Bloodied Chestwraps",
           "quality": "RARE"
         },
+        "273030": {
+          "name": "Ring of Power Regulation",
+          "quality": "RARE"
+        },
         "285328": {
           "name": "Taurenbane's Family Cleaver",
           "quality": "RARE"
@@ -2816,7 +2820,7 @@
       },
       "ilvl": 22,
       "last_explored": "Thousand Needles",
-      "last_login": 1796673332000,
+      "last_login": 1796755996000,
       "level": 30,
       "level_at": {
         "23": 1794866470,
@@ -2829,6 +2833,7 @@
       },
       "professions": {
         "Alchemy": 165,
+        "Cooking": 1,
         "Fishing": 18,
         "Herbalism": 134
       },
@@ -2909,6 +2914,24 @@
             "name": "Elixir of Minor Force"
           }
         ],
+        "Cooking": [
+          {
+            "id": 1535,
+            "name": "Charred Wolf Meat"
+          },
+          {
+            "id": 1537,
+            "name": "Roasted Boar Meat"
+          },
+          {
+            "id": 4786,
+            "name": "Herb Baked Egg"
+          },
+          {
+            "id": 52640,
+            "name": "Basic Campfire"
+          }
+        ],
         "Fishing": [
           {
             "id": 4344,
@@ -2943,7 +2966,7 @@
         },
         "Darkspear Trolls": {
           "name": "Friendly",
-          "raw": 8072,
+          "raw": 8135,
           "tier": 4
         },
         "Earthen Ring": {
@@ -2963,7 +2986,7 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 10335,
+          "raw": 10397,
           "tier": 5
         },
         "Powderfuse": {
@@ -2978,12 +3001,12 @@
         },
         "Thunder Bluff": {
           "name": "Friendly",
-          "raw": 8081,
+          "raw": 8143,
           "tier": 4
         },
         "Undercity": {
           "name": "Friendly",
-          "raw": 6185,
+          "raw": 6435,
           "tier": 4
         }
       },
@@ -2991,17 +3014,17 @@
       "stats": {
         "critters": 37,
         "deaths": 29,
-        "drinks": 20,
-        "flights": 61,
-        "food": 11,
+        "drinks": 21,
+        "flights": 62,
+        "food": 14,
         "health_potions": 8,
         "hearths": 29,
-        "killing_blows": 1505,
-        "mana_potions": 30,
-        "mobs": 2849,
-        "quests": 195
+        "killing_blows": 1531,
+        "mana_potions": 31,
+        "mobs": 2874,
+        "quests": 198
       },
-      "xp": 25865
+      "xp": 40677
     },
     "eu:at-ze": {
       "achievements": {
@@ -18338,7 +18361,7 @@
       },
       "ilvl": 43,
       "last_explored": "Moonglade",
-      "last_login": 1796673162000,
+      "last_login": 1796755336000,
       "level": 49,
       "level_at": {
         "40": 1794866470,
@@ -47841,6 +47864,20 @@
           "level": 48
         }
       },
+      "eu:aru-tai": {
+        "c": {
+          "name": "Aru",
+          "region": "eu",
+          "surname": "Tai"
+        },
+        "lines": [
+          "📜 Neuer Beruf: **Kochkunst**"
+        ],
+        "snap": {
+          "class": "Shaman",
+          "level": 30
+        }
+      },
       "eu:baumora-axiom": {
         "c": {
           "name": "Baumora",
@@ -50026,6 +50063,7 @@
     "Rigid Shoulders of Stamina": "Starre Schultern der Ausdauer",
     "Ring 1": "Ring 2",
     "Ring of Iron Will": "Ring des eisernen Willens",
+    "Ring of Power Regulation": "Ring der Machtregulierung",
     "Ring of Pure Silver": "Ring aus reinem Silber",
     "Ring of Scorn": "Ring der Verachtung",
     "Ring of Subtlety": "Ring des Feingefühls",
@@ -52522,7 +52560,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1796755289,
+  "saved_at": 1796756180,
   "weekly": {
     "baseline": {
       "eu:aldric-crowood": {
