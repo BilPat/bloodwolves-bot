@@ -6881,8 +6881,8 @@
       },
       "ilvl": 27,
       "last_explored": "Thousand Needles",
-      "last_login": 1796601950000,
-      "level": 42,
+      "last_login": 1796770857000,
+      "level": 43,
       "level_at": {
         "25": 1794884198,
         "26": 1794959691,
@@ -6898,7 +6898,8 @@
         "39": 1796258907,
         "40": 1796345759,
         "41": 1796524881,
-        "42": 1796603891
+        "42": 1796603891,
+        "43": 1796771678
       },
       "professions": {
         "Cooking": 150,
@@ -7449,17 +7450,17 @@
         },
         "Bloodsail Buccaneers": {
           "name": "Hated",
-          "raw": -8250,
+          "raw": -10000,
           "tier": 0
         },
         "Booty Bay": {
           "name": "Neutral",
-          "raw": 1756,
+          "raw": 2236,
           "tier": 3
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 9081,
+          "raw": 9231,
           "tier": 5
         },
         "Durotar Supply and Logistics": {
@@ -7474,56 +7475,56 @@
         },
         "Everlook": {
           "name": "Neutral",
-          "raw": 1531,
+          "raw": 1771,
           "tier": 3
         },
         "Gadgetzan": {
           "name": "Neutral",
-          "raw": 1544,
+          "raw": 1784,
           "tier": 3
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 9757,
+          "raw": 9982,
           "tier": 5
         },
         "Powderfuse": {
           "name": "Neutral",
-          "raw": 1481,
+          "raw": 1721,
           "tier": 3
         },
         "Ratchet": {
           "name": "Neutral",
-          "raw": 2075,
+          "raw": 2315,
           "tier": 3
         },
         "Thunder Bluff": {
           "name": "Friendly",
-          "raw": 8227,
+          "raw": 8302,
           "tier": 4
         },
         "Undercity": {
           "name": "Honored",
-          "raw": 20531,
+          "raw": 20606,
           "tier": 5
         }
       },
       "spec": "Holy",
       "stats": {
         "critters": 141,
-        "deaths": 114,
-        "drinks": 168,
-        "flights": 70,
-        "food": 105,
+        "deaths": 116,
+        "drinks": 172,
+        "flights": 71,
+        "food": 107,
         "health_potions": 27,
-        "hearths": 57,
+        "hearths": 58,
         "honorable_kills": 7,
-        "killing_blows": 2209,
+        "killing_blows": 2332,
         "mana_potions": 25,
-        "mobs": 8189,
-        "quests": 356
+        "mobs": 8361,
+        "quests": 364
       },
-      "xp": 60642
+      "xp": 13438
     },
     "eu:bloodkaiser-nachtj%C3%A4ger": {
       "achievements": {
@@ -11282,6 +11283,7 @@
         "62006": "Novice Shaman",
         "62024": "Journeyman Leatherworker",
         "728": "Explore Durotar",
+        "750": "Explore The Barrens",
         "769": "Explore Silverpine Forest",
         "776": "Explore Elwynn Forest",
         "778": "Explore Duskwood",
@@ -11368,6 +11370,10 @@
           "name": "Arced War Axe",
           "quality": "RARE"
         },
+        "4253": {
+          "name": "Toughened Leather Gloves",
+          "quality": "RARE"
+        },
         "5183": {
           "name": "Pulsating Hydra Heart",
           "quality": "RARE"
@@ -11386,23 +11392,24 @@
         }
       },
       "ilvl": null,
-      "last_explored": "Silverpine Forest",
-      "last_login": 1796757312000,
-      "level": 28,
+      "last_explored": "The Barrens",
+      "last_login": 1796771606000,
+      "level": 29,
       "level_at": {
         "23": 1796381696,
         "24": 1796420463,
         "25": 1796468161,
         "26": 1796640095,
         "27": 1796666112,
-        "28": 1796681725
+        "28": 1796681725,
+        "29": 1796771678
       },
       "professions": {
-        "Cooking": 145,
+        "Cooking": 166,
         "First Aid": 127,
-        "Fishing": 152,
-        "Leatherworking": 120,
-        "Skinning": 191
+        "Fishing": 168,
+        "Leatherworking": 132,
+        "Skinning": 200
       },
       "race": "Troll",
       "raids": {},
@@ -11411,6 +11418,10 @@
           {
             "id": 8616,
             "name": "Crispy Bat Wing"
+          },
+          {
+            "id": 1902,
+            "name": "Hot Lion Chops"
           },
           {
             "id": 13344,
@@ -11451,6 +11462,10 @@
           {
             "id": 3930,
             "name": "Strider Stew"
+          },
+          {
+            "id": 3931,
+            "name": "Dig Rat Stew"
           },
           {
             "id": 3932,
@@ -11639,6 +11654,10 @@
             "name": "Embossed Leather Pants"
           },
           {
+            "id": 2168,
+            "name": "Hillman's Cloak"
+          },
+          {
             "id": 2170,
             "name": "Fine Leather Tunic"
           },
@@ -11683,8 +11702,20 @@
             "name": "Earthen Leather Shoulders"
           },
           {
+            "id": 5047,
+            "name": "Heavy Quiver"
+          },
+          {
+            "id": 5048,
+            "name": "Heavy Leather Ammo Pouch"
+          },
+          {
             "id": 2172,
             "name": "Fine Leather Belt"
+          },
+          {
+            "id": 2173,
+            "name": "Hillman's Leather Gloves"
           },
           {
             "id": 2175,
@@ -11695,6 +11726,10 @@
             "name": "Hillman's Shoulders"
           },
           {
+            "id": 2179,
+            "name": "Toughened Leather Gloves"
+          },
+          {
             "id": 2195,
             "name": "Cured Light Hide"
           },
@@ -11703,8 +11738,20 @@
             "name": "Cured Medium Hide"
           },
           {
+            "id": 2197,
+            "name": "Cured Heavy Hide"
+          },
+          {
+            "id": 2199,
+            "name": "Heavy Armor Kit"
+          },
+          {
             "id": 11756,
             "name": "Medium Leather"
+          },
+          {
+            "id": 11757,
+            "name": "Heavy Leather"
           },
           {
             "id": 4156,
@@ -11769,7 +11816,7 @@
         ],
         "Skinning": [
           {
-            "id": 4768,
+            "id": 5746,
             "name": "Skinning"
           },
           {
@@ -11795,7 +11842,7 @@
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 11068,
+          "raw": 11375,
           "tier": 5
         },
         "Durotar Supply and Logistics": {
@@ -11815,7 +11862,7 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 12957,
+          "raw": 13657,
           "tier": 5
         },
         "Powderfuse": {
@@ -11830,29 +11877,29 @@
         },
         "Thunder Bluff": {
           "name": "Friendly",
-          "raw": 7377,
+          "raw": 8033,
           "tier": 4
         },
         "Undercity": {
           "name": "Friendly",
-          "raw": 6497,
+          "raw": 7028,
           "tier": 4
         }
       },
       "spec": "Enhancement",
       "stats": {
-        "critters": 57,
+        "critters": 67,
         "deaths": 12,
-        "drinks": 3,
-        "flights": 84,
-        "food": 27,
+        "drinks": 5,
+        "flights": 94,
+        "food": 33,
         "health_potions": 1,
-        "hearths": 24,
-        "killing_blows": 1924,
-        "mobs": 3267,
-        "quests": 259
+        "hearths": 26,
+        "killing_blows": 2064,
+        "mobs": 3439,
+        "quests": 279
       },
-      "xp": 38595
+      "xp": 42447
     },
     "eu:dokhan-eisenfaust": {
       "achievements": {
@@ -45616,7 +45663,7 @@
       "gear": {},
       "ilvl": null,
       "last_explored": "Durotar",
-      "last_login": 1796513528000,
+      "last_login": 1796770617000,
       "level": 15,
       "level_at": {
         "15": 1796521367
@@ -45625,7 +45672,7 @@
         "Cooking": 1,
         "Fishing": 1,
         "Leatherworking": 40,
-        "Skinning": 92
+        "Skinning": 99
       },
       "race": "Windshaper Skyborne",
       "raids": {},
@@ -45708,6 +45755,10 @@
             "name": "Cured Light Hide"
           },
           {
+            "id": 3343,
+            "name": "Kodo Hide Bag"
+          },
+          {
             "id": 4156,
             "name": "Handstitched Leather Vest"
           },
@@ -45744,14 +45795,9 @@
         ]
       },
       "reputations": {
-        "Darkmoon Faire": {
-          "name": "Neutral",
-          "raw": 0,
-          "tier": 3
-        },
         "Darkspear Trolls": {
           "name": "Neutral",
-          "raw": 2162,
+          "raw": 2725,
           "tier": 3
         },
         "Nightclaw Druids": {
@@ -45761,22 +45807,22 @@
         },
         "Orgrimmar": {
           "name": "Neutral",
-          "raw": 2200,
+          "raw": 2875,
           "tier": 3
         },
         "Ratchet": {
           "name": "Neutral",
-          "raw": 600,
+          "raw": 900,
           "tier": 3
         },
         "Thunder Bluff": {
           "name": "Friendly",
-          "raw": 3312,
+          "raw": 3350,
           "tier": 4
         },
         "Undercity": {
           "name": "Neutral",
-          "raw": 562,
+          "raw": 600,
           "tier": 3
         },
         "Windshapers": {
@@ -45788,16 +45834,16 @@
       "spec": "Marksmanship",
       "stats": {
         "deaths": 12,
-        "drinks": 7,
+        "drinks": 8,
         "flights": 2,
         "food": 20,
-        "health_potions": 1,
-        "hearths": 5,
-        "killing_blows": 491,
-        "mobs": 544,
-        "quests": 102
+        "health_potions": 3,
+        "hearths": 6,
+        "killing_blows": 585,
+        "mobs": 636,
+        "quests": 110
       },
-      "xp": 457
+      "xp": 10030
     },
     "eu:zugzug-graufuss": {
       "achievements": {
@@ -49980,6 +50026,20 @@
           "level": 39
         }
       },
+      "eu:blck-jck": {
+        "c": {
+          "name": "Blck",
+          "region": "eu",
+          "surname": "Jck"
+        },
+        "lines": [
+          "Neues Reittier: **[Blaues Skelettpferd](https://www.wowhead.com/forever/de/search?q=Blaues%20Skelettpferd)**"
+        ],
+        "snap": {
+          "class": "Priest",
+          "level": 43
+        }
+      },
       "eu:broxer-vandalson": {
         "c": {
           "name": "Broxer",
@@ -49992,6 +50052,21 @@
         "snap": {
           "class": "Warrior",
           "level": 60
+        }
+      },
+      "eu:doc-samedi": {
+        "c": {
+          "name": "Doc",
+          "region": "eu",
+          "surname": "Samedi"
+        },
+        "lines": [
+          "🛠️ **Kochkunst** auf 150",
+          "🎖️ [Erkundet Brachland](https://www.wowhead.com/forever/de/achievement=750)"
+        ],
+        "snap": {
+          "class": "Shaman",
+          "level": 29
         }
       }
     },
@@ -50280,6 +50355,7 @@
     "Blood Ritual Ring": "Blutritualring",
     "Blood Sacrifice": "Blutopfer",
     "Blood Splatter": "Blutspritzer",
+    "Bloodband Bracers": "Blutbandarmschienen",
     "Bloodbone Band": "Blutknochenband",
     "Blooded Pants": "Blutige Hose",
     "Bloodforged Bindings of the Champion": "Blutgeschmiedete Bindungen des Champions",
@@ -50306,6 +50382,7 @@
     "Bloodthrill": "Rausch des Blutes",
     "Bloody Brass Knuckles": "Blutiger Messingschlagring",
     "Bloom": "Blüte",
+    "Blue Skeletal Horse": "Blaues Skelettpferd",
     "Blump Family Fishing Pole": "Angel der Familie Blump",
     "Blush Ember Ring": "Rotglutring",
     "Boar Hunter's Cape": "Eberjägercape",
@@ -52949,7 +53026,9 @@
       }
     },
     "eu:blck-jck": {
-      "mounts": {}
+      "mounts": {
+        "66": "Blue Skeletal Horse"
+      }
     },
     "eu:bloodkaiser-nachtj%c3%a4ger": {
       "mounts": {
@@ -54502,7 +54581,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1796770510,
+  "saved_at": 1796771679,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
