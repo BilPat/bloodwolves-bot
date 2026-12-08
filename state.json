@@ -4642,6 +4642,7 @@
         "62009": "Novice Warlock",
         "62024": "Journeyman Leatherworker",
         "62025": "Expert Leatherworker",
+        "62026": "Artisan Leatherworker",
         "62031": "Novice Spelunker",
         "62032": "Experienced Spelunker",
         "62033": "Master Spelunker",
@@ -5076,7 +5077,7 @@
       },
       "ilvl": 50,
       "last_explored": "Thousand Needles",
-      "last_login": 1796747568000,
+      "last_login": 1796753058000,
       "level": 60,
       "level_at": {
         "38": 1794866470,
@@ -5101,7 +5102,7 @@
         "Cooking": 193,
         "First Aid": 1,
         "Fishing": 30,
-        "Leatherworking": 295,
+        "Leatherworking": 300,
         "Skinning": 300
       },
       "race": "Windshaper Skyborne",
@@ -5701,6 +5702,10 @@
           {
             "id": 55207,
             "name": "Black Whelp Slippers"
+          },
+          {
+            "id": 57039,
+            "name": "Sewing Machine"
           }
         ],
         "Skinning": [
@@ -16821,11 +16826,11 @@
       },
       "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6949/146/49761170-avatar.jpg",
       "best_item": {
-        "id": 19159,
+        "id": 10833,
         "ilvl": null,
-        "name": "Woven Ivy Necklace",
+        "name": "Horns of Eranikus",
         "quality": "RARE",
-        "slot": "Neck"
+        "slot": "Head"
       },
       "boss_kills": {
         "1092": {
@@ -16858,6 +16863,11 @@
           "count": 1,
           "instance": "Razorfen Kraul"
         },
+        "6144": {
+          "boss": "Shade of Eranikus",
+          "count": 1,
+          "instance": "Sunken Temple"
+        },
         "63572": {
           "boss": "Shade of the Archmage",
           "count": 1,
@@ -16873,12 +16883,24 @@
       "dungeons": {},
       "first_seen": 1796678089,
       "gear": {
+        "10833": {
+          "name": "Horns of Eranikus",
+          "quality": "RARE"
+        },
         "13018": {
           "name": "Executioner's Cleaver",
           "quality": "RARE"
         },
         "19159": {
           "name": "Woven Ivy Necklace",
+          "quality": "RARE"
+        },
+        "20369": {
+          "name": "Azurite Fists",
+          "quality": "RARE"
+        },
+        "20503": {
+          "name": "Enamored Water Spirit",
           "quality": "RARE"
         },
         "274638": {
@@ -16896,10 +16918,11 @@
       },
       "ilvl": null,
       "last_explored": "The Barrens",
-      "last_login": 1796726145000,
-      "level": 50,
+      "last_login": 1796753379000,
+      "level": 51,
       "level_at": {
-        "50": 1796678089
+        "50": 1796678089,
+        "51": 1796753956
       },
       "professions": {
         "Alchemy": 300,
@@ -17178,12 +17201,12 @@
         },
         "Booty Bay": {
           "name": "Friendly",
-          "raw": 8027,
+          "raw": 8327,
           "tier": 4
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 12378,
+          "raw": 12578,
           "tier": 5
         },
         "Earthen Ring": {
@@ -17193,12 +17216,12 @@
         },
         "Everlook": {
           "name": "Friendly",
-          "raw": 6482,
+          "raw": 6782,
           "tier": 4
         },
         "Gadgetzan": {
           "name": "Friendly",
-          "raw": 8107,
+          "raw": 8407,
           "tier": 4
         },
         "Gelkis Clan Centaur": {
@@ -17213,17 +17236,17 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 16757,
+          "raw": 16807,
           "tier": 5
         },
         "Powderfuse": {
           "name": "Friendly",
-          "raw": 7100,
+          "raw": 7400,
           "tier": 4
         },
         "Ratchet": {
           "name": "Friendly",
-          "raw": 8377,
+          "raw": 8677,
           "tier": 4
         },
         "Thorium Brotherhood": {
@@ -17233,31 +17256,31 @@
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 19901,
+          "raw": 19951,
           "tier": 5
         },
         "Undercity": {
           "name": "Honored",
-          "raw": 11053,
+          "raw": 11103,
           "tier": 5
         }
       },
       "spec": "Enhancement",
       "stats": {
-        "critters": 34,
-        "deaths": 50,
-        "drinks": 208,
-        "flights": 123,
+        "critters": 42,
+        "deaths": 51,
+        "drinks": 213,
+        "flights": 127,
         "food": 72,
         "health_potions": 46,
-        "hearths": 23,
-        "honorable_kills": 2,
-        "killing_blows": 4712,
-        "mana_potions": 19,
-        "mobs": 6364,
-        "quests": 605
+        "hearths": 24,
+        "honorable_kills": 3,
+        "killing_blows": 4934,
+        "mana_potions": 20,
+        "mobs": 6848,
+        "quests": 614
       },
-      "xp": 124956
+      "xp": 110840
     },
     "eu:garakosh-redwalker": {
       "achievements": {
@@ -44285,7 +44308,7 @@
       },
       "ilvl": 31,
       "last_explored": "Riverglades",
-      "last_login": 1796711519000,
+      "last_login": 1796753114000,
       "level": 44,
       "level_at": {
         "29": 1795218860,
@@ -44482,7 +44505,7 @@
         "critters": 57,
         "deaths": 79,
         "drinks": 32,
-        "flights": 92,
+        "flights": 93,
         "food": 49,
         "health_potions": 45,
         "hearths": 55,
@@ -47803,6 +47826,21 @@
           "level": 48
         }
       },
+      "eu:baumora-axiom": {
+        "c": {
+          "name": "Baumora",
+          "region": "eu",
+          "surname": "Axiom"
+        },
+        "lines": [
+          "🛠️ **Lederverarbeitung** auf 300",
+          "🎖️ [Artisan Leatherworker](https://www.wowhead.com/forever/de/achievement=62026)"
+        ],
+        "snap": {
+          "class": "Druid",
+          "level": 60
+        }
+      },
       "eu:beast-eye": {
         "c": {
           "name": "Beast",
@@ -47846,6 +47884,20 @@
         "snap": {
           "class": "Shaman",
           "level": 36
+        }
+      },
+      "eu:gamweis-samdschie": {
+        "c": {
+          "name": "Gamweis",
+          "region": "eu",
+          "surname": "Samdschie"
+        },
+        "lines": [
+          "🗝️ **[Versunkener Tempel](https://www.wowhead.com/forever/de/search?q=Versunkener%20Tempel)** zum ersten Mal abgeschlossen"
+        ],
+        "snap": {
+          "class": "Shaman",
+          "level": 51
         }
       },
       "eu:kamah-suhtrah": {
@@ -48169,6 +48221,7 @@
     "Arrow": "Pfeil",
     "Assassination": "Meucheln",
     "Astoria Robes": "Astoria-Roben",
+    "Atal'ai Boots of the Falcon": "Atal'aiische Stiefel des Falken",
     "Atrophic Girdle": "Atrophischer Gurt",
     "Attack Power": "Angriffskraft",
     "Attack Power Vs Beasts": "Angriffskraft gegen Wildtiere",
@@ -48185,6 +48238,7 @@
     "Azora's Will": "Azoras Testament",
     "Azure Silk Hood": "Azurblaue Seidenkapuze",
     "Azure Silk Pants": "Azurblaue Seidenhose",
+    "Azurite Fists": "Azuritfäuste",
     "Back": "Rücken",
     "Baelog's Shortbow": "Baelogs Kurzbogen",
     "Balance": "Gleichgewicht",
@@ -48813,6 +48867,7 @@
     "Empyrean Galestrider": "Himmelswindschreiter",
     "Empyrean Greatsword": "Großschwert des Lichthimmels",
     "Empyrean Treads": "Treter des Lichthimmels",
+    "Enamored Water Spirit": "Entzückter Wassergeist",
     "Enchant Boots - Lesser Agility": "Stiefel - Geringe Beweglichkeit",
     "Enchant Boots - Lesser Stamina": "Stiefel - Geringe Ausdauer",
     "Enchant Boots - Minor Stamina": "Stiefel - Schwache Ausdauer",
@@ -49294,6 +49349,7 @@
     "Hook Dagger of the Monkey": "Hakendolch des Affen",
     "Horn Ring": "Hornring",
     "Horn of Ve'han": "Horn von Ve'han",
+    "Horns of Eranikus": "Hörner des Eranikus",
     "Horns of Varrox": "Hörner von Varrox",
     "Hostile": "Feindselig",
     "Houndmaster Boomerang": "Hundemeisterbumerang",
@@ -49566,6 +49622,7 @@
     "Malignant Root": "Heimtückische Wurzel",
     "Mana Drain": "Manasauger",
     "Mana Regeneration per 5 sec": "Manaregeneration pro 5 Sek.",
+    "Mana Spring Totem": "Totem der Manaquelle",
     "Mana Tide Totem": "Totem der Manaflut",
     "Mana potions consumed": "Manatränke verbraucht",
     "Mana-Warped Chain Shirt": "Manaverformtes Kettenhemd",
@@ -50647,6 +50704,7 @@
     "Welken Ring": "Welkenring",
     "Whelpscale Necklace": "Welpenschuppenhalskette",
     "Whipvine Cord": "Peitschenrankenschnur",
+    "White Bone Band": "Weißknochenband",
     "White Kodo": "Weißer Kodo",
     "White Linen Robe": "Weiße Leinenrobe",
     "Whitemane's Chapeau": "Whitemanes Zylinder",
@@ -51580,7 +51638,7 @@
       {
         "class": null,
         "guild": true,
-        "level": 38,
+        "level": 39,
         "name": "Aristides",
         "rank": 5,
         "region": "eu",
@@ -51733,7 +51791,7 @@
       {
         "class": null,
         "guild": true,
-        "level": 55,
+        "level": 56,
         "name": "Vlad",
         "rank": 5,
         "region": "eu",
@@ -51841,7 +51899,7 @@
       {
         "class": null,
         "guild": true,
-        "level": 53,
+        "level": 54,
         "name": "Haxor",
         "rank": 5,
         "region": "eu",
@@ -51958,7 +52016,7 @@
       {
         "class": null,
         "guild": true,
-        "level": 50,
+        "level": 51,
         "name": "Dumdidirm",
         "rank": 6,
         "region": "eu",
@@ -51967,7 +52025,7 @@
       {
         "class": null,
         "guild": true,
-        "level": 33,
+        "level": 34,
         "name": "At",
         "rank": 5,
         "region": "eu",
@@ -52039,7 +52097,7 @@
       {
         "class": null,
         "guild": true,
-        "level": 36,
+        "level": 37,
         "name": "Christopher",
         "rank": 5,
         "region": "eu",
@@ -52084,7 +52142,7 @@
       {
         "class": null,
         "guild": true,
-        "level": 35,
+        "level": 36,
         "name": "Rammsie",
         "rank": 5,
         "region": "eu",
@@ -52093,7 +52151,7 @@
       {
         "class": null,
         "guild": true,
-        "level": 34,
+        "level": 35,
         "name": "Kamah",
         "rank": 5,
         "region": "eu",
@@ -52129,7 +52187,7 @@
       {
         "class": null,
         "guild": true,
-        "level": 50,
+        "level": 51,
         "name": "Gamweis",
         "rank": 5,
         "region": "eu",
@@ -52156,7 +52214,7 @@
       {
         "class": null,
         "guild": true,
-        "level": 40,
+        "level": 41,
         "name": "Ogmar",
         "rank": 5,
         "region": "eu",
@@ -52345,7 +52403,7 @@
       {
         "class": null,
         "guild": true,
-        "level": 16,
+        "level": 17,
         "name": "Rama",
         "rank": 6,
         "region": "eu",
@@ -52446,7 +52504,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1796752582,
+  "saved_at": 1796753957,
   "weekly": {
     "baseline": {
       "eu:aldric-crowood": {
