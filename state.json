@@ -9604,7 +9604,7 @@
       },
       "ilvl": 19,
       "last_explored": "Thousand Needles",
-      "last_login": 1796670933000,
+      "last_login": 1796738962000,
       "level": 36,
       "level_at": {
         "21": 1794866470,
@@ -9625,9 +9625,9 @@
         "36": 1796643623
       },
       "professions": {
-        "Cooking": 98,
+        "Cooking": 150,
         "First Aid": 215,
-        "Fishing": 60,
+        "Fishing": 83,
         "Leatherworking": 160,
         "Skinning": 225
       },
@@ -9676,8 +9676,16 @@
             "name": "Longjaw Mud Snapper"
           },
           {
+            "id": 4359,
+            "name": "Bristle Whisker Catfish"
+          },
+          {
             "id": 4391,
             "name": "Rainbow Fin Albacore"
+          },
+          {
+            "id": 3963,
+            "name": "Goblin Deviled Clams"
           },
           {
             "id": 3964,
@@ -9752,7 +9760,7 @@
         ],
         "Fishing": [
           {
-            "id": 4344,
+            "id": 4345,
             "name": "Fishing"
           },
           {
@@ -19687,7 +19695,7 @@
       },
       "ilvl": 46,
       "last_explored": "Winterspring",
-      "last_login": 1796685551000,
+      "last_login": 1796738822000,
       "level": 60,
       "level_at": {
         "42": 1794866470,
@@ -19965,7 +19973,7 @@
       "reputations": {
         "Argent Dawn": {
           "name": "Neutral",
-          "raw": 1486,
+          "raw": 1586,
           "tier": 3
         },
         "Barkskin Burrow": {
@@ -19995,7 +20003,7 @@
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 14957,
+          "raw": 15007,
           "tier": 5
         },
         "Earthen Ring": {
@@ -20020,7 +20028,7 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 18506,
+          "raw": 18556,
           "tier": 5
         },
         "Powderfuse": {
@@ -20035,7 +20043,7 @@
         },
         "Thunder Bluff": {
           "name": "Revered",
-          "raw": 23125,
+          "raw": 23175,
           "tier": 6
         },
         "Timbermaw Hold": {
@@ -20045,7 +20053,7 @@
         },
         "Undercity": {
           "name": "Honored",
-          "raw": 13767,
+          "raw": 13967,
           "tier": 5
         }
       },
@@ -20055,12 +20063,12 @@
         "deaths": 105,
         "drinks": 2,
         "flights": 174,
-        "food": 240,
-        "health_potions": 207,
+        "food": 243,
+        "health_potions": 210,
         "hearths": 51,
-        "killing_blows": 6320,
-        "mobs": 11305,
-        "quests": 940
+        "killing_blows": 6386,
+        "mobs": 11374,
+        "quests": 944
       },
       "xp": 0
     },
@@ -24095,6 +24103,11 @@
           "count": 1,
           "instance": "City of Dalaran"
         },
+        "63575": {
+          "boss": "Blazeroar",
+          "count": 1,
+          "instance": "Alcaz Prison"
+        },
         "6786": {
           "boss": "High Inquisitor Whitemane",
           "count": 1,
@@ -24117,6 +24130,10 @@
           "name": "Bloodmaster's Ring",
           "quality": "RARE"
         },
+        "279833": {
+          "name": "Courier's Clasp",
+          "quality": "RARE"
+        },
         "279843": {
           "name": "Enchanted Sandals",
           "quality": "RARE"
@@ -24136,17 +24153,18 @@
       },
       "ilvl": null,
       "last_explored": "Tirisfal Glades",
-      "last_login": 1796680779000,
-      "level": 51,
+      "last_login": 1796738920000,
+      "level": 53,
       "level_at": {
         "50": 1796649522,
-        "51": 1796658923
+        "51": 1796658923,
+        "53": 1796739367
       },
       "professions": {
         "Cooking": 284,
         "Enchanting": 250,
         "First Aid": 126,
-        "Fishing": 225,
+        "Fishing": 236,
         "Tailoring": 216
       },
       "race": "Undead",
@@ -24890,6 +24908,10 @@
             "name": "Bolt of Runecloth"
           },
           {
+            "id": 10397,
+            "name": "Runecloth Belt"
+          },
+          {
             "id": 3973,
             "name": "Pearl-clasped Cloak"
           },
@@ -25019,7 +25041,7 @@
         },
         "Bloodsail Buccaneers": {
           "name": "Hated",
-          "raw": -19875,
+          "raw": -20625,
           "tier": 0
         },
         "Bolder'ok Clan": {
@@ -25029,7 +25051,7 @@
         },
         "Booty Bay": {
           "name": "Friendly",
-          "raw": 8241,
+          "raw": 8616,
           "tier": 4
         },
         "Darkmoon Faire": {
@@ -25039,7 +25061,7 @@
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 10712,
+          "raw": 11406,
           "tier": 5
         },
         "Durotar Supply and Logistics": {
@@ -25054,12 +25076,17 @@
         },
         "Everlook": {
           "name": "Friendly",
-          "raw": 6699,
+          "raw": 6999,
           "tier": 4
+        },
+        "Frostwolf Clan": {
+          "name": "Neutral",
+          "raw": 0,
+          "tier": 3
         },
         "Gadgetzan": {
           "name": "Friendly",
-          "raw": 8146,
+          "raw": 8521,
           "tier": 4
         },
         "Gelkis Clan Centaur": {
@@ -25074,46 +25101,46 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 14892,
+          "raw": 16861,
           "tier": 5
         },
         "Powderfuse": {
           "name": "Friendly",
-          "raw": 7701,
+          "raw": 8001,
           "tier": 4
         },
         "Ratchet": {
           "name": "Friendly",
-          "raw": 8555,
+          "raw": 8855,
           "tier": 4
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 11755,
+          "raw": 12392,
           "tier": 5
         },
         "Undercity": {
           "name": "Honored",
-          "raw": 19901,
+          "raw": 20638,
           "tier": 5
         }
       },
       "spec": "Affliction",
       "stats": {
         "critters": 34,
-        "deaths": 77,
-        "drinks": 380,
-        "flights": 162,
-        "food": 336,
-        "health_potions": 94,
-        "hearths": 57,
+        "deaths": 80,
+        "drinks": 400,
+        "flights": 171,
+        "food": 340,
+        "health_potions": 98,
+        "hearths": 61,
         "honorable_kills": 1,
-        "killing_blows": 6446,
-        "mana_potions": 47,
-        "mobs": 9077,
-        "quests": 650
+        "killing_blows": 6613,
+        "mana_potions": 48,
+        "mobs": 9312,
+        "quests": 683
       },
-      "xp": 136262
+      "xp": 19784
     },
     "eu:keta-f%C3%A4se": {
       "achievements": {
@@ -47699,6 +47726,21 @@
           "level": 60
         }
       },
+      "eu:christopher-kuhlumbus": {
+        "c": {
+          "name": "Christopher",
+          "region": "eu",
+          "surname": "Kuhlumbus"
+        },
+        "lines": [
+          "🛠️ **Kochkunst** auf 150",
+          "🛠️ **Angeln** auf 75"
+        ],
+        "snap": {
+          "class": "Shaman",
+          "level": 36
+        }
+      },
       "eu:kaya-dawnspirit": {
         "c": {
           "name": "Kaya",
@@ -47711,6 +47753,20 @@
         "snap": {
           "class": "Shaman",
           "level": 37
+        }
+      },
+      "eu:kellki-h%C3%B6llenhorst": {
+        "c": {
+          "name": "Kellki",
+          "region": "eu",
+          "surname": "Höllenhorst"
+        },
+        "lines": [
+          "⚔️ Erster Kill: **[Blazeroar](https://www.wowhead.com/forever/de/search?q=Blazeroar)** (Alcaz Prison)"
+        ],
+        "snap": {
+          "class": "Warlock",
+          "level": 53
         }
       },
       "eu:keta-f%C3%A4se": {
@@ -49463,6 +49519,7 @@
     "Naga Priestess's Mantle": "Mantel der Nagapriesterin",
     "Nanaya": "Nanaya",
     "Nanaya Kills (Shaper's Terrace)": "Siege über Nanaya (Terrasse des Formers)",
+    "Nat Pagle's Extreme Angler FC-5000": "Nat Pagles Extremangler FC-5000",
     "Natural Instinct": "Instinkt der Natur",
     "Natural Reaction": "Natürliche Reaktion",
     "Natural Shapeshifter": "Schnellwandlung",
@@ -51418,7 +51475,7 @@
       {
         "class": null,
         "guild": true,
-        "level": 50,
+        "level": 51,
         "name": "Upsi",
         "rank": 6,
         "region": "eu",
@@ -51517,7 +51574,7 @@
       {
         "class": null,
         "guild": true,
-        "level": 38,
+        "level": 39,
         "name": "Redbully",
         "rank": 2,
         "region": "eu",
@@ -51571,9 +51628,9 @@
       {
         "class": null,
         "guild": true,
-        "level": 52,
+        "level": 53,
         "name": "Kellki",
-        "rank": 6,
+        "rank": 5,
         "region": "eu",
         "surname": "Höllenhorst"
       },
@@ -51762,7 +51819,7 @@
         "guild": true,
         "level": 33,
         "name": "At",
-        "rank": 6,
+        "rank": 5,
         "region": "eu",
         "surname": "Ze"
       },
@@ -51924,7 +51981,7 @@
         "guild": true,
         "level": 50,
         "name": "Gamweis",
-        "rank": 6,
+        "rank": 5,
         "region": "eu",
         "surname": "Samdschie"
       },
@@ -52183,7 +52240,7 @@
       {
         "class": null,
         "guild": true,
-        "level": 37,
+        "level": 38,
         "name": "Kaya",
         "rank": 5,
         "region": "eu",
@@ -52201,9 +52258,9 @@
       {
         "class": null,
         "guild": true,
-        "level": 17,
+        "level": 18,
         "name": "Aya",
-        "rank": 6,
+        "rank": 5,
         "region": "eu",
         "surname": "Nazume"
       },
@@ -52239,7 +52296,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1796738149,
+  "saved_at": 1796739369,
   "weekly": {
     "baseline": {
       "eu:aldric-crowood": {
