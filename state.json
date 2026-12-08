@@ -20182,7 +20182,7 @@
       },
       "ilvl": null,
       "last_explored": "Moonglade",
-      "last_login": 1796591626000,
+      "last_login": 1796727963000,
       "level": 53,
       "level_at": {
         "52": 1796577188,
@@ -46027,8 +46027,8 @@
       },
       "ilvl": 29,
       "last_explored": "Arathi Highlands",
-      "last_login": 1796724872000,
-      "level": 45,
+      "last_login": 1796727654000,
+      "level": 46,
       "level_at": {
         "31": 1794965196,
         "32": 1795061895,
@@ -46044,7 +46044,8 @@
         "42": 1796482519,
         "43": 1796534103,
         "44": 1796568928,
-        "45": 1796672319
+        "45": 1796672319,
+        "46": 1796728515
       },
       "professions": {
         "Blacksmithing": 185,
@@ -46057,6 +46058,10 @@
       "raids": {},
       "recipes": {
         "Blacksmithing": [
+          {
+            "id": 1984,
+            "name": "Big Bronze Knife"
+          },
           {
             "id": 1986,
             "name": "Jade Serpentblade"
@@ -46126,12 +46131,20 @@
             "name": "Mighty Iron Hammer"
           },
           {
+            "id": 1855,
+            "name": "Copper Chain Boots"
+          },
+          {
             "id": 1856,
             "name": "Rough Grinding Stone"
           },
           {
             "id": 1857,
             "name": "Copper Chain Vest"
+          },
+          {
+            "id": 1858,
+            "name": "Runed Copper Gauntlets"
           },
           {
             "id": 1859,
@@ -46226,12 +46239,20 @@
             "name": "Shining Silver Breastplate"
           },
           {
+            "id": 1646,
+            "name": "Copper Mace"
+          },
+          {
             "id": 1649,
             "name": "Bronze Mace"
           },
           {
             "id": 1650,
             "name": "Bronze Axe"
+          },
+          {
+            "id": 1651,
+            "name": "Copper Axe"
           },
           {
             "id": 1652,
@@ -46270,6 +46291,10 @@
             "name": "Pearl-handled Dagger"
           },
           {
+            "id": 4910,
+            "name": "Copper Dagger"
+          },
+          {
             "id": 5312,
             "name": "Solid Sharpening Stone"
           },
@@ -46284,6 +46309,22 @@
           {
             "id": 5318,
             "name": "Heavy Mithril Pants"
+          },
+          {
+            "id": 5338,
+            "name": "Copper Claymore"
+          },
+          {
+            "id": 5339,
+            "name": "Bronze Warhammer"
+          },
+          {
+            "id": 5340,
+            "name": "Bronze Greatsword"
+          },
+          {
+            "id": 5341,
+            "name": "Bronze Battle Axe"
           },
           {
             "id": 4206,
@@ -46655,7 +46696,7 @@
         },
         "Darnassus": {
           "name": "Honored",
-          "raw": 18717,
+          "raw": 18736,
           "tier": 5
         },
         "Everlook": {
@@ -46675,12 +46716,12 @@
         },
         "Gnomeregan Exiles": {
           "name": "Honored",
-          "raw": 9077,
+          "raw": 9152,
           "tier": 5
         },
         "Ironforge": {
           "name": "Honored",
-          "raw": 11178,
+          "raw": 11197,
           "tier": 5
         },
         "Kirin Tor": {
@@ -46705,7 +46746,7 @@
         },
         "Stormwind": {
           "name": "Honored",
-          "raw": 13647,
+          "raw": 13666,
           "tier": 5
         }
       },
@@ -46714,16 +46755,16 @@
         "critters": 310,
         "deaths": 43,
         "drinks": 26,
-        "flights": 226,
+        "flights": 227,
         "food": 277,
         "health_potions": 59,
         "hearths": 131,
         "honorable_kills": 5,
         "killing_blows": 5146,
         "mobs": 12102,
-        "quests": 469
+        "quests": 470
       },
-      "xp": 116119
+      "xp": 1069
     },
     "us:whizz-aard": {
       "achievements": {
@@ -48047,6 +48088,7 @@
     "Blade of Silverlaine": "Klinge von Silverlaine",
     "Blade of the Wretched": "Klinge des Elenden",
     "Bladestorm": "Klingensturm",
+    "Bladewind": "Klingenwind",
     "Blast Wave": "Druckwelle",
     "Blazeroar": "Blazeroar",
     "Blazeroar Kills (Alcaz Prison)": "Siege über Blazeroar (Das Gefängnis von Alcaz)",
@@ -49250,6 +49292,7 @@
     "Litany of Light": "Litanei des Lichts",
     "Living Spirit": "Geist des Lebens",
     "Loamflake Bracers": "Lehmfarbene Armschienen",
+    "Lofty Armguards of Agility": "Festliche Armschützer der Beweglichkeit",
     "Loksey's Training Stick": "Lokseys Ausbildungsstecken",
     "Lone Wolf": "Einsamer Wolf",
     "Long Battle Bow": "Langer Kampfbogen",
@@ -49468,6 +49511,7 @@
     "Overlord Wyrmthalak": "Oberanführer Wyrmthalak",
     "Overlord Wyrmthalak kills (Lower Blackrock Spire)": "Siege über Oberanführer Wyrmthalak (Untere Schwarzfelsspitze)",
     "Overlord's Crown of the Eagle": "Oberherrenkrone des Adlers",
+    "Overlord's Spaulders of the Champion": "Oberherrenschiftung des Champions",
     "Overlord's Vambraces of Stamina": "Oberherrenunterarmschienen der Ausdauer",
     "Padded Lamellar Boots": "Gefütterte Lamellenstiefel",
     "Pads of the Dread Wolf": "Polster des Schreckenwolfs",
@@ -49659,7 +49703,10 @@
     "Reticulated Bone Gauntlets": "Genetzte Knochenstulpen",
     "Retribution": "Vergeltung",
     "Revelosh's Spaulders of the Eagle": "Reveloshs Schiftung des Adlers",
+    "Revenant Boots of Stamina": "Klagegeiststiefel der Ausdauer",
+    "Revenant Gauntlets": "Klagegeiststulpen",
     "Revenant Gauntlets of the Beast": "Klagegeiststulpen der Bestie",
+    "Revenant Girdle of the Beast": "Klagegeistgurt der Bestie",
     "Reverberation": "Nachklingen",
     "Revered": "Respektvoll",
     "Reverence": "Andacht",
@@ -52164,7 +52211,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1796727298,
+  "saved_at": 1796728516,
   "weekly": {
     "baseline": {
       "eu:aldric-crowood": {
