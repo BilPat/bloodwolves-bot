@@ -1,5 +1,193 @@
 {
   "characters": {
+    "eu:af-fa": {
+      "achievements": {
+        "61989": "Novice Hunter",
+        "61992": "Experienced Hunter",
+        "61993": "Master Hunter",
+        "62024": "Journeyman Leatherworker",
+        "62025": "Expert Leatherworker",
+        "62356": "Explore Mount Hyjal",
+        "728": "Explore Durotar",
+        "750": "Explore The Barrens",
+        "765": "Explore Badlands",
+        "774": "Explore Searing Gorge",
+        "846": "Explore Thousand Needles",
+        "847": "Explore Stonetalon Mountains",
+        "855": "Explore Moonglade"
+      },
+      "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6939/231/131184615-avatar.jpg",
+      "best_item": {
+        "id": 15443,
+        "ilvl": null,
+        "name": "Kris of Orgrimmar",
+        "quality": "RARE",
+        "slot": "Main Hand"
+      },
+      "boss_kills": {
+        "15027": {
+          "boss": "Bazzalan",
+          "count": 4,
+          "instance": "Ragefire Chasm"
+        }
+      },
+      "class": "Shaman",
+      "dungeons": {},
+      "first_seen": 1796768074,
+      "gear": {
+        "15443": {
+          "name": "Kris of Orgrimmar",
+          "quality": "RARE"
+        }
+      },
+      "ilvl": null,
+      "last_explored": "Badlands",
+      "last_login": 1796765483000,
+      "level": 17,
+      "level_at": {
+        "17": 1796768074
+      },
+      "professions": {
+        "Alchemy": 17,
+        "Cooking": 29,
+        "First Aid": 75,
+        "Fishing": 1,
+        "Herbalism": 49
+      },
+      "race": "Tauren",
+      "raids": {},
+      "recipes": {
+        "Alchemy": [
+          {
+            "id": 1832,
+            "name": "Minor Troll's Blood Elixir"
+          },
+          {
+            "id": 1378,
+            "name": "Elixir of Minor Strength"
+          },
+          {
+            "id": 4178,
+            "name": "Elixir of Minor Defense"
+          },
+          {
+            "id": 54210,
+            "name": "Minor Arcane Elixir"
+          },
+          {
+            "id": 54211,
+            "name": "Elixir of Minor Force"
+          }
+        ],
+        "Cooking": [
+          {
+            "id": 1535,
+            "name": "Charred Wolf Meat"
+          },
+          {
+            "id": 1536,
+            "name": "Spiced Wolf Meat"
+          },
+          {
+            "id": 1537,
+            "name": "Roasted Boar Meat"
+          },
+          {
+            "id": 4353,
+            "name": "Brilliant Smallfish"
+          },
+          {
+            "id": 4786,
+            "name": "Herb Baked Egg"
+          },
+          {
+            "id": 52640,
+            "name": "Basic Campfire"
+          }
+        ],
+        "First Aid": [
+          {
+            "id": 1838,
+            "name": "Linen Bandage"
+          },
+          {
+            "id": 1839,
+            "name": "Heavy Linen Bandage"
+          },
+          {
+            "id": 52641,
+            "name": "First Aid Kit"
+          },
+          {
+            "id": 54191,
+            "name": "Minor Healing Potion"
+          },
+          {
+            "id": 54192,
+            "name": "Lesser Healing Potion"
+          }
+        ],
+        "Fishing": [
+          {
+            "id": 4344,
+            "name": "Fishing"
+          }
+        ],
+        "Herbalism": [
+          {
+            "id": 54114,
+            "name": "Herbalism"
+          },
+          {
+            "id": 52642,
+            "name": "Incense Candle"
+          },
+          {
+            "id": 56960,
+            "name": "Herbalism"
+          }
+        ]
+      },
+      "reputations": {
+        "Darkspear Trolls": {
+          "name": "Friendly",
+          "raw": 3617,
+          "tier": 4
+        },
+        "Orgrimmar": {
+          "name": "Friendly",
+          "raw": 3917,
+          "tier": 4
+        },
+        "Ratchet": {
+          "name": "Neutral",
+          "raw": 600,
+          "tier": 3
+        },
+        "Thunder Bluff": {
+          "name": "Friendly",
+          "raw": 8645,
+          "tier": 4
+        },
+        "Undercity": {
+          "name": "Neutral",
+          "raw": 1067,
+          "tier": 3
+        }
+      },
+      "spec": "Restoration",
+      "stats": {
+        "drinks": 18,
+        "flights": 1,
+        "food": 3,
+        "health_potions": 5,
+        "hearths": 1,
+        "killing_blows": 525,
+        "mobs": 986,
+        "quests": 80
+      },
+      "xp": 2481
+    },
     "eu:aldric-crowood": {
       "achievements": {},
       "avatar": "https://render.worldofwarcraft.com/forever-eu/character/37/90175525-avatar.jpg",
@@ -5921,6 +6109,11 @@
           "count": 1,
           "instance": "Gnomeregan"
         },
+        "6141": {
+          "boss": "Amnennar the Coldbringer",
+          "count": 1,
+          "instance": "Razorfen Downs"
+        },
         "63571": {
           "boss": "Rath'mael",
           "count": 1,
@@ -5948,6 +6141,10 @@
       "gear": {
         "10413": {
           "name": "Gloves of the Fang",
+          "quality": "RARE"
+        },
+        "10823": {
+          "name": "Vanquisher's Sword",
           "quality": "RARE"
         },
         "13136": {
@@ -6013,8 +6210,8 @@
       },
       "ilvl": null,
       "last_explored": "Durotar",
-      "last_login": 1796721434000,
-      "level": 38,
+      "last_login": 1796767459000,
+      "level": 39,
       "level_at": {
         "21": 1795806742,
         "24": 1795818303,
@@ -6031,7 +6228,8 @@
         "35": 1796563585,
         "36": 1796591709,
         "37": 1796642859,
-        "38": 1796721470
+        "38": 1796721470,
+        "39": 1796768074
       },
       "professions": {
         "Cooking": 208,
@@ -6411,47 +6609,52 @@
         },
         "Bloodsail Buccaneers": {
           "name": "Hated",
-          "raw": -7125,
+          "raw": -7625,
           "tier": 0
         },
         "Booty Bay": {
           "name": "Neutral",
-          "raw": 1413,
+          "raw": 1863,
+          "tier": 3
+        },
+        "Darkspear Raiders": {
+          "name": "Neutral",
+          "raw": 100,
           "tier": 3
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 11363,
+          "raw": 11588,
           "tier": 5
         },
         "Earthen Ring": {
           "name": "Neutral",
-          "raw": 750,
+          "raw": 1350,
           "tier": 3
         },
         "Everlook": {
           "name": "Neutral",
-          "raw": 1335,
+          "raw": 1685,
           "tier": 3
         },
         "Gadgetzan": {
           "name": "Neutral",
-          "raw": 1335,
+          "raw": 1685,
           "tier": 3
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 15146,
+          "raw": 15258,
           "tier": 5
         },
         "Powderfuse": {
           "name": "Neutral",
-          "raw": 1335,
+          "raw": 1635,
           "tier": 3
         },
         "Ratchet": {
           "name": "Neutral",
-          "raw": 2493,
+          "raw": 2843,
           "tier": 3
         },
         "The Defilers": {
@@ -6460,13 +6663,13 @@
           "tier": 3
         },
         "Thunder Bluff": {
-          "name": "Friendly",
-          "raw": 8948,
-          "tier": 4
+          "name": "Honored",
+          "raw": 9173,
+          "tier": 5
         },
         "Undercity": {
           "name": "Friendly",
-          "raw": 6612,
+          "raw": 6837,
           "tier": 4
         },
         "Warsong Outriders": {
@@ -6477,20 +6680,20 @@
       },
       "spec": "Marksmanship",
       "stats": {
-        "critters": 71,
-        "deaths": 60,
-        "drinks": 284,
-        "flights": 46,
-        "food": 200,
-        "health_potions": 28,
-        "hearths": 16,
-        "honorable_kills": 446,
-        "killing_blows": 3513,
-        "mana_potions": 8,
-        "mobs": 5214,
-        "quests": 261
+        "critters": 91,
+        "deaths": 61,
+        "drinks": 325,
+        "flights": 51,
+        "food": 209,
+        "health_potions": 29,
+        "hearths": 18,
+        "honorable_kills": 498,
+        "killing_blows": 3610,
+        "mana_potions": 9,
+        "mobs": 5525,
+        "quests": 270
       },
-      "xp": 7576
+      "xp": 21631
     },
     "eu:blck-jck": {
       "achievements": {
@@ -26933,6 +27136,514 @@
       },
       "xp": 11681
     },
+    "eu:korgrim-h%C3%B6llenzorn": {
+      "achievements": {
+        "61499": "Novice Warrior",
+        "61500": "Experienced Warrior",
+        "62015": "Journeyman Blacksmith",
+        "62031": "Novice Spelunker",
+        "62032": "Experienced Spelunker",
+        "728": "Explore Durotar",
+        "846": "Explore Thousand Needles"
+      },
+      "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6949/58/13081914-avatar.jpg",
+      "best_item": {
+        "id": 17734,
+        "ilvl": null,
+        "name": "Helm of the Mountain",
+        "quality": "RARE",
+        "slot": "Head"
+      },
+      "boss_kills": {
+        "1092": {
+          "boss": "Archmage Arugal",
+          "count": 1,
+          "instance": "Shadowfang Keep"
+        },
+        "1093": {
+          "boss": "Scarlet Commander Mograine",
+          "count": 3,
+          "instance": "Scarlet Monastery"
+        },
+        "1094": {
+          "boss": "Chief Ukorz Sandscalp",
+          "count": 1,
+          "instance": "Zul'Farrak"
+        },
+        "15027": {
+          "boss": "Bazzalan",
+          "count": 1,
+          "instance": "Ragefire Chasm"
+        },
+        "15028": {
+          "boss": "Mutanus the Devourer",
+          "count": 1,
+          "instance": "Wailing Caverns"
+        },
+        "6137": {
+          "boss": "Aku'mai",
+          "count": 2,
+          "instance": "Blackfathom Deeps"
+        },
+        "6139": {
+          "boss": "Charlga Razorflank",
+          "count": 1,
+          "instance": "Razorfen Kraul"
+        },
+        "6140": {
+          "boss": "Mekgineer Thermaplugg",
+          "count": 1,
+          "instance": "Gnomeregan"
+        },
+        "6141": {
+          "boss": "Amnennar the Coldbringer",
+          "count": 1,
+          "instance": "Razorfen Downs"
+        },
+        "6142": {
+          "boss": "Archaedas",
+          "count": 1,
+          "instance": "Uldaman"
+        },
+        "6143": {
+          "boss": "Princess Theradras",
+          "count": 1,
+          "instance": "Maraudon"
+        },
+        "63570": {
+          "boss": "Edwin VanCleef",
+          "count": 1,
+          "instance": "Deadmines"
+        },
+        "63571": {
+          "boss": "Rath'mael",
+          "count": 1,
+          "instance": "Ruins of Lordaeron"
+        },
+        "63572": {
+          "boss": "Shade of the Archmage",
+          "count": 1,
+          "instance": "City of Dalaran"
+        },
+        "6786": {
+          "boss": "High Inquisitor Whitemane",
+          "count": 3,
+          "instance": "Scarlet Monastery"
+        }
+      },
+      "class": "Warrior",
+      "dungeons": {},
+      "first_seen": 1796768074,
+      "gear": {
+        "10329": {
+          "name": "Scarlet Belt",
+          "quality": "RARE"
+        },
+        "10711": {
+          "name": "Dragon's Blood Necklace",
+          "quality": "RARE"
+        },
+        "17705": {
+          "name": "Thrash Blade",
+          "quality": "RARE"
+        },
+        "17734": {
+          "name": "Helm of the Mountain",
+          "quality": "RARE"
+        },
+        "17739": {
+          "name": "Grovekeeper's Drape",
+          "quality": "RARE"
+        },
+        "275000": {
+          "name": "Zarmok's Plated Signet",
+          "quality": "RARE"
+        },
+        "275045": {
+          "name": "Ogre Horn Ring",
+          "quality": "RARE"
+        },
+        "7688": {
+          "name": "Ironspine's Ribcage",
+          "quality": "RARE"
+        },
+        "7724": {
+          "name": "Gauntlets of Divinity",
+          "quality": "RARE"
+        },
+        "7726": {
+          "name": "Aegis of the Scarlet Commander",
+          "quality": "RARE"
+        },
+        "9476": {
+          "name": "Big Bad Pauldrons",
+          "quality": "RARE"
+        }
+      },
+      "ilvl": null,
+      "last_explored": "Thousand Needles",
+      "last_login": 1796766214000,
+      "level": 50,
+      "level_at": {
+        "50": 1796768074
+      },
+      "professions": {
+        "Blacksmithing": 174,
+        "Cooking": 5,
+        "First Aid": 15,
+        "Fishing": 1,
+        "Mining": 217
+      },
+      "race": "Orc",
+      "raids": {},
+      "recipes": {
+        "Blacksmithing": [
+          {
+            "id": 1993,
+            "name": "Green Iron Bracers"
+          },
+          {
+            "id": 2001,
+            "name": "Golden Scale Cuirass"
+          },
+          {
+            "id": 1798,
+            "name": "Rough Weightstone"
+          },
+          {
+            "id": 1799,
+            "name": "Heavy Weightstone"
+          },
+          {
+            "id": 1800,
+            "name": "Coarse Weightstone"
+          },
+          {
+            "id": 1850,
+            "name": "Copper Battle Axe"
+          },
+          {
+            "id": 1851,
+            "name": "Thick War Axe"
+          },
+          {
+            "id": 1854,
+            "name": "Mighty Iron Hammer"
+          },
+          {
+            "id": 1855,
+            "name": "Copper Chain Boots"
+          },
+          {
+            "id": 1856,
+            "name": "Rough Grinding Stone"
+          },
+          {
+            "id": 1858,
+            "name": "Runed Copper Gauntlets"
+          },
+          {
+            "id": 1859,
+            "name": "Runed Copper Pants"
+          },
+          {
+            "id": 1861,
+            "name": "Coarse Grinding Stone"
+          },
+          {
+            "id": 1862,
+            "name": "Rough Bronze Shoulders"
+          },
+          {
+            "id": 1863,
+            "name": "Silvered Bronze Shoulders"
+          },
+          {
+            "id": 1868,
+            "name": "Heavy Grinding Stone"
+          },
+          {
+            "id": 6636,
+            "name": "Rough Copper Vest"
+          },
+          {
+            "id": 1631,
+            "name": "Rough Sharpening Stone"
+          },
+          {
+            "id": 1632,
+            "name": "Copper Chain Belt"
+          },
+          {
+            "id": 1633,
+            "name": "Copper Chain Pants"
+          },
+          {
+            "id": 1634,
+            "name": "Copper Bracers"
+          },
+          {
+            "id": 1636,
+            "name": "Coarse Sharpening Stone"
+          },
+          {
+            "id": 1637,
+            "name": "Runed Copper Belt"
+          },
+          {
+            "id": 1638,
+            "name": "Runed Copper Breastplate"
+          },
+          {
+            "id": 1639,
+            "name": "Rough Bronze Leggings"
+          },
+          {
+            "id": 1642,
+            "name": "Patterned Bronze Bracers"
+          },
+          {
+            "id": 1644,
+            "name": "Heavy Sharpening Stone"
+          },
+          {
+            "id": 1646,
+            "name": "Copper Mace"
+          },
+          {
+            "id": 1651,
+            "name": "Copper Axe"
+          },
+          {
+            "id": 1652,
+            "name": "Copper Shortsword"
+          },
+          {
+            "id": 4847,
+            "name": "Iron Buckle"
+          },
+          {
+            "id": 4910,
+            "name": "Copper Dagger"
+          },
+          {
+            "id": 5338,
+            "name": "Copper Claymore"
+          },
+          {
+            "id": 5339,
+            "name": "Bronze Warhammer"
+          },
+          {
+            "id": 4285,
+            "name": "Heavy Copper Maul"
+          },
+          {
+            "id": 52645,
+            "name": "Sharpening Wheel"
+          },
+          {
+            "id": 54692,
+            "name": "Gemmed Copper Boots"
+          },
+          {
+            "id": 54693,
+            "name": "Strange Copper Boots"
+          },
+          {
+            "id": 54694,
+            "name": "Glowing Copper Boots"
+          },
+          {
+            "id": 54731,
+            "name": "Guard's Silvered Chain Shirt"
+          },
+          {
+            "id": 54736,
+            "name": "Guard's Silvered Chain Leggings"
+          },
+          {
+            "id": 54212,
+            "name": "Copper Rod"
+          }
+        ],
+        "Cooking": [
+          {
+            "id": 1535,
+            "name": "Charred Wolf Meat"
+          },
+          {
+            "id": 1537,
+            "name": "Roasted Boar Meat"
+          },
+          {
+            "id": 4786,
+            "name": "Herb Baked Egg"
+          },
+          {
+            "id": 52640,
+            "name": "Basic Campfire"
+          }
+        ],
+        "First Aid": [
+          {
+            "id": 1838,
+            "name": "Linen Bandage"
+          }
+        ],
+        "Fishing": [
+          {
+            "id": 4344,
+            "name": "Fishing"
+          }
+        ],
+        "Mining": [
+          {
+            "id": 1846,
+            "name": "Smelt Gold"
+          },
+          {
+            "id": 1847,
+            "name": "Smelt Iron"
+          },
+          {
+            "id": 1848,
+            "name": "Smelt Tin"
+          },
+          {
+            "id": 1570,
+            "name": "Mining"
+          },
+          {
+            "id": 1599,
+            "name": "Smelt Silver"
+          },
+          {
+            "id": 1600,
+            "name": "Smelt Bronze"
+          },
+          {
+            "id": 2036,
+            "name": "Mining"
+          },
+          {
+            "id": 2037,
+            "name": "Smelt Steel"
+          },
+          {
+            "id": 3324,
+            "name": "Smelt Copper"
+          },
+          {
+            "id": 52643,
+            "name": "Lodestone"
+          }
+        ]
+      },
+      "reputations": {
+        "Argent Dawn": {
+          "name": "Neutral",
+          "raw": 400,
+          "tier": 3
+        },
+        "Bloodsail Buccaneers": {
+          "name": "Hated",
+          "raw": -7375,
+          "tier": 0
+        },
+        "Bolder'ok Clan": {
+          "name": "Friendly",
+          "raw": 3861,
+          "tier": 4
+        },
+        "Booty Bay": {
+          "name": "Friendly",
+          "raw": 4378,
+          "tier": 4
+        },
+        "Cenarion Circle": {
+          "name": "Neutral",
+          "raw": 300,
+          "tier": 3
+        },
+        "Darkspear Trolls": {
+          "name": "Honored",
+          "raw": 13593,
+          "tier": 5
+        },
+        "Durotar Supply and Logistics": {
+          "name": "Neutral",
+          "raw": 2275,
+          "tier": 3
+        },
+        "Earthen Ring": {
+          "name": "Neutral",
+          "raw": 1650,
+          "tier": 3
+        },
+        "Everlook": {
+          "name": "Friendly",
+          "raw": 4240,
+          "tier": 4
+        },
+        "Gadgetzan": {
+          "name": "Friendly",
+          "raw": 5423,
+          "tier": 4
+        },
+        "Gelkis Clan Centaur": {
+          "name": "Neutral",
+          "raw": 1800,
+          "tier": 3
+        },
+        "Magram Clan Centaur": {
+          "name": "Neutral",
+          "raw": 2040,
+          "tier": 3
+        },
+        "Orgrimmar": {
+          "name": "Honored",
+          "raw": 14837,
+          "tier": 5
+        },
+        "Powderfuse": {
+          "name": "Friendly",
+          "raw": 5315,
+          "tier": 4
+        },
+        "Ratchet": {
+          "name": "Friendly",
+          "raw": 5536,
+          "tier": 4
+        },
+        "Thunder Bluff": {
+          "name": "Honored",
+          "raw": 10670,
+          "tier": 5
+        },
+        "Undercity": {
+          "name": "Honored",
+          "raw": 9323,
+          "tier": 5
+        }
+      },
+      "spec": "Protection",
+      "stats": {
+        "critters": 167,
+        "deaths": 63,
+        "drinks": 2,
+        "flights": 145,
+        "food": 137,
+        "health_potions": 83,
+        "hearths": 44,
+        "honorable_kills": 1,
+        "killing_blows": 3087,
+        "mana_potions": 3,
+        "mobs": 7967,
+        "quests": 495
+      },
+      "xp": 25942
+    },
     "eu:krakmor-ci%C3%B3rdan": {
       "achievements": {
         "61502": "Novice Druid",
@@ -33069,6 +33780,447 @@
       },
       "xp": 13
     },
+    "eu:mosho-mosho": {
+      "achievements": {
+        "61499": "Novice Warrior",
+        "61500": "Experienced Warrior",
+        "63684": "Explore Shen'dralas",
+        "728": "Explore Durotar",
+        "750": "Explore The Barrens",
+        "761": "Explore Arathi Highlands",
+        "765": "Explore Badlands",
+        "846": "Explore Thousand Needles"
+      },
+      "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/152/12123288-avatar.jpg",
+      "best_item": {
+        "id": 19159,
+        "ilvl": null,
+        "name": "Woven Ivy Necklace",
+        "quality": "RARE",
+        "slot": "Neck"
+      },
+      "boss_kills": {
+        "1092": {
+          "boss": "Archmage Arugal",
+          "count": 1,
+          "instance": "Shadowfang Keep"
+        },
+        "1093": {
+          "boss": "Scarlet Commander Mograine",
+          "count": 1,
+          "instance": "Scarlet Monastery"
+        },
+        "1094": {
+          "boss": "Chief Ukorz Sandscalp",
+          "count": 2,
+          "instance": "Zul'Farrak"
+        },
+        "15027": {
+          "boss": "Bazzalan",
+          "count": 1,
+          "instance": "Ragefire Chasm"
+        },
+        "15028": {
+          "boss": "Mutanus the Devourer",
+          "count": 1,
+          "instance": "Wailing Caverns"
+        },
+        "6137": {
+          "boss": "Aku'mai",
+          "count": 1,
+          "instance": "Blackfathom Deeps"
+        },
+        "6139": {
+          "boss": "Charlga Razorflank",
+          "count": 1,
+          "instance": "Razorfen Kraul"
+        },
+        "6141": {
+          "boss": "Amnennar the Coldbringer",
+          "count": 1,
+          "instance": "Razorfen Downs"
+        },
+        "6142": {
+          "boss": "Archaedas",
+          "count": 1,
+          "instance": "Uldaman"
+        },
+        "63571": {
+          "boss": "Rath'mael",
+          "count": 1,
+          "instance": "Ruins of Lordaeron"
+        },
+        "63572": {
+          "boss": "Shade of the Archmage",
+          "count": 1,
+          "instance": "City of Dalaran"
+        },
+        "63589": {
+          "boss": "Lyn the Ignored",
+          "count": 1,
+          "instance": "City of Dalaran"
+        },
+        "6786": {
+          "boss": "High Inquisitor Whitemane",
+          "count": 1,
+          "instance": "Scarlet Monastery"
+        }
+      },
+      "class": "Warrior",
+      "dungeons": {},
+      "first_seen": 1796768074,
+      "gear": {
+        "19159": {
+          "name": "Woven Ivy Necklace",
+          "quality": "RARE"
+        },
+        "6414": {
+          "name": "Seal of Sylvanas",
+          "quality": "RARE"
+        },
+        "9418": {
+          "name": "Stoneslayer",
+          "quality": "RARE"
+        },
+        "9476": {
+          "name": "Big Bad Pauldrons",
+          "quality": "RARE"
+        }
+      },
+      "ilvl": null,
+      "last_explored": "Badlands",
+      "last_login": 1796766022000,
+      "level": 50,
+      "level_at": {
+        "50": 1796768074
+      },
+      "professions": {
+        "Blacksmithing": 99,
+        "Cooking": 5,
+        "First Aid": 75,
+        "Mining": 242
+      },
+      "race": "Orc",
+      "raids": {},
+      "recipes": {
+        "Blacksmithing": [
+          {
+            "id": 1798,
+            "name": "Rough Weightstone"
+          },
+          {
+            "id": 1800,
+            "name": "Coarse Weightstone"
+          },
+          {
+            "id": 1849,
+            "name": "Heavy Copper Broadsword"
+          },
+          {
+            "id": 1850,
+            "name": "Copper Battle Axe"
+          },
+          {
+            "id": 1851,
+            "name": "Thick War Axe"
+          },
+          {
+            "id": 1855,
+            "name": "Copper Chain Boots"
+          },
+          {
+            "id": 1856,
+            "name": "Rough Grinding Stone"
+          },
+          {
+            "id": 1858,
+            "name": "Runed Copper Gauntlets"
+          },
+          {
+            "id": 1859,
+            "name": "Runed Copper Pants"
+          },
+          {
+            "id": 1861,
+            "name": "Coarse Grinding Stone"
+          },
+          {
+            "id": 6636,
+            "name": "Rough Copper Vest"
+          },
+          {
+            "id": 1631,
+            "name": "Rough Sharpening Stone"
+          },
+          {
+            "id": 1632,
+            "name": "Copper Chain Belt"
+          },
+          {
+            "id": 1633,
+            "name": "Copper Chain Pants"
+          },
+          {
+            "id": 1634,
+            "name": "Copper Bracers"
+          },
+          {
+            "id": 1635,
+            "name": "Runed Copper Bracers"
+          },
+          {
+            "id": 1636,
+            "name": "Coarse Sharpening Stone"
+          },
+          {
+            "id": 1637,
+            "name": "Runed Copper Belt"
+          },
+          {
+            "id": 1646,
+            "name": "Copper Mace"
+          },
+          {
+            "id": 1651,
+            "name": "Copper Axe"
+          },
+          {
+            "id": 1652,
+            "name": "Copper Shortsword"
+          },
+          {
+            "id": 4389,
+            "name": "Rough Bronze Boots"
+          },
+          {
+            "id": 4390,
+            "name": "Silver Rod"
+          },
+          {
+            "id": 11183,
+            "name": "Silver Skeleton Key"
+          },
+          {
+            "id": 4910,
+            "name": "Copper Dagger"
+          },
+          {
+            "id": 5338,
+            "name": "Copper Claymore"
+          },
+          {
+            "id": 4285,
+            "name": "Heavy Copper Maul"
+          },
+          {
+            "id": 52645,
+            "name": "Sharpening Wheel"
+          },
+          {
+            "id": 54692,
+            "name": "Gemmed Copper Boots"
+          },
+          {
+            "id": 54693,
+            "name": "Strange Copper Boots"
+          },
+          {
+            "id": 54694,
+            "name": "Glowing Copper Boots"
+          },
+          {
+            "id": 54212,
+            "name": "Copper Rod"
+          },
+          {
+            "id": 58811,
+            "name": "Rough Copper Chain Boots"
+          }
+        ],
+        "Cooking": [
+          {
+            "id": 1535,
+            "name": "Charred Wolf Meat"
+          },
+          {
+            "id": 1537,
+            "name": "Roasted Boar Meat"
+          },
+          {
+            "id": 4786,
+            "name": "Herb Baked Egg"
+          },
+          {
+            "id": 52640,
+            "name": "Basic Campfire"
+          }
+        ],
+        "First Aid": [
+          {
+            "id": 1838,
+            "name": "Linen Bandage"
+          },
+          {
+            "id": 1839,
+            "name": "Heavy Linen Bandage"
+          },
+          {
+            "id": 52641,
+            "name": "First Aid Kit"
+          },
+          {
+            "id": 54191,
+            "name": "Minor Healing Potion"
+          },
+          {
+            "id": 54192,
+            "name": "Lesser Healing Potion"
+          }
+        ],
+        "Mining": [
+          {
+            "id": 1846,
+            "name": "Smelt Gold"
+          },
+          {
+            "id": 1847,
+            "name": "Smelt Iron"
+          },
+          {
+            "id": 1848,
+            "name": "Smelt Tin"
+          },
+          {
+            "id": 1570,
+            "name": "Mining"
+          },
+          {
+            "id": 5487,
+            "name": "Mining"
+          },
+          {
+            "id": 1599,
+            "name": "Smelt Silver"
+          },
+          {
+            "id": 1600,
+            "name": "Smelt Bronze"
+          },
+          {
+            "id": 2037,
+            "name": "Smelt Steel"
+          },
+          {
+            "id": 3324,
+            "name": "Smelt Copper"
+          },
+          {
+            "id": 5386,
+            "name": "Smelt Truesilver"
+          },
+          {
+            "id": 5387,
+            "name": "Smelt Mithril"
+          },
+          {
+            "id": 52643,
+            "name": "Lodestone"
+          }
+        ]
+      },
+      "reputations": {
+        "Argent Dawn": {
+          "name": "Neutral",
+          "raw": 400,
+          "tier": 3
+        },
+        "Bloodsail Buccaneers": {
+          "name": "Hated",
+          "raw": -8750,
+          "tier": 0
+        },
+        "Booty Bay": {
+          "name": "Friendly",
+          "raw": 5155,
+          "tier": 4
+        },
+        "Cenarion Circle": {
+          "name": "Neutral",
+          "raw": 0,
+          "tier": 3
+        },
+        "Darkspear Trolls": {
+          "name": "Honored",
+          "raw": 13541,
+          "tier": 5
+        },
+        "Earthen Ring": {
+          "name": "Neutral",
+          "raw": 1350,
+          "tier": 3
+        },
+        "Everlook": {
+          "name": "Friendly",
+          "raw": 4925,
+          "tier": 4
+        },
+        "Gadgetzan": {
+          "name": "Friendly",
+          "raw": 6500,
+          "tier": 4
+        },
+        "Gelkis Clan Centaur": {
+          "name": "Hated",
+          "raw": -22450,
+          "tier": 0
+        },
+        "Magram Clan Centaur": {
+          "name": "Friendly",
+          "raw": 6890,
+          "tier": 4
+        },
+        "Orgrimmar": {
+          "name": "Honored",
+          "raw": 18825,
+          "tier": 5
+        },
+        "Powderfuse": {
+          "name": "Friendly",
+          "raw": 6040,
+          "tier": 4
+        },
+        "Ratchet": {
+          "name": "Friendly",
+          "raw": 6831,
+          "tier": 4
+        },
+        "Thunder Bluff": {
+          "name": "Honored",
+          "raw": 12248,
+          "tier": 5
+        },
+        "Undercity": {
+          "name": "Friendly",
+          "raw": 8505,
+          "tier": 4
+        }
+      },
+      "spec": "Arms",
+      "stats": {
+        "critters": 117,
+        "deaths": 48,
+        "drinks": 1,
+        "flights": 196,
+        "food": 457,
+        "health_potions": 51,
+        "hearths": 44,
+        "honorable_kills": 1,
+        "killing_blows": 4969,
+        "mobs": 8400,
+        "quests": 550
+      },
+      "xp": 127918
+    },
     "eu:nekrion-grabw%C3%A4chter": {
       "achievements": {},
       "avatar": null,
@@ -33151,6 +34303,898 @@
         "quests": 39
       },
       "xp": 6907
+    },
+    "eu:ny-vo": {
+      "achievements": {
+        "61989": "Novice Hunter",
+        "61992": "Experienced Hunter",
+        "61993": "Master Hunter",
+        "62024": "Journeyman Leatherworker",
+        "62025": "Expert Leatherworker",
+        "62356": "Explore Mount Hyjal",
+        "728": "Explore Durotar",
+        "750": "Explore The Barrens",
+        "765": "Explore Badlands",
+        "774": "Explore Searing Gorge",
+        "846": "Explore Thousand Needles",
+        "847": "Explore Stonetalon Mountains",
+        "855": "Explore Moonglade"
+      },
+      "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6939/173/2805933-avatar.jpg",
+      "best_item": {
+        "id": 16677,
+        "ilvl": null,
+        "name": "Beaststalker's Cap",
+        "quality": "RARE",
+        "slot": "Head"
+      },
+      "boss_kills": {
+        "1092": {
+          "boss": "Archmage Arugal",
+          "count": 3,
+          "instance": "Shadowfang Keep"
+        },
+        "1093": {
+          "boss": "Scarlet Commander Mograine",
+          "count": 2,
+          "instance": "Scarlet Monastery"
+        },
+        "1094": {
+          "boss": "Chief Ukorz Sandscalp",
+          "count": 5,
+          "instance": "Zul'Farrak"
+        },
+        "1095": {
+          "boss": "Emperor Dagran Thaurissan",
+          "count": 1,
+          "instance": "Blackrock Depths"
+        },
+        "1096": {
+          "boss": "General Drakkisath",
+          "count": 4,
+          "instance": "Upper Blackrock Spire"
+        },
+        "15027": {
+          "boss": "Bazzalan",
+          "count": 2,
+          "instance": "Ragefire Chasm"
+        },
+        "15028": {
+          "boss": "Mutanus the Devourer",
+          "count": 2,
+          "instance": "Wailing Caverns"
+        },
+        "15030": {
+          "boss": "Darkmaster Gandling",
+          "count": 3,
+          "instance": "Scholomance"
+        },
+        "6139": {
+          "boss": "Charlga Razorflank",
+          "count": 2,
+          "instance": "Razorfen Kraul"
+        },
+        "6141": {
+          "boss": "Amnennar the Coldbringer",
+          "count": 1,
+          "instance": "Razorfen Downs"
+        },
+        "6142": {
+          "boss": "Archaedas",
+          "count": 1,
+          "instance": "Uldaman"
+        },
+        "6144": {
+          "boss": "Shade of Eranikus",
+          "count": 2,
+          "instance": "Sunken Temple"
+        },
+        "6145": {
+          "boss": "Overlord Wyrmthalak",
+          "count": 1,
+          "instance": "Lower Blackrock Spire"
+        },
+        "63572": {
+          "boss": "Shade of the Archmage",
+          "count": 2,
+          "instance": "City of Dalaran"
+        },
+        "63574": {
+          "boss": "Nanaya",
+          "count": 2,
+          "instance": "Shaper's Terrace"
+        },
+        "63575": {
+          "boss": "Blazeroar",
+          "count": 2,
+          "instance": "Alcaz Prison"
+        },
+        "6786": {
+          "boss": "High Inquisitor Whitemane",
+          "count": 2,
+          "instance": "Scarlet Monastery"
+        }
+      },
+      "class": "Hunter",
+      "dungeons": {},
+      "first_seen": 1796768074,
+      "gear": {
+        "12653": {
+          "name": "Riphook",
+          "quality": "RARE"
+        },
+        "12963": {
+          "name": "Blademaster Leggings",
+          "quality": "RARE"
+        },
+        "13098": {
+          "name": "Painweaver Band",
+          "quality": "RARE"
+        },
+        "13965": {
+          "name": "Blackhand's Breadth",
+          "quality": "RARE"
+        },
+        "13967": {
+          "name": "Windreaver Greaves",
+          "quality": "RARE"
+        },
+        "16676": {
+          "name": "Beaststalker's Gloves",
+          "quality": "RARE"
+        },
+        "16677": {
+          "name": "Beaststalker's Cap",
+          "quality": "RARE"
+        },
+        "16679": {
+          "name": "Beaststalker's Mantle",
+          "quality": "RARE"
+        },
+        "16680": {
+          "name": "Beaststalker's Belt",
+          "quality": "RARE"
+        },
+        "16681": {
+          "name": "Beaststalker's Bindings",
+          "quality": "RARE"
+        },
+        "19159": {
+          "name": "Woven Ivy Necklace",
+          "quality": "RARE"
+        },
+        "272414": {
+          "name": "Howler's Furs",
+          "quality": "RARE"
+        },
+        "279910": {
+          "name": "Beastslayer's Trident",
+          "quality": "RARE"
+        },
+        "280084": {
+          "name": "Furbolg Rib Protector",
+          "quality": "RARE"
+        }
+      },
+      "ilvl": null,
+      "last_explored": "Badlands",
+      "last_login": 1796765689000,
+      "level": 60,
+      "level_at": {
+        "60": 1796768074
+      },
+      "professions": {
+        "Cooking": 6,
+        "First Aid": 300,
+        "Fishing": 4,
+        "Leatherworking": 273,
+        "Skinning": 300
+      },
+      "race": "Troll",
+      "raids": {},
+      "recipes": {
+        "Cooking": [
+          {
+            "id": 1535,
+            "name": "Charred Wolf Meat"
+          },
+          {
+            "id": 1537,
+            "name": "Roasted Boar Meat"
+          },
+          {
+            "id": 4353,
+            "name": "Brilliant Smallfish"
+          },
+          {
+            "id": 4354,
+            "name": "Slitherskin Mackerel"
+          },
+          {
+            "id": 4786,
+            "name": "Herb Baked Egg"
+          },
+          {
+            "id": 52640,
+            "name": "Basic Campfire"
+          }
+        ],
+        "First Aid": [
+          {
+            "id": 4414,
+            "name": "Silk Bandage"
+          },
+          {
+            "id": 4415,
+            "name": "Heavy Silk Bandage"
+          },
+          {
+            "id": 4417,
+            "name": "Anti-Venom"
+          },
+          {
+            "id": 1838,
+            "name": "Linen Bandage"
+          },
+          {
+            "id": 1839,
+            "name": "Heavy Linen Bandage"
+          },
+          {
+            "id": 1840,
+            "name": "Wool Bandage"
+          },
+          {
+            "id": 1841,
+            "name": "Heavy Wool Bandage"
+          },
+          {
+            "id": 10488,
+            "name": "Runecloth Bandage"
+          },
+          {
+            "id": 10489,
+            "name": "Heavy Runecloth Bandage"
+          },
+          {
+            "id": 5767,
+            "name": "Mageweave Bandage"
+          },
+          {
+            "id": 5768,
+            "name": "Heavy Mageweave Bandage"
+          },
+          {
+            "id": 52641,
+            "name": "First Aid Kit"
+          },
+          {
+            "id": 54191,
+            "name": "Minor Healing Potion"
+          },
+          {
+            "id": 54192,
+            "name": "Lesser Healing Potion"
+          },
+          {
+            "id": 54193,
+            "name": "Healing Potion"
+          },
+          {
+            "id": 54194,
+            "name": "Greater Healing Potion"
+          },
+          {
+            "id": 54196,
+            "name": "Major Healing Potion"
+          },
+          {
+            "id": 55741,
+            "name": "Surgical Tourniquet"
+          },
+          {
+            "id": 55743,
+            "name": "Woolen Tourniquet"
+          },
+          {
+            "id": 55747,
+            "name": "Simple Poultice"
+          }
+        ],
+        "Fishing": [
+          {
+            "id": 4344,
+            "name": "Fishing"
+          }
+        ],
+        "Leatherworking": [
+          {
+            "id": 8056,
+            "name": "Quickdraw Quiver"
+          },
+          {
+            "id": 8057,
+            "name": "Thick Leather Ammo Pouch"
+          },
+          {
+            "id": 4419,
+            "name": "Deviate Scale Belt"
+          },
+          {
+            "id": 10756,
+            "name": "Cured Rugged Hide"
+          },
+          {
+            "id": 10758,
+            "name": "Heavy Scorpid Bracers"
+          },
+          {
+            "id": 10759,
+            "name": "Wicked Leather Gauntlets"
+          },
+          {
+            "id": 10776,
+            "name": "Heavy Scorpid Belt"
+          },
+          {
+            "id": 10780,
+            "name": "Frostsaber Leggings"
+          },
+          {
+            "id": 10791,
+            "name": "Runic Leather Headband"
+          },
+          {
+            "id": 10794,
+            "name": "Frostsaber Gloves"
+          },
+          {
+            "id": 10795,
+            "name": "Heavy Scorpid Helm"
+          },
+          {
+            "id": 12196,
+            "name": "Rugged Leather"
+          },
+          {
+            "id": 1353,
+            "name": "Handstitched Leather Boots"
+          },
+          {
+            "id": 1355,
+            "name": "Handstitched Leather Pants"
+          },
+          {
+            "id": 1356,
+            "name": "Light Armor Kit"
+          },
+          {
+            "id": 1360,
+            "name": "Fine Leather Cloak"
+          },
+          {
+            "id": 1362,
+            "name": "Embossed Leather Vest"
+          },
+          {
+            "id": 1363,
+            "name": "Embossed Leather Boots"
+          },
+          {
+            "id": 1364,
+            "name": "Embossed Leather Cloak"
+          },
+          {
+            "id": 1367,
+            "name": "Medium Armor Kit"
+          },
+          {
+            "id": 1368,
+            "name": "Toughened Leather Armor"
+          },
+          {
+            "id": 1369,
+            "name": "Gray Leather Boots"
+          },
+          {
+            "id": 1370,
+            "name": "Dark Leather Cloak"
+          },
+          {
+            "id": 1371,
+            "name": "Dark Leather Tunic"
+          },
+          {
+            "id": 5697,
+            "name": "Tough Scorpid Helm"
+          },
+          {
+            "id": 5698,
+            "name": "Wild Leather Leggings"
+          },
+          {
+            "id": 1708,
+            "name": "Light Leather"
+          },
+          {
+            "id": 10757,
+            "name": "Rugged Armor Kit"
+          },
+          {
+            "id": 5695,
+            "name": "Wild Leather Boots"
+          },
+          {
+            "id": 10787,
+            "name": "Chimeric Vest"
+          },
+          {
+            "id": 10790,
+            "name": "Ironfeather Breastplate"
+          },
+          {
+            "id": 2162,
+            "name": "Handstitched Leather Belt"
+          },
+          {
+            "id": 2164,
+            "name": "Embossed Leather Gloves"
+          },
+          {
+            "id": 2167,
+            "name": "Embossed Leather Pants"
+          },
+          {
+            "id": 2168,
+            "name": "Hillman's Cloak"
+          },
+          {
+            "id": 2170,
+            "name": "Fine Leather Tunic"
+          },
+          {
+            "id": 5671,
+            "name": "Turtle Scale Gloves"
+          },
+          {
+            "id": 5672,
+            "name": "Turtle Scale Breastplate"
+          },
+          {
+            "id": 5673,
+            "name": "Nightscape Shoulders"
+          },
+          {
+            "id": 5676,
+            "name": "Tough Scorpid Breastplate"
+          },
+          {
+            "id": 5677,
+            "name": "Wild Leather Shoulders"
+          },
+          {
+            "id": 5680,
+            "name": "Tough Scorpid Gloves"
+          },
+          {
+            "id": 5681,
+            "name": "Wild Leather Vest"
+          },
+          {
+            "id": 5685,
+            "name": "Nightscape Pants"
+          },
+          {
+            "id": 5687,
+            "name": "Turtle Scale Helm"
+          },
+          {
+            "id": 5690,
+            "name": "Turtle Scale Leggings"
+          },
+          {
+            "id": 5691,
+            "name": "Nightscape Boots"
+          },
+          {
+            "id": 5692,
+            "name": "Big Voodoo Pants"
+          },
+          {
+            "id": 4987,
+            "name": "Handstitched Leather Cloak"
+          },
+          {
+            "id": 4988,
+            "name": "Handstitched Leather Bracers"
+          },
+          {
+            "id": 4989,
+            "name": "Light Leather Quiver"
+          },
+          {
+            "id": 4990,
+            "name": "Small Leather Ammo Pouch"
+          },
+          {
+            "id": 4992,
+            "name": "Light Leather Bracers"
+          },
+          {
+            "id": 4993,
+            "name": "Light Leather Pants"
+          },
+          {
+            "id": 4996,
+            "name": "Nimble Leather Gloves"
+          },
+          {
+            "id": 5026,
+            "name": "Fletcher's Gloves"
+          },
+          {
+            "id": 5028,
+            "name": "Earthen Leather Shoulders"
+          },
+          {
+            "id": 5047,
+            "name": "Heavy Quiver"
+          },
+          {
+            "id": 5048,
+            "name": "Heavy Leather Ammo Pouch"
+          },
+          {
+            "id": 5052,
+            "name": "Frost Leather Cloak"
+          },
+          {
+            "id": 5053,
+            "name": "Dusky Bracers"
+          },
+          {
+            "id": 5054,
+            "name": "Green Whelp Bracers"
+          },
+          {
+            "id": 5055,
+            "name": "Dusky Belt"
+          },
+          {
+            "id": 2172,
+            "name": "Fine Leather Belt"
+          },
+          {
+            "id": 2173,
+            "name": "Hillman's Leather Gloves"
+          },
+          {
+            "id": 2175,
+            "name": "Dark Leather Belt"
+          },
+          {
+            "id": 2176,
+            "name": "Hillman's Belt"
+          },
+          {
+            "id": 2177,
+            "name": "Hillman's Shoulders"
+          },
+          {
+            "id": 2178,
+            "name": "Dark Leather Shoulders"
+          },
+          {
+            "id": 2179,
+            "name": "Toughened Leather Gloves"
+          },
+          {
+            "id": 2183,
+            "name": "Green Leather Belt"
+          },
+          {
+            "id": 2185,
+            "name": "Green Leather Bracers"
+          },
+          {
+            "id": 2195,
+            "name": "Cured Light Hide"
+          },
+          {
+            "id": 2196,
+            "name": "Cured Medium Hide"
+          },
+          {
+            "id": 2197,
+            "name": "Cured Heavy Hide"
+          },
+          {
+            "id": 2199,
+            "name": "Heavy Armor Kit"
+          },
+          {
+            "id": 11756,
+            "name": "Medium Leather"
+          },
+          {
+            "id": 11757,
+            "name": "Heavy Leather"
+          },
+          {
+            "id": 11758,
+            "name": "Thick Leather"
+          },
+          {
+            "id": 4010,
+            "name": "Barbaric Harness"
+          },
+          {
+            "id": 4026,
+            "name": "Murloc Scale Belt"
+          },
+          {
+            "id": 5666,
+            "name": "Cured Thick Hide"
+          },
+          {
+            "id": 5667,
+            "name": "Thick Armor Kit"
+          },
+          {
+            "id": 5669,
+            "name": "Nightscape Tunic"
+          },
+          {
+            "id": 5670,
+            "name": "Nightscape Headband"
+          },
+          {
+            "id": 5674,
+            "name": "Turtle Scale Bracers"
+          },
+          {
+            "id": 5682,
+            "name": "Wild Leather Helmet"
+          },
+          {
+            "id": 5696,
+            "name": "Tough Scorpid Leggings"
+          },
+          {
+            "id": 5699,
+            "name": "Wild Leather Cloak"
+          },
+          {
+            "id": 5050,
+            "name": "Dusky Leather Armor"
+          },
+          {
+            "id": 4156,
+            "name": "Handstitched Leather Vest"
+          },
+          {
+            "id": 4159,
+            "name": "Dark Leather Pants"
+          },
+          {
+            "id": 4160,
+            "name": "Guardian Pants"
+          },
+          {
+            "id": 4163,
+            "name": "Barbaric Shoulders"
+          },
+          {
+            "id": 4165,
+            "name": "Guardian Gloves"
+          },
+          {
+            "id": 52647,
+            "name": "Camp Tent"
+          },
+          {
+            "id": 55050,
+            "name": "Stalker's Mail Gauntlets"
+          },
+          {
+            "id": 55102,
+            "name": "Blue Suede Gloves"
+          },
+          {
+            "id": 55103,
+            "name": "Tooled Leather Boots"
+          },
+          {
+            "id": 55136,
+            "name": "Mender's Leather Belt"
+          },
+          {
+            "id": 55137,
+            "name": "Skycaller's Leather Belt"
+          },
+          {
+            "id": 55138,
+            "name": "Skirmisher's Leather Belt"
+          },
+          {
+            "id": 55139,
+            "name": "Warden's Leather Belt"
+          },
+          {
+            "id": 55140,
+            "name": "Stalker's Leather Belt"
+          },
+          {
+            "id": 55141,
+            "name": "Skulker's Leather Belt"
+          },
+          {
+            "id": 55142,
+            "name": "Prowler's Leather Belt"
+          },
+          {
+            "id": 55152,
+            "name": "Defender's Leather Helm"
+          },
+          {
+            "id": 55156,
+            "name": "Forceful Heavy Armor Kit"
+          },
+          {
+            "id": 55157,
+            "name": "Mystic Heavy Armor Kit"
+          },
+          {
+            "id": 55184,
+            "name": "Forceful Medium Armor Kit"
+          },
+          {
+            "id": 55185,
+            "name": "Mystic Medium Armor Kit"
+          },
+          {
+            "id": 55204,
+            "name": "Moonglow Boots"
+          },
+          {
+            "id": 55205,
+            "name": "Murloc Scale Shoes"
+          },
+          {
+            "id": 55206,
+            "name": "Dark Leather Boots"
+          },
+          {
+            "id": 55207,
+            "name": "Black Whelp Slippers"
+          },
+          {
+            "id": 58812,
+            "name": "Light Leather Reagent Bag"
+          }
+        ],
+        "Skinning": [
+          {
+            "id": 5746,
+            "name": "Skinning"
+          },
+          {
+            "id": 52644,
+            "name": "Camp Chair"
+          },
+          {
+            "id": 57017,
+            "name": "Field Guide"
+          }
+        ]
+      },
+      "reputations": {
+        "Argent Dawn": {
+          "name": "Friendly",
+          "raw": 4150,
+          "tier": 4
+        },
+        "Barkskin Burrow": {
+          "name": "Unfriendly",
+          "raw": -1235,
+          "tier": 2
+        },
+        "Bloodsail Buccaneers": {
+          "name": "Hated",
+          "raw": -13850,
+          "tier": 0
+        },
+        "Bolder'ok Clan": {
+          "name": "Neutral",
+          "raw": 501,
+          "tier": 3
+        },
+        "Booty Bay": {
+          "name": "Friendly",
+          "raw": 8150,
+          "tier": 4
+        },
+        "Cenarion Circle": {
+          "name": "Neutral",
+          "raw": 75,
+          "tier": 3
+        },
+        "Darkspear Trolls": {
+          "name": "Honored",
+          "raw": 16790,
+          "tier": 5
+        },
+        "Durotar Supply and Logistics": {
+          "name": "Neutral",
+          "raw": 2075,
+          "tier": 3
+        },
+        "Earthen Ring": {
+          "name": "Neutral",
+          "raw": 1950,
+          "tier": 3
+        },
+        "Everlook": {
+          "name": "Friendly",
+          "raw": 7841,
+          "tier": 4
+        },
+        "Gadgetzan": {
+          "name": "Honored",
+          "raw": 9168,
+          "tier": 5
+        },
+        "Orgrimmar": {
+          "name": "Revered",
+          "raw": 21235,
+          "tier": 6
+        },
+        "Powderfuse": {
+          "name": "Friendly",
+          "raw": 8179,
+          "tier": 4
+        },
+        "Ratchet": {
+          "name": "Honored",
+          "raw": 9559,
+          "tier": 5
+        },
+        "Thorium Brotherhood": {
+          "name": "Neutral",
+          "raw": 700,
+          "tier": 3
+        },
+        "Thunder Bluff": {
+          "name": "Honored",
+          "raw": 13327,
+          "tier": 5
+        },
+        "Timbermaw Hold": {
+          "name": "Neutral",
+          "raw": 1480,
+          "tier": 3
+        },
+        "Undercity": {
+          "name": "Honored",
+          "raw": 10921,
+          "tier": 5
+        }
+      },
+      "spec": "Beast Mastery",
+      "stats": {
+        "critters": 281,
+        "deaths": 65,
+        "drinks": 453,
+        "flights": 214,
+        "food": 35,
+        "health_potions": 61,
+        "hearths": 52,
+        "killing_blows": 8707,
+        "mana_potions": 15,
+        "mobs": 16399,
+        "quests": 765
+      },
+      "xp": 0
     },
     "eu:ogmar-donnerhammer": {
       "achievements": {
@@ -47238,7 +49282,7 @@
       },
       "ilvl": 25,
       "last_explored": "Redridge Mountains",
-      "last_login": 1796763667000,
+      "last_login": 1796767417000,
       "level": 42,
       "level_at": {
         "28": 1794965196,
@@ -47843,7 +49887,7 @@
         },
         "Darnassus": {
           "name": "Honored",
-          "raw": 10282,
+          "raw": 10288,
           "tier": 5
         },
         "Everlook": {
@@ -47858,12 +49902,12 @@
         },
         "Gnomeregan Exiles": {
           "name": "Friendly",
-          "raw": 7887,
+          "raw": 7893,
           "tier": 4
         },
         "Ironforge": {
           "name": "Honored",
-          "raw": 9841,
+          "raw": 9866,
           "tier": 5
         },
         "Kirin Tor": {
@@ -47883,7 +49927,7 @@
         },
         "Stormwind": {
           "name": "Honored",
-          "raw": 17783,
+          "raw": 17790,
           "tier": 5
         }
       },
@@ -47900,9 +49944,9 @@
         "killing_blows": 3104,
         "mana_potions": 25,
         "mobs": 6788,
-        "quests": 449
+        "quests": 450
       },
-      "xp": 84423
+      "xp": 85123
     }
   },
   "craft_board": {
@@ -47914,6 +49958,21 @@
   },
   "daily_digest": {
     "items": {
+      "eu:beast-eye": {
+        "c": {
+          "name": "Beast",
+          "region": "eu",
+          "surname": "Eye"
+        },
+        "lines": [
+          "🗝️ **[Hügel von Razorfen](https://www.wowhead.com/forever/de/search?q=H%C3%BCgel%20von%20Razorfen)** zum ersten Mal abgeschlossen",
+          "🤝 **Wohlwollend** bei Donnerfels"
+        ],
+        "snap": {
+          "class": "Hunter",
+          "level": 39
+        }
+      },
       "eu:broxer-vandalson": {
         "c": {
           "name": "Broxer",
@@ -47937,6 +49996,7 @@
     "Aboriginal Cape": "Ureinwohnercape",
     "Aboriginal Footwraps of Stamina": "Ureinwohnerfußlappen der Ausdauer",
     "Aboriginal Gloves of the Sorcerer": "Ureinwohnerhandschuhe des Zauberers",
+    "Aboriginal Sash of Spirit": "Ureinwohnerschärpe der Willenskraft",
     "Accelerant": "Beschleuniger",
     "Acidproof Cloak": "Säurefester Umhang",
     "Acolyte's Robe": "Akolythenrobe",
@@ -48132,6 +50192,15 @@
     "Beastculler's Knife": "Messer des Wildtierschlächters",
     "Beastmaster's Girdle": "Bestienmeistergurt",
     "Beastslayer's Trident": "Dreizack des Bestientöters",
+    "Beaststalker Armor": "Rüstung des Bestienjägers",
+    "Beaststalker's Belt": "Bestienjägergürtel",
+    "Beaststalker's Bindings": "Bestienjägerbindungen",
+    "Beaststalker's Boots": "Bestienjägerstiefel",
+    "Beaststalker's Cap": "Bestienjägerkappe",
+    "Beaststalker's Gloves": "Bestienjägerhandschuhe",
+    "Beaststalker's Mantle": "Bestienjägermantel",
+    "Beaststalker's Pants": "Bestienjägerhose",
+    "Beaststalker's Tunic": "Bestienjägertunika",
     "Beaten Battle Axe": "Gehämmerte Streitaxt",
     "Belt of Arugal": "Gürtel von Arugal",
     "Belt of Valor": "Gürtel der Ehre",
@@ -48172,6 +50241,7 @@
     "Blackened Defias Gloves": "Geschwärzte Handschuhe der Defias",
     "Blackened Defias Leggings": "Geschwärzte Gamaschen der Defias",
     "Blackfathom Deeps": "Blackfathom-Tiefe",
+    "Blackhand's Breadth": "Blackhands Breite",
     "Blackrock Depths": "Schwarzfelstiefen",
     "Blacksmithing Plans learned": "Erlernte Schmiedepläne",
     "Blackstone Ring": "Schwarzsteinring",
@@ -48179,6 +50249,7 @@
     "Blade of Cunning": "Klinge der Geschicklichkeit",
     "Blade of Silverlaine": "Klinge von Silverlaine",
     "Blade of the Wretched": "Klinge des Elenden",
+    "Blademaster Leggings": "Klingenmeistergamaschen",
     "Bladestorm": "Klingensturm",
     "Bladewind": "Klingenwind",
     "Blast Wave": "Druckwelle",
@@ -48388,6 +50459,7 @@
     "Choker of the High Shaman": "Halsschmuck des Hochschamanen",
     "Chol'aruk's Trophy Sword": "Chol'aruks Trophäenschwert",
     "Chromite Gauntlets": "Chromitstulpen",
+    "Chromite Greaves": "Chromitschienbeinschützer",
     "Cinched Belt": "Sattelgurt-Gürtel",
     "City of Dalaran": "Dalaran",
     "Civinad Robes": "Civinad-Roben",
@@ -48504,7 +50576,10 @@
     "Darkspear Boots": "Stiefel der Darkspear",
     "Darkspear Islands Honorable Kills": "Ehrenhafte Siege auf den Darkspear-Inseln",
     "Darkspear Islands Killing Blows": "Todesstöße auf den Darkspear-Inseln",
+    "Darkspear Islands bases assaulted": "Basen der Darkspear-Inseln erobert",
     "Darkspear Islands battles": "Schlachten auf den Darkspear-Inseln",
+    "Darkspear Islands flags captured": "Flaggen der Darkspear-Inseln erobert",
+    "Darkspear Islands victories": "Siege auf den Darkspear-Inseln",
     "Darkspear Raiders": "Darkspear-Räuber",
     "Darkspear Trolls": "Darkspear",
     "Darkwater Bracers of Healing": "Dunkelwasserarmschienen der Heilung",
@@ -48919,6 +50994,7 @@
     "Frostwolf Clan": "Frostwolfklan",
     "Frostwolf Insignia Rank 2": "Abzeichen der Frostwolf Rang 2",
     "Frosty Blunderbuss": "Frostige Donnerbüchse",
+    "Furbolg Rib Protector": "Furbolgrippenschutz",
     "Furious Precision": "Zornige Präzision",
     "Furor": "Ingrimm",
     "Furred Belt": "Fellbesetzter Gürtel",
@@ -49029,10 +51105,12 @@
     "Grizzled Boots": "Ergraute Stiefel",
     "Grizzled Pelt": "Ergrauter Pelz",
     "Grizzly Bracers": "Grizzly-Armschienen",
+    "Grizzly Buckler of the Owl": "Grizzly-Rundschild der Eule",
     "Grizzly Gloves": "Grizzly-Handschuhe",
     "Grizzly Jerkin of the Falcon": "Grizzly-Wams des Falken",
     "Grizzly Pants of Intellect": "Grizzly-Hose der Intelligenz",
     "Grove Scoundrel's Shirt": "Hemd des Hainschufts",
+    "Grovekeeper's Drape": "Hainhütertuch",
     "Grunt's Belt of Strength": "Grunzergürtel der Stärke",
     "Grunt's Belt of the Boar": "Grunzergürtel des Ebers",
     "Grunt's Bracers of the Gorilla": "Grunzerarmschienen des Gorillas",
@@ -49122,6 +51200,7 @@
     "Hellslayer Battle Axe": "Streitaxt des Höllenschlächters",
     "Helm of Heroism": "Helm des Heldentums",
     "Helm of Valor": "Helm der Ehre",
+    "Helm of the Mountain": "Helm des Berges",
     "Hematite Link of Strength": "Hämatitverbindung der Stärke",
     "Heraldic Belt": "Heraldischer Gürtel",
     "Herbalism Skill": "Kräuterkundefertigkeit",
@@ -49153,6 +51232,7 @@
     "Highest Mining skill": "Höchste Bergbaufertigkeit",
     "Highest Skinning skill": "Höchste Kürschnerfertigkeit",
     "Highest Tailoring skill": "Höchste Schneiderfertigkeit",
+    "Highfeather Bangle": "Hochfederarmreif",
     "Hillman's Cloak": "Umhang des Hügelwächters",
     "Hillman's Shoulders": "Schultern des Hügelwächters",
     "Hit": "Trefferwert",
@@ -49176,6 +51256,7 @@
     "Horns of Varrox": "Hörner von Varrox",
     "Hostile": "Feindselig",
     "Houndmaster Boomerang": "Hundemeisterbumerang",
+    "Howler's Furs": "Felle des Heulers",
     "Howlhide Vest": "Heulbalgweste",
     "Hulking Cloak": "Titanischer Umhang",
     "Hulking Gauntlets": "Titanische Stulpen",
@@ -49273,6 +51354,7 @@
     "Improved Wing Clip": "Verbessertes Zurechtstutzen",
     "Improved Wrath": "Verbesserter Zorn",
     "Incineration": "Verbrennung",
+    "Increased Critical 1 - Melee and Ranged": "Kritisch 1 erhöht - Nahkampf und Distanz",
     "Increased Feral Combat": "Verbesserter 'Wilder Kampf'",
     "Indoctrinated Choker": "Halsreif des Indoktrinierten",
     "Infantry Bracers": "Infanteriearmschienen",
@@ -49300,6 +51382,7 @@
     "Ironhide Legguards of the Physician": "Eisenhautbeinschützer des Heilers",
     "Ironpatch Blade": "Verzahnte Klinge",
     "Ironspine's Eye": "Eisenrückenauge",
+    "Ironspine's Ribcage": "Eisenrückenbrustkorb",
     "Irradiated Shield": "Bestrahlter Schild",
     "Items disenchanted": "Entzauberte Gegenstände",
     "Ivory Band of the Tiger": "Elfenbeinband des Tigers",
@@ -49342,6 +51425,7 @@
     "Kor'kron Battle Gauntlets": "Kampfstulpen der Kor'kron",
     "Korg Bat": "Eisenprügel",
     "Kresh's Back": "Kreshs Rücken",
+    "Kris of Orgrimmar": "Kris von Orgrimmar",
     "Krol'dok Battlegear": "Schlachtrüstung von Krol'Dok",
     "Krol'dok Warplate Chest": "Kriegsplattenharnisch von Krol'Dok",
     "Krol'dok Warplate Gauntlets": "Kriegsplattenstulpen von Krol'Dok",
@@ -49356,6 +51440,7 @@
     "Lancer Boots": "Lanzer-Stiefel",
     "Laquered Wooden Plate Legplates": "Versiegelte Holzplattenbeinschienen",
     "Larcenist's Belt": "Diebesgürtel",
+    "Lard's Lunch Slicer": "Lards Brotzeitschneider",
     "Large Timber Wolf": "Großer Waldwolf",
     "Last Stand": "Letztes Gefecht",
     "Lavishly Jeweled Ring": "Reich mit Juwelen besetzter Ring",
@@ -49627,6 +51712,7 @@
     "Padded Lamellar Boots": "Gefütterte Lamellenstiefel",
     "Pads of the Dread Wolf": "Polster des Schreckenwolfs",
     "Painwalker Buckler": "Rundschild des Schmerzschreiters",
+    "Painweaver Band": "Schmerzenswirkerband",
     "Palestrider Gloves": "Bleichschreiter-Handschuhe",
     "Pandemic": "Pandemie",
     "Panther Armor": "Panther-Rüstung",
@@ -49708,6 +51794,7 @@
     "Prospector's Pads": "Polster des Ausgrabungsleiters",
     "Prospector's Sash": "Schärpe des Ausgrabungsleiters",
     "Protection": "Schutz",
+    "Protector's Armguards": "Armschützer des Beschützers",
     "Protector's Silvered Chain Helm": "Versilberter Kettenhelm des Beschützers",
     "Protector's Silvered Chain Leggings": "Versilberte Kettengamaschen des Beschützers",
     "Prowler's Leather Belt": "Ledergürtel des Streuners",
@@ -49750,7 +51837,7 @@
     "Raincaster Drape": "Regenzauberertuch",
     "Rainstrider Leggings": "Regenschreitergamaschen",
     "Rambling Boots": "Stromer-Stiefel",
-    "Ranged": "Distanzwaffe",
+    "Ranged": "Distanz",
     "Ranged Weapon Specialization": "Distanzwaffen-Spezialisierung",
     "Ranger Wristguards of the Sorcerer": "Waldläuferhandgelenksschutz des Zauberers",
     "Rapid Killing": "Schneller Tod",
@@ -49839,10 +51926,12 @@
     "Ring of Subtlety": "Ring des Feingefühls",
     "Ring of the Moon": "Ring des Mondes",
     "Ringtail Girdle": "Ringtail-Gurt",
+    "Riphook": "Zerfetzhaken",
     "Riptide": "Springflut",
     "Ritual Belt of Stamina": "Ritueller Gürtel der Ausdauer",
     "Ritual Belt of the Eagle": "Ritueller Gürtel des Adlers",
     "Ritual Belt of the Owl": "Ritueller Gürtel der Eule",
+    "Ritual Cape of Intellect": "Rituelles Cape der Intelligenz",
     "Ritual Sandals of the Sorcerer": "Ritual-Sandalen des Zauberers",
     "Riveted Gauntlets": "Nietenstulpen",
     "Roadwatcher's Confidence": "Selbstvertrauen des Wegwächters",
@@ -50294,6 +52383,7 @@
     "Thermaplugg's Central Core": "Thermapluggs Zentralkern",
     "Thick Armor Kit": "Dickes Rüstungsset",
     "Thick Hide": "Dickes Fell",
+    "Thick Ogre's Belt": "Dicker Ogergürtel",
     "Thief's Blade": "Diebesklinge",
     "Thistlefur Gloves of the Owl": "Distelfellhandschuhe der Eule",
     "Thorbia's Gauntlets": "Thorbias' Stulpen",
@@ -50304,6 +52394,8 @@
     "Thornweaver Drape": "Dornenwirkertuch",
     "Thornwoven Shield": "Dornengewobener Schild",
     "Thra's Friendship Bracelet": "Thras Freundschaftsband",
+    "Thrash": "Hauen",
+    "Thrash Blade": "Hauklinge",
     "Thrice-Stitched Flesh": "Dreifach genähtes Fleisch",
     "Thrown": "Wurfwaffe",
     "Thug Shirt": "Rohlingshemd",
@@ -50452,6 +52544,7 @@
     "Veteran's Silvered Chain Helm": "Versilberter Kettenhelm des Veteranen",
     "Veteran's Silvered Chain Shirt": "Versilbertes Kettenhemd des Veteranen",
     "Vice Grips of the Tiger": "Zwingenhandschutz des Tigers",
+    "Vicious Throwing Stars": "Heimtückische Wurfsterne",
     "Vigor": "Lebenskraft",
     "Vile Poisons": "Üble Gifte",
     "Vile Protector": "Grässlicher Beschützer",
@@ -50459,6 +52552,7 @@
     "Vilewalkers": "Übelgänger",
     "Vindication": "Rechtschaffene Schwächung",
     "Vine Pruner's Cloak": "Umhang des Rebenschneiders",
+    "Violet Raptor": "Violetter Raptor",
     "Violet Sash": "Violette Schärpe",
     "Violet Scale Armor": "Violette Schuppenrüstung",
     "Violet Sorcerer's Leggings": "Gamaschen des Violetten Zauberers",
@@ -50494,6 +52588,7 @@
     "War Torn Pants of the Gorilla": "Gebrauchte Hose des Gorillas",
     "War Torn Pants of the Tiger": "Gebrauchte Hose des Tigers",
     "War Torn Tunic of the Falcon": "Gebrauchte Tunika des Falken",
+    "Warbringer's Gauntlets of the Wolf": "Kriegshetzerstulpen des Wolfs",
     "Ward of Zum'rah": "Zauberschutz von Zum'rah",
     "Ward of the Vale": "Schutzschild des Tales",
     "Warden's Leather Belt": "Ledergürtel des Aufsehers",
@@ -50503,6 +52598,7 @@
     "Warlock": "Hexenmeister",
     "Warmaster Legguards": "Kriegsmeisterbeinschützer",
     "Warmonger": "Kriegstreiber",
+    "Warmonger's Leggings of the Bandit": "Kriegstreibergamaschen des Banditen",
     "Warped Leather Belt": "Verformter Ledergürtel",
     "Warped Leather Boots": "Verformte Lederstiefel",
     "Warped Leather Pants": "Verformte Lederhose",
@@ -50558,6 +52654,7 @@
     "Willow Pants of Intellect": "Weidenhose der Intelligenz",
     "Willow Pants of the Owl": "Weidenhose der Eule",
     "Windfelt Gloves": "Windfilzhandschuhe",
+    "Windreaver Greaves": "Windschnitterschienbeinschützer",
     "Windrunner Legguards": "Windläufer-Beinschützer",
     "Windshaped Shield": "Windgeformter Schild",
     "Windshaper Skyborne": "Himmelsgeborener der Windformer",
@@ -50777,6 +52874,13 @@
     ]
   },
   "owners": {
+    "eu:af-fa": {
+      "mounts": {
+        "3111": "Cerulean Prideclaw",
+        "3130": "Veteran Adventurer's Loyal Companion",
+        "38": "Violet Raptor"
+      }
+    },
     "eu:aldric-crowood": {
       "mounts": {
         "3111": "Cerulean Prideclaw"
@@ -51038,6 +53142,13 @@
         "3130": "Veteran Adventurer's Loyal Companion"
       }
     },
+    "eu:korgrim-h%c3%b6llenzorn": {
+      "mounts": {
+        "19": "Dire Wolf",
+        "3111": "Cerulean Prideclaw",
+        "3130": "Veteran Adventurer's Loyal Companion"
+      }
+    },
     "eu:krakmor-ci%c3%b3rdan": {
       "mounts": {
         "14": "Large Timber Wolf",
@@ -51121,8 +53232,20 @@
         "3130": "Veteran Adventurer's Loyal Companion"
       }
     },
+    "eu:mosho-mosho": {
+      "mounts": {
+        "12": "Black Wolf"
+      }
+    },
     "eu:nekrion-grabw%c3%a4chter": {
       "mounts": {}
+    },
+    "eu:ny-vo": {
+      "mounts": {
+        "3111": "Cerulean Prideclaw",
+        "3130": "Veteran Adventurer's Loyal Companion",
+        "38": "Violet Raptor"
+      }
     },
     "eu:ogmar-donnerhammer": {
       "mounts": {
@@ -51344,6 +53467,7 @@
       }
     ],
     "members": {
+      "af-fa": "Af Fa",
       "aldric-crowood": "Aldric Crowood",
       "alto-belli": "Alto Belli",
       "anna-graufuss": "Anna Graufuss",
@@ -51396,6 +53520,7 @@
       "khaladin-ronen": "Khaladin Ronen",
       "klabusta-beren": "Klabusta Beren",
       "klebrige-finger": "Klebrige Finger",
+      "korgrim-h%C3%B6llenzorn": "Korgrim Höllenzorn",
       "krakmor-ci%C3%B3rdan": "Krakmor Ciórdan",
       "kreuzaua-scoops": "Kreuzaua Scoops",
       "lagertha-graufuss": "Lagertha Graufuss",
@@ -51409,7 +53534,9 @@
       "mia-graufuss": "Mia Graufuss",
       "milly-silverwood": "Milly Silverwood",
       "mimisiku-meatshield": "Mimisiku Meatshield",
+      "mosho-mosho": "Mosho Mosho",
       "nekrion-grabw%C3%A4chter": "Nekrion Grabwächter",
+      "ny-vo": "Ny Vo",
       "ogmar-donnerhammer": "Ogmar Donnerhammer",
       "palacetamol-sechshundert": "Palacetamol Sechshundert",
       "pandora-snow": "Pandora Snow",
@@ -51456,7 +53583,7 @@
       {
         "class": null,
         "guild": true,
-        "level": 50,
+        "level": 51,
         "name": "Thalia",
         "rank": 5,
         "region": "eu",
@@ -51492,7 +53619,7 @@
       {
         "class": null,
         "guild": true,
-        "level": 48,
+        "level": 49,
         "name": "Alto",
         "rank": 2,
         "region": "eu",
@@ -51663,7 +53790,7 @@
       {
         "class": null,
         "guild": true,
-        "level": 53,
+        "level": 54,
         "name": "Kellki",
         "rank": 5,
         "region": "eu",
@@ -52014,7 +54141,7 @@
       {
         "class": null,
         "guild": true,
-        "level": 51,
+        "level": 52,
         "name": "Gamweis",
         "rank": 5,
         "region": "eu",
@@ -52122,7 +54249,7 @@
       {
         "class": null,
         "guild": true,
-        "level": 20,
+        "level": 21,
         "name": "Dokhan",
         "rank": 5,
         "region": "eu",
@@ -52212,7 +54339,7 @@
       {
         "class": null,
         "guild": true,
-        "level": 38,
+        "level": 39,
         "name": "Beast",
         "rank": 5,
         "region": "eu",
@@ -52239,7 +54366,7 @@
       {
         "class": null,
         "guild": true,
-        "level": 28,
+        "level": 29,
         "name": "Doc",
         "rank": 5,
         "region": "eu",
@@ -52275,7 +54402,7 @@
       {
         "class": null,
         "guild": true,
-        "level": 38,
+        "level": 39,
         "name": "Kaya",
         "rank": 5,
         "region": "eu",
@@ -52325,15 +54452,82 @@
         "rank": 6,
         "region": "eu",
         "surname": "Sturmbrecher"
+      },
+      {
+        "class": null,
+        "guild": true,
+        "level": 50,
+        "name": "Korgrim",
+        "rank": 6,
+        "region": "eu",
+        "surname": "Höllenzorn"
+      },
+      {
+        "class": null,
+        "guild": true,
+        "level": 50,
+        "name": "Mosho",
+        "rank": 6,
+        "region": "eu",
+        "surname": "Mosho"
+      },
+      {
+        "class": null,
+        "guild": true,
+        "level": 17,
+        "name": "Af",
+        "rank": 6,
+        "region": "eu",
+        "surname": "Fa"
+      },
+      {
+        "class": null,
+        "guild": true,
+        "level": 60,
+        "name": "Ny",
+        "rank": 6,
+        "region": "eu",
+        "surname": "Vo"
       }
     ],
     "message_ids": [
       "1572047649069207714"
     ]
   },
-  "saved_at": 1796766921,
+  "saved_at": 1796768078,
   "weekly": {
     "baseline": {
+      "eu:af-fa": {
+        "achievements": 13,
+        "clears": {},
+        "epics": [],
+        "level": 17,
+        "professions": {
+          "Alchemy": 17,
+          "Cooking": 29,
+          "First Aid": 75,
+          "Fishing": 1,
+          "Herbalism": 49
+        },
+        "rep": {
+          "Darkspear Trolls": 3617,
+          "Orgrimmar": 3917,
+          "Ratchet": 600,
+          "Thunder Bluff": 8645,
+          "Undercity": 1067
+        },
+        "stats": {
+          "drinks": 18,
+          "flights": 1,
+          "food": 3,
+          "health_potions": 5,
+          "hearths": 1,
+          "killing_blows": 525,
+          "mobs": 986,
+          "quests": 80
+        },
+        "xp": 2481
+      },
       "eu:aldric-crowood": {
         "achievements": 0,
         "clears": {},
@@ -54585,6 +56779,66 @@
         },
         "xp": 11681
       },
+      "eu:korgrim-h%C3%B6llenzorn": {
+        "achievements": 7,
+        "clears": {
+          "Blackfathom Deeps": 2,
+          "Gnomeregan": 1,
+          "Maraudon": 1,
+          "Razorfen Downs": 1,
+          "Razorfen Kraul": 1,
+          "Ruins of Lordaeron": 1,
+          "Scarlet Monastery: Cathedral": 3,
+          "Shadowfang Keep": 1,
+          "The Deadmines": 1,
+          "Uldaman": 1,
+          "Wailing Caverns": 1,
+          "Zul'Farrak": 1
+        },
+        "epics": [],
+        "level": 50,
+        "professions": {
+          "Blacksmithing": 174,
+          "Cooking": 5,
+          "First Aid": 15,
+          "Fishing": 1,
+          "Mining": 217
+        },
+        "rep": {
+          "Argent Dawn": 400,
+          "Bloodsail Buccaneers": -7375,
+          "Bolder'ok Clan": 3861,
+          "Booty Bay": 4378,
+          "Cenarion Circle": 300,
+          "Darkspear Trolls": 13593,
+          "Durotar Supply and Logistics": 2275,
+          "Earthen Ring": 1650,
+          "Everlook": 4240,
+          "Gadgetzan": 5423,
+          "Gelkis Clan Centaur": 1800,
+          "Magram Clan Centaur": 2040,
+          "Orgrimmar": 14837,
+          "Powderfuse": 5315,
+          "Ratchet": 5536,
+          "Thunder Bluff": 10670,
+          "Undercity": 9323
+        },
+        "stats": {
+          "critters": 167,
+          "deaths": 63,
+          "drinks": 2,
+          "flights": 145,
+          "food": 137,
+          "health_potions": 83,
+          "hearths": 44,
+          "honorable_kills": 1,
+          "killing_blows": 3087,
+          "mana_potions": 3,
+          "mobs": 7967,
+          "quests": 495
+        },
+        "xp": 25942
+      },
       "eu:krakmor-ci%C3%B3rdan": {
         "achievements": 27,
         "clears": {
@@ -55127,6 +57381,59 @@
         },
         "xp": 13
       },
+      "eu:mosho-mosho": {
+        "achievements": 8,
+        "clears": {
+          "Blackfathom Deeps": 1,
+          "Razorfen Downs": 1,
+          "Razorfen Kraul": 1,
+          "Ruins of Lordaeron": 1,
+          "Scarlet Monastery: Cathedral": 1,
+          "Shadowfang Keep": 1,
+          "Uldaman": 1,
+          "Wailing Caverns": 1,
+          "Zul'Farrak": 2
+        },
+        "epics": [],
+        "level": 50,
+        "professions": {
+          "Blacksmithing": 99,
+          "Cooking": 5,
+          "First Aid": 75,
+          "Mining": 242
+        },
+        "rep": {
+          "Argent Dawn": 400,
+          "Bloodsail Buccaneers": -8750,
+          "Booty Bay": 5155,
+          "Cenarion Circle": 0,
+          "Darkspear Trolls": 13541,
+          "Earthen Ring": 1350,
+          "Everlook": 4925,
+          "Gadgetzan": 6500,
+          "Gelkis Clan Centaur": -22450,
+          "Magram Clan Centaur": 6890,
+          "Orgrimmar": 18825,
+          "Powderfuse": 6040,
+          "Ratchet": 6831,
+          "Thunder Bluff": 12248,
+          "Undercity": 8505
+        },
+        "stats": {
+          "critters": 117,
+          "deaths": 48,
+          "drinks": 1,
+          "flights": 196,
+          "food": 457,
+          "health_potions": 51,
+          "hearths": 44,
+          "honorable_kills": 1,
+          "killing_blows": 4969,
+          "mobs": 8400,
+          "quests": 550
+        },
+        "xp": 127918
+      },
       "eu:nekrion-grabw%C3%A4chter": {
         "achievements": 0,
         "clears": {},
@@ -55151,6 +57458,66 @@
           "quests": 39
         },
         "xp": 6907
+      },
+      "eu:ny-vo": {
+        "achievements": 13,
+        "clears": {
+          "Blackrock Depths": 1,
+          "Lower Blackrock Spire": 1,
+          "Razorfen Downs": 1,
+          "Razorfen Kraul": 2,
+          "Scarlet Monastery: Cathedral": 2,
+          "Scholomance": 3,
+          "Shadowfang Keep": 3,
+          "Sunken Temple": 2,
+          "Uldaman": 1,
+          "Upper Blackrock Spire": 4,
+          "Wailing Caverns": 2,
+          "Zul'Farrak": 5
+        },
+        "epics": [],
+        "level": 60,
+        "professions": {
+          "Cooking": 6,
+          "First Aid": 300,
+          "Fishing": 4,
+          "Leatherworking": 273,
+          "Skinning": 300
+        },
+        "rep": {
+          "Argent Dawn": 4150,
+          "Barkskin Burrow": -1235,
+          "Bloodsail Buccaneers": -13850,
+          "Bolder'ok Clan": 501,
+          "Booty Bay": 8150,
+          "Cenarion Circle": 75,
+          "Darkspear Trolls": 16790,
+          "Durotar Supply and Logistics": 2075,
+          "Earthen Ring": 1950,
+          "Everlook": 7841,
+          "Gadgetzan": 9168,
+          "Orgrimmar": 21235,
+          "Powderfuse": 8179,
+          "Ratchet": 9559,
+          "Thorium Brotherhood": 700,
+          "Thunder Bluff": 13327,
+          "Timbermaw Hold": 1480,
+          "Undercity": 10921
+        },
+        "stats": {
+          "critters": 281,
+          "deaths": 65,
+          "drinks": 453,
+          "flights": 214,
+          "food": 35,
+          "health_potions": 61,
+          "hearths": 52,
+          "killing_blows": 8707,
+          "mana_potions": 15,
+          "mobs": 16399,
+          "quests": 765
+        },
+        "xp": 0
       },
       "eu:ogmar-donnerhammer": {
         "achievements": 3,
