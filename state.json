@@ -11920,6 +11920,11 @@
           "boss": "Bazzalan",
           "count": 2,
           "instance": "Ragefire Chasm"
+        },
+        "15028": {
+          "boss": "Mutanus the Devourer",
+          "count": 1,
+          "instance": "Wailing Caverns"
         }
       },
       "class": "Warrior",
@@ -11945,17 +11950,38 @@
         "273005": {
           "name": "Satyrskin Cloak",
           "quality": "RARE"
+        },
+        "273088": {
+          "name": "Snake Eye Kaleidoscope",
+          "quality": "RARE"
+        },
+        "6447": {
+          "name": "Worn Turtle Shell Shield",
+          "quality": "RARE"
+        },
+        "6459": {
+          "name": "Savage Trodders",
+          "quality": "RARE"
+        },
+        "6463": {
+          "name": "Deep Fathom Ring",
+          "quality": "RARE"
+        },
+        "6504": {
+          "name": "Wingblade",
+          "quality": "RARE"
         }
       },
       "ilvl": null,
       "last_explored": "Durotar",
-      "last_login": 1796683676000,
-      "level": 20,
+      "last_login": 1796772092000,
+      "level": 22,
       "level_at": {
         "17": 1796577188,
         "18": 1796581007,
         "19": 1796589594,
-        "20": 1796603891
+        "20": 1796603891,
+        "22": 1796772417
       },
       "professions": {
         "Blacksmithing": 122,
@@ -12177,6 +12203,14 @@
             "name": "Glowing Copper Boots"
           },
           {
+            "id": 54700,
+            "name": "Veteran's Chain Shirt"
+          },
+          {
+            "id": 54716,
+            "name": "Guard's Boots"
+          },
+          {
             "id": 54721,
             "name": "Guard's Gloves"
           },
@@ -12301,12 +12335,12 @@
       "reputations": {
         "Booty Bay": {
           "name": "Neutral",
-          "raw": 1828,
+          "raw": 1878,
           "tier": 3
         },
         "Darkspear Trolls": {
           "name": "Friendly",
-          "raw": 8393,
+          "raw": 8493,
           "tier": 4
         },
         "Durotar Supply and Logistics": {
@@ -12316,53 +12350,53 @@
         },
         "Everlook": {
           "name": "Neutral",
-          "raw": 1828,
+          "raw": 1878,
           "tier": 3
         },
         "Gadgetzan": {
           "name": "Neutral",
-          "raw": 1828,
+          "raw": 1878,
           "tier": 3
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 11863,
+          "raw": 11963,
           "tier": 5
         },
         "Powderfuse": {
           "name": "Neutral",
-          "raw": 1828,
+          "raw": 1878,
           "tier": 3
         },
         "Ratchet": {
           "name": "Friendly",
-          "raw": 3557,
+          "raw": 3657,
           "tier": 4
         },
         "Thunder Bluff": {
           "name": "Friendly",
-          "raw": 4543,
+          "raw": 4831,
           "tier": 4
         },
         "Undercity": {
           "name": "Neutral",
-          "raw": 1655,
+          "raw": 1867,
           "tier": 3
         }
       },
       "spec": "Protection",
       "stats": {
-        "critters": 2,
+        "critters": 23,
         "deaths": 3,
-        "flights": 10,
+        "flights": 17,
         "food": 19,
         "health_potions": 20,
-        "hearths": 12,
-        "killing_blows": 969,
-        "mobs": 1254,
-        "quests": 126
+        "hearths": 14,
+        "killing_blows": 1026,
+        "mobs": 1510,
+        "quests": 131
       },
-      "xp": 19140
+      "xp": 1158
     },
     "eu:dumdidirm-derbins": {
       "achievements": {
@@ -41361,7 +41395,7 @@
       },
       "ilvl": null,
       "last_explored": "Mount Hyjal",
-      "last_login": 1796683806000,
+      "last_login": 1796771647000,
       "level": 60,
       "level_at": {
         "57": 1795968947,
@@ -52778,6 +52812,7 @@
     "Worn Leather Bracers": "Abgenutzte Lederarmschienen",
     "Worn Leather Pants": "Abgenutzte Lederhose",
     "Worn Leather Vest": "Abgenutzte Lederweste",
+    "Worn Turtle Shell Shield": "Abgenutzter Schildkrötenpanzer-Schild",
     "Wound": "Wunde",
     "Woven Ivy Necklace": "Gewobene Efeuhalskette",
     "Wrack": "Zermürben",
@@ -54581,7 +54616,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1796771679,
+  "saved_at": 1796772419,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
