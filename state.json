@@ -45976,7 +45976,7 @@
       },
       "ilvl": 29,
       "last_explored": "Arathi Highlands",
-      "last_login": 1796704462000,
+      "last_login": 1796706352000,
       "level": 45,
       "level_at": {
         "31": 1794965196,
@@ -46000,7 +46000,7 @@
         "Cooking": 300,
         "First Aid": 257,
         "Fishing": 236,
-        "Mining": 257
+        "Mining": 258
       },
       "race": "Night Elf",
       "raids": {},
@@ -46658,21 +46658,21 @@
           "tier": 5
         }
       },
-      "spec": "Protection",
+      "spec": "Arms",
       "stats": {
         "critters": 310,
         "deaths": 43,
         "drinks": 26,
-        "flights": 225,
+        "flights": 226,
         "food": 277,
         "health_potions": 59,
-        "hearths": 130,
+        "hearths": 131,
         "honorable_kills": 5,
-        "killing_blows": 5145,
-        "mobs": 12101,
+        "killing_blows": 5146,
+        "mobs": 12102,
         "quests": 469
       },
-      "xp": 115503
+      "xp": 116119
     },
     "us:whizz-aard": {
       "achievements": {
@@ -46680,15 +46680,16 @@
         "62018": "Journeyman Enchanter",
         "62028": "Journeyman Tailor",
         "62031": "Novice Spelunker",
+        "62032": "Experienced Spelunker",
         "776": "Explore Elwynn Forest",
         "780": "Explore Redridge Mountains",
         "841": "Explore Wetlands"
       },
       "avatar": "https://render.worldofwarcraft.com/forever-us/character/6931/151/7402647-avatar.jpg",
       "best_item": {
-        "id": 7746,
+        "id": 279850,
         "ilvl": null,
-        "name": "Explorers' League Commendation",
+        "name": "Curio-Adorned Necklace",
         "quality": "RARE",
         "slot": "Neck"
       },
@@ -46803,8 +46804,24 @@
           "name": "Thornweaver Drape",
           "quality": "RARE"
         },
+        "274998": {
+          "name": "Shadowlight Athame",
+          "quality": "RARE"
+        },
         "276898": {
           "name": "Salve and Salvation",
+          "quality": "RARE"
+        },
+        "279850": {
+          "name": "Curio-Adorned Necklace",
+          "quality": "RARE"
+        },
+        "279878": {
+          "name": "Apprentice Sorcerer's Slacks",
+          "quality": "RARE"
+        },
+        "279880": {
+          "name": "Ancient Voodoo Pouch",
           "quality": "RARE"
         },
         "281312": {
@@ -46846,8 +46863,8 @@
       },
       "ilvl": 25,
       "last_explored": "Redridge Mountains",
-      "last_login": 1796672472000,
-      "level": 40,
+      "last_login": 1796705815000,
+      "level": 42,
       "level_at": {
         "28": 1794965196,
         "29": 1795061895,
@@ -46861,11 +46878,12 @@
         "37": 1796312219,
         "38": 1796357809,
         "39": 1796458659,
-        "40": 1796665288
+        "40": 1796665288,
+        "42": 1796706999
       },
       "professions": {
         "Cooking": 65,
-        "Enchanting": 207,
+        "Enchanting": 208,
         "First Aid": 80,
         "Tailoring": 150
       },
@@ -47252,6 +47270,10 @@
             "name": "Bolt of Silk Cloth"
           },
           {
+            "id": 2377,
+            "name": "Bolt of Mageweave"
+          },
+          {
             "id": 2378,
             "name": "Heavy Linen Gloves"
           },
@@ -47376,6 +47398,30 @@
             "name": "Filigreed Pearly Circlet"
           },
           {
+            "id": 55481,
+            "name": "Gilded Slippers"
+          },
+          {
+            "id": 55482,
+            "name": "Frothing Slippers"
+          },
+          {
+            "id": 55483,
+            "name": "Fiery Slippers"
+          },
+          {
+            "id": 55484,
+            "name": "Black Slippers"
+          },
+          {
+            "id": 55485,
+            "name": "Golden Slippers"
+          },
+          {
+            "id": 55486,
+            "name": "Radiant Slippers"
+          },
+          {
             "id": 55366,
             "name": "Linen Reagent Bag"
           },
@@ -47406,13 +47452,13 @@
           "tier": 0
         },
         "Booty Bay": {
-          "name": "Neutral",
-          "raw": 2473,
-          "tier": 3
+          "name": "Friendly",
+          "raw": 3073,
+          "tier": 4
         },
         "Brotherhood of the Horse": {
           "name": "Friendly",
-          "raw": 3471,
+          "raw": 4531,
           "tier": 4
         },
         "Darkmoon Faire": {
@@ -47422,66 +47468,66 @@
         },
         "Darnassus": {
           "name": "Honored",
-          "raw": 10001,
+          "raw": 10270,
           "tier": 5
         },
         "Everlook": {
           "name": "Neutral",
-          "raw": 2050,
+          "raw": 2575,
           "tier": 3
         },
         "Gadgetzan": {
           "name": "Neutral",
-          "raw": 2150,
+          "raw": 2675,
           "tier": 3
         },
         "Gnomeregan Exiles": {
           "name": "Friendly",
-          "raw": 7606,
+          "raw": 7875,
           "tier": 4
         },
         "Ironforge": {
           "name": "Honored",
-          "raw": 9485,
+          "raw": 9791,
           "tier": 5
         },
         "Kirin Tor": {
           "name": "Friendly",
-          "raw": 3565,
+          "raw": 4115,
           "tier": 4
         },
         "Powderfuse": {
           "name": "Neutral",
-          "raw": 2305,
+          "raw": 2980,
           "tier": 3
         },
         "Ratchet": {
-          "name": "Neutral",
-          "raw": 2923,
-          "tier": 3
+          "name": "Friendly",
+          "raw": 3448,
+          "tier": 4
         },
         "Stormwind": {
           "name": "Honored",
-          "raw": 16733,
+          "raw": 17771,
           "tier": 5
         }
       },
       "spec": "Fire",
       "stats": {
-        "critters": 90,
+        "critters": 106,
         "deaths": 88,
-        "drinks": 1488,
-        "flights": 73,
-        "food": 273,
+        "drinks": 1582,
+        "flights": 79,
+        "food": 274,
         "health_potions": 57,
-        "hearths": 29,
+        "hearths": 31,
         "honorable_kills": 1,
-        "killing_blows": 2902,
+        "killing_blows": 3046,
         "mana_potions": 25,
-        "mobs": 6164,
-        "quests": 423
+        "mobs": 6729,
+        "quests": 448
       },
-      "xp": 65725
+      "xp": 68762
     }
   },
   "craft_board": {
@@ -47654,6 +47700,20 @@
           "class": "Hunter",
           "level": 36
         }
+      },
+      "us:whizz-aard": {
+        "c": {
+          "name": "whizz",
+          "region": "us",
+          "surname": "aard"
+        },
+        "lines": [
+          "🎖️ [Experienced Spelunker](https://www.wowhead.com/forever/de/achievement=62032)"
+        ],
+        "snap": {
+          "class": "Mage",
+          "level": 42
+        }
       }
     },
     "last": "2026-12-07"
@@ -47709,6 +47769,7 @@
     "Ancient Legguards of the Falcon": "Uralte Beinschützer des Falken",
     "Ancient Legguards of the Monkey": "Uralte Beinschützer des Affen",
     "Ancient Vambraces of the Monkey": "Uralte Unterarmschienen des Affen",
+    "Ancient Voodoo Pouch": "Uralter Voodoobeutel",
     "Anger Management": "Aggressionskontrolle",
     "Animated Chain Necklace": "Animiertes Kettenhalsband",
     "Anticipation": "Vorahnung",
@@ -48184,6 +48245,7 @@
     "Crystal in the Mountains": "Kristall in den Bergen",
     "Crystalline Cuffs": "Kristallene Manschetten",
     "Cultist's Armguards": "Armschützer des Kultisten",
+    "Curio-Adorned Necklace": "Kuriositätenverzierte Halskette",
     "Cursed Felblade": "Verfluchte Teufelsklinge",
     "Cursed Murloc Eye": "Verfluchtes Murlocauge",
     "Curved Dagger of the Wolf": "Geschwungener Dolch des Wolfs",
@@ -48926,6 +48988,7 @@
     "Improved Frostbolt": "Verbesserter Frostblitz",
     "Improved Ghost Wolf": "Verbesserter Geisterwolf",
     "Improved Gouge": "Verbesserter Solarplexus",
+    "Improved Hamstring": "Verbesserte Kniesehne",
     "Improved Healing": "Verbesserte Heilung",
     "Improved Healing Wave": "Verbesserte Welle der Heilung",
     "Improved Heroic Strike": "Verbesserter heldenhafter Stoß",
@@ -49692,6 +49755,7 @@
     "Shadowcraft Spaulders": "Schiftung der Schattenkunst",
     "Shadowcraft Tunic": "Tunika der Schattenkunst",
     "Shadowfang Keep": "Burg Schattenfang",
+    "Shadowlight Athame": "Schattenlichtathame",
     "Shal'ma's Shawl": "Shal'mas Schal",
     "Shaman": "Schamane",
     "Shamanistic Focus": "Schamanistischer Fokus",
@@ -51985,7 +52049,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1796705722,
+  "saved_at": 1796707000,
   "weekly": {
     "baseline": {
       "eu:aldric-crowood": {
