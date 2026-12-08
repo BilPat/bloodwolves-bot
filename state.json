@@ -31414,21 +31414,22 @@
       },
       "ilvl": null,
       "last_explored": null,
-      "last_login": 1796715588000,
-      "level": 19,
+      "last_login": 1796725242000,
+      "level": 20,
       "level_at": {
         "15": 1796577188,
         "16": 1796583314,
         "17": 1796628133,
         "18": 1796653776,
-        "19": 1796668368
+        "19": 1796668368,
+        "20": 1796725705
       },
       "professions": {
-        "Cooking": 58,
+        "Cooking": 88,
         "First Aid": 96,
-        "Fishing": 4,
-        "Leatherworking": 91,
-        "Skinning": 146
+        "Fishing": 50,
+        "Leatherworking": 92,
+        "Skinning": 150
       },
       "race": "Undead",
       "raids": {},
@@ -31449,6 +31450,14 @@
           {
             "id": 1538,
             "name": "Coyote Steak"
+          },
+          {
+            "id": 4353,
+            "name": "Brilliant Smallfish"
+          },
+          {
+            "id": 4355,
+            "name": "Longjaw Mud Snapper"
           },
           {
             "id": 3964,
@@ -31487,8 +31496,12 @@
         ],
         "Fishing": [
           {
-            "id": 4344,
+            "id": 4345,
             "name": "Fishing"
+          },
+          {
+            "id": 52639,
+            "name": "Fish Bowl"
           }
         ],
         "Leatherworking": [
@@ -31608,69 +31621,74 @@
         },
         "Booty Bay": {
           "name": "Neutral",
-          "raw": 1117,
+          "raw": 1212,
+          "tier": 3
+        },
+        "Darkspear Raiders": {
+          "name": "Neutral",
+          "raw": 0,
           "tier": 3
         },
         "Darkspear Trolls": {
           "name": "Friendly",
-          "raw": 3485,
+          "raw": 3535,
           "tier": 4
         },
         "Everlook": {
           "name": "Neutral",
-          "raw": 1117,
+          "raw": 1212,
           "tier": 3
         },
         "Gadgetzan": {
           "name": "Neutral",
-          "raw": 1117,
+          "raw": 1212,
           "tier": 3
         },
         "Orgrimmar": {
           "name": "Friendly",
-          "raw": 4478,
+          "raw": 4528,
           "tier": 4
         },
         "Powderfuse": {
           "name": "Neutral",
-          "raw": 1117,
+          "raw": 1212,
           "tier": 3
         },
         "Ratchet": {
           "name": "Neutral",
-          "raw": 1735,
+          "raw": 1925,
           "tier": 3
         },
         "Thunder Bluff": {
           "name": "Neutral",
-          "raw": 2041,
+          "raw": 2091,
           "tier": 3
         },
         "Undercity": {
           "name": "Honored",
-          "raw": 11875,
+          "raw": 12075,
           "tier": 5
         },
         "Warsong Outriders": {
           "name": "Neutral",
-          "raw": 135,
+          "raw": 285,
           "tier": 3
         }
       },
       "spec": "Combat",
       "stats": {
         "critters": 2,
-        "deaths": 23,
-        "flights": 23,
-        "food": 35,
+        "deaths": 24,
+        "flights": 26,
+        "food": 37,
         "health_potions": 10,
-        "hearths": 11,
+        "hearths": 12,
         "honorable_kills": 34,
-        "killing_blows": 840,
-        "mobs": 888,
-        "quests": 145
+        "killing_blows": 886,
+        "mobs": 936,
+        "quests": 156
       },
-      "xp": 16048
+      "xp": 7135
     },
     "eu:mia-graufuss": {
       "achievements": {
@@ -45995,7 +46013,7 @@
       },
       "ilvl": 29,
       "last_explored": "Arathi Highlands",
-      "last_login": 1796706352000,
+      "last_login": 1796724872000,
       "level": 45,
       "level_at": {
         "31": 1794965196,
@@ -47644,6 +47662,21 @@
         "snap": {
           "class": "Druid",
           "level": 60
+        }
+      },
+      "eu:mendias-blutwurst": {
+        "c": {
+          "name": "Mendias",
+          "region": "eu",
+          "surname": "Blutwurst"
+        },
+        "lines": [
+          "🛠️ **Kochkunst** auf 75",
+          "🛠️ **Kürschnerei** auf 150"
+        ],
+        "snap": {
+          "class": "Rogue",
+          "level": 20
         }
       },
       "eu:palacetamol-sechshundert": {
@@ -50468,7 +50501,8 @@
         "eu:pfeil-gail",
         "eu:lotiph-banane",
         "eu:devastator-vane",
-        "eu:dokhan-eisenfaust"
+        "eu:dokhan-eisenfaust",
+        "eu:mendias-blutwurst"
       ],
       "30": [
         "eu:fred-feuersturm",
@@ -52097,7 +52131,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1796724970,
+  "saved_at": 1796725707,
   "weekly": {
     "baseline": {
       "eu:aldric-crowood": {
