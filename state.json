@@ -23388,6 +23388,11 @@
           "count": 3,
           "instance": "Shadowfang Keep"
         },
+        "1093": {
+          "boss": "Scarlet Commander Mograine",
+          "count": 1,
+          "instance": "Scarlet Monastery"
+        },
         "15027": {
           "boss": "Bazzalan",
           "count": 1,
@@ -23422,6 +23427,11 @@
           "boss": "Lyn the Ignored",
           "count": 2,
           "instance": "City of Dalaran"
+        },
+        "6786": {
+          "boss": "High Inquisitor Whitemane",
+          "count": 1,
+          "instance": "Scarlet Monastery"
         }
       },
       "class": "Shaman",
@@ -23486,6 +23496,10 @@
         },
         "274290": {
           "name": "Painwalker Buckler",
+          "quality": "RARE"
+        },
+        "274602": {
+          "name": "Brinebelly Leggings",
           "quality": "RARE"
         },
         "274615": {
@@ -23575,8 +23589,8 @@
       },
       "ilvl": null,
       "last_explored": "Thousand Needles",
-      "last_login": 1796745081000,
-      "level": 38,
+      "last_login": 1796754376000,
+      "level": 39,
       "level_at": {
         "20": 1795912769,
         "22": 1795952373,
@@ -23589,7 +23603,8 @@
         "34": 1796649522,
         "36": 1796672319,
         "37": 1796693370,
-        "38": 1796730918
+        "38": 1796730918,
+        "39": 1796754779
       },
       "professions": {
         "Cooking": 114,
@@ -24037,12 +24052,7 @@
         },
         "Booty Bay": {
           "name": "Neutral",
-          "raw": 1321,
-          "tier": 3
-        },
-        "Cenarion Circle": {
-          "name": "Neutral",
-          "raw": 0,
+          "raw": 1514,
           "tier": 3
         },
         "Darkspear Trolls": {
@@ -24062,12 +24072,12 @@
         },
         "Everlook": {
           "name": "Neutral",
-          "raw": 1280,
+          "raw": 1445,
           "tier": 3
         },
         "Gadgetzan": {
           "name": "Neutral",
-          "raw": 1280,
+          "raw": 1445,
           "tier": 3
         },
         "Gelkis Clan Centaur": {
@@ -24087,12 +24097,12 @@
         },
         "Powderfuse": {
           "name": "Neutral",
-          "raw": 1252,
+          "raw": 1390,
           "tier": 3
         },
         "Ratchet": {
           "name": "Neutral",
-          "raw": 1881,
+          "raw": 2046,
           "tier": 3
         },
         "Thunder Bluff": {
@@ -24108,19 +24118,19 @@
       },
       "spec": "Enhancement",
       "stats": {
-        "critters": 78,
-        "deaths": 13,
-        "drinks": 228,
-        "flights": 62,
-        "food": 127,
+        "critters": 79,
+        "deaths": 14,
+        "drinks": 234,
+        "flights": 64,
+        "food": 132,
         "health_potions": 34,
         "hearths": 21,
-        "killing_blows": 2772,
-        "mana_potions": 5,
-        "mobs": 5075,
-        "quests": 285
+        "killing_blows": 2818,
+        "mana_potions": 7,
+        "mobs": 5238,
+        "quests": 286
       },
-      "xp": 58123
+      "xp": 3259
     },
     "eu:kellki-h%C3%B6llenhorst": {
       "achievements": {
@@ -47922,11 +47932,12 @@
           "surname": "Dawnspirit"
         },
         "lines": [
-          "🤝 **Wohlwollend** bei Gelkisklan"
+          "🤝 **Wohlwollend** bei Gelkisklan",
+          "🗝️ **[Scarlet Monastery: Cathedral](https://www.wowhead.com/forever/de/search?q=Scarlet%20Monastery%3A%20Cathedral)** zum ersten Mal abgeschlossen"
         ],
         "snap": {
           "class": "Shaman",
-          "level": 37
+          "level": 39
         }
       },
       "eu:kellki-h%C3%B6llenhorst": {
@@ -48455,6 +48466,7 @@
     "Brigade Pauldrons of the Bandit": "Brigadeschulterstücke des Banditen",
     "Bright Cloak": "Heller Umhang",
     "Brilliant Cloak": "Brillanter Umhang",
+    "Brinebelly Leggings": "Salzbauchgamaschen",
     "Briny Sash": "Salzige Schärpe",
     "Bristlebark Amice": "Borstenlederamicia",
     "Bristlebark Belt": "Borstenledergürtel",
@@ -52504,7 +52516,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1796753957,
+  "saved_at": 1796754781,
   "weekly": {
     "baseline": {
       "eu:aldric-crowood": {
