@@ -37111,6 +37111,7 @@
         "61502": "Novice Druid",
         "61989": "Novice Hunter",
         "62012": "Journeyman Alchemist",
+        "62013": "Expert Alchemist",
         "728": "Explore Durotar",
         "750": "Explore The Barrens",
         "847": "Explore Stonetalon Mountains",
@@ -37118,11 +37119,11 @@
       },
       "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6949/20/8976148-avatar.jpg",
       "best_item": {
-        "id": 16977,
+        "id": 10824,
         "ilvl": null,
-        "name": "Warsong Boots",
+        "name": "Amberglow Talisman",
         "quality": "RARE",
-        "slot": "Feet"
+        "slot": "Neck"
       },
       "boss_kills": {
         "1092": {
@@ -37160,8 +37161,16 @@
       "dungeons": {},
       "first_seen": 1794866470,
       "gear": {
+        "10760": {
+          "name": "Swine Fists",
+          "quality": "RARE"
+        },
         "10776": {
           "name": "Silky Spider Cape",
+          "quality": "RARE"
+        },
+        "10824": {
+          "name": "Amberglow Talisman",
           "quality": "RARE"
         },
         "16977": {
@@ -37207,8 +37216,8 @@
       },
       "ilvl": 23,
       "last_explored": "The Barrens",
-      "last_login": 1796726438000,
-      "level": 38,
+      "last_login": 1796733778000,
+      "level": 39,
       "level_at": {
         "25": 1794866470,
         "26": 1794994743,
@@ -37223,13 +37232,14 @@
         "35": 1795954801,
         "36": 1796066045,
         "37": 1796568928,
-        "38": 1796666112
+        "38": 1796666112,
+        "39": 1796734513
       },
       "professions": {
-        "Alchemy": 219,
+        "Alchemy": 230,
         "Cooking": 225,
         "Fishing": 75,
-        "Herbalism": 214
+        "Herbalism": 218
       },
       "race": "Tauren",
       "raids": {},
@@ -37314,6 +37324,14 @@
           {
             "id": 6002,
             "name": "Magic Resistance Potion"
+          },
+          {
+            "id": 6008,
+            "name": "Draught of Detect Undead"
+          },
+          {
+            "id": 8596,
+            "name": "Dreamless Sleep Potion"
           },
           {
             "id": 6848,
@@ -37542,15 +37560,15 @@
         ],
         "Herbalism": [
           {
+            "id": 6216,
+            "name": "Herbalism"
+          },
+          {
             "id": 1419,
             "name": "Herbalism"
           },
           {
-            "id": 2041,
-            "name": "Herbalism"
-          },
-          {
-            "id": 54116,
+            "id": 54117,
             "name": "Herbalism"
           },
           {
@@ -37576,9 +37594,9 @@
           "tier": 3
         },
         "Darkspear Trolls": {
-          "name": "Friendly",
-          "raw": 8787,
-          "tier": 4
+          "name": "Honored",
+          "raw": 9200,
+          "tier": 5
         },
         "Durotar Supply and Logistics": {
           "name": "Neutral",
@@ -37612,7 +37630,7 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 11196,
+          "raw": 11327,
           "tier": 5
         },
         "Powderfuse": {
@@ -37627,30 +37645,30 @@
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 16561,
+          "raw": 16692,
           "tier": 5
         },
         "Undercity": {
           "name": "Friendly",
-          "raw": 7818,
+          "raw": 8062,
           "tier": 4
         }
       },
       "spec": "Feral Combat",
       "stats": {
         "critters": 43,
-        "deaths": 29,
-        "drinks": 17,
-        "flights": 74,
-        "food": 61,
+        "deaths": 30,
+        "drinks": 18,
+        "flights": 76,
+        "food": 62,
         "health_potions": 14,
-        "hearths": 42,
-        "killing_blows": 2281,
+        "hearths": 43,
+        "killing_blows": 2284,
         "mana_potions": 1,
-        "mobs": 4229,
-        "quests": 315
+        "mobs": 4250,
+        "quests": 323
       },
-      "xp": 52426
+      "xp": 8020
     },
     "eu:satarion-zed": {
       "achievements": {
@@ -47763,11 +47781,14 @@
         },
         "lines": [
           "🛠️ **Kochkunst** auf 225",
-          "🗝️ **[Hügel von Razorfen](https://www.wowhead.com/forever/de/search?q=H%C3%BCgel%20von%20Razorfen)** zum ersten Mal abgeschlossen"
+          "🗝️ **[Hügel von Razorfen](https://www.wowhead.com/forever/de/search?q=H%C3%BCgel%20von%20Razorfen)** zum ersten Mal abgeschlossen",
+          "🛠️ **Alchemie** auf 225",
+          "🤝 **Wohlwollend** bei Darkspear",
+          "🎖️ [Expert Alchemist](https://www.wowhead.com/forever/de/achievement=62013)"
         ],
         "snap": {
           "class": "Druid",
-          "level": 38
+          "level": 39
         }
       },
       "eu:thalia-mondrabe": {
@@ -48115,6 +48136,7 @@
     "Blood Sacrifice": "Blutopfer",
     "Blood Splatter": "Blutspritzer",
     "Bloodbone Band": "Blutknochenband",
+    "Blooded Pants": "Blutige Hose",
     "Bloodforged Bindings of the Champion": "Blutgeschmiedete Bindungen des Champions",
     "Bloodforged Shoulder Pads of Magic": "Blutgeschmiedete Schulterpolster der Magie",
     "Bloodied Chestwraps": "Blutige Brustwickel",
@@ -50145,6 +50167,7 @@
     "Swiftmend": "Rasche Heilung",
     "Swiftmend Cooldown Reduction": "Verringerte Abklingzeit für 'Rasche Heilung'",
     "Swiftwind": "Windhauch",
+    "Swine Fists": "Schweinefäuste",
     "Swinetusk Shank": "Keilerhauer",
     "Sword": "Schwert",
     "Sword of Corruption": "Schwert der Verderbnis",
@@ -52216,7 +52239,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1796733796,
+  "saved_at": 1796734515,
   "weekly": {
     "baseline": {
       "eu:aldric-crowood": {
