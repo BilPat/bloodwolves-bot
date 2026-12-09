@@ -12096,6 +12096,11 @@
         "slot": "Head"
       },
       "boss_kills": {
+        "1092": {
+          "boss": "Archmage Arugal",
+          "count": 1,
+          "instance": "Shadowfang Keep"
+        },
         "15027": {
           "boss": "Bazzalan",
           "count": 2,
@@ -12105,6 +12110,11 @@
           "boss": "Mutanus the Devourer",
           "count": 1,
           "instance": "Wailing Caverns"
+        },
+        "63571": {
+          "boss": "Rath'mael",
+          "count": 1,
+          "instance": "Ruins of Lordaeron"
         }
       },
       "class": "Warrior",
@@ -12127,12 +12137,28 @@
           "name": "Protector's Silvered Chain Helm",
           "quality": "RARE"
         },
+        "271213": {
+          "name": "Mirror of Rath'mael",
+          "quality": "RARE"
+        },
         "273005": {
           "name": "Satyrskin Cloak",
           "quality": "RARE"
         },
         "273088": {
           "name": "Snake Eye Kaleidoscope",
+          "quality": "RARE"
+        },
+        "273643": {
+          "name": "Worgenbane Talisman",
+          "quality": "RARE"
+        },
+        "2870": {
+          "name": "Shining Silver Breastplate",
+          "quality": "RARE"
+        },
+        "6414": {
+          "name": "Seal of Sylvanas",
           "quality": "RARE"
         },
         "6447": {
@@ -12150,18 +12176,23 @@
         "6504": {
           "name": "Wingblade",
           "quality": "RARE"
+        },
+        "6633": {
+          "name": "Butcher's Slicer",
+          "quality": "RARE"
         }
       },
       "ilvl": null,
       "last_explored": "Durotar",
-      "last_login": 1796772092000,
-      "level": 22,
+      "last_login": 1796856908000,
+      "level": 24,
       "level_at": {
         "17": 1796577188,
         "18": 1796581007,
         "19": 1796589594,
         "20": 1796603891,
-        "22": 1796772417
+        "22": 1796772417,
+        "24": 1796856972
       },
       "professions": {
         "Blacksmithing": 122,
@@ -12518,9 +12549,14 @@
           "raw": 1878,
           "tier": 3
         },
+        "Darkspear Raiders": {
+          "name": "Neutral",
+          "raw": 0,
+          "tier": 3
+        },
         "Darkspear Trolls": {
           "name": "Friendly",
-          "raw": 8493,
+          "raw": 8640,
           "tier": 4
         },
         "Durotar Supply and Logistics": {
@@ -12540,7 +12576,7 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 11963,
+          "raw": 12241,
           "tier": 5
         },
         "Powderfuse": {
@@ -12555,28 +12591,28 @@
         },
         "Thunder Bluff": {
           "name": "Friendly",
-          "raw": 4831,
+          "raw": 4985,
           "tier": 4
         },
         "Undercity": {
           "name": "Neutral",
-          "raw": 1867,
+          "raw": 2463,
           "tier": 3
         }
       },
       "spec": "Protection",
       "stats": {
-        "critters": 23,
+        "critters": 29,
         "deaths": 3,
-        "flights": 17,
+        "flights": 20,
         "food": 19,
-        "health_potions": 20,
-        "hearths": 14,
-        "killing_blows": 1026,
-        "mobs": 1510,
-        "quests": 131
+        "health_potions": 21,
+        "hearths": 15,
+        "killing_blows": 1129,
+        "mobs": 1839,
+        "quests": 145
       },
-      "xp": 1158
+      "xp": 3665
     },
     "eu:dumdidirm-derbins": {
       "achievements": {
@@ -55222,7 +55258,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1796856115,
+  "saved_at": 1796856974,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
