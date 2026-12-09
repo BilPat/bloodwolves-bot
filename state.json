@@ -14036,19 +14036,26 @@
         "quality": "UNCOMMON",
         "slot": "Chest"
       },
-      "boss_kills": {},
+      "boss_kills": {
+        "15027": {
+          "boss": "Bazzalan",
+          "count": 1,
+          "instance": "Ragefire Chasm"
+        }
+      },
       "class": "Mage",
       "dungeons": {},
       "first_seen": 1795051505,
       "gear": {},
       "ilvl": 3,
       "last_explored": "Hillsbrad Foothills",
-      "last_login": 1796846953000,
-      "level": 13,
+      "last_login": 1796853001000,
+      "level": 14,
       "level_at": {
         "10": 1795051505,
         "11": 1796788628,
-        "13": 1796797841
+        "13": 1796797841,
+        "14": 1796853387
       },
       "professions": {
         "Alchemy": 150,
@@ -14166,6 +14173,10 @@
         ],
         "Enchanting": [
           {
+            "id": 7500,
+            "name": "Enchant Bracer - Lesser Intellect"
+          },
+          {
             "id": 7502,
             "name": "Runed Golden Rod"
           },
@@ -14176,6 +14187,10 @@
           {
             "id": 7999,
             "name": "Lesser Magic Wand"
+          },
+          {
+            "id": 8000,
+            "name": "Greater Magic Wand"
           },
           {
             "id": 4352,
@@ -14271,37 +14286,38 @@
         },
         "Darkspear Trolls": {
           "name": "Neutral",
-          "raw": 2062,
+          "raw": 2150,
           "tier": 3
         },
         "Orgrimmar": {
           "name": "Neutral",
-          "raw": 2062,
+          "raw": 2150,
           "tier": 3
         },
         "Thunder Bluff": {
           "name": "Neutral",
-          "raw": 562,
+          "raw": 650,
           "tier": 3
         },
         "Undercity": {
           "name": "Friendly",
-          "raw": 7925,
+          "raw": 8500,
           "tier": 4
         }
       },
       "spec": "Frost",
       "stats": {
         "critters": 2,
-        "deaths": 3,
-        "drinks": 47,
-        "food": 30,
-        "hearths": 5,
-        "killing_blows": 316,
-        "mobs": 374,
-        "quests": 61
+        "deaths": 5,
+        "drinks": 54,
+        "flights": 1,
+        "food": 33,
+        "hearths": 7,
+        "killing_blows": 327,
+        "mobs": 492,
+        "quests": 69
       },
-      "xp": 2884
+      "xp": 1142
     },
     "eu:ellena-lederriemen": {
       "achievements": {
@@ -19935,7 +19951,7 @@
       },
       "ilvl": null,
       "last_explored": "Silverpine Forest",
-      "last_login": 1796822877000,
+      "last_login": 1796853120000,
       "level": 31,
       "level_at": {
         "14": 1795904001,
@@ -20181,7 +20197,7 @@
         "killing_blows": 2291,
         "mana_potions": 5,
         "mobs": 3650,
-        "quests": 317
+        "quests": 318
       },
       "xp": 10170
     },
@@ -29052,6 +29068,11 @@
           "count": 1,
           "instance": "Wailing Caverns"
         },
+        "6137": {
+          "boss": "Aku'mai",
+          "count": 1,
+          "instance": "Blackfathom Deeps"
+        },
         "63571": {
           "boss": "Rath'mael",
           "count": 1,
@@ -29068,6 +29089,10 @@
         },
         "16977": {
           "name": "Warsong Boots",
+          "quality": "RARE"
+        },
+        "270032": {
+          "name": "Cultist's Armguards",
           "quality": "RARE"
         },
         "271204": {
@@ -29113,25 +29138,30 @@
         "6468": {
           "name": "Deviate Scale Belt",
           "quality": "RARE"
+        },
+        "6904": {
+          "name": "Bite of Serra'kis",
+          "quality": "RARE"
         }
       },
       "ilvl": 14,
       "last_explored": "Thousand Needles",
-      "last_login": 1796790313000,
-      "level": 28,
+      "last_login": 1796852919000,
+      "level": 29,
       "level_at": {
         "23": 1794866470,
         "24": 1795006536,
         "26": 1796348213,
         "27": 1796658091,
-        "28": 1796664402
+        "28": 1796664402,
+        "29": 1796853387
       },
       "professions": {
         "Cooking": 69,
         "First Aid": 80,
         "Fishing": 2,
         "Leatherworking": 116,
-        "Skinning": 162
+        "Skinning": 163
       },
       "race": "Troll",
       "raids": {},
@@ -29256,6 +29286,10 @@
             "name": "Gray Leather Boots"
           },
           {
+            "id": 1371,
+            "name": "Dark Leather Tunic"
+          },
+          {
             "id": 1708,
             "name": "Light Leather"
           },
@@ -29324,6 +29358,11 @@
         ]
       },
       "reputations": {
+        "Argent Dawn": {
+          "name": "Neutral",
+          "raw": 400,
+          "tier": 3
+        },
         "Booty Bay": {
           "name": "Neutral",
           "raw": 1693,
@@ -29331,12 +29370,12 @@
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 10310,
+          "raw": 10560,
           "tier": 5
         },
         "Earthen Ring": {
           "name": "Neutral",
-          "raw": 100,
+          "raw": 400,
           "tier": 3
         },
         "Everlook": {
@@ -29351,7 +29390,7 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 12266,
+          "raw": 12328,
           "tier": 5
         },
         "Powderfuse": {
@@ -29371,12 +29410,12 @@
         },
         "Thunder Bluff": {
           "name": "Friendly",
-          "raw": 5722,
+          "raw": 5985,
           "tier": 4
         },
         "Undercity": {
           "name": "Friendly",
-          "raw": 4996,
+          "raw": 5058,
           "tier": 4
         }
       },
@@ -29384,15 +29423,15 @@
       "stats": {
         "critters": 86,
         "deaths": 12,
-        "flights": 81,
+        "flights": 85,
         "food": 6,
         "health_potions": 13,
         "hearths": 29,
-        "killing_blows": 2138,
-        "mobs": 3661,
-        "quests": 182
+        "killing_blows": 2176,
+        "mobs": 3839,
+        "quests": 185
       },
-      "xp": 30157
+      "xp": 17152
     },
     "eu:lagertha-graufuss": {
       "achievements": {
@@ -45516,8 +45555,8 @@
       },
       "ilvl": 37,
       "last_explored": "Moonglade",
-      "last_login": 1796824580000,
-      "level": 56,
+      "last_login": 1796852729000,
+      "level": 57,
       "level_at": {
         "35": 1794866470,
         "36": 1794909306,
@@ -45537,14 +45576,15 @@
         "52": 1796115610,
         "53": 1796322147,
         "55": 1796435031,
-        "56": 1796748216
+        "56": 1796748216,
+        "57": 1796853387
       },
       "professions": {
         "Blacksmithing": 212,
         "Cooking": 300,
         "First Aid": 62,
         "Fishing": 163,
-        "Mining": 287
+        "Mining": 291
       },
       "race": "Undead",
       "raids": {},
@@ -46014,6 +46054,11 @@
           "raw": 1395,
           "tier": 3
         },
+        "Barkskin Burrow": {
+          "name": "Hostile",
+          "raw": -3200,
+          "tier": 1
+        },
         "Bloodsail Buccaneers": {
           "name": "Hated",
           "raw": -13000,
@@ -46117,19 +46162,19 @@
       },
       "spec": "Protection",
       "stats": {
-        "critters": 149,
+        "critters": 151,
         "deaths": 75,
-        "drinks": 59,
-        "flights": 175,
-        "food": 113,
-        "health_potions": 63,
-        "hearths": 67,
-        "killing_blows": 5282,
+        "drinks": 60,
+        "flights": 178,
+        "food": 114,
+        "health_potions": 64,
+        "hearths": 68,
+        "killing_blows": 5329,
         "mana_potions": 6,
-        "mobs": 11943,
-        "quests": 704
+        "mobs": 11995,
+        "quests": 728
       },
-      "xp": 92588
+      "xp": 16020
     },
     "eu:yun-ary": {
       "achievements": {
@@ -53264,6 +53309,7 @@
     "Willow Boots of Stamina": "Weidenstiefel der Ausdauer",
     "Willow Bracers of Intellect": "Weidenarmschienen der Intelligenz",
     "Willow Bracers of the Eagle": "Weidenarmschienen des Adlers",
+    "Willow Cape of Intellect": "Weidencape der Intelligenz",
     "Willow Gloves of the Whale": "Weidenhandschuhe des Wals",
     "Willow Pants of Intellect": "Weidenhose der Intelligenz",
     "Willow Pants of the Owl": "Weidenhose der Eule",
@@ -55117,7 +55163,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1796852584,
+  "saved_at": 1796853389,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
