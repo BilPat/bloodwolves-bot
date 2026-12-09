@@ -7729,7 +7729,7 @@
       },
       "ilvl": null,
       "last_explored": "Thousand Needles",
-      "last_login": 1796846780000,
+      "last_login": 1796849540000,
       "level": 32,
       "level_at": {
         "30": 1796252188,
@@ -7741,7 +7741,7 @@
         "Cooking": 5,
         "First Aid": 66,
         "Fishing": 1,
-        "Mining": 131
+        "Mining": 132
       },
       "race": "Windshaper Skyborne",
       "raids": {},
@@ -8130,15 +8130,15 @@
         "deaths": 81,
         "drinks": 11,
         "flights": 69,
-        "food": 64,
-        "health_potions": 19,
+        "food": 67,
+        "health_potions": 20,
         "hearths": 12,
         "honorable_kills": 1,
-        "killing_blows": 1989,
-        "mobs": 3279,
+        "killing_blows": 2049,
+        "mobs": 3342,
         "quests": 270
       },
-      "xp": 31216
+      "xp": 38502
     },
     "eu:blut-leiche": {
       "achievements": {
@@ -9539,6 +9539,11 @@
           "count": 2,
           "instance": "Sunken Temple"
         },
+        "6145": {
+          "boss": "Overlord Wyrmthalak",
+          "count": 1,
+          "instance": "Lower Blackrock Spire"
+        },
         "63571": {
           "boss": "Rath'mael",
           "count": 1,
@@ -9636,7 +9641,7 @@
       },
       "ilvl": null,
       "last_explored": "Mount Hyjal",
-      "last_login": 1796765022000,
+      "last_login": 1796849232000,
       "level": 60,
       "level_at": {
         "60": 1796577188
@@ -9804,7 +9809,7 @@
         },
         "Bloodsail Buccaneers": {
           "name": "Hated",
-          "raw": -28325,
+          "raw": -28825,
           "tier": 0
         },
         "Bolder'ok Clan": {
@@ -9814,17 +9819,12 @@
         },
         "Booty Bay": {
           "name": "Honored",
-          "raw": 11373,
+          "raw": 11473,
           "tier": 5
         },
         "Cenarion Circle": {
           "name": "Neutral",
           "raw": 150,
-          "tier": 3
-        },
-        "Darkmoon Faire": {
-          "name": "Neutral",
-          "raw": 0,
           "tier": 3
         },
         "Darkspear Trolls": {
@@ -9844,12 +9844,12 @@
         },
         "Everlook": {
           "name": "Honored",
-          "raw": 9793,
+          "raw": 9843,
           "tier": 5
         },
         "Gadgetzan": {
           "name": "Honored",
-          "raw": 11096,
+          "raw": 11146,
           "tier": 5
         },
         "Gelkis Clan Centaur": {
@@ -9874,18 +9874,13 @@
         },
         "Powderfuse": {
           "name": "Honored",
-          "raw": 10403,
+          "raw": 10453,
           "tier": 5
         },
         "Ratchet": {
           "name": "Honored",
-          "raw": 11555,
+          "raw": 11605,
           "tier": 5
-        },
-        "Shen'dralar": {
-          "name": "Neutral",
-          "raw": 0,
-          "tier": 3
         },
         "Thunder Bluff": {
           "name": "Honored",
@@ -9905,17 +9900,17 @@
       },
       "spec": "Protection",
       "stats": {
-        "critters": 152,
-        "deaths": 74,
+        "critters": 158,
+        "deaths": 75,
         "drinks": 6,
-        "flights": 201,
+        "flights": 203,
         "food": 342,
         "health_potions": 88,
         "hearths": 57,
         "honorable_kills": 5,
-        "killing_blows": 8651,
-        "mobs": 13811,
-        "quests": 933
+        "killing_blows": 8690,
+        "mobs": 14015,
+        "quests": 934
       },
       "xp": 0
     },
@@ -15758,13 +15753,18 @@
       },
       "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6841/210/15452114-avatar.jpg",
       "best_item": {
-        "id": 6627,
+        "id": 2870,
         "ilvl": null,
-        "name": "Mutant Scale Breastplate",
+        "name": "Shining Silver Breastplate",
         "quality": "RARE",
         "slot": "Chest"
       },
       "boss_kills": {
+        "1092": {
+          "boss": "Archmage Arugal",
+          "count": 1,
+          "instance": "Shadowfang Keep"
+        },
         "15028": {
           "boss": "Mutanus the Devourer",
           "count": 1,
@@ -15780,6 +15780,10 @@
       "dungeons": {},
       "first_seen": 1795904001,
       "gear": {
+        "1292": {
+          "name": "Butcher's Cleaver",
+          "quality": "RARE"
+        },
         "13245": {
           "name": "Kresh's Back",
           "quality": "RARE"
@@ -15800,6 +15804,14 @@
           "name": "Vilewalkers",
           "quality": "RARE"
         },
+        "2870": {
+          "name": "Shining Silver Breastplate",
+          "quality": "RARE"
+        },
+        "6414": {
+          "name": "Seal of Sylvanas",
+          "quality": "RARE"
+        },
         "6627": {
           "name": "Mutant Scale Breastplate",
           "quality": "RARE"
@@ -15811,12 +15823,13 @@
       },
       "ilvl": 11,
       "last_explored": "Silverpine Forest",
-      "last_login": 1796831351000,
-      "level": 23,
+      "last_login": 1796849597000,
+      "level": 24,
       "level_at": {
         "19": 1795904001,
         "21": 1795906481,
-        "23": 1796426042
+        "23": 1796426042,
+        "24": 1796849803
       },
       "professions": {
         "Blacksmithing": 35,
@@ -15987,9 +16000,9 @@
           "tier": 3
         },
         "Darkspear Trolls": {
-          "name": "Neutral",
-          "raw": 2931,
-          "tier": 3
+          "name": "Friendly",
+          "raw": 3068,
+          "tier": 4
         },
         "Everlook": {
           "name": "Neutral",
@@ -16002,9 +16015,9 @@
           "tier": 3
         },
         "Orgrimmar": {
-          "name": "Neutral",
-          "raw": 2931,
-          "tier": 3
+          "name": "Friendly",
+          "raw": 3068,
+          "tier": 4
         },
         "Powderfuse": {
           "name": "Neutral",
@@ -16018,28 +16031,28 @@
         },
         "Thunder Bluff": {
           "name": "Neutral",
-          "raw": 1832,
+          "raw": 1970,
           "tier": 3
         },
         "Undercity": {
           "name": "Honored",
-          "raw": 12683,
+          "raw": 13233,
           "tier": 5
         }
       },
       "spec": "Protection",
       "stats": {
-        "critters": 33,
-        "deaths": 5,
-        "flights": 6,
-        "food": 10,
-        "health_potions": 7,
-        "hearths": 8,
-        "killing_blows": 1056,
-        "mobs": 2167,
-        "quests": 140
+        "critters": 41,
+        "deaths": 6,
+        "flights": 7,
+        "food": 13,
+        "health_potions": 8,
+        "hearths": 9,
+        "killing_blows": 1091,
+        "mobs": 2312,
+        "quests": 144
       },
-      "xp": 20184
+      "xp": 27016
     },
     "eu:fred-feuersturm": {
       "achievements": {
@@ -26773,7 +26786,7 @@
       },
       "ilvl": 28,
       "last_explored": "The Barrens",
-      "last_login": 1796596318000,
+      "last_login": 1796849508000,
       "level": 41,
       "level_at": {
         "27": 1794866470,
@@ -27137,12 +27150,12 @@
         "food": 581,
         "health_potions": 14,
         "hearths": 47,
-        "killing_blows": 3250,
+        "killing_blows": 3252,
         "mana_potions": 11,
-        "mobs": 6081,
+        "mobs": 6083,
         "quests": 355
       },
-      "xp": 90086
+      "xp": 90654
     },
     "eu:klebrige-finger": {
       "achievements": {
@@ -37232,13 +37245,13 @@
       "spec": "Elemental Combat",
       "stats": {
         "critters": 42,
-        "deaths": 38,
+        "deaths": 39,
         "drinks": 76,
         "flights": 11,
         "food": 29,
         "hearths": 2,
-        "killing_blows": 1435,
-        "mobs": 2466,
+        "killing_blows": 1437,
+        "mobs": 2468,
         "quests": 156
       },
       "xp": 23998
@@ -38778,7 +38791,7 @@
       },
       "ilvl": null,
       "last_explored": "Thousand Needles",
-      "last_login": 1796752040000,
+      "last_login": 1796849619000,
       "level": 36,
       "level_at": {
         "34": 1796649522,
@@ -38790,7 +38803,7 @@
         "Cooking": 91,
         "First Aid": 150,
         "Fishing": 22,
-        "Mining": 185
+        "Mining": 186
       },
       "race": "Tauren",
       "raids": {},
@@ -39230,12 +39243,12 @@
         },
         "Bloodsail Buccaneers": {
           "name": "Hated",
-          "raw": -7375,
+          "raw": -8375,
           "tier": 0
         },
         "Booty Bay": {
           "name": "Neutral",
-          "raw": 2701,
+          "raw": 2901,
           "tier": 3
         },
         "Darkspear Trolls": {
@@ -39255,12 +39268,12 @@
         },
         "Everlook": {
           "name": "Neutral",
-          "raw": 2583,
+          "raw": 2683,
           "tier": 3
         },
         "Gadgetzan": {
           "name": "Neutral",
-          "raw": 2583,
+          "raw": 2683,
           "tier": 3
         },
         "Orgrimmar": {
@@ -39270,12 +39283,12 @@
         },
         "Powderfuse": {
           "name": "Neutral",
-          "raw": 2583,
+          "raw": 2683,
           "tier": 3
         },
         "Ratchet": {
           "name": "Friendly",
-          "raw": 4549,
+          "raw": 4649,
           "tier": 4
         },
         "Thunder Bluff": {
@@ -39292,17 +39305,17 @@
       "spec": "Protection",
       "stats": {
         "critters": 47,
-        "deaths": 32,
+        "deaths": 33,
         "drinks": 1,
-        "flights": 61,
-        "food": 94,
-        "health_potions": 52,
+        "flights": 64,
+        "food": 95,
+        "health_potions": 53,
         "hearths": 31,
-        "killing_blows": 3371,
-        "mobs": 4867,
-        "quests": 293
+        "killing_blows": 3465,
+        "mobs": 5060,
+        "quests": 299
       },
-      "xp": 264
+      "xp": 32587
     },
     "eu:rausmit-deviechers": {
       "achievements": {
@@ -50399,7 +50412,22 @@
     ]
   },
   "daily_digest": {
-    "items": {},
+    "items": {
+      "eu:broxer-vandalson": {
+        "c": {
+          "name": "Broxer",
+          "region": "eu",
+          "surname": "Vandalson"
+        },
+        "lines": [
+          "🗝️ **[Untere Schwarzfelsspitze](https://www.wowhead.com/forever/de/search?q=Untere%20Schwarzfelsspitze)** zum ersten Mal abgeschlossen"
+        ],
+        "snap": {
+          "class": "Warrior",
+          "level": 60
+        }
+      }
+    },
     "last": "2026-12-09"
   },
   "de_names": {
@@ -52271,6 +52299,7 @@
     "Ragged Leather Vest": "Struppige Lederweste",
     "Raging Berserker's Helm": "Helm des tobenden Berserkers",
     "Raider's Chestpiece of the Gorilla": "Räuber-Brustharnisch des Gorillas",
+    "Raider's Gauntlets of the Bear": "Räuber-Stulpen des Bären",
     "Raider's Legguards of the Bear": "Räuber-Beinschützer des Bären",
     "Raider's Legguards of the Gorilla": "Räuber-Beinschützer des Gorillas",
     "Raincaller Cloak of the Bandit": "Regenmacherumhang des Banditen",
@@ -54954,7 +54983,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1796849071,
+  "saved_at": 1796849805,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
