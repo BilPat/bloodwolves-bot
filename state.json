@@ -3232,11 +3232,11 @@
       },
       "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/204/18127052-avatar.jpg",
       "best_item": {
-        "id": 2034,
+        "id": 6697,
         "ilvl": null,
-        "name": "Scholarly Robes",
+        "name": "Batwing Mantle",
         "quality": "RARE",
-        "slot": "Chest"
+        "slot": "Shoulders"
       },
       "boss_kills": {
         "15027": {
@@ -3253,6 +3253,11 @@
           "boss": "Aku'mai",
           "count": 1,
           "instance": "Blackfathom Deeps"
+        },
+        "6139": {
+          "boss": "Charlga Razorflank",
+          "count": 1,
+          "instance": "Razorfen Kraul"
         }
       },
       "class": "Mage",
@@ -3266,11 +3271,23 @@
         "2034": {
           "name": "Scholarly Robes",
           "quality": "RARE"
+        },
+        "274152": {
+          "name": "Roogug's Severed Head",
+          "quality": "RARE"
+        },
+        "6682": {
+          "name": "Death Speaker Robes",
+          "quality": "RARE"
+        },
+        "6697": {
+          "name": "Batwing Mantle",
+          "quality": "RARE"
         }
       },
       "ilvl": null,
       "last_explored": "Thousand Needles",
-      "last_login": 1796812034000,
+      "last_login": 1796830374000,
       "level": 34,
       "level_at": {
         "30": 1796252188,
@@ -3284,7 +3301,7 @@
         "Cooking": 4,
         "First Aid": 121,
         "Fishing": 50,
-        "Herbalism": 110
+        "Herbalism": 111
       },
       "race": "Troll",
       "raids": {},
@@ -3425,7 +3442,7 @@
         },
         "Booty Bay": {
           "name": "Neutral",
-          "raw": 2698,
+          "raw": 2773,
           "tier": 3
         },
         "Darkmoon Faire": {
@@ -3435,7 +3452,7 @@
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 12715,
+          "raw": 12777,
           "tier": 5
         },
         "Earthen Ring": {
@@ -3445,12 +3462,12 @@
         },
         "Everlook": {
           "name": "Neutral",
-          "raw": 2390,
+          "raw": 2465,
           "tier": 3
         },
         "Gadgetzan": {
           "name": "Neutral",
-          "raw": 2390,
+          "raw": 2465,
           "tier": 3
         },
         "Gelkis Clan Centaur": {
@@ -3465,27 +3482,27 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 14502,
+          "raw": 14640,
           "tier": 5
         },
         "Powderfuse": {
           "name": "Neutral",
-          "raw": 2390,
+          "raw": 2465,
           "tier": 3
         },
         "Ratchet": {
           "name": "Friendly",
-          "raw": 4373,
+          "raw": 4523,
           "tier": 4
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 10161,
+          "raw": 10223,
           "tier": 5
         },
         "Undercity": {
           "name": "Friendly",
-          "raw": 4026,
+          "raw": 4201,
           "tier": 4
         }
       },
@@ -3493,18 +3510,18 @@
       "stats": {
         "critters": 11,
         "deaths": 107,
-        "drinks": 272,
-        "flights": 134,
-        "food": 163,
+        "drinks": 286,
+        "flights": 138,
+        "food": 168,
         "health_potions": 17,
         "hearths": 54,
         "honorable_kills": 1,
-        "killing_blows": 2128,
+        "killing_blows": 2164,
         "mana_potions": 6,
-        "mobs": 3985,
-        "quests": 290
+        "mobs": 4191,
+        "quests": 293
       },
-      "xp": 33715
+      "xp": 53036
     },
     "eu:aya-nazume": {
       "achievements": {
@@ -50213,6 +50230,20 @@
   },
   "daily_digest": {
     "items": {
+      "eu:at-ze": {
+        "c": {
+          "name": "At",
+          "region": "eu",
+          "surname": "Ze"
+        },
+        "lines": [
+          "🗝️ **[Kral von Razorfen](https://www.wowhead.com/forever/de/search?q=Kral%20von%20Razorfen)** zum ersten Mal abgeschlossen"
+        ],
+        "snap": {
+          "class": "Mage",
+          "level": 34
+        }
+      },
       "eu:beast-eye": {
         "c": {
           "name": "Beast",
@@ -50594,6 +50625,7 @@
     "Battlegrounds won": "Schlachtfelder gewonnen",
     "Battlehard Cape": "Kampfgehärtetes Cape",
     "Battlesmasher of Healing": "Kampfzerkracher der Heilung",
+    "Batwing Mantle": "Fledermausflügel-Mantel",
     "Bazil Thredd": "Bazil Thredd",
     "Bazil Thredd kills (Stormwind Stockade)": "Siege über Bazil Thredd (Verlies von Stormwind)",
     "Bazzalan": "Bazzalan",
@@ -54924,7 +54956,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1796830364,
+  "saved_at": 1796831097,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
