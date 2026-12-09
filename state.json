@@ -3723,9 +3723,9 @@
       },
       "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6841/46/12572974-avatar.jpg",
       "best_item": {
-        "id": 275002,
+        "id": 9479,
         "ilvl": null,
-        "name": "War Handler's Gaze",
+        "name": "Embrace of the Lycan",
         "quality": "RARE",
         "slot": "Head"
       },
@@ -3739,6 +3739,11 @@
           "boss": "Scarlet Commander Mograine",
           "count": 1,
           "instance": "Scarlet Monastery"
+        },
+        "1094": {
+          "boss": "Chief Ukorz Sandscalp",
+          "count": 1,
+          "instance": "Zul'Farrak"
         },
         "15027": {
           "boss": "Bazzalan",
@@ -3821,6 +3826,10 @@
           "name": "Cursed Murloc Eye",
           "quality": "RARE"
         },
+        "274641": {
+          "name": "Theka's Last Breath",
+          "quality": "RARE"
+        },
         "275002": {
           "name": "War Handler's Gaze",
           "quality": "RARE"
@@ -3836,22 +3845,27 @@
         "9413": {
           "name": "The Rockpounder",
           "quality": "RARE"
+        },
+        "9479": {
+          "name": "Embrace of the Lycan",
+          "quality": "RARE"
         }
       },
       "ilvl": null,
       "last_explored": "Thousand Needles",
-      "last_login": 1796754737000,
-      "level": 46,
+      "last_login": 1796832429000,
+      "level": 47,
       "level_at": {
         "44": 1796577188,
-        "46": 1796586002
+        "46": 1796586002,
+        "47": 1796833296
       },
       "professions": {
         "Cooking": 225,
-        "First Aid": 269,
+        "First Aid": 270,
         "Fishing": 122,
         "Leatherworking": 198,
-        "Skinning": 279
+        "Skinning": 280
       },
       "race": "Orc",
       "raids": {},
@@ -4405,7 +4419,7 @@
         },
         "Booty Bay": {
           "name": "Friendly",
-          "raw": 3673,
+          "raw": 3711,
           "tier": 4
         },
         "Darkmoon Faire": {
@@ -4415,7 +4429,7 @@
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 14121,
+          "raw": 14146,
           "tier": 5
         },
         "Durotar Supply and Logistics": {
@@ -4430,12 +4444,12 @@
         },
         "Everlook": {
           "name": "Friendly",
-          "raw": 3511,
+          "raw": 3548,
           "tier": 4
         },
         "Gadgetzan": {
           "name": "Friendly",
-          "raw": 3818,
+          "raw": 3893,
           "tier": 4
         },
         "Gelkis Clan Centaur": {
@@ -4450,27 +4464,27 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 18430,
+          "raw": 18455,
           "tier": 5
         },
         "Powderfuse": {
           "name": "Friendly",
-          "raw": 4553,
+          "raw": 4591,
           "tier": 4
         },
         "Ratchet": {
           "name": "Friendly",
-          "raw": 5109,
+          "raw": 5147,
           "tier": 4
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 11561,
+          "raw": 11661,
           "tier": 5
         },
         "Undercity": {
           "name": "Friendly",
-          "raw": 8215,
+          "raw": 8240,
           "tier": 4
         },
         "Warsong Outriders": {
@@ -4482,19 +4496,19 @@
       "spec": "Enhancement",
       "stats": {
         "critters": 151,
-        "deaths": 32,
-        "drinks": 194,
+        "deaths": 34,
+        "drinks": 201,
         "flights": 114,
-        "food": 186,
+        "food": 191,
         "health_potions": 25,
         "hearths": 18,
         "honorable_kills": 50,
-        "killing_blows": 3835,
+        "killing_blows": 3892,
         "mana_potions": 3,
-        "mobs": 6799,
-        "quests": 521
+        "mobs": 7019,
+        "quests": 525
       },
-      "xp": 111021
+      "xp": 37863
     },
     "eu:barbariana-hunter": {
       "achievements": {
@@ -15615,10 +15629,13 @@
     "eu:finneck-bonewarden": {
       "achievements": {
         "61989": "Novice Hunter",
+        "61997": "Novice Paladin",
         "62006": "Novice Shaman",
         "62012": "Journeyman Alchemist",
+        "62015": "Journeyman Blacksmith",
         "62024": "Journeyman Leatherworker",
         "728": "Explore Durotar",
+        "769": "Explore Silverpine Forest",
         "847": "Explore Stonetalon Mountains"
       },
       "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6841/210/15452114-avatar.jpg",
@@ -15675,8 +15692,8 @@
         }
       },
       "ilvl": 11,
-      "last_explored": "Stonetalon Mountains",
-      "last_login": 1796455582000,
+      "last_explored": "Silverpine Forest",
+      "last_login": 1796831351000,
       "level": 23,
       "level_at": {
         "19": 1795904001,
@@ -15853,7 +15870,7 @@
         },
         "Darkspear Trolls": {
           "name": "Neutral",
-          "raw": 2893,
+          "raw": 2931,
           "tier": 3
         },
         "Everlook": {
@@ -15868,7 +15885,7 @@
         },
         "Orgrimmar": {
           "name": "Neutral",
-          "raw": 2893,
+          "raw": 2931,
           "tier": 3
         },
         "Powderfuse": {
@@ -15883,12 +15900,12 @@
         },
         "Thunder Bluff": {
           "name": "Neutral",
-          "raw": 1682,
+          "raw": 1832,
           "tier": 3
         },
         "Undercity": {
           "name": "Honored",
-          "raw": 12646,
+          "raw": 12683,
           "tier": 5
         }
       },
@@ -15896,15 +15913,15 @@
       "stats": {
         "critters": 33,
         "deaths": 5,
-        "flights": 5,
+        "flights": 6,
         "food": 10,
         "health_potions": 7,
         "hearths": 8,
         "killing_blows": 1056,
         "mobs": 2167,
-        "quests": 139
+        "quests": 140
       },
-      "xp": 15884
+      "xp": 20184
     },
     "eu:fred-feuersturm": {
       "achievements": {
@@ -17378,7 +17395,7 @@
       },
       "ilvl": null,
       "last_explored": "The Barrens",
-      "last_login": 1796760640000,
+      "last_login": 1796832085000,
       "level": 52,
       "level_at": {
         "50": 1796678089,
@@ -17662,12 +17679,12 @@
         },
         "Booty Bay": {
           "name": "Friendly",
-          "raw": 8390,
+          "raw": 8440,
           "tier": 4
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 12885,
+          "raw": 12910,
           "tier": 5
         },
         "Earthen Ring": {
@@ -17677,12 +17694,12 @@
         },
         "Everlook": {
           "name": "Friendly",
-          "raw": 6845,
+          "raw": 6895,
           "tier": 4
         },
         "Gadgetzan": {
           "name": "Friendly",
-          "raw": 8532,
+          "raw": 8582,
           "tier": 4
         },
         "Gelkis Clan Centaur": {
@@ -17697,17 +17714,17 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 16963,
+          "raw": 16988,
           "tier": 5
         },
         "Powderfuse": {
           "name": "Friendly",
-          "raw": 7462,
+          "raw": 7512,
           "tier": 4
         },
         "Ratchet": {
           "name": "Friendly",
-          "raw": 8740,
+          "raw": 8840,
           "tier": 4
         },
         "Thorium Brotherhood": {
@@ -17717,31 +17734,31 @@
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 20426,
+          "raw": 20526,
           "tier": 5
         },
         "Undercity": {
           "name": "Honored",
-          "raw": 11260,
+          "raw": 11285,
           "tier": 5
         }
       },
       "spec": "Enhancement",
       "stats": {
         "critters": 42,
-        "deaths": 52,
-        "drinks": 214,
-        "flights": 129,
-        "food": 72,
+        "deaths": 53,
+        "drinks": 219,
+        "flights": 132,
+        "food": 73,
         "health_potions": 46,
-        "hearths": 24,
+        "hearths": 25,
         "honorable_kills": 3,
-        "killing_blows": 4997,
+        "killing_blows": 5053,
         "mana_potions": 21,
-        "mobs": 6911,
-        "quests": 624
+        "mobs": 6969,
+        "quests": 644
       },
-      "xp": 20987
+      "xp": 141095
     },
     "eu:garakosh-redwalker": {
       "achievements": {
@@ -47068,7 +47085,7 @@
       },
       "ilvl": 23,
       "last_explored": "Duskwood",
-      "last_login": 1796778210000,
+      "last_login": 1796832931000,
       "level": 37,
       "level_at": {
         "18": 1795149590,
@@ -47108,6 +47125,14 @@
           {
             "id": 1873,
             "name": "Murloc Fin Soup"
+          },
+          {
+            "id": 1874,
+            "name": "Crocolisk Gumbo"
+          },
+          {
+            "id": 1875,
+            "name": "Curiously Tasty Omelet"
           },
           {
             "id": 1876,
@@ -47176,6 +47201,10 @@
           {
             "id": 4354,
             "name": "Slitherskin Mackerel"
+          },
+          {
+            "id": 4355,
+            "name": "Longjaw Mud Snapper"
           },
           {
             "id": 4359,
@@ -47539,7 +47568,7 @@
         "flights": 47,
         "food": 70,
         "health_potions": 16,
-        "hearths": 23,
+        "hearths": 24,
         "honorable_kills": 110,
         "killing_blows": 3196,
         "mana_potions": 1,
@@ -50244,6 +50273,20 @@
           "level": 34
         }
       },
+      "eu:ayahuas-ca": {
+        "c": {
+          "name": "Ayahuas",
+          "region": "eu",
+          "surname": "Ca"
+        },
+        "lines": [
+          "🗝️ **[Zul'Farrak](https://www.wowhead.com/forever/de/search?q=Zul%27Farrak)** zum ersten Mal abgeschlossen"
+        ],
+        "snap": {
+          "class": "Shaman",
+          "level": 47
+        }
+      },
       "eu:beast-eye": {
         "c": {
           "name": "Beast",
@@ -50331,6 +50374,22 @@
         "snap": {
           "class": "Mage",
           "level": 11
+        }
+      },
+      "eu:finneck-bonewarden": {
+        "c": {
+          "name": "Finneck",
+          "region": "eu",
+          "surname": "Bonewarden"
+        },
+        "lines": [
+          "🎖️ [Erkundet Silberwald](https://www.wowhead.com/forever/de/achievement=769)",
+          "🎖️ [Novice Paladin](https://www.wowhead.com/forever/de/achievement=61997)",
+          "🎖️ [Journeyman Blacksmith](https://www.wowhead.com/forever/de/achievement=62015)"
+        ],
+        "snap": {
+          "class": "Warrior",
+          "level": 23
         }
       },
       "eu:kellki-h%C3%B6llenhorst": {
@@ -52147,6 +52206,7 @@
     "Orcish War Leggings": "Orc-Kriegsgamaschen",
     "Ornate Blunderbuss": "Verschnörkelte Donnerbüchse",
     "Outlaw Sabre": "Gesetzlosensäbel",
+    "Outrider Leggings": "Vorhut-Gamaschen",
     "Outrunner's Cloak of the Bear": "Kundschafter-Umhang des Bären",
     "Outrunner's Cloak of the Owl": "Kundschafter-Umhang der Eule",
     "Outrunner's Cloak of the Whale": "Kundschafter-Umhang des Wals",
@@ -54956,7 +55016,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1796831097,
+  "saved_at": 1796833298,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
