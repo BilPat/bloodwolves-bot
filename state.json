@@ -6106,7 +6106,7 @@
         },
         "1093": {
           "boss": "Scarlet Commander Mograine",
-          "count": 1,
+          "count": 2,
           "instance": "Scarlet Monastery"
         },
         "15027": {
@@ -6151,7 +6151,7 @@
         },
         "6786": {
           "boss": "High Inquisitor Whitemane",
-          "count": 1,
+          "count": 2,
           "instance": "Scarlet Monastery"
         }
       },
@@ -6230,8 +6230,8 @@
       },
       "ilvl": null,
       "last_explored": "Durotar",
-      "last_login": 1796767459000,
-      "level": 39,
+      "last_login": 1796817555000,
+      "level": 40,
       "level_at": {
         "21": 1795806742,
         "24": 1795818303,
@@ -6249,13 +6249,14 @@
         "36": 1796591709,
         "37": 1796642859,
         "38": 1796721470,
-        "39": 1796768074
+        "39": 1796768074,
+        "40": 1796819131
       },
       "professions": {
         "Cooking": 208,
         "Enchanting": 225,
         "First Aid": 150,
-        "Herbalism": 154
+        "Herbalism": 165
       },
       "race": "Orc",
       "raids": {},
@@ -6629,12 +6630,17 @@
         },
         "Bloodsail Buccaneers": {
           "name": "Hated",
-          "raw": -7625,
+          "raw": -10650,
           "tier": 0
         },
         "Booty Bay": {
           "name": "Neutral",
-          "raw": 1863,
+          "raw": 2543,
+          "tier": 3
+        },
+        "Darkmoon Faire": {
+          "name": "Neutral",
+          "raw": 0,
           "tier": 3
         },
         "Darkspear Raiders": {
@@ -6644,7 +6650,7 @@
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 11588,
+          "raw": 11788,
           "tier": 5
         },
         "Earthen Ring": {
@@ -6654,28 +6660,28 @@
         },
         "Everlook": {
           "name": "Neutral",
-          "raw": 1685,
+          "raw": 2025,
           "tier": 3
         },
         "Gadgetzan": {
           "name": "Neutral",
-          "raw": 1685,
+          "raw": 2025,
           "tier": 3
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 15258,
+          "raw": 15308,
           "tier": 5
         },
         "Powderfuse": {
           "name": "Neutral",
-          "raw": 1635,
+          "raw": 1975,
           "tier": 3
         },
         "Ratchet": {
-          "name": "Neutral",
-          "raw": 2843,
-          "tier": 3
+          "name": "Friendly",
+          "raw": 3183,
+          "tier": 4
         },
         "The Defilers": {
           "name": "Neutral",
@@ -6684,12 +6690,12 @@
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 9173,
+          "raw": 9223,
           "tier": 5
         },
         "Undercity": {
           "name": "Friendly",
-          "raw": 6837,
+          "raw": 6887,
           "tier": 4
         },
         "Warsong Outriders": {
@@ -6700,20 +6706,20 @@
       },
       "spec": "Marksmanship",
       "stats": {
-        "critters": 91,
+        "critters": 92,
         "deaths": 61,
-        "drinks": 325,
-        "flights": 51,
-        "food": 209,
-        "health_potions": 29,
-        "hearths": 18,
+        "drinks": 351,
+        "flights": 53,
+        "food": 224,
+        "health_potions": 30,
+        "hearths": 20,
         "honorable_kills": 498,
-        "killing_blows": 3610,
-        "mana_potions": 9,
-        "mobs": 5525,
-        "quests": 270
+        "killing_blows": 3749,
+        "mana_potions": 11,
+        "mobs": 5718,
+        "quests": 284
       },
-      "xp": 21631
+      "xp": 181
     },
     "eu:blck-jck": {
       "achievements": {
@@ -12873,7 +12879,7 @@
       },
       "ilvl": 25,
       "last_explored": "Hillsbrad Foothills",
-      "last_login": 1796788247000,
+      "last_login": 1796818145000,
       "level": 35,
       "level_at": {
         "22": 1794866470,
@@ -13854,10 +13860,10 @@
         "critters": 39,
         "deaths": 152,
         "drinks": 232,
-        "flights": 223,
-        "food": 256,
+        "flights": 226,
+        "food": 264,
         "health_potions": 16,
-        "hearths": 145,
+        "hearths": 148,
         "killing_blows": 1865,
         "mana_potions": 69,
         "mobs": 4582,
@@ -24588,7 +24594,9 @@
         "728": "Explore Durotar",
         "750": "Explore The Barrens",
         "768": "Explore Tirisfal Glades",
-        "846": "Explore Thousand Needles"
+        "846": "Explore Thousand Needles",
+        "853": "Explore Felwood",
+        "855": "Explore Moonglade"
       },
       "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6939/161/11928737-avatar.jpg",
       "best_item": {
@@ -24697,8 +24705,8 @@
         }
       },
       "ilvl": null,
-      "last_explored": "Tirisfal Glades",
-      "last_login": 1796814024000,
+      "last_explored": "Felwood",
+      "last_login": 1796818394000,
       "level": 54,
       "level_at": {
         "50": 1796649522,
@@ -25478,6 +25486,10 @@
             "name": "Runecloth Gloves"
           },
           {
+            "id": 10416,
+            "name": "Felcloth Pants"
+          },
+          {
             "id": 10487,
             "name": "Mooncloth"
           },
@@ -25624,6 +25636,11 @@
           "raw": 8616,
           "tier": 4
         },
+        "Cenarion Circle": {
+          "name": "Neutral",
+          "raw": 25,
+          "tier": 3
+        },
         "Darkmoon Faire": {
           "name": "Neutral",
           "raw": 50,
@@ -25631,7 +25648,7 @@
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 11617,
+          "raw": 11620,
           "tier": 5
         },
         "Durotar Supply and Logistics": {
@@ -25666,7 +25683,7 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 17537,
+          "raw": 17540,
           "tier": 5
         },
         "Powderfuse": {
@@ -25681,7 +25698,7 @@
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 12585,
+          "raw": 12595,
           "tier": 5
         },
         "Timbermaw Hold": {
@@ -25691,7 +25708,7 @@
         },
         "Undercity": {
           "name": "Honored",
-          "raw": 20906,
+          "raw": 20908,
           "tier": 5
         }
       },
@@ -25699,18 +25716,18 @@
       "stats": {
         "critters": 34,
         "deaths": 83,
-        "drinks": 421,
-        "flights": 186,
-        "food": 358,
+        "drinks": 423,
+        "flights": 187,
+        "food": 360,
         "health_potions": 100,
-        "hearths": 64,
+        "hearths": 65,
         "honorable_kills": 1,
-        "killing_blows": 6876,
+        "killing_blows": 6915,
         "mana_potions": 49,
-        "mobs": 9573,
-        "quests": 719
+        "mobs": 9612,
+        "quests": 721
       },
-      "xp": 61279
+      "xp": 77403
     },
     "eu:keta-f%C3%A4se": {
       "achievements": {
@@ -25897,7 +25914,7 @@
       },
       "ilvl": 35,
       "last_explored": "Durotar",
-      "last_login": 1796675470000,
+      "last_login": 1796817847000,
       "level": 42,
       "level_at": {
         "25": 1794866470,
@@ -50274,7 +50291,9 @@
         },
         "lines": [
           "🛠️ **Schneiderei** auf 225",
-          "🎖️ [Expert Tailor](https://www.wowhead.com/forever/de/achievement=62029)"
+          "🎖️ [Expert Tailor](https://www.wowhead.com/forever/de/achievement=62029)",
+          "🎖️ [Erkundet Teufelswald](https://www.wowhead.com/forever/de/achievement=853)",
+          "🎖️ [Erkundet Mondlichtung](https://www.wowhead.com/forever/de/achievement=855)"
         ],
         "snap": {
           "class": "Warlock",
@@ -52449,6 +52468,7 @@
     "Sentimental Locket": "Sentimentales Medaillon",
     "Sentinel Boots of the Elder": "Schildwachenstiefel des Ältesten",
     "Sentinel Boots of the Tiger": "Schildwachenstiefel des Tigers",
+    "Sentinel Cap of Agility": "Schildwachenkappe der Beweglichkeit",
     "Sentinel Cloak of the Knight": "Schildwachenumhang des Ritters",
     "Sentinel Shoulders of the Tiger": "Schildwachenschultern des Tigers",
     "Sentinel's Belt": "Gürtel der Schildwache",
@@ -53229,7 +53249,8 @@
         "us:aeri-moonglow",
         "us:pwanage-ownage",
         "eu:ogmar-donnerhammer",
-        "us:whizz-aard"
+        "us:whizz-aard",
+        "eu:beast-eye"
       ],
       "50": [
         "eu:krakmor-ci%C3%B3rdan",
@@ -54878,7 +54899,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1796817312,
+  "saved_at": 1796819135,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
