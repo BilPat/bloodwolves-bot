@@ -12752,6 +12752,7 @@
         "62018": "Journeyman Enchanter",
         "62028": "Journeyman Tailor",
         "62029": "Expert Tailor",
+        "62030": "Artisan Tailor",
         "768": "Explore Tirisfal Glades",
         "772": "Explore Hillsbrad Foothills"
       },
@@ -12871,7 +12872,7 @@
       },
       "ilvl": 25,
       "last_explored": "Hillsbrad Foothills",
-      "last_login": 1796749486000,
+      "last_login": 1796788247000,
       "level": 35,
       "level_at": {
         "22": 1794866470,
@@ -12892,7 +12893,7 @@
         "First Aid": 300,
         "Fishing": 300,
         "Herbalism": 300,
-        "Tailoring": 298
+        "Tailoring": 300
       },
       "race": "Undead",
       "raids": {},
@@ -13179,6 +13180,10 @@
             "name": "Simple Kilt"
           },
           {
+            "id": 4869,
+            "name": "Green Silk Armor"
+          },
+          {
             "id": 4867,
             "name": "Hands of Darkness"
           },
@@ -13193,6 +13198,14 @@
           {
             "id": 4872,
             "name": "Crimson Silk Vest"
+          },
+          {
+            "id": 4873,
+            "name": "Crimson Silk Shoulders"
+          },
+          {
+            "id": 4874,
+            "name": "Azure Shoulders"
           },
           {
             "id": 4876,
@@ -13237,6 +13250,14 @@
           {
             "id": 6624,
             "name": "Tuxedo Jacket"
+          },
+          {
+            "id": 13397,
+            "name": "Soul Pouch"
+          },
+          {
+            "id": 13813,
+            "name": "Big Bag of Enchantment"
           },
           {
             "id": 2397,
@@ -13483,6 +13504,10 @@
             "name": "Spidersilk Boots"
           },
           {
+            "id": 2392,
+            "name": "Spider Silk Slippers"
+          },
+          {
             "id": 2393,
             "name": "Enchanter's Cowl"
           },
@@ -13493,6 +13518,10 @@
           {
             "id": 2396,
             "name": "Boots of the Enchanter"
+          },
+          {
+            "id": 13811,
+            "name": "Enchanted Mageweave Pouch"
           },
           {
             "id": 13812,
@@ -13539,6 +13568,14 @@
             "name": "Felcloth Shoulders"
           },
           {
+            "id": 10441,
+            "name": "Bottomless Bag"
+          },
+          {
+            "id": 10442,
+            "name": "Truefaith Vestments"
+          },
+          {
             "id": 3973,
             "name": "Pearl-clasped Cloak"
           },
@@ -13573,6 +13610,10 @@
           {
             "id": 4023,
             "name": "Green Silk Pack"
+          },
+          {
+            "id": 4024,
+            "name": "Black Silk Pack"
           },
           {
             "id": 6610,
@@ -13663,6 +13704,10 @@
             "name": "Filigreed Flame Gown"
           },
           {
+            "id": 55434,
+            "name": "Filigreed Shadow Gown"
+          },
+          {
             "id": 55435,
             "name": "Filigreed Pearly Gown"
           },
@@ -13721,6 +13766,10 @@
           {
             "id": 55549,
             "name": "Earthenweave Crown"
+          },
+          {
+            "id": 55550,
+            "name": "Bottomless Reagent Bag"
           },
           {
             "id": 55366,
@@ -13804,10 +13853,10 @@
         "critters": 39,
         "deaths": 152,
         "drinks": 232,
-        "flights": 220,
-        "food": 248,
+        "flights": 223,
+        "food": 256,
         "health_potions": 16,
-        "hearths": 142,
+        "hearths": 145,
         "killing_blows": 1865,
         "mana_potions": 69,
         "mobs": 4582,
@@ -13823,14 +13872,15 @@
         "62018": "Journeyman Enchanter",
         "62028": "Journeyman Tailor",
         "62029": "Expert Tailor",
+        "62030": "Artisan Tailor",
         "768": "Explore Tirisfal Glades",
         "772": "Explore Hillsbrad Foothills"
       },
       "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6947/42/91759402-avatar.jpg",
       "best_item": {
-        "id": 281283,
+        "id": 2970,
         "ilvl": null,
-        "name": "Patchwing Pants",
+        "name": "Spellbinder Pants",
         "quality": "UNCOMMON",
         "slot": "Legs"
       },
@@ -13841,10 +13891,11 @@
       "gear": {},
       "ilvl": 3,
       "last_explored": "Hillsbrad Foothills",
-      "last_login": 1796498650000,
-      "level": 10,
+      "last_login": 1796788198000,
+      "level": 11,
       "level_at": {
-        "10": 1795051505
+        "10": 1795051505,
+        "11": 1796788628
       },
       "professions": {
         "Alchemy": 150,
@@ -14060,6 +14111,11 @@
         ]
       },
       "reputations": {
+        "Argent Dawn": {
+          "name": "Neutral",
+          "raw": 950,
+          "tier": 3
+        },
         "Darkspear Trolls": {
           "name": "Neutral",
           "raw": 2025,
@@ -14077,20 +14133,20 @@
         },
         "Undercity": {
           "name": "Friendly",
-          "raw": 6900,
+          "raw": 7100,
           "tier": 4
         }
       },
       "spec": "Frost",
       "stats": {
-        "drinks": 24,
-        "food": 10,
-        "hearths": 2,
-        "killing_blows": 184,
-        "mobs": 237,
-        "quests": 40
+        "drinks": 29,
+        "food": 14,
+        "hearths": 3,
+        "killing_blows": 225,
+        "mobs": 280,
+        "quests": 47
       },
-      "xp": 323
+      "xp": 2160
     },
     "eu:ellena-lederriemen": {
       "achievements": {
@@ -50126,6 +50182,37 @@
           "level": 29
         }
       },
+      "eu:efrye-frostheal": {
+        "c": {
+          "name": "Efrye",
+          "rank_name": "Gildenmitglied",
+          "region": "eu",
+          "surname": "Frostheal"
+        },
+        "lines": [
+          "🛠️ **Schneiderei** auf 300",
+          "🎖️ [Artisan Tailor](https://www.wowhead.com/forever/de/achievement=62030)"
+        ],
+        "snap": {
+          "class": "Priest",
+          "level": 35
+        }
+      },
+      "eu:efrye-frostmage": {
+        "c": {
+          "name": "Efrye",
+          "rank_name": "Gildenmitglied",
+          "region": "eu",
+          "surname": "Frostmage"
+        },
+        "lines": [
+          "🎖️ [Artisan Tailor](https://www.wowhead.com/forever/de/achievement=62030)"
+        ],
+        "snap": {
+          "class": "Mage",
+          "level": 11
+        }
+      },
       "us:aeri-moonglow": {
         "c": {
           "name": "aeri",
@@ -51810,6 +51897,7 @@
     "Necropile Robe": "Robe des Totenbeschwörers",
     "Need rolls made on loot": "Würfe für Bedarf bei Plünderungen",
     "Neophyte's Shirt": "Neophytenhemd",
+    "Netted Gloves": "Vernetzte Handschuhe",
     "Night Elf": "Nachtelf",
     "Nightclaw Druids": "Druiden der Nachtklaue",
     "Nightclaw Gloves": "Handschuhe der Nachtklaue",
@@ -52211,6 +52299,7 @@
     "Scroll of Imbue Baleflame": "Schriftrolle der Durchdringung: Unheilsflamme",
     "Scroll of Imbue Balefrost": "Schriftrolle der Durchdringung: Unheilsfrost",
     "Scroll of Imbue Flame": "Schriftrolle der Durchdringung: Flamme",
+    "Scroll of Imbue Lesser Flame": "Schriftrolle der Durchdringung: Geringe Flamme",
     "Scroll of Imbue Manablade": "Schriftrolle der Durchdringung: Manaklinge",
     "Scroll of Imbue Quickening": "Schriftrolle der Durchdringung: Beschleunigung",
     "Scroll of Imbue Striking": "Schriftrolle der Durchdringung: Schlagen",
@@ -54656,7 +54745,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1796788069,
+  "saved_at": 1796788629,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
