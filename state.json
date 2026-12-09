@@ -49272,9 +49272,9 @@
       },
       "avatar": "https://render.worldofwarcraft.com/forever-us/character/6931/151/7402647-avatar.jpg",
       "best_item": {
-        "id": 279850,
+        "id": 7673,
         "ilvl": null,
-        "name": "Curio-Adorned Necklace",
+        "name": "Talvash's Enhancing Necklace",
         "quality": "RARE",
         "slot": "Neck"
       },
@@ -49319,6 +49319,11 @@
           "count": 1,
           "instance": "Gnomeregan"
         },
+        "6142": {
+          "boss": "Archaedas",
+          "count": 1,
+          "instance": "Uldaman"
+        },
         "63570": {
           "boss": "Edwin VanCleef",
           "count": 1,
@@ -49349,6 +49354,10 @@
       "dungeons": {},
       "first_seen": 1794965196,
       "gear": {
+        "11118": {
+          "name": "Archaedic Stone of the Sorcerer",
+          "quality": "RARE"
+        },
         "1156": {
           "name": "Lavishly Jeweled Ring",
           "quality": "RARE"
@@ -49429,6 +49438,10 @@
           "name": "Slime-encrusted Pads",
           "quality": "RARE"
         },
+        "7673": {
+          "name": "Talvash's Enhancing Necklace",
+          "quality": "RARE"
+        },
         "7684": {
           "name": "Bloodmage Mantle",
           "quality": "RARE"
@@ -49448,7 +49461,7 @@
       },
       "ilvl": 25,
       "last_explored": "Redridge Mountains",
-      "last_login": 1796780673000,
+      "last_login": 1796793681000,
       "level": 43,
       "level_at": {
         "28": 1794965196,
@@ -50058,7 +50071,7 @@
         },
         "Darnassus": {
           "name": "Honored",
-          "raw": 10376,
+          "raw": 10595,
           "tier": 5
         },
         "Everlook": {
@@ -50073,12 +50086,12 @@
         },
         "Gnomeregan Exiles": {
           "name": "Friendly",
-          "raw": 8037,
+          "raw": 8462,
           "tier": 4
         },
         "Ironforge": {
           "name": "Honored",
-          "raw": 10141,
+          "raw": 10810,
           "tier": 5
         },
         "Kirin Tor": {
@@ -50098,7 +50111,7 @@
         },
         "Stormwind": {
           "name": "Honored",
-          "raw": 17896,
+          "raw": 18115,
           "tier": 5
         }
       },
@@ -50106,18 +50119,18 @@
       "stats": {
         "critters": 106,
         "deaths": 89,
-        "drinks": 1619,
-        "flights": 83,
+        "drinks": 1645,
+        "flights": 84,
         "food": 288,
         "health_potions": 58,
         "hearths": 32,
         "honorable_kills": 1,
-        "killing_blows": 3116,
+        "killing_blows": 3164,
         "mana_potions": 25,
-        "mobs": 6809,
-        "quests": 457
+        "mobs": 7069,
+        "quests": 468
       },
-      "xp": 5400
+      "xp": 77602
     }
   },
   "craft_board": {
@@ -50245,6 +50258,20 @@
           "class": "Warrior",
           "level": 46
         }
+      },
+      "us:whizz-aard": {
+        "c": {
+          "name": "whizz",
+          "region": "us",
+          "surname": "aard"
+        },
+        "lines": [
+          "🗝️ **[Uldaman](https://www.wowhead.com/forever/de/search?q=Uldaman)** zum ersten Mal abgeschlossen"
+        ],
+        "snap": {
+          "class": "Mage",
+          "level": 43
+        }
       }
     },
     "last": "2026-12-08"
@@ -50341,6 +50368,7 @@
     "Archaedic Stone of Intellect": "Archaedischer Stein der Intelligenz",
     "Archaedic Stone of the Bandit": "Archaedischer Stein des Banditen",
     "Archaedic Stone of the Falcon": "Archaedischer Stein des Falken",
+    "Archaedic Stone of the Sorcerer": "Archaedischer Stein des Zauberers",
     "Archer's Boots of the Monkey": "Bogenschützen-Stiefel des Affen",
     "Archer's Bracers of the Falcon": "Bogenschützen-Armschienen des Falken",
     "Archer's Gloves of the Bear": "Bogenschützen-Handschuhe des Bären",
@@ -52625,6 +52653,7 @@
     "Tailoring Patterns learned": "Erlernte Schnittmuster",
     "Talbar Mantle": "Talbar-Mantel",
     "Talisman of Evasion": "Talisman des Entrinnens",
+    "Talvash's Enhancing Necklace": "Talvashs verstärkende Halskette",
     "Talvash's Gold Ring": "Talvashs Goldring",
     "Tanned Shoulderpads": "Gegerbte Schulterpolster",
     "Tattered Mittens": "Zerfledderte Fäustlinge",
@@ -54764,7 +54793,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1796793572,
+  "saved_at": 1796794516,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
