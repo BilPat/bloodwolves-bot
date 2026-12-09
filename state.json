@@ -34247,6 +34247,11 @@
           "count": 1,
           "instance": "Uldaman"
         },
+        "6144": {
+          "boss": "Shade of Eranikus",
+          "count": 1,
+          "instance": "Sunken Temple"
+        },
         "63571": {
           "boss": "Rath'mael",
           "count": 1,
@@ -34291,13 +34296,14 @@
       },
       "ilvl": null,
       "last_explored": "Badlands",
-      "last_login": 1796766022000,
-      "level": 50,
+      "last_login": 1796850732000,
+      "level": 51,
       "level_at": {
-        "50": 1796768074
+        "50": 1796768074,
+        "51": 1796851009
       },
       "professions": {
-        "Blacksmithing": 99,
+        "Blacksmithing": 139,
         "Cooking": 5,
         "First Aid": 75,
         "Mining": 242
@@ -34307,8 +34313,24 @@
       "recipes": {
         "Blacksmithing": [
           {
+            "id": 1984,
+            "name": "Big Bronze Knife"
+          },
+          {
+            "id": 7836,
+            "name": "Golden Rod"
+          },
+          {
+            "id": 5306,
+            "name": "Barbaric Iron Shoulders"
+          },
+          {
             "id": 1798,
             "name": "Rough Weightstone"
+          },
+          {
+            "id": 1799,
+            "name": "Heavy Weightstone"
           },
           {
             "id": 1800,
@@ -34325,6 +34347,10 @@
           {
             "id": 1851,
             "name": "Thick War Axe"
+          },
+          {
+            "id": 1853,
+            "name": "Heavy Bronze Mace"
           },
           {
             "id": 1855,
@@ -34345,6 +34371,22 @@
           {
             "id": 1861,
             "name": "Coarse Grinding Stone"
+          },
+          {
+            "id": 1862,
+            "name": "Rough Bronze Shoulders"
+          },
+          {
+            "id": 1864,
+            "name": "Silvered Bronze Boots"
+          },
+          {
+            "id": 1865,
+            "name": "Silvered Bronze Gauntlets"
+          },
+          {
+            "id": 1868,
+            "name": "Heavy Grinding Stone"
           },
           {
             "id": 6636,
@@ -34379,8 +34421,36 @@
             "name": "Runed Copper Belt"
           },
           {
+            "id": 1639,
+            "name": "Rough Bronze Leggings"
+          },
+          {
+            "id": 1640,
+            "name": "Rough Bronze Cuirass"
+          },
+          {
+            "id": 1642,
+            "name": "Patterned Bronze Bracers"
+          },
+          {
+            "id": 1644,
+            "name": "Heavy Sharpening Stone"
+          },
+          {
+            "id": 1645,
+            "name": "Shining Silver Breastplate"
+          },
+          {
             "id": 1646,
             "name": "Copper Mace"
+          },
+          {
+            "id": 1649,
+            "name": "Bronze Mace"
+          },
+          {
+            "id": 1650,
+            "name": "Bronze Axe"
           },
           {
             "id": 1651,
@@ -34389,6 +34459,14 @@
           {
             "id": 1652,
             "name": "Copper Shortsword"
+          },
+          {
+            "id": 1653,
+            "name": "Bronze Shortsword"
+          },
+          {
+            "id": 4847,
+            "name": "Iron Buckle"
           },
           {
             "id": 4389,
@@ -34403,12 +34481,40 @@
             "name": "Silver Skeleton Key"
           },
           {
+            "id": 11184,
+            "name": "Golden Skeleton Key"
+          },
+          {
+            "id": 3971,
+            "name": "Iridescent Hammer"
+          },
+          {
+            "id": 3972,
+            "name": "Pearl-handled Dagger"
+          },
+          {
             "id": 4910,
             "name": "Copper Dagger"
           },
           {
+            "id": 5307,
+            "name": "Barbaric Iron Breastplate"
+          },
+          {
             "id": 5338,
             "name": "Copper Claymore"
+          },
+          {
+            "id": 5339,
+            "name": "Bronze Warhammer"
+          },
+          {
+            "id": 5340,
+            "name": "Bronze Greatsword"
+          },
+          {
+            "id": 5341,
+            "name": "Bronze Battle Axe"
           },
           {
             "id": 4285,
@@ -34429,6 +34535,18 @@
           {
             "id": 54694,
             "name": "Glowing Copper Boots"
+          },
+          {
+            "id": 54702,
+            "name": "Protector's Chain Shirt"
+          },
+          {
+            "id": 54708,
+            "name": "Acolyte's Chain Leggings"
+          },
+          {
+            "id": 54713,
+            "name": "Acolyte's Chain Helm"
           },
           {
             "id": 54212,
@@ -34546,11 +34664,6 @@
           "raw": 5155,
           "tier": 4
         },
-        "Cenarion Circle": {
-          "name": "Neutral",
-          "raw": 0,
-          "tier": 3
-        },
         "Darkspear Trolls": {
           "name": "Honored",
           "raw": 13541,
@@ -34565,6 +34678,11 @@
           "name": "Friendly",
           "raw": 4925,
           "tier": 4
+        },
+        "Frostwolf Clan": {
+          "name": "Neutral",
+          "raw": 0,
+          "tier": 3
         },
         "Gadgetzan": {
           "name": "Friendly",
@@ -34609,19 +34727,19 @@
       },
       "spec": "Arms",
       "stats": {
-        "critters": 117,
-        "deaths": 48,
+        "critters": 132,
+        "deaths": 50,
         "drinks": 1,
-        "flights": 196,
-        "food": 457,
+        "flights": 199,
+        "food": 458,
         "health_potions": 51,
-        "hearths": 44,
+        "hearths": 45,
         "honorable_kills": 1,
-        "killing_blows": 4969,
-        "mobs": 8400,
-        "quests": 550
+        "killing_blows": 5094,
+        "mobs": 8797,
+        "quests": 561
       },
-      "xp": 127918
+      "xp": 74907
     },
     "eu:nekrion-grabw%C3%A4chter": {
       "achievements": {},
@@ -35649,7 +35767,7 @@
       },
       "ilvl": 15,
       "last_explored": "Thousand Needles",
-      "last_login": 1796842762000,
+      "last_login": 1796849903000,
       "level": 41,
       "level_at": {
         "15": 1794866470,
@@ -35683,7 +35801,7 @@
         "First Aid": 46,
         "Fishing": 167,
         "Mining": 116,
-        "Skinning": 274
+        "Skinning": 276
       },
       "race": "Orc",
       "raids": {},
@@ -35814,12 +35932,12 @@
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 13323,
+          "raw": 13348,
           "tier": 5
         },
         "Durotar Supply and Logistics": {
           "name": "Neutral",
-          "raw": 2150,
+          "raw": 2325,
           "tier": 3
         },
         "Earthen Ring": {
@@ -35849,7 +35967,7 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 18658,
+          "raw": 18758,
           "tier": 5
         },
         "Powderfuse": {
@@ -35864,30 +35982,30 @@
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 11850,
+          "raw": 11875,
           "tier": 5
         },
         "Undercity": {
           "name": "Friendly",
-          "raw": 7797,
+          "raw": 7822,
           "tier": 4
         }
       },
       "spec": "Enhancement",
       "stats": {
         "critters": 55,
-        "deaths": 47,
-        "drinks": 225,
+        "deaths": 48,
+        "drinks": 226,
         "flights": 94,
-        "food": 62,
+        "food": 63,
         "health_potions": 35,
         "hearths": 20,
-        "killing_blows": 4330,
+        "killing_blows": 4349,
         "mana_potions": 5,
-        "mobs": 4902,
-        "quests": 421
+        "mobs": 4922,
+        "quests": 425
       },
-      "xp": 68997
+      "xp": 83506
     },
     "eu:palacetamol-sechshundert": {
       "achievements": {
@@ -37041,7 +37159,7 @@
       },
       "ilvl": null,
       "last_explored": "Durotar",
-      "last_login": 1796515350000,
+      "last_login": 1796849757000,
       "level": 22,
       "level_at": {
         "16": 1795763831,
@@ -37254,7 +37372,7 @@
         "mobs": 2468,
         "quests": 156
       },
-      "xp": 23998
+      "xp": 24440
     },
     "eu:quantino-pralino": {
       "achievements": {
@@ -50426,6 +50544,20 @@
           "class": "Warrior",
           "level": 60
         }
+      },
+      "eu:mosho-mosho": {
+        "c": {
+          "name": "Mosho",
+          "region": "eu",
+          "surname": "Mosho"
+        },
+        "lines": [
+          "🗝️ **[Versunkener Tempel](https://www.wowhead.com/forever/de/search?q=Versunkener%20Tempel)** zum ersten Mal abgeschlossen"
+        ],
+        "snap": {
+          "class": "Warrior",
+          "level": 51
+        }
       }
     },
     "last": "2026-12-09"
@@ -50547,6 +50679,7 @@
     "Assassination": "Meucheln",
     "Astoria Robes": "Astoria-Roben",
     "Atal'ai Boots of the Falcon": "Atal'aiische Stiefel des Falken",
+    "Atal'ai Girdle of the Bear": "Atal'aiischer Gurt des Bären",
     "Atrophic Girdle": "Atrophischer Gurt",
     "Attack Power": "Angriffskraft",
     "Attack Power Vs Beasts": "Angriffskraft gegen Wildtiere",
@@ -52007,6 +52140,7 @@
     "Marauder's Bracers of the Beast": "Marodeursarmschienen der Bestie",
     "Marble Circle of Agility": "Marmorreif der Beweglichkeit",
     "Marbled Buckler": "Marmorierter Rundschild",
+    "Mark of Hakkar": "Mal von Hakkar",
     "Mark of the Chosen": "Mal der Auserwählten",
     "Mark of the Pack Leader": "Mal des Rudelführers",
     "Marksmanship": "Treffsicherheit",
@@ -54983,7 +55117,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1796849805,
+  "saved_at": 1796851016,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
