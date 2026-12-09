@@ -4909,11 +4909,11 @@
       },
       "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6937/86/5697366-avatar.jpg",
       "best_item": {
-        "id": 226784,
+        "id": 226803,
         "ilvl": null,
-        "name": "Feralheart Gauntlets",
+        "name": "Feralheart Treads",
         "quality": "EPIC",
-        "slot": "Hands"
+        "slot": "Feet"
       },
       "boss_kills": {
         "1092": {
@@ -4938,7 +4938,7 @@
         },
         "1096": {
           "boss": "General Drakkisath",
-          "count": 9,
+          "count": 10,
           "instance": "Upper Blackrock Spire"
         },
         "15027": {
@@ -5003,7 +5003,7 @@
         },
         "6146": {
           "boss": "King Gordok",
-          "count": 1,
+          "count": 2,
           "instance": "Dire Maul"
         },
         "63570": {
@@ -5084,6 +5084,10 @@
         },
         "12554": {
           "name": "Hands of the Exalted Herald",
+          "quality": "RARE"
+        },
+        "12967": {
+          "name": "Bloodmoon Cloak",
           "quality": "RARE"
         },
         "13096": {
@@ -5182,8 +5186,16 @@
           "name": "Whipvine Cord",
           "quality": "RARE"
         },
+        "18370": {
+          "name": "Vigilance Charm",
+          "quality": "RARE"
+        },
         "18371": {
           "name": "Mindtap Talisman",
+          "quality": "RARE"
+        },
+        "18381": {
+          "name": "Evil Eye Pendant",
           "quality": "RARE"
         },
         "18395": {
@@ -5234,8 +5246,20 @@
           "name": "Feralheart Waistguard",
           "quality": "RARE"
         },
+        "226798": {
+          "name": "Feralheart Pauldrons",
+          "quality": "RARE"
+        },
+        "226799": {
+          "name": "Feralheart Legguards",
+          "quality": "RARE"
+        },
         "226802": {
           "name": "Feralheart Grips",
+          "quality": "EPIC"
+        },
+        "226803": {
+          "name": "Feralheart Treads",
           "quality": "EPIC"
         },
         "23198": {
@@ -5341,7 +5365,7 @@
       },
       "ilvl": 50,
       "last_explored": "Thousand Needles",
-      "last_login": 1796806519000,
+      "last_login": 1796833945000,
       "level": 60,
       "level_at": {
         "38": 1794866470,
@@ -5614,6 +5638,10 @@
           {
             "id": 10801,
             "name": "Runic Leather Pants"
+          },
+          {
+            "id": 10805,
+            "name": "Runic Leather Armor"
           },
           {
             "id": 2162,
@@ -6089,19 +6117,19 @@
           "tier": 4
         }
       },
-      "spec": "Restoration",
+      "spec": "Feral Combat",
       "stats": {
-        "critters": 1210,
-        "deaths": 123,
-        "drinks": 1594,
-        "flights": 202,
+        "critters": 1222,
+        "deaths": 127,
+        "drinks": 1596,
+        "flights": 206,
         "food": 278,
         "health_potions": 86,
-        "hearths": 75,
-        "killing_blows": 5040,
+        "hearths": 79,
+        "killing_blows": 5116,
         "mana_potions": 59,
-        "mobs": 28583,
-        "quests": 631
+        "mobs": 29064,
+        "quests": 636
       },
       "xp": 0
     },
@@ -10708,7 +10736,7 @@
       },
       "ilvl": null,
       "last_explored": "The Barrens",
-      "last_login": 1796680135000,
+      "last_login": 1796833992000,
       "level": 27,
       "level_at": {
         "24": 1795983333,
@@ -11144,10 +11172,10 @@
       "stats": {
         "critters": 58,
         "deaths": 29,
-        "flights": 72,
+        "flights": 73,
         "food": 32,
         "health_potions": 15,
-        "hearths": 46,
+        "hearths": 47,
         "killing_blows": 3352,
         "mobs": 5467,
         "quests": 214
@@ -11368,6 +11396,11 @@
           "count": 2,
           "instance": "Wailing Caverns"
         },
+        "6137": {
+          "boss": "Aku'mai",
+          "count": 1,
+          "instance": "Blackfathom Deeps"
+        },
         "63571": {
           "boss": "Rath'mael",
           "count": 1,
@@ -11414,8 +11447,20 @@
           "name": "Hammerbone",
           "quality": "RARE"
         },
+        "270043": {
+          "name": "Dreamer's Chestguard",
+          "quality": "RARE"
+        },
         "271202": {
           "name": "Witherbite Bracers",
+          "quality": "RARE"
+        },
+        "273840": {
+          "name": "Cursed Murloc Eye",
+          "quality": "RARE"
+        },
+        "273841": {
+          "name": "Twilight Maul",
           "quality": "RARE"
         },
         "3191": {
@@ -11445,7 +11490,7 @@
       },
       "ilvl": null,
       "last_explored": "The Barrens",
-      "last_login": 1796813557000,
+      "last_login": 1796834153000,
       "level": 30,
       "level_at": {
         "23": 1796381696,
@@ -11462,7 +11507,7 @@
         "First Aid": 127,
         "Fishing": 168,
         "Leatherworking": 132,
-        "Skinning": 201
+        "Skinning": 205
       },
       "race": "Troll",
       "raids": {},
@@ -11883,6 +11928,11 @@
         ]
       },
       "reputations": {
+        "Argent Dawn": {
+          "name": "Neutral",
+          "raw": 200,
+          "tier": 3
+        },
         "Booty Bay": {
           "name": "Neutral",
           "raw": 2468,
@@ -11895,12 +11945,17 @@
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 11418,
+          "raw": 11868,
           "tier": 5
         },
         "Durotar Supply and Logistics": {
           "name": "Neutral",
           "raw": 2075,
+          "tier": 3
+        },
+        "Earthen Ring": {
+          "name": "Neutral",
+          "raw": 250,
           "tier": 3
         },
         "Everlook": {
@@ -11915,7 +11970,7 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 13720,
+          "raw": 13851,
           "tier": 5
         },
         "Powderfuse": {
@@ -11930,29 +11985,29 @@
         },
         "Thunder Bluff": {
           "name": "Friendly",
-          "raw": 8190,
+          "raw": 8396,
           "tier": 4
         },
         "Undercity": {
           "name": "Friendly",
-          "raw": 7072,
+          "raw": 7203,
           "tier": 4
         }
       },
       "spec": "Enhancement",
       "stats": {
         "critters": 67,
-        "deaths": 13,
+        "deaths": 14,
         "drinks": 5,
-        "flights": 99,
-        "food": 33,
+        "flights": 104,
+        "food": 35,
         "health_potions": 1,
-        "hearths": 26,
-        "killing_blows": 2075,
-        "mobs": 3450,
-        "quests": 284
+        "hearths": 27,
+        "killing_blows": 2171,
+        "mobs": 3659,
+        "quests": 290
       },
-      "xp": 6178
+      "xp": 37744
     },
     "eu:dokhan-eisenfaust": {
       "achievements": {
@@ -18816,7 +18871,7 @@
       },
       "ilvl": 43,
       "last_explored": "Moonglade",
-      "last_login": 1796755336000,
+      "last_login": 1796833212000,
       "level": 49,
       "level_at": {
         "40": 1794866470,
@@ -43946,12 +44001,20 @@
       "dungeons": {},
       "first_seen": 1796663720,
       "gear": {
+        "13040": {
+          "name": "Heartseeking Crossbow",
+          "quality": "RARE"
+        },
         "13052": {
           "name": "Warmonger",
           "quality": "RARE"
         },
         "13130": {
           "name": "Windrunner Legguards",
+          "quality": "RARE"
+        },
+        "16681": {
+          "name": "Beaststalker's Bindings",
           "quality": "RARE"
         },
         "252520": {
@@ -43977,11 +44040,12 @@
       },
       "ilvl": null,
       "last_explored": "Swamp of Sorrows",
-      "last_login": 1796820671000,
-      "level": 51,
+      "last_login": 1796833207000,
+      "level": 52,
       "level_at": {
         "50": 1796663720,
-        "51": 1796727297
+        "51": 1796727297,
+        "52": 1796834203
       },
       "professions": {
         "Cooking": 24,
@@ -44495,7 +44559,7 @@
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 15522,
+          "raw": 15547,
           "tier": 5
         },
         "Durotar Supply and Logistics": {
@@ -44530,7 +44594,7 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 19613,
+          "raw": 19713,
           "tier": 5
         },
         "Powderfuse": {
@@ -44545,17 +44609,17 @@
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 12063,
+          "raw": 12088,
           "tier": 5
         },
         "Timbermaw Hold": {
           "name": "Hostile",
-          "raw": -3225,
+          "raw": -3025,
           "tier": 1
         },
         "Undercity": {
           "name": "Friendly",
-          "raw": 6840,
+          "raw": 6865,
           "tier": 4
         }
       },
@@ -44563,17 +44627,17 @@
       "stats": {
         "critters": 26,
         "deaths": 83,
-        "drinks": 364,
-        "flights": 313,
-        "food": 318,
-        "health_potions": 56,
+        "drinks": 370,
+        "flights": 315,
+        "food": 326,
+        "health_potions": 58,
         "hearths": 42,
-        "killing_blows": 7787,
+        "killing_blows": 7849,
         "mana_potions": 17,
-        "mobs": 8922,
-        "quests": 591
+        "mobs": 8982,
+        "quests": 593
       },
-      "xp": 140069
+      "xp": 12805
     },
     "eu:viego-heigari": {
       "achievements": {
@@ -50287,6 +50351,20 @@
           "level": 47
         }
       },
+      "eu:baumora-axiom": {
+        "c": {
+          "name": "Baumora",
+          "region": "eu",
+          "surname": "Axiom"
+        },
+        "lines": [
+          "🟣 Neu angelegt: **[Treter des ungezähmten Herzens](https://www.wowhead.com/forever/de/item=226803)** (Feet)"
+        ],
+        "snap": {
+          "class": "Druid",
+          "level": 60
+        }
+      },
       "eu:beast-eye": {
         "c": {
           "name": "Beast",
@@ -50338,11 +50416,12 @@
         },
         "lines": [
           "🛠️ **Kochkunst** auf 150",
-          "🎖️ [Erkundet Brachland](https://www.wowhead.com/forever/de/achievement=750)"
+          "🎖️ [Erkundet Brachland](https://www.wowhead.com/forever/de/achievement=750)",
+          "🗝️ **[Blackfathom-Tiefe](https://www.wowhead.com/forever/de/search?q=Blackfathom-Tiefe)** zum ersten Mal abgeschlossen"
         ],
         "snap": {
           "class": "Shaman",
-          "level": 29
+          "level": 30
         }
       },
       "eu:efrye-frostheal": {
@@ -50782,6 +50861,7 @@
     "Bloodlust Bracelets": "Kampfrauscharmreifen",
     "Bloodmage Mantle": "Blutmagier-Mantel",
     "Bloodmaster's Ring": "Blutmeisterring",
+    "Bloodmoon Cloak": "Blutmondumhang",
     "Bloodsail Buccaneers": "Blutsegelbukaniere",
     "Bloodsnout Striker": "Blutschnauzenschläger",
     "Bloodspattered Gloves of Magic": "Blutbespritzte Handschuhe der Magie",
@@ -51337,6 +51417,7 @@
     "Ethereal Mantle": "Ätherischer Mantel",
     "Ethereal Talisman": "Astraler Talisman",
     "Everglow Lantern": "Immerscheinlaterne",
+    "Evil Eye Pendant": "Anhänger des Bösen Blicks",
     "Excavation Cloak": "Ausgrabungsmantel",
     "Excavation Rod": "Ausgrabungsrute",
     "Excelsior Boots": "Exzelsiorstiefel",
@@ -51392,9 +51473,12 @@
     "Feralheart Gloves": "Handschuhe des ungezähmten Herzens",
     "Feralheart Grips": "Handschutz des ungezähmten Herzens",
     "Feralheart Helm": "Helm des ungezähmten Herzens",
+    "Feralheart Legguards": "Beinschützer des ungezähmten Herzens",
     "Feralheart Legs": "Beinteile des ungezähmten Herzens",
+    "Feralheart Pauldrons": "Schulterstücke des ungezähmten Herzens",
     "Feralheart Raiment": "Ungezähmtes Herz",
     "Feralheart Shoulders": "Schulterteile des ungezähmten Herzens",
+    "Feralheart Treads": "Treter des ungezähmten Herzens",
     "Feralheart Waist": "Hüftschutz des ungezähmten Herzens",
     "Feralheart Waistguard": "Taillenschutz des ungezähmten Herzens",
     "Feralheart Wristguards": "Handgelenksschützer des ungezähmten Herzens",
@@ -51685,6 +51769,7 @@
     "Heart of Agamaggan": "Herz von Agammagan",
     "Heart of the Primeval": "Herz der Urzeit",
     "Heart of the Wild": "Herz der Wildnis",
+    "Heartseeking Crossbow": "Herzsuchende Armbrust",
     "Heat Resistant Mitts": "Hitzebeständige Fäustlinge",
     "Heating Up": "Aufwärmen",
     "Heavehammer": "Wuchthammer",
@@ -52205,6 +52290,7 @@
     "Orcish War Chain": "Orc-Kriegskette",
     "Orcish War Leggings": "Orc-Kriegsgamaschen",
     "Ornate Blunderbuss": "Verschnörkelte Donnerbüchse",
+    "Ornate Circlet of the Wolf": "Verschnörkelter Reif des Wolfs",
     "Outlaw Sabre": "Gesetzlosensäbel",
     "Outrider Leggings": "Vorhut-Gamaschen",
     "Outrunner's Cloak of the Bear": "Kundschafter-Umhang des Bären",
@@ -52615,6 +52701,7 @@
     "Shadow Mastery": "Schattenbeherrschung",
     "Shadow Resistance": "Schattenwiderstand",
     "Shadow Wand": "Schattenzauberstab",
+    "Shadowbolt": "Schattenblitz",
     "Shadowcraft Armor": "Rüstung der Schattenkunst",
     "Shadowcraft Belt": "Gürtel der Schattenkunst",
     "Shadowcraft Boots": "Stiefel der Schattenkunst",
@@ -53060,6 +53147,8 @@
     "Veteran's Silvered Chain Shirt": "Versilbertes Kettenhemd des Veteranen",
     "Vice Grips of the Tiger": "Zwingenhandschutz des Tigers",
     "Vicious Throwing Stars": "Heimtückische Wurfsterne",
+    "Vigilance Charm": "Wachsamkeitsglücksbringer",
+    "Vigilant": "Wachsam",
     "Vigor": "Lebenskraft",
     "Vile Poisons": "Üble Gifte",
     "Vile Protector": "Grässlicher Beschützer",
@@ -55016,7 +55105,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1796833298,
+  "saved_at": 1796834205,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
