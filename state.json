@@ -3718,6 +3718,7 @@
         "62031": "Novice Spelunker",
         "62032": "Experienced Spelunker",
         "62354": "Explore Riverglades",
+        "63684": "Explore Shen'dralas",
         "728": "Explore Durotar",
         "846": "Explore Thousand Needles"
       },
@@ -3818,6 +3819,10 @@
           "name": "Cultist's Armguards",
           "quality": "RARE"
         },
+        "271810": {
+          "name": "Corpsefeeder's Shedding",
+          "quality": "RARE"
+        },
         "273643": {
           "name": "Worgenbane Talisman",
           "quality": "RARE"
@@ -3852,20 +3857,21 @@
         }
       },
       "ilvl": null,
-      "last_explored": "Thousand Needles",
-      "last_login": 1796832429000,
-      "level": 47,
+      "last_explored": "Shen'dralas",
+      "last_login": 1796839660000,
+      "level": 48,
       "level_at": {
         "44": 1796577188,
         "46": 1796586002,
-        "47": 1796833296
+        "47": 1796833296,
+        "48": 1796840457
       },
       "professions": {
         "Cooking": 225,
         "First Aid": 270,
         "Fishing": 122,
         "Leatherworking": 198,
-        "Skinning": 280
+        "Skinning": 281
       },
       "race": "Orc",
       "raids": {},
@@ -4419,7 +4425,7 @@
         },
         "Booty Bay": {
           "name": "Friendly",
-          "raw": 3711,
+          "raw": 3911,
           "tier": 4
         },
         "Darkmoon Faire": {
@@ -4429,7 +4435,7 @@
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 14146,
+          "raw": 14363,
           "tier": 5
         },
         "Durotar Supply and Logistics": {
@@ -4439,57 +4445,67 @@
         },
         "Earthen Ring": {
           "name": "Neutral",
-          "raw": 1600,
+          "raw": 1900,
           "tier": 3
         },
         "Everlook": {
           "name": "Friendly",
-          "raw": 3548,
+          "raw": 3748,
           "tier": 4
         },
         "Gadgetzan": {
           "name": "Friendly",
-          "raw": 3893,
+          "raw": 4293,
           "tier": 4
         },
         "Gelkis Clan Centaur": {
           "name": "Friendly",
-          "raw": 3830,
+          "raw": 3910,
           "tier": 4
         },
         "Magram Clan Centaur": {
           "name": "Hated",
-          "raw": -7250,
+          "raw": -7650,
           "tier": 0
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 18455,
+          "raw": 18597,
           "tier": 5
         },
         "Powderfuse": {
           "name": "Friendly",
-          "raw": 4591,
+          "raw": 4791,
           "tier": 4
         },
         "Ratchet": {
           "name": "Friendly",
-          "raw": 5147,
+          "raw": 5347,
           "tier": 4
+        },
+        "Shen'dralar": {
+          "name": "Neutral",
+          "raw": 0,
+          "tier": 3
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 11661,
+          "raw": 11931,
           "tier": 5
         },
         "Undercity": {
           "name": "Friendly",
-          "raw": 8240,
+          "raw": 8345,
           "tier": 4
         },
         "Warsong Outriders": {
           "name": "Neutral",
           "raw": 255,
+          "tier": 3
+        },
+        "Windshapers": {
+          "name": "Neutral",
+          "raw": 0,
           "tier": 3
         }
       },
@@ -4498,17 +4514,17 @@
         "critters": 151,
         "deaths": 34,
         "drinks": 201,
-        "flights": 114,
+        "flights": 118,
         "food": 191,
         "health_potions": 25,
         "hearths": 18,
         "honorable_kills": 50,
-        "killing_blows": 3892,
+        "killing_blows": 3921,
         "mana_potions": 3,
-        "mobs": 7019,
-        "quests": 525
+        "mobs": 7063,
+        "quests": 540
       },
-      "xp": 37863
+      "xp": 13133
     },
     "eu:barbariana-hunter": {
       "achievements": {
@@ -10736,7 +10752,7 @@
       },
       "ilvl": null,
       "last_explored": "The Barrens",
-      "last_login": 1796833992000,
+      "last_login": 1796839470000,
       "level": 27,
       "level_at": {
         "24": 1795983333,
@@ -30557,7 +30573,7 @@
       },
       "ilvl": null,
       "last_explored": "Thousand Needles",
-      "last_login": 1796815859000,
+      "last_login": 1796840360000,
       "level": 42,
       "level_at": {
         "39": 1796080490,
@@ -50361,11 +50377,12 @@
           "surname": "Ca"
         },
         "lines": [
-          "🗝️ **[Zul'Farrak](https://www.wowhead.com/forever/de/search?q=Zul%27Farrak)** zum ersten Mal abgeschlossen"
+          "🗝️ **[Zul'Farrak](https://www.wowhead.com/forever/de/search?q=Zul%27Farrak)** zum ersten Mal abgeschlossen",
+          "🎖️ [Erkundet Shen'dralas](https://www.wowhead.com/forever/de/achievement=63684)"
         ],
         "snap": {
           "class": "Shaman",
-          "level": 47
+          "level": 48
         }
       },
       "eu:baumora-axiom": {
@@ -55150,7 +55167,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1796838907,
+  "saved_at": 1796840459,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
