@@ -4925,9 +4925,9 @@
       },
       "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6937/86/5697366-avatar.jpg",
       "best_item": {
-        "id": 226803,
+        "id": 226781,
         "ilvl": null,
-        "name": "Feralheart Treads",
+        "name": "Feralheart Sandals",
         "quality": "EPIC",
         "slot": "Feet"
       },
@@ -4949,7 +4949,7 @@
         },
         "1095": {
           "boss": "Emperor Dagran Thaurissan",
-          "count": 2,
+          "count": 3,
           "instance": "Blackrock Depths"
         },
         "1096": {
@@ -5246,6 +5246,10 @@
           "name": "Feralheart Cord",
           "quality": "RARE"
         },
+        "226781": {
+          "name": "Feralheart Sandals",
+          "quality": "EPIC"
+        },
         "226782": {
           "name": "Feralheart Bindings",
           "quality": "RARE"
@@ -5253,6 +5257,14 @@
         "226784": {
           "name": "Feralheart Gauntlets",
           "quality": "EPIC"
+        },
+        "226785": {
+          "name": "Feralheart Mantle",
+          "quality": "RARE"
+        },
+        "226787": {
+          "name": "Feralheart Pants",
+          "quality": "RARE"
         },
         "226796": {
           "name": "Feralheart Wristguards",
@@ -5381,7 +5393,7 @@
       },
       "ilvl": 50,
       "last_explored": "Thousand Needles",
-      "last_login": 1796833945000,
+      "last_login": 1796845413000,
       "level": 60,
       "level_at": {
         "38": 1794866470,
@@ -5572,6 +5584,10 @@
         ],
         "Leatherworking": [
           {
+            "id": 12699,
+            "name": "Golden Mantle of the Dawn"
+          },
+          {
             "id": 8056,
             "name": "Quickdraw Quiver"
           },
@@ -5590,6 +5606,10 @@
           {
             "id": 10778,
             "name": "Runic Leather Belt"
+          },
+          {
+            "id": 10791,
+            "name": "Runic Leather Headband"
           },
           {
             "id": 12196,
@@ -6034,7 +6054,7 @@
       "reputations": {
         "Argent Dawn": {
           "name": "Revered",
-          "raw": 25774,
+          "raw": 25824,
           "tier": 6
         },
         "Barkskin Burrow": {
@@ -6133,18 +6153,18 @@
           "tier": 4
         }
       },
-      "spec": "Feral Combat",
+      "spec": "Restoration",
       "stats": {
         "critters": 1222,
         "deaths": 127,
-        "drinks": 1596,
-        "flights": 206,
+        "drinks": 1605,
+        "flights": 209,
         "food": 278,
         "health_potions": 86,
-        "hearths": 79,
-        "killing_blows": 5116,
+        "hearths": 80,
+        "killing_blows": 5166,
         "mana_potions": 59,
-        "mobs": 29064,
+        "mobs": 29351,
         "quests": 636
       },
       "xp": 0
@@ -6306,7 +6326,7 @@
       },
       "ilvl": null,
       "last_explored": "Durotar",
-      "last_login": 1796825385000,
+      "last_login": 1796846645000,
       "level": 40,
       "level_at": {
         "21": 1795806742,
@@ -6332,7 +6352,7 @@
         "Cooking": 208,
         "Enchanting": 225,
         "First Aid": 150,
-        "Herbalism": 165
+        "Herbalism": 173
       },
       "race": "Orc",
       "raids": {},
@@ -6445,6 +6465,10 @@
           {
             "id": 54475,
             "name": "Root Tea"
+          },
+          {
+            "id": 58468,
+            "name": "Briny Seafood Stew"
           }
         ],
         "Enchanting": [
@@ -6711,7 +6735,7 @@
         },
         "Booty Bay": {
           "name": "Neutral",
-          "raw": 2543,
+          "raw": 2653,
           "tier": 3
         },
         "Darkmoon Faire": {
@@ -6726,7 +6750,7 @@
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 11810,
+          "raw": 11822,
           "tier": 5
         },
         "Earthen Ring": {
@@ -6736,27 +6760,27 @@
         },
         "Everlook": {
           "name": "Neutral",
-          "raw": 2025,
+          "raw": 2135,
           "tier": 3
         },
         "Gadgetzan": {
           "name": "Neutral",
-          "raw": 2025,
+          "raw": 2135,
           "tier": 3
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 15393,
+          "raw": 15443,
           "tier": 5
         },
         "Powderfuse": {
           "name": "Neutral",
-          "raw": 1975,
+          "raw": 2195,
           "tier": 3
         },
         "Ratchet": {
           "name": "Friendly",
-          "raw": 3183,
+          "raw": 3293,
           "tier": 4
         },
         "The Defilers": {
@@ -6766,12 +6790,12 @@
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 9245,
+          "raw": 9257,
           "tier": 5
         },
         "Undercity": {
           "name": "Friendly",
-          "raw": 6908,
+          "raw": 6921,
           "tier": 4
         },
         "Warsong Outriders": {
@@ -6784,18 +6808,18 @@
       "stats": {
         "critters": 92,
         "deaths": 61,
-        "drinks": 351,
-        "flights": 55,
-        "food": 224,
-        "health_potions": 30,
-        "hearths": 20,
+        "drinks": 363,
+        "flights": 56,
+        "food": 229,
+        "health_potions": 31,
+        "hearths": 21,
         "honorable_kills": 498,
-        "killing_blows": 3750,
+        "killing_blows": 3906,
         "mana_potions": 11,
-        "mobs": 5719,
-        "quests": 288
+        "mobs": 5876,
+        "quests": 302
       },
-      "xp": 6237
+      "xp": 66350
     },
     "eu:blck-jck": {
       "achievements": {
@@ -7705,7 +7729,7 @@
       },
       "ilvl": null,
       "last_explored": "Thousand Needles",
-      "last_login": 1796585120000,
+      "last_login": 1796846780000,
       "level": 32,
       "level_at": {
         "30": 1796252188,
@@ -8110,11 +8134,11 @@
         "health_potions": 19,
         "hearths": 12,
         "honorable_kills": 1,
-        "killing_blows": 1945,
-        "mobs": 3235,
+        "killing_blows": 1989,
+        "mobs": 3279,
         "quests": 270
       },
-      "xp": 27808
+      "xp": 31216
     },
     "eu:blut-leiche": {
       "achievements": {
@@ -13005,7 +13029,7 @@
       },
       "ilvl": 25,
       "last_explored": "Hillsbrad Foothills",
-      "last_login": 1796829311000,
+      "last_login": 1796847013000,
       "level": 35,
       "level_at": {
         "22": 1794866470,
@@ -13986,10 +14010,10 @@
         "critters": 39,
         "deaths": 152,
         "drinks": 232,
-        "flights": 227,
-        "food": 265,
+        "flights": 228,
+        "food": 270,
         "health_potions": 16,
-        "hearths": 148,
+        "hearths": 150,
         "killing_blows": 1865,
         "mana_potions": 69,
         "mobs": 4582,
@@ -14024,7 +14048,7 @@
       "gear": {},
       "ilvl": 3,
       "last_explored": "Hillsbrad Foothills",
-      "last_login": 1796796679000,
+      "last_login": 1796846953000,
       "level": 13,
       "level_at": {
         "10": 1795051505,
@@ -20829,7 +20853,7 @@
       },
       "ilvl": null,
       "last_explored": "Moonglade",
-      "last_login": 1796760374000,
+      "last_login": 1796846491000,
       "level": 54,
       "level_at": {
         "52": 1796577188,
@@ -20839,8 +20863,8 @@
       "professions": {
         "Blacksmithing": 210,
         "Cooking": 221,
-        "First Aid": 240,
-        "Fishing": 158,
+        "First Aid": 243,
+        "Fishing": 190,
         "Mining": 259
       },
       "race": "Undead",
@@ -21253,7 +21277,7 @@
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 10173,
+          "raw": 10388,
           "tier": 5
         },
         "Durotar Supply and Logistics": {
@@ -21273,7 +21297,7 @@
         },
         "Frostwolf Clan": {
           "name": "Honored",
-          "raw": 13010,
+          "raw": 19657,
           "tier": 5
         },
         "Gadgetzan": {
@@ -21283,7 +21307,7 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 13152,
+          "raw": 14012,
           "tier": 5
         },
         "Powderfuse": {
@@ -21308,7 +21332,7 @@
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 9517,
+          "raw": 9732,
           "tier": 5
         },
         "Timbermaw Hold": {
@@ -21318,7 +21342,7 @@
         },
         "Undercity": {
           "name": "Revered",
-          "raw": 23707,
+          "raw": 23922,
           "tier": 6
         },
         "Warsong Outriders": {
@@ -21330,19 +21354,19 @@
       "spec": "Retribution",
       "stats": {
         "critters": 57,
-        "deaths": 128,
+        "deaths": 138,
         "drinks": 242,
         "flights": 192,
         "food": 160,
-        "health_potions": 67,
+        "health_potions": 68,
         "hearths": 48,
-        "honorable_kills": 561,
-        "killing_blows": 5929,
-        "mana_potions": 31,
-        "mobs": 10334,
-        "quests": 680
+        "honorable_kills": 661,
+        "killing_blows": 5965,
+        "mana_potions": 32,
+        "mobs": 10602,
+        "quests": 681
       },
-      "xp": 40138
+      "xp": 66570
     },
     "eu:howard-wolowitzard": {
       "achievements": {
@@ -26067,7 +26091,7 @@
       },
       "ilvl": 35,
       "last_explored": "Durotar",
-      "last_login": 1796838639000,
+      "last_login": 1796846690000,
       "level": 42,
       "level_at": {
         "25": 1794866470,
@@ -31230,7 +31254,7 @@
       },
       "ilvl": 5,
       "last_explored": "Mount Hyjal",
-      "last_login": 1796844989000,
+      "last_login": 1796845717000,
       "level": 10,
       "level_at": {
         "10": 1795316059
@@ -38502,7 +38526,7 @@
       "gear": {},
       "ilvl": null,
       "last_explored": null,
-      "last_login": 1796757412000,
+      "last_login": 1796845964000,
       "level": 17,
       "level_at": {
         "10": 1795894772,
@@ -38519,7 +38543,7 @@
         "Cooking": 10,
         "First Aid": 99,
         "Fishing": 1,
-        "Herbalism": 50
+        "Herbalism": 51
       },
       "race": "Undead",
       "raids": {},
@@ -38657,17 +38681,17 @@
       "spec": "Affliction",
       "stats": {
         "critters": 1,
-        "deaths": 30,
+        "deaths": 31,
         "drinks": 13,
         "flights": 3,
-        "food": 13,
+        "food": 14,
         "health_potions": 2,
         "hearths": 16,
-        "killing_blows": 691,
-        "mobs": 721,
+        "killing_blows": 694,
+        "mobs": 724,
         "quests": 96
       },
-      "xp": 4779
+      "xp": 5177
     },
     "eu:rammsie-durchdiewand": {
       "achievements": {
@@ -50375,293 +50399,8 @@
     ]
   },
   "daily_digest": {
-    "items": {
-      "eu:at-ze": {
-        "c": {
-          "name": "At",
-          "region": "eu",
-          "surname": "Ze"
-        },
-        "lines": [
-          "🗝️ **[Kral von Razorfen](https://www.wowhead.com/forever/de/search?q=Kral%20von%20Razorfen)** zum ersten Mal abgeschlossen"
-        ],
-        "snap": {
-          "class": "Mage",
-          "level": 34
-        }
-      },
-      "eu:ayahuas-ca": {
-        "c": {
-          "name": "Ayahuas",
-          "region": "eu",
-          "surname": "Ca"
-        },
-        "lines": [
-          "🗝️ **[Zul'Farrak](https://www.wowhead.com/forever/de/search?q=Zul%27Farrak)** zum ersten Mal abgeschlossen",
-          "🎖️ [Erkundet Shen'dralas](https://www.wowhead.com/forever/de/achievement=63684)"
-        ],
-        "snap": {
-          "class": "Shaman",
-          "level": 48
-        }
-      },
-      "eu:baumora-axiom": {
-        "c": {
-          "name": "Baumora",
-          "region": "eu",
-          "surname": "Axiom"
-        },
-        "lines": [
-          "🟣 Neu angelegt: **[Treter des ungezähmten Herzens](https://www.wowhead.com/forever/de/item=226803)** (Feet)"
-        ],
-        "snap": {
-          "class": "Druid",
-          "level": 60
-        }
-      },
-      "eu:beast-eye": {
-        "c": {
-          "name": "Beast",
-          "region": "eu",
-          "surname": "Eye"
-        },
-        "lines": [
-          "🗝️ **[Hügel von Razorfen](https://www.wowhead.com/forever/de/search?q=H%C3%BCgel%20von%20Razorfen)** zum ersten Mal abgeschlossen",
-          "🤝 **Wohlwollend** bei Donnerfels"
-        ],
-        "snap": {
-          "class": "Hunter",
-          "level": 39
-        }
-      },
-      "eu:blck-jck": {
-        "c": {
-          "name": "Blck",
-          "region": "eu",
-          "surname": "Jck"
-        },
-        "lines": [
-          "Neues Reittier: **[Blaues Skelettpferd](https://www.wowhead.com/forever/de/search?q=Blaues%20Skelettpferd)**"
-        ],
-        "snap": {
-          "class": "Priest",
-          "level": 43
-        }
-      },
-      "eu:broxer-vandalson": {
-        "c": {
-          "name": "Broxer",
-          "region": "eu",
-          "surname": "Vandalson"
-        },
-        "lines": [
-          "🎖️ [Erkundet Mount Hyjal](https://www.wowhead.com/forever/de/achievement=62356)"
-        ],
-        "snap": {
-          "class": "Warrior",
-          "level": 60
-        }
-      },
-      "eu:doc-samedi": {
-        "c": {
-          "name": "Doc",
-          "region": "eu",
-          "surname": "Samedi"
-        },
-        "lines": [
-          "🛠️ **Kochkunst** auf 150",
-          "🎖️ [Erkundet Brachland](https://www.wowhead.com/forever/de/achievement=750)",
-          "🗝️ **[Blackfathom-Tiefe](https://www.wowhead.com/forever/de/search?q=Blackfathom-Tiefe)** zum ersten Mal abgeschlossen"
-        ],
-        "snap": {
-          "class": "Shaman",
-          "level": 30
-        }
-      },
-      "eu:dumdidirm-derbins": {
-        "c": {
-          "name": "Dumdidirm",
-          "region": "eu",
-          "surname": "Derbins"
-        },
-        "lines": [
-          "🤝 **Wohlwollend** bei Ratchet"
-        ],
-        "snap": {
-          "class": "Shaman",
-          "level": 51
-        }
-      },
-      "eu:efrye-frostheal": {
-        "c": {
-          "name": "Efrye",
-          "rank_name": "Gildenmitglied",
-          "region": "eu",
-          "surname": "Frostheal"
-        },
-        "lines": [
-          "🛠️ **Schneiderei** auf 300",
-          "🎖️ [Artisan Tailor](https://www.wowhead.com/forever/de/achievement=62030)"
-        ],
-        "snap": {
-          "class": "Priest",
-          "level": 35
-        }
-      },
-      "eu:efrye-frostmage": {
-        "c": {
-          "name": "Efrye",
-          "rank_name": "Gildenmitglied",
-          "region": "eu",
-          "surname": "Frostmage"
-        },
-        "lines": [
-          "🎖️ [Artisan Tailor](https://www.wowhead.com/forever/de/achievement=62030)"
-        ],
-        "snap": {
-          "class": "Mage",
-          "level": 11
-        }
-      },
-      "eu:finneck-bonewarden": {
-        "c": {
-          "name": "Finneck",
-          "region": "eu",
-          "surname": "Bonewarden"
-        },
-        "lines": [
-          "🎖️ [Erkundet Silberwald](https://www.wowhead.com/forever/de/achievement=769)",
-          "🎖️ [Novice Paladin](https://www.wowhead.com/forever/de/achievement=61997)",
-          "🎖️ [Journeyman Blacksmith](https://www.wowhead.com/forever/de/achievement=62015)"
-        ],
-        "snap": {
-          "class": "Warrior",
-          "level": 23
-        }
-      },
-      "eu:kellki-h%C3%B6llenhorst": {
-        "c": {
-          "name": "Kellki",
-          "region": "eu",
-          "surname": "Höllenhorst"
-        },
-        "lines": [
-          "🛠️ **Schneiderei** auf 225",
-          "🎖️ [Expert Tailor](https://www.wowhead.com/forever/de/achievement=62029)",
-          "🎖️ [Erkundet Teufelswald](https://www.wowhead.com/forever/de/achievement=853)",
-          "🎖️ [Erkundet Mondlichtung](https://www.wowhead.com/forever/de/achievement=855)",
-          "🤝 **Respektvoll** bei Unterstadt"
-        ],
-        "snap": {
-          "class": "Warlock",
-          "level": 54
-        }
-      },
-      "eu:klebrige-finger": {
-        "c": {
-          "name": "Klebrige",
-          "region": "eu",
-          "surname": "Finger"
-        },
-        "lines": [
-          "🎖️ [Journeyman Tailor](https://www.wowhead.com/forever/de/achievement=62028)"
-        ],
-        "snap": {
-          "class": "Rogue",
-          "level": 19
-        }
-      },
-      "eu:lethian-helvegen": {
-        "c": {
-          "name": "Lethian",
-          "region": "eu",
-          "surname": "Helvegen"
-        },
-        "lines": [
-          "🎖️ [Novice Hunter](https://www.wowhead.com/forever/de/achievement=61989)"
-        ],
-        "snap": {
-          "class": "Warlock",
-          "level": 42
-        }
-      },
-      "eu:ny-vo": {
-        "c": {
-          "name": "Ny",
-          "region": "eu",
-          "surname": "Vo"
-        },
-        "lines": [
-          "🎖️ [Erkundet Silithus](https://www.wowhead.com/forever/de/achievement=856)"
-        ],
-        "snap": {
-          "class": "Hunter",
-          "level": 60
-        }
-      },
-      "eu:thalia-mondrabe": {
-        "c": {
-          "name": "Thalia",
-          "region": "eu",
-          "surname": "Mondrabe"
-        },
-        "lines": [
-          "🛠️ **Kürschnerei** auf 300",
-          "⚔️ Erster Kill: **[Blazeroar](https://www.wowhead.com/forever/de/search?q=Blazeroar)** (Alcaz Prison)",
-          "🤝 **Wohlwollend** bei Booty Bay",
-          "🤝 **Wohlwollend** bei Gadgetzan",
-          "🤝 **Wohlwollend** bei Ratchet"
-        ],
-        "snap": {
-          "class": "Druid",
-          "level": 52
-        }
-      },
-      "us:aeri-moonglow": {
-        "c": {
-          "name": "aeri",
-          "region": "us",
-          "surname": "moonglow"
-        },
-        "lines": [
-          "🎖️ [Erkundet Ödland](https://www.wowhead.com/forever/de/achievement=765)",
-          "🤝 **Wohlwollend** bei Darnassus"
-        ],
-        "snap": {
-          "class": "Druid",
-          "level": 44
-        }
-      },
-      "us:steel-appeal": {
-        "c": {
-          "name": "steel",
-          "region": "us",
-          "surname": "appeal"
-        },
-        "lines": [
-          "🎖️ [Erkundet Sumpfland](https://www.wowhead.com/forever/de/achievement=841)"
-        ],
-        "snap": {
-          "class": "Warrior",
-          "level": 46
-        }
-      },
-      "us:whizz-aard": {
-        "c": {
-          "name": "whizz",
-          "region": "us",
-          "surname": "aard"
-        },
-        "lines": [
-          "🗝️ **[Uldaman](https://www.wowhead.com/forever/de/search?q=Uldaman)** zum ersten Mal abgeschlossen"
-        ],
-        "snap": {
-          "class": "Mage",
-          "level": 43
-        }
-      }
-    },
-    "last": "2026-12-08"
+    "items": {},
+    "last": "2026-12-09"
   },
   "de_names": {
     "Abomination Bones": "Monstrositätenknochen",
@@ -51277,6 +51016,7 @@
     "Death Wish": "Todeswunsch",
     "Death's Clutch": "Todesklammer",
     "Deaths": "Tode",
+    "Deaths from Vanndar Stormpike": "Tode durch Vanndar Sturmlanze",
     "Deaths from drowning": "Tode durch Ertrinken",
     "Deaths from falling": "Tode durch Stürze",
     "Deaths from fatigue": "Tode durch Erschöpfung",
@@ -51576,8 +51316,11 @@
     "Feralheart Helm": "Helm des ungezähmten Herzens",
     "Feralheart Legguards": "Beinschützer des ungezähmten Herzens",
     "Feralheart Legs": "Beinteile des ungezähmten Herzens",
+    "Feralheart Mantle": "Mantel des ungezähmten Herzens",
+    "Feralheart Pants": "Hose des ungezähmten Herzens",
     "Feralheart Pauldrons": "Schulterstücke des ungezähmten Herzens",
     "Feralheart Raiment": "Ungezähmtes Herz",
+    "Feralheart Sandals": "Sandalen des ungezähmten Herzens",
     "Feralheart Shoulders": "Schulterteile des ungezähmten Herzens",
     "Feralheart Treads": "Treter des ungezähmten Herzens",
     "Feralheart Waist": "Hüftschutz des ungezähmten Herzens",
@@ -53356,6 +53099,7 @@
     "Wildkeeper Leggings": "Wildhüter-Gamaschen",
     "Willow Belt of Intellect": "Weidengürtel der Intelligenz",
     "Willow Boots of Stamina": "Weidenstiefel der Ausdauer",
+    "Willow Bracers of Intellect": "Weidenarmschienen der Intelligenz",
     "Willow Bracers of the Eagle": "Weidenarmschienen des Adlers",
     "Willow Gloves of the Whale": "Weidenhandschuhe des Wals",
     "Willow Pants of Intellect": "Weidenhose der Intelligenz",
@@ -53648,6 +53392,7 @@
     },
     "eu:beast-eye": {
       "mounts": {
+        "12": "Black Wolf",
         "3111": "Cerulean Prideclaw",
         "3130": "Veteran Adventurer's Loyal Companion"
       }
@@ -53840,6 +53585,7 @@
     },
     "eu:keta-f%c3%a4se": {
       "mounts": {
+        "12": "Black Wolf",
         "3111": "Cerulean Prideclaw",
         "3130": "Veteran Adventurer's Loyal Companion"
       }
@@ -55208,7 +54954,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1796845312,
+  "saved_at": 1796847574,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
