@@ -13142,7 +13142,7 @@
       },
       "ilvl": 25,
       "last_explored": "Hillsbrad Foothills",
-      "last_login": 1796919069000,
+      "last_login": 1796923562000,
       "level": 35,
       "level_at": {
         "22": 1794866470,
@@ -14172,7 +14172,7 @@
       },
       "ilvl": 3,
       "last_explored": "Hillsbrad Foothills",
-      "last_login": 1796919767000,
+      "last_login": 1796923930000,
       "level": 14,
       "level_at": {
         "10": 1795051505,
@@ -14409,22 +14409,22 @@
         },
         "Darkspear Trolls": {
           "name": "Neutral",
-          "raw": 2150,
+          "raw": 2187,
           "tier": 3
         },
         "Orgrimmar": {
           "name": "Neutral",
-          "raw": 2150,
+          "raw": 2187,
           "tier": 3
         },
         "Thunder Bluff": {
           "name": "Neutral",
-          "raw": 650,
+          "raw": 687,
           "tier": 3
         },
         "Undercity": {
           "name": "Friendly",
-          "raw": 8500,
+          "raw": 8650,
           "tier": 4
         }
       },
@@ -14438,17 +14438,21 @@
         "hearths": 7,
         "killing_blows": 327,
         "mobs": 492,
-        "quests": 69
+        "quests": 70
       },
-      "xp": 1142
+      "xp": 4092
     },
     "eu:ellena-lederriemen": {
       "achievements": {
+        "61502": "Novice Druid",
+        "61994": "Novice Mage",
+        "62018": "Journeyman Enchanter",
         "728": "Explore Durotar",
         "769": "Explore Silverpine Forest",
+        "847": "Explore Stonetalon Mountains",
         "855": "Explore Moonglade"
       },
-      "avatar": "https://render.worldofwarcraft.com/forever-eu/character/194/10326978-avatar.jpg",
+      "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/194/10326978-avatar.jpg",
       "best_item": {
         "id": 250482,
         "ilvl": null,
@@ -14467,22 +14471,56 @@
         }
       },
       "ilvl": 11,
-      "last_explored": "Moonglade",
-      "last_login": 1795972023000,
+      "last_explored": "Stonetalon Mountains",
+      "last_login": 1796923621000,
       "level": 20,
       "level_at": {
         "20": 1794866470
       },
       "professions": {
+        "Alchemy": 45,
         "Blacksmithing": 122,
         "Cooking": 40,
         "First Aid": 76,
-        "Fishing": 50,
-        "Mining": 127
+        "Fishing": 50
       },
       "race": "Undead",
       "raids": {},
       "recipes": {
+        "Alchemy": [
+          {
+            "id": 1378,
+            "name": "Elixir of Minor Strength"
+          },
+          {
+            "id": 1379,
+            "name": "Minor Mana Potion"
+          },
+          {
+            "id": 4178,
+            "name": "Elixir of Minor Defense"
+          },
+          {
+            "id": 52646,
+            "name": "Mana Well"
+          },
+          {
+            "id": 54453,
+            "name": "Cerulean Dye"
+          },
+          {
+            "id": 54456,
+            "name": "Sulfuric Acid"
+          },
+          {
+            "id": 54210,
+            "name": "Minor Arcane Elixir"
+          },
+          {
+            "id": 54211,
+            "name": "Elixir of Minor Force"
+          }
+        ],
         "Blacksmithing": [
           {
             "id": 1798,
@@ -14669,32 +14707,6 @@
           {
             "id": 52639,
             "name": "Fish Bowl"
-          }
-        ],
-        "Mining": [
-          {
-            "id": 1848,
-            "name": "Smelt Tin"
-          },
-          {
-            "id": 1570,
-            "name": "Mining"
-          },
-          {
-            "id": 1599,
-            "name": "Smelt Silver"
-          },
-          {
-            "id": 1600,
-            "name": "Smelt Bronze"
-          },
-          {
-            "id": 3324,
-            "name": "Smelt Copper"
-          },
-          {
-            "id": 52643,
-            "name": "Lodestone"
           }
         ]
       },
@@ -50914,6 +50926,24 @@
           "level": 14
         }
       },
+      "eu:ellena-lederriemen": {
+        "c": {
+          "name": "Ellena",
+          "region": "eu",
+          "surname": "Lederriemen"
+        },
+        "lines": [
+          "📜 Neuer Beruf: **Alchemie**",
+          "🎖️ [Erkundet Steinkrallengebirge](https://www.wowhead.com/forever/de/achievement=847)",
+          "🎖️ [Novice Druid](https://www.wowhead.com/forever/de/achievement=61502)",
+          "🎖️ [Novice Mage](https://www.wowhead.com/forever/de/achievement=61994)",
+          "🎖️ [Journeyman Enchanter](https://www.wowhead.com/forever/de/achievement=62018)"
+        ],
+        "snap": {
+          "class": "Paladin",
+          "level": 20
+        }
+      },
       "eu:gnom-brecher": {
         "c": {
           "name": "Gnom",
@@ -55639,7 +55669,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1796923119,
+  "saved_at": 1796923971,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
