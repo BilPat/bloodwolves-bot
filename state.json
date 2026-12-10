@@ -28404,9 +28404,9 @@
       },
       "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6949/238/2360814-avatar.jpg",
       "best_item": {
-        "id": 9534,
+        "id": 280076,
         "ilvl": null,
-        "name": "Engineer's Guild Headpiece",
+        "name": "Horns of Varrox",
         "quality": "RARE",
         "slot": "Head"
       },
@@ -28654,6 +28654,10 @@
           "name": "Deeproar Cord",
           "quality": "RARE"
         },
+        "280070": {
+          "name": "Veilpiercer Girdle",
+          "quality": "RARE"
+        },
         "280076": {
           "name": "Horns of Varrox",
           "quality": "RARE"
@@ -28673,7 +28677,7 @@
       },
       "ilvl": 53,
       "last_explored": "Shen'dralas",
-      "last_login": 1796900277000,
+      "last_login": 1796929541000,
       "level": 60,
       "level_at": {
         "45": 1794866470,
@@ -28959,6 +28963,10 @@
           {
             "id": 54211,
             "name": "Elixir of Minor Force"
+          },
+          {
+            "id": 59405,
+            "name": "Transmute: Legionite"
           }
         ],
         "Cooking": [
@@ -29241,12 +29249,12 @@
       "reputations": {
         "Argent Dawn": {
           "name": "Friendly",
-          "raw": 4192,
+          "raw": 4272,
           "tier": 4
         },
         "Barkskin Burrow": {
           "name": "Unfriendly",
-          "raw": -2030,
+          "raw": -1400,
           "tier": 2
         },
         "Bloodsail Buccaneers": {
@@ -29330,20 +29338,20 @@
           "tier": 5
         }
       },
-      "spec": "Restoration",
+      "spec": "Feral Combat",
       "stats": {
         "critters": 294,
         "deaths": 75,
-        "drinks": 376,
-        "flights": 343,
-        "food": 338,
+        "drinks": 377,
+        "flights": 344,
+        "food": 339,
         "health_potions": 92,
-        "hearths": 89,
+        "hearths": 90,
         "honorable_kills": 1,
-        "killing_blows": 5933,
+        "killing_blows": 5975,
         "mana_potions": 10,
-        "mobs": 15362,
-        "quests": 933
+        "mobs": 15413,
+        "quests": 937
       },
       "xp": 0
     },
@@ -37108,6 +37116,7 @@
         "61502": "Novice Druid",
         "61989": "Novice Hunter",
         "62012": "Journeyman Alchemist",
+        "62013": "Expert Alchemist",
         "728": "Explore Durotar",
         "750": "Explore The Barrens",
         "847": "Explore Stonetalon Mountains",
@@ -37157,7 +37166,7 @@
       },
       "ilvl": null,
       "last_explored": "The Barrens",
-      "last_login": 1796657867000,
+      "last_login": 1796929655000,
       "level": 25,
       "level_at": {
         "11": 1795721971,
@@ -40364,7 +40373,7 @@
       },
       "ilvl": 23,
       "last_explored": "The Barrens",
-      "last_login": 1796844849000,
+      "last_login": 1796929545000,
       "level": 40,
       "level_at": {
         "25": 1794866470,
@@ -40805,19 +40814,19 @@
       },
       "spec": "Feral Combat",
       "stats": {
-        "critters": 45,
-        "deaths": 32,
+        "critters": 65,
+        "deaths": 34,
         "drinks": 19,
-        "flights": 81,
-        "food": 66,
-        "health_potions": 17,
-        "hearths": 47,
-        "killing_blows": 2352,
+        "flights": 83,
+        "food": 72,
+        "health_potions": 19,
+        "hearths": 48,
+        "killing_blows": 2385,
         "mana_potions": 1,
-        "mobs": 4510,
-        "quests": 334
+        "mobs": 4754,
+        "quests": 335
       },
-      "xp": 5023
+      "xp": 30579
     },
     "eu:satarion-zed": {
       "achievements": {
@@ -49312,7 +49321,7 @@
       },
       "ilvl": 29,
       "last_explored": "Wetlands",
-      "last_login": 1796917321000,
+      "last_login": 1796929037000,
       "level": 46,
       "level_at": {
         "31": 1794965196,
@@ -51153,6 +51162,21 @@
         "snap": {
           "class": "Warrior",
           "level": 51
+        }
+      },
+      "eu:pfeil-gail": {
+        "c": {
+          "name": "Pfeil",
+          "rank_name": "Gildenmitglied",
+          "region": "eu",
+          "surname": "Gail"
+        },
+        "lines": [
+          "🎖️ [Expert Alchemist](https://www.wowhead.com/forever/de/achievement=62013)"
+        ],
+        "snap": {
+          "class": "Hunter",
+          "level": 25
         }
       },
       "eu:pippilotta-viktualiah": {
@@ -53832,6 +53856,7 @@
     "Vanity pets owned": "Anzahl der besessenen Haustiere",
     "Vanquisher's Sword": "Bezwingerschwert",
     "Veiled Grips": "Verhüllter Handschutz",
+    "Veilpiercer Girdle": "Gürtung des Schleierdurchbohrers",
     "Vengeance": "Rache",
     "Venom Shot": "Giftschuss",
     "Venomshroud Armguards": "Giftschleierarmschützer",
@@ -55829,7 +55854,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1796929028,
+  "saved_at": 1796930238,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
