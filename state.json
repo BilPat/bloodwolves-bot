@@ -13200,7 +13200,7 @@
       },
       "ilvl": 25,
       "last_explored": "Hillsbrad Foothills",
-      "last_login": 1796936185000,
+      "last_login": 1796943894000,
       "level": 35,
       "level_at": {
         "22": 1794866470,
@@ -14224,13 +14224,14 @@
       },
       "ilvl": 3,
       "last_explored": "Hillsbrad Foothills",
-      "last_login": 1796932816000,
-      "level": 14,
+      "last_login": 1796943494000,
+      "level": 15,
       "level_at": {
         "10": 1795051505,
         "11": 1796788628,
         "13": 1796797841,
-        "14": 1796853387
+        "14": 1796853387,
+        "15": 1796944736
       },
       "professions": {
         "Alchemy": 150,
@@ -14463,24 +14464,34 @@
           "raw": 1050,
           "tier": 3
         },
-        "Darkspear Trolls": {
+        "Darkmoon Faire": {
           "name": "Neutral",
-          "raw": 2218,
+          "raw": 0,
           "tier": 3
         },
+        "Darkspear Trolls": {
+          "name": "Friendly",
+          "raw": 3093,
+          "tier": 4
+        },
         "Orgrimmar": {
+          "name": "Friendly",
+          "raw": 3243,
+          "tier": 4
+        },
+        "Ratchet": {
           "name": "Neutral",
-          "raw": 2218,
+          "raw": 900,
           "tier": 3
         },
         "Thunder Bluff": {
           "name": "Neutral",
-          "raw": 718,
+          "raw": 768,
           "tier": 3
         },
         "Undercity": {
           "name": "Friendly",
-          "raw": 8775,
+          "raw": 8825,
           "tier": 4
         }
       },
@@ -14492,11 +14503,11 @@
         "flights": 2,
         "food": 34,
         "hearths": 7,
-        "killing_blows": 341,
-        "mobs": 505,
-        "quests": 72
+        "killing_blows": 424,
+        "mobs": 593,
+        "quests": 86
       },
-      "xp": 7263
+      "xp": 5685
     },
     "eu:ellena-lederriemen": {
       "achievements": {
@@ -27968,7 +27979,7 @@
       },
       "ilvl": null,
       "last_explored": "Thousand Needles",
-      "last_login": 1796932942000,
+      "last_login": 1796943562000,
       "level": 50,
       "level_at": {
         "50": 1796768074
@@ -35284,13 +35295,8 @@
         },
         "1096": {
           "boss": "General Drakkisath",
-          "count": 4,
+          "count": 5,
           "instance": "Upper Blackrock Spire"
-        },
-        "15027": {
-          "boss": "Bazzalan",
-          "count": 2,
-          "instance": "Ragefire Chasm"
         },
         "15028": {
           "boss": "Mutanus the Devourer",
@@ -35324,7 +35330,7 @@
         },
         "6145": {
           "boss": "Overlord Wyrmthalak",
-          "count": 1,
+          "count": 2,
           "instance": "Lower Blackrock Spire"
         },
         "63572": {
@@ -35396,6 +35402,10 @@
           "name": "Woven Ivy Necklace",
           "quality": "RARE"
         },
+        "22321": {
+          "name": "Heart of Wyrmthalak",
+          "quality": "RARE"
+        },
         "226885": {
           "name": "Beastmaster's Bindings",
           "quality": "RARE"
@@ -35415,7 +35425,7 @@
       },
       "ilvl": null,
       "last_explored": "Silithus",
-      "last_login": 1796855985000,
+      "last_login": 1796944387000,
       "level": 60,
       "level_at": {
         "60": 1796768074
@@ -36119,17 +36129,17 @@
       },
       "spec": "Beast Mastery",
       "stats": {
-        "critters": 293,
-        "deaths": 66,
-        "drinks": 457,
-        "flights": 226,
+        "critters": 309,
+        "deaths": 74,
+        "drinks": 484,
+        "flights": 229,
         "food": 36,
-        "health_potions": 63,
-        "hearths": 54,
-        "killing_blows": 8898,
+        "health_potions": 65,
+        "hearths": 55,
+        "killing_blows": 9003,
         "mana_potions": 15,
-        "mobs": 16886,
-        "quests": 771
+        "mobs": 17328,
+        "quests": 770
       },
       "xp": 0
     },
@@ -44658,7 +44668,7 @@
       },
       "ilvl": null,
       "last_explored": "Swamp of Sorrows",
-      "last_login": 1796933362000,
+      "last_login": 1796943682000,
       "level": 52,
       "level_at": {
         "50": 1796663720,
@@ -45177,7 +45187,7 @@
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 15666,
+          "raw": 15703,
           "tier": 5
         },
         "Durotar Supply and Logistics": {
@@ -45212,7 +45222,7 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 19813,
+          "raw": 19851,
           "tier": 5
         },
         "Powderfuse": {
@@ -45227,7 +45237,7 @@
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 12132,
+          "raw": 12170,
           "tier": 5
         },
         "Timbermaw Hold": {
@@ -45237,7 +45247,7 @@
         },
         "Undercity": {
           "name": "Friendly",
-          "raw": 6908,
+          "raw": 7058,
           "tier": 4
         }
       },
@@ -45245,17 +45255,17 @@
       "stats": {
         "critters": 26,
         "deaths": 83,
-        "drinks": 376,
-        "flights": 322,
+        "drinks": 377,
+        "flights": 326,
         "food": 330,
         "health_potions": 61,
         "hearths": 43,
-        "killing_blows": 7985,
+        "killing_blows": 8023,
         "mana_potions": 17,
-        "mobs": 9161,
-        "quests": 603
+        "mobs": 9199,
+        "quests": 606
       },
-      "xp": 103257
+      "xp": 120569
     },
     "eu:viego-heigari": {
       "achievements": {
@@ -52003,6 +52013,7 @@
     "Fist Weapon": "Faustwaffe",
     "Fists of Impending Doom": "Fäuste der drohenden Verdammnis",
     "Flame Charged": "Flammengeladen",
+    "Flame Lash": "Flammenpeitsche",
     "Flame Throwing": "Flammenwerfen",
     "Flame Wrath": "Flammenzorn",
     "Flamefist Grips": "Handschutz der Flammenfaust",
@@ -52249,6 +52260,7 @@
     "Health potions consumed": "Heiltränke verbraucht",
     "Healthstones used": "Gesundheitssteine benutzt",
     "Heart of Agamaggan": "Herz von Agammagan",
+    "Heart of Wyrmthalak": "Herz von Wyrmthalak",
     "Heart of the Primeval": "Herz der Urzeit",
     "Heart of the Wild": "Herz der Wildnis",
     "Heartseeking Crossbow": "Herzsuchende Armbrust",
@@ -53519,6 +53531,7 @@
     "Torture": "Folter",
     "Torturing Poker": "Quälerschüreisen",
     "Total 10-player raids entered": "10-Spieler-Schlachtzügen beigetreten",
+    "Total 40-player raids entered": "40-Spieler-Schlachtzügen beigetreten",
     "Total 5-player dungeons entered": "5-Spieler-Dungeons betreten",
     "Total Honorable Kills": "Ehrenhafte Siege insgesamt",
     "Total Killing Blows": "Todesstöße insgesamt",
@@ -53527,6 +53540,7 @@
     "Total deaths from opposite faction": "Gesamtzahl der Tode durch die gegnerische Fraktion",
     "Total deaths from other players": "Tode durch andere Spieler insgesamt",
     "Total deaths in 10-player raids": "Tode in 10-Spieler-Schlachtzügen insgesamt",
+    "Total deaths in 40-player raids": "Tode in 40-Spieler-Schlachtzügen insgesamt",
     "Total deaths in 5-player dungeons": "Tode in 5-Spieler-Dungeons insgesamt",
     "Total factions encountered": "Fraktionen begegnet insgesamt",
     "Total kills": "Siege insgesamt",
@@ -55619,7 +55633,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1796943327,
+  "saved_at": 1796944738,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
