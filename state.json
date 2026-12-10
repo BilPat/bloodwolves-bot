@@ -34521,6 +34521,7 @@
       "achievements": {
         "61499": "Novice Warrior",
         "61500": "Experienced Warrior",
+        "62015": "Journeyman Blacksmith",
         "63684": "Explore Shen'dralas",
         "728": "Explore Durotar",
         "750": "Explore The Barrens",
@@ -34551,11 +34552,6 @@
           "boss": "Chief Ukorz Sandscalp",
           "count": 2,
           "instance": "Zul'Farrak"
-        },
-        "15027": {
-          "boss": "Bazzalan",
-          "count": 1,
-          "instance": "Ragefire Chasm"
         },
         "15028": {
           "boss": "Mutanus the Devourer",
@@ -34986,7 +34982,7 @@
       "reputations": {
         "Argent Dawn": {
           "name": "Neutral",
-          "raw": 400,
+          "raw": 410,
           "tier": 3
         },
         "Bloodsail Buccaneers": {
@@ -35001,7 +34997,7 @@
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 13541,
+          "raw": 13618,
           "tier": 5
         },
         "Earthen Ring": {
@@ -35031,7 +35027,7 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 18825,
+          "raw": 18846,
           "tier": 5
         },
         "Powderfuse": {
@@ -35046,12 +35042,12 @@
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 12248,
+          "raw": 12270,
           "tier": 5
         },
         "Undercity": {
           "name": "Friendly",
-          "raw": 8505,
+          "raw": 8533,
           "tier": 4
         }
       },
@@ -35060,14 +35056,14 @@
         "critters": 132,
         "deaths": 50,
         "drinks": 1,
-        "flights": 199,
+        "flights": 201,
         "food": 458,
         "health_potions": 51,
         "hearths": 46,
         "honorable_kills": 1,
         "killing_blows": 5094,
         "mobs": 8797,
-        "quests": 561
+        "quests": 565
       },
       "xp": 74907
     },
@@ -50916,7 +50912,22 @@
     ]
   },
   "daily_digest": {
-    "items": {},
+    "items": {
+      "eu:mosho-mosho": {
+        "c": {
+          "name": "Mosho",
+          "region": "eu",
+          "surname": "Mosho"
+        },
+        "lines": [
+          "🎖️ [Journeyman Blacksmith](https://www.wowhead.com/forever/de/achievement=62015)"
+        ],
+        "snap": {
+          "class": "Warrior",
+          "level": 51
+        }
+      }
+    },
     "last": "2026-12-10"
   },
   "de_names": {
@@ -55521,7 +55532,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1796935396,
+  "saved_at": 1796936164,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
