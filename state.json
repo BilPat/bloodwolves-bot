@@ -3913,6 +3913,10 @@
           "name": "Theka's Last Breath",
           "quality": "RARE"
         },
+        "274648": {
+          "name": "The Desert Rose",
+          "quality": "RARE"
+        },
         "275002": {
           "name": "War Handler's Gaze",
           "quality": "RARE"
@@ -3936,7 +3940,7 @@
       },
       "ilvl": null,
       "last_explored": "Shen'dralas",
-      "last_login": 1796839660000,
+      "last_login": 1796928492000,
       "level": 48,
       "level_at": {
         "44": 1796577188,
@@ -3945,11 +3949,11 @@
         "48": 1796840457
       },
       "professions": {
-        "Cooking": 225,
+        "Cooking": 234,
         "First Aid": 270,
         "Fishing": 122,
         "Leatherworking": 198,
-        "Skinning": 281
+        "Skinning": 282
       },
       "race": "Orc",
       "raids": {},
@@ -4493,7 +4497,7 @@
         },
         "Bloodsail Buccaneers": {
           "name": "Hated",
-          "raw": -7625,
+          "raw": -8125,
           "tier": 0
         },
         "Bolder'ok Clan": {
@@ -4503,7 +4507,7 @@
         },
         "Booty Bay": {
           "name": "Friendly",
-          "raw": 3911,
+          "raw": 4018,
           "tier": 4
         },
         "Darkmoon Faire": {
@@ -4513,7 +4517,7 @@
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 14363,
+          "raw": 14388,
           "tier": 5
         },
         "Durotar Supply and Logistics": {
@@ -4528,12 +4532,12 @@
         },
         "Everlook": {
           "name": "Friendly",
-          "raw": 3748,
+          "raw": 3806,
           "tier": 4
         },
         "Gadgetzan": {
           "name": "Friendly",
-          "raw": 4293,
+          "raw": 4358,
           "tier": 4
         },
         "Gelkis Clan Centaur": {
@@ -4548,42 +4552,32 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 18597,
+          "raw": 18603,
           "tier": 5
         },
         "Powderfuse": {
           "name": "Friendly",
-          "raw": 4791,
+          "raw": 4848,
           "tier": 4
         },
         "Ratchet": {
           "name": "Friendly",
-          "raw": 5347,
+          "raw": 5404,
           "tier": 4
-        },
-        "Shen'dralar": {
-          "name": "Neutral",
-          "raw": 0,
-          "tier": 3
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 11931,
+          "raw": 11937,
           "tier": 5
         },
         "Undercity": {
           "name": "Friendly",
-          "raw": 8345,
+          "raw": 8351,
           "tier": 4
         },
         "Warsong Outriders": {
           "name": "Neutral",
           "raw": 255,
-          "tier": 3
-        },
-        "Windshapers": {
-          "name": "Neutral",
-          "raw": 0,
           "tier": 3
         }
       },
@@ -4592,17 +4586,17 @@
         "critters": 151,
         "deaths": 34,
         "drinks": 201,
-        "flights": 118,
+        "flights": 120,
         "food": 191,
         "health_potions": 25,
         "hearths": 18,
         "honorable_kills": 50,
-        "killing_blows": 3921,
+        "killing_blows": 3929,
         "mana_potions": 3,
-        "mobs": 7063,
-        "quests": 540
+        "mobs": 7085,
+        "quests": 544
       },
-      "xp": 13133
+      "xp": 32071
     },
     "eu:barbariana-hunter": {
       "achievements": {
@@ -6404,8 +6398,8 @@
       },
       "ilvl": null,
       "last_explored": "Durotar",
-      "last_login": 1796921460000,
-      "level": 41,
+      "last_login": 1796928772000,
+      "level": 42,
       "level_at": {
         "21": 1795806742,
         "24": 1795818303,
@@ -6425,13 +6419,14 @@
         "38": 1796721470,
         "39": 1796768074,
         "40": 1796819131,
-        "41": 1796921134
+        "41": 1796921134,
+        "42": 1796929026
       },
       "professions": {
         "Cooking": 239,
         "Enchanting": 225,
         "First Aid": 150,
-        "Herbalism": 193
+        "Herbalism": 199
       },
       "race": "Orc",
       "raids": {},
@@ -6548,6 +6543,10 @@
           {
             "id": 58468,
             "name": "Briny Seafood Stew"
+          },
+          {
+            "id": 58469,
+            "name": "Plain Ol' Paletusk"
           }
         ],
         "Enchanting": [
@@ -6812,9 +6811,14 @@
           "raw": -10650,
           "tier": 0
         },
+        "Bolder'ok Clan": {
+          "name": "Neutral",
+          "raw": 501,
+          "tier": 3
+        },
         "Booty Bay": {
           "name": "Neutral",
-          "raw": 2653,
+          "raw": 2930,
           "tier": 3
         },
         "Darkmoon Faire": {
@@ -6839,12 +6843,12 @@
         },
         "Everlook": {
           "name": "Neutral",
-          "raw": 2135,
+          "raw": 2413,
           "tier": 3
         },
         "Gadgetzan": {
           "name": "Neutral",
-          "raw": 2135,
+          "raw": 2413,
           "tier": 3
         },
         "Orgrimmar": {
@@ -6854,12 +6858,12 @@
         },
         "Powderfuse": {
           "name": "Neutral",
-          "raw": 2195,
+          "raw": 2750,
           "tier": 3
         },
         "Ratchet": {
           "name": "Friendly",
-          "raw": 3293,
+          "raw": 3571,
           "tier": 4
         },
         "The Defilers": {
@@ -6887,18 +6891,18 @@
       "stats": {
         "critters": 93,
         "deaths": 62,
-        "drinks": 388,
+        "drinks": 397,
         "flights": 57,
-        "food": 241,
+        "food": 250,
         "health_potions": 32,
         "hearths": 22,
         "honorable_kills": 498,
-        "killing_blows": 4065,
-        "mana_potions": 11,
-        "mobs": 6102,
-        "quests": 318
+        "killing_blows": 4129,
+        "mana_potions": 12,
+        "mobs": 6167,
+        "quests": 327
       },
-      "xp": 60405
+      "xp": 11129
     },
     "eu:blck-jck": {
       "achievements": {
@@ -25163,7 +25167,7 @@
       },
       "ilvl": null,
       "last_explored": "Felwood",
-      "last_login": 1796928168000,
+      "last_login": 1796928699000,
       "level": 57,
       "level_at": {
         "50": 1796649522,
@@ -55825,7 +55829,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1796928449,
+  "saved_at": 1796929028,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
