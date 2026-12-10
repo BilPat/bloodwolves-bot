@@ -11614,7 +11614,7 @@
       },
       "ilvl": null,
       "last_explored": "The Barrens",
-      "last_login": 1796891896000,
+      "last_login": 1796901135000,
       "level": 32,
       "level_at": {
         "23": 1796381696,
@@ -11632,8 +11632,8 @@
         "Cooking": 166,
         "First Aid": 127,
         "Fishing": 168,
-        "Leatherworking": 135,
-        "Skinning": 208
+        "Leatherworking": 147,
+        "Skinning": 222
       },
       "race": "Troll",
       "raids": {},
@@ -12079,7 +12079,7 @@
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 12037,
+          "raw": 12168,
           "tier": 5
         },
         "Durotar Supply and Logistics": {
@@ -12104,7 +12104,7 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 14113,
+          "raw": 14245,
           "tier": 5
         },
         "Powderfuse": {
@@ -12119,29 +12119,29 @@
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 9065,
+          "raw": 9196,
           "tier": 5
         },
         "Undercity": {
           "name": "Friendly",
-          "raw": 7635,
+          "raw": 8160,
           "tier": 4
         }
       },
       "spec": "Enhancement",
       "stats": {
         "critters": 67,
-        "deaths": 15,
+        "deaths": 16,
         "drinks": 5,
         "flights": 113,
-        "food": 38,
+        "food": 41,
         "health_potions": 1,
         "hearths": 27,
-        "killing_blows": 2266,
-        "mobs": 3936,
-        "quests": 301
+        "killing_blows": 2348,
+        "mobs": 4093,
+        "quests": 307
       },
-      "xp": 16639
+      "xp": 46082
     },
     "eu:dokhan-eisenfaust": {
       "achievements": {
@@ -28218,11 +28218,13 @@
         "61503": "Experienced Druid",
         "61504": "Master Druid",
         "62006": "Novice Shaman",
+        "62007": "Experienced Shaman",
         "62012": "Journeyman Alchemist",
         "62013": "Expert Alchemist",
         "62014": "Artisan Alchemist",
         "62018": "Journeyman Enchanter",
         "62024": "Journeyman Leatherworker",
+        "62025": "Expert Leatherworker",
         "62028": "Journeyman Tailor",
         "62029": "Expert Tailor",
         "62031": "Novice Spelunker",
@@ -28515,7 +28517,7 @@
       },
       "ilvl": 53,
       "last_explored": "Shen'dralas",
-      "last_login": 1796757190000,
+      "last_login": 1796900277000,
       "level": 60,
       "level_at": {
         "45": 1794866470,
@@ -29185,7 +29187,7 @@
         "killing_blows": 5933,
         "mana_potions": 10,
         "mobs": 15362,
-        "quests": 934
+        "quests": 933
       },
       "xp": 0
     },
@@ -50870,6 +50872,21 @@
           "level": 56
         }
       },
+      "eu:krakmor-ci%C3%B3rdan": {
+        "c": {
+          "name": "Krakmor",
+          "region": "eu",
+          "surname": "Ciórdan"
+        },
+        "lines": [
+          "🎖️ [Experienced Shaman](https://www.wowhead.com/forever/de/achievement=62007)",
+          "🎖️ [Expert Leatherworker](https://www.wowhead.com/forever/de/achievement=62025)"
+        ],
+        "snap": {
+          "class": "Druid",
+          "level": 60
+        }
+      },
       "eu:mosho-mosho": {
         "c": {
           "name": "Mosho",
@@ -55518,7 +55535,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1796900209,
+  "saved_at": 1796901530,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
