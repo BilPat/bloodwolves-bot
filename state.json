@@ -2268,11 +2268,11 @@
       },
       "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6855/190/789694-avatar.jpg",
       "best_item": {
-        "id": 250528,
+        "id": 10329,
         "ilvl": null,
-        "name": "Veteran's Silvered Chain Helm",
+        "name": "Scarlet Belt",
         "quality": "RARE",
-        "slot": "Head"
+        "slot": "Waist"
       },
       "boss_kills": {
         "1092": {
@@ -2303,6 +2303,10 @@
         },
         "13131": {
           "name": "Sparkleshell Mantle",
+          "quality": "RARE"
+        },
+        "1722": {
+          "name": "Thornstone Sledgehammer",
           "quality": "RARE"
         },
         "250527": {
@@ -2352,8 +2356,8 @@
       },
       "ilvl": 22,
       "last_explored": "Teldrassil",
-      "last_login": 1796769954000,
-      "level": 39,
+      "last_login": 1796863808000,
+      "level": 40,
       "level_at": {
         "23": 1795383606,
         "25": 1795394361,
@@ -2367,14 +2371,15 @@
         "36": 1796411594,
         "37": 1796568055,
         "38": 1796683214,
-        "39": 1796752580
+        "39": 1796752580,
+        "40": 1796864849
       },
       "professions": {
-        "Blacksmithing": 192,
+        "Blacksmithing": 194,
         "Cooking": 5,
         "First Aid": 120,
         "Fishing": 1,
-        "Mining": 204
+        "Mining": 207
       },
       "race": "Undead",
       "raids": {},
@@ -2491,6 +2496,10 @@
           {
             "id": 1868,
             "name": "Heavy Grinding Stone"
+          },
+          {
+            "id": 5319,
+            "name": "Steel Plate Helm"
           },
           {
             "id": 6636,
@@ -2645,6 +2654,10 @@
             "name": "Heavy Mithril Shoulder"
           },
           {
+            "id": 5317,
+            "name": "Mithril Plate Pants"
+          },
+          {
             "id": 5338,
             "name": "Copper Claymore"
           },
@@ -2659,6 +2672,10 @@
           {
             "id": 5341,
             "name": "Bronze Battle Axe"
+          },
+          {
+            "id": 5342,
+            "name": "Heavy Mithril Axe"
           },
           {
             "id": 4206,
@@ -2860,7 +2877,7 @@
         },
         "Darkspear Trolls": {
           "name": "Friendly",
-          "raw": 7733,
+          "raw": 7796,
           "tier": 4
         },
         "Durotar Supply and Logistics": {
@@ -2885,7 +2902,7 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 10603,
+          "raw": 10666,
           "tier": 5
         },
         "Powderfuse": {
@@ -2900,30 +2917,30 @@
         },
         "Thunder Bluff": {
           "name": "Friendly",
-          "raw": 7022,
+          "raw": 7085,
           "tier": 4
         },
         "Undercity": {
           "name": "Honored",
-          "raw": 20086,
+          "raw": 20336,
           "tier": 5
         }
       },
       "spec": "Retribution",
       "stats": {
-        "critters": 28,
+        "critters": 29,
         "deaths": 23,
-        "drinks": 86,
+        "drinks": 88,
         "flights": 92,
         "food": 30,
-        "health_potions": 64,
-        "hearths": 43,
-        "killing_blows": 3776,
-        "mana_potions": 10,
-        "mobs": 4379,
-        "quests": 377
+        "health_potions": 65,
+        "hearths": 44,
+        "killing_blows": 3875,
+        "mana_potions": 11,
+        "mobs": 4478,
+        "quests": 388
       },
-      "xp": 38200
+      "xp": 6608
     },
     "eu:aru-tai": {
       "achievements": {
@@ -50699,6 +50716,21 @@
   },
   "daily_digest": {
     "items": {
+      "eu:aristides-soulreaper": {
+        "c": {
+          "name": "Aristides",
+          "region": "eu",
+          "surname": "Soulreaper"
+        },
+        "lines": [
+          "Neues Reittier: **[Schwarzes Skelettpferd](https://www.wowhead.com/forever/de/search?q=Schwarzes%20Skelettpferd)**",
+          "Neues Reittier: **[Schlachtross beschwören](https://www.wowhead.com/forever/de/search?q=Schlachtross%20beschw%C3%B6ren)**"
+        ],
+        "snap": {
+          "class": "Paladin",
+          "level": 40
+        }
+      },
       "eu:broxer-vandalson": {
         "c": {
           "name": "Broxer",
@@ -51091,6 +51123,7 @@
     "Bloodband Bracers": "Blutbandarmschienen",
     "Bloodbone Band": "Blutknochenband",
     "Blooded Pants": "Blutige Hose",
+    "Bloodforged Bindings of the Bear": "Blutgeschmiedete Bindungen des Bären",
     "Bloodforged Bindings of the Champion": "Blutgeschmiedete Bindungen des Champions",
     "Bloodforged Shoulder Pads of Magic": "Blutgeschmiedete Schulterpolster der Magie",
     "Bloodied Chestwraps": "Blutige Brustwickel",
@@ -51278,8 +51311,10 @@
     "Chief Ukorz Sandscalp kills (Zul'Farrak)": "Siege über Häuptling Ukorz Sandskalp (Zul'Farrak)",
     "Choker of the High Shaman": "Halsschmuck des Hochschamanen",
     "Chol'aruk's Trophy Sword": "Chol'aruks Trophäenschwert",
+    "Chromite Barbute": "Chromitbarbute",
     "Chromite Gauntlets": "Chromitstulpen",
     "Chromite Greaves": "Chromitschienbeinschützer",
+    "Chromite Pauldrons": "Chromitschulterstücke",
     "Cinched Belt": "Sattelgurt-Gürtel",
     "City of Dalaran": "Dalaran",
     "Civinad Robes": "Civinad-Roben",
@@ -51576,6 +51611,7 @@
     "Embossed Leather Gloves": "Geprägte Lederhandschuhe",
     "Embossed Leather Vest": "Geprägte Lederweste",
     "Embossed Plate Boots of the Knight": "Geprägte Plattenstiefel des Ritters",
+    "Embossed Plate Leggings of the Beast": "Geprägte Plattengamaschen der Bestie",
     "Embrace of the Lycan": "Umarmung des Lykan",
     "Embrace of the Viper": "Umarmung der Viper",
     "Embroidered Leggings": "Bestickte Gamaschen",
@@ -51725,6 +51761,7 @@
     "Feralheart Wristguards": "Handgelenksschützer des ungezähmten Herzens",
     "Ferine Leggings": "Ferinen-Gamaschen",
     "Ferocity": "Wildheit",
+    "Field Plate Armor of the Beast": "Feldplattenrüstung der Bestie",
     "Field Plate Helmet of the Beast": "Feldplattenhelm der Bestie",
     "Field Plate Pauldrons of the Gorilla": "Feldplattenschulterstücke des Gorillas",
     "Fiery Blaze Enchantment": "Feuerverzauberung",
@@ -52662,6 +52699,7 @@
     "Rage of Earth": "Zorn der Erde",
     "Rage of the Farseer": "Zorn des Scharfsehers",
     "Rage of the Storm": "Wut des Sturms",
+    "Rageclaw Cloak of the Boar": "Zornprankenumhang des Ebers",
     "Rageclaw Shoulder Pads of the Elder": "Zornprankenschultern des Ältesten",
     "Ragefire Chasm": "Flammenschlund",
     "Ragefire Wand": "Zauberstab des Wutfeuers",
@@ -53211,6 +53249,7 @@
     "Taurajo Headband": "Stirnband aus Taurajo",
     "Taurenbane's Family Cleaver": "Spaltbeil der Familie Taurenbane",
     "Tellurium Necklace of the Channeler": "Tellurhalskette des Kanalisierers",
+    "Tellurium Necklace of the Eagle": "Tellurhalskette des Adlers",
     "Templar Gauntlets of Stamina": "Templer-Stulpen der Ausdauer",
     "Templar Girdle of Intellect": "Templer-Gurt der Intelligenz",
     "Templar's Bulwark": "Bollwerk des Templers",
@@ -53239,6 +53278,7 @@
     "Thorn Protecting Girdle": "Dornenschutzgürtung",
     "Thorncursed Grips": "Dornverfluchter Handschutz",
     "Thornspike": "Dornenstachel",
+    "Thornstone Sledgehammer": "Dornsteinvorschlaghammer",
     "Thornweaver Drape": "Dornenwirkertuch",
     "Thornwoven Shield": "Dornengewobener Schild",
     "Thra's Friendship Bracelet": "Thras Freundschaftsband",
@@ -53345,6 +53385,7 @@
     "Twin-bladed Axe of the Tiger": "Doppelklingen-Axt des Tigers",
     "Two-Hand": "Zweihändig",
     "Two-Handed Weapon Specialization": "Zweihandwaffen-Spezialisierung",
+    "Tyrant's Greaves": "Schienbeinschützer des Tyrannen",
     "Tyrant's Helm": "Helm des Tyrannen",
     "Umbral Scaled Belt": "Umbralschuppengürtel",
     "Unbridled Wrath": "Entfesselter Zorn",
@@ -53706,7 +53747,8 @@
         "eu:ogmar-donnerhammer",
         "us:whizz-aard",
         "eu:beast-eye",
-        "eu:redbully-badbully"
+        "eu:redbully-badbully",
+        "eu:aristides-soulreaper"
       ],
       "50": [
         "eu:krakmor-ci%C3%B3rdan",
@@ -53764,6 +53806,8 @@
     },
     "eu:aristides-soulreaper": {
       "mounts": {
+        "2923": "Summon Warhorse",
+        "3038": "Black Skeletal Horse",
         "3111": "Cerulean Prideclaw"
       }
     },
@@ -55358,7 +55402,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1796863278,
+  "saved_at": 1796864851,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
