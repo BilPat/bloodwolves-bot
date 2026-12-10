@@ -3304,7 +3304,7 @@
         }
       },
       "ilvl": null,
-      "last_explored": null,
+      "last_explored": "Thousand Needles",
       "last_login": 1796931275000,
       "level": 35,
       "level_at": {
@@ -3555,11 +3555,6 @@
         "slot": "Shoulders"
       },
       "boss_kills": {
-        "15027": {
-          "boss": "Bazzalan",
-          "count": 2,
-          "instance": "Ragefire Chasm"
-        },
         "15028": {
           "boss": "Mutanus the Devourer",
           "count": 1,
@@ -3589,7 +3584,7 @@
       },
       "ilvl": null,
       "last_explored": "Durotar",
-      "last_login": 1796926423000,
+      "last_login": 1796932082000,
       "level": 21,
       "level_at": {
         "10": 1796318366,
@@ -3603,11 +3598,11 @@
         "21": 1796926882
       },
       "professions": {
-        "Alchemy": 40,
+        "Alchemy": 58,
         "Cooking": 1,
         "First Aid": 77,
         "Fishing": 1,
-        "Herbalism": 51
+        "Herbalism": 65
       },
       "race": "Troll",
       "raids": {},
@@ -3723,13 +3718,8 @@
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 9188,
+          "raw": 9195,
           "tier": 5
-        },
-        "Durotar Supply and Logistics": {
-          "name": "Neutral",
-          "raw": 0,
-          "tier": 3
         },
         "Everlook": {
           "name": "Neutral",
@@ -3743,7 +3733,7 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 10188,
+          "raw": 10195,
           "tier": 5
         },
         "Powderfuse": {
@@ -3758,30 +3748,30 @@
         },
         "Thunder Bluff": {
           "name": "Friendly",
-          "raw": 4611,
+          "raw": 4636,
           "tier": 4
         },
         "Undercity": {
           "name": "Neutral",
-          "raw": 1752,
+          "raw": 1758,
           "tier": 3
         }
       },
       "spec": "Affliction",
       "stats": {
         "critters": 17,
-        "deaths": 18,
+        "deaths": 21,
         "drinks": 1,
         "flights": 9,
-        "food": 6,
-        "health_potions": 8,
+        "food": 9,
+        "health_potions": 10,
         "hearths": 14,
-        "killing_blows": 919,
+        "killing_blows": 947,
         "mana_potions": 1,
-        "mobs": 1591,
-        "quests": 143
+        "mobs": 1618,
+        "quests": 145
       },
-      "xp": 3573
+      "xp": 4683
     },
     "eu:ayahuas-ca": {
       "achievements": {
@@ -13194,7 +13184,7 @@
       },
       "ilvl": 25,
       "last_explored": "Hillsbrad Foothills",
-      "last_login": 1796930439000,
+      "last_login": 1796932035000,
       "level": 35,
       "level_at": {
         "22": 1794866470,
@@ -14206,13 +14196,7 @@
         "quality": "RARE",
         "slot": "Wrist"
       },
-      "boss_kills": {
-        "15027": {
-          "boss": "Bazzalan",
-          "count": 1,
-          "instance": "Ragefire Chasm"
-        }
-      },
+      "boss_kills": {},
       "class": "Mage",
       "dungeons": {},
       "first_seen": 1795051505,
@@ -14224,7 +14208,7 @@
       },
       "ilvl": 3,
       "last_explored": "Hillsbrad Foothills",
-      "last_login": 1796923930000,
+      "last_login": 1796931995000,
       "level": 14,
       "level_at": {
         "10": 1795051505,
@@ -14243,6 +14227,10 @@
       "raids": {},
       "recipes": {
         "Alchemy": [
+          {
+            "id": 2907,
+            "name": "Minor Discolored Healing Potion"
+          },
           {
             "id": 1814,
             "name": "Elixir of Wisdom"
@@ -14461,38 +14449,38 @@
         },
         "Darkspear Trolls": {
           "name": "Neutral",
-          "raw": 2187,
+          "raw": 2218,
           "tier": 3
         },
         "Orgrimmar": {
           "name": "Neutral",
-          "raw": 2187,
+          "raw": 2218,
           "tier": 3
         },
         "Thunder Bluff": {
           "name": "Neutral",
-          "raw": 687,
+          "raw": 718,
           "tier": 3
         },
         "Undercity": {
           "name": "Friendly",
-          "raw": 8650,
+          "raw": 8775,
           "tier": 4
         }
       },
       "spec": "Frost",
       "stats": {
-        "critters": 2,
+        "critters": 3,
         "deaths": 5,
-        "drinks": 54,
+        "drinks": 55,
         "flights": 1,
-        "food": 33,
+        "food": 34,
         "hearths": 7,
-        "killing_blows": 327,
-        "mobs": 492,
-        "quests": 70
+        "killing_blows": 341,
+        "mobs": 505,
+        "quests": 72
       },
-      "xp": 4092
+      "xp": 7263
     },
     "eu:ellena-lederriemen": {
       "achievements": {
@@ -55716,7 +55704,7 @@
       {
         "class": null,
         "guild": true,
-        "level": 41,
+        "level": 42,
         "name": "Beast",
         "rank": 5,
         "region": "eu",
@@ -55743,7 +55731,7 @@
       {
         "class": null,
         "guild": true,
-        "level": 32,
+        "level": 33,
         "name": "Doc",
         "rank": 5,
         "region": "eu",
@@ -55797,7 +55785,7 @@
       {
         "class": null,
         "guild": true,
-        "level": 20,
+        "level": 21,
         "name": "Aya",
         "rank": 5,
         "region": "eu",
@@ -55835,7 +55823,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1796931794,
+  "saved_at": 1796932519,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
