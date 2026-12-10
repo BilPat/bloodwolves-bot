@@ -11276,13 +11276,18 @@
       },
       "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6841/14/37527822-avatar.jpg",
       "best_item": {
-        "id": 3306,
+        "id": 6320,
         "ilvl": null,
-        "name": "Brackwater Vest",
-        "quality": "UNCOMMON",
-        "slot": "Chest"
+        "name": "Commander's Crest",
+        "quality": "RARE",
+        "slot": "Off Hand"
       },
       "boss_kills": {
+        "1092": {
+          "boss": "Archmage Arugal",
+          "count": 1,
+          "instance": "Shadowfang Keep"
+        },
         "15028": {
           "boss": "Mutanus the Devourer",
           "count": 1,
@@ -11292,19 +11297,25 @@
       "class": "Warrior",
       "dungeons": {},
       "first_seen": 1795289063,
-      "gear": {},
+      "gear": {
+        "6320": {
+          "name": "Commander's Crest",
+          "quality": "RARE"
+        }
+      },
       "ilvl": 8,
       "last_explored": "Durotar",
-      "last_login": 1796598071000,
-      "level": 20,
+      "last_login": 1796866774000,
+      "level": 21,
       "level_at": {
         "18": 1795289063,
-        "20": 1796598811
+        "20": 1796598811,
+        "21": 1796867487
       },
       "professions": {
         "Blacksmithing": 7,
         "Cooking": 15,
-        "First Aid": 47,
+        "First Aid": 51,
         "Mining": 44
       },
       "race": "Orc",
@@ -11386,62 +11397,67 @@
       "reputations": {
         "Booty Bay": {
           "name": "Neutral",
-          "raw": 1873,
+          "raw": 1923,
+          "tier": 3
+        },
+        "Darkspear Raiders": {
+          "name": "Neutral",
+          "raw": 0,
           "tier": 3
         },
         "Darkspear Trolls": {
           "name": "Friendly",
-          "raw": 8082,
+          "raw": 8203,
           "tier": 4
         },
         "Everlook": {
           "name": "Neutral",
-          "raw": 1873,
+          "raw": 1923,
           "tier": 3
         },
         "Gadgetzan": {
           "name": "Neutral",
-          "raw": 1873,
+          "raw": 1923,
           "tier": 3
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 10783,
+          "raw": 11186,
           "tier": 5
         },
         "Powderfuse": {
           "name": "Neutral",
-          "raw": 1873,
+          "raw": 1923,
           "tier": 3
         },
         "Ratchet": {
           "name": "Friendly",
-          "raw": 3646,
+          "raw": 3746,
           "tier": 4
         },
         "Thunder Bluff": {
           "name": "Friendly",
-          "raw": 4043,
+          "raw": 4172,
           "tier": 4
         },
         "Undercity": {
           "name": "Neutral",
-          "raw": 1312,
+          "raw": 1508,
           "tier": 3
         }
       },
       "spec": "Protection",
       "stats": {
-        "critters": 14,
-        "deaths": 9,
-        "flights": 10,
-        "food": 11,
-        "health_potions": 6,
-        "killing_blows": 787,
-        "mobs": 1311,
-        "quests": 106
+        "critters": 22,
+        "deaths": 14,
+        "flights": 13,
+        "food": 12,
+        "health_potions": 7,
+        "killing_blows": 886,
+        "mobs": 1543,
+        "quests": 114
       },
-      "xp": 3204
+      "xp": 16984
     },
     "eu:doc-samedi": {
       "achievements": {
@@ -50745,6 +50761,20 @@
           "level": 60
         }
       },
+      "eu:devastator-vane": {
+        "c": {
+          "name": "Devastator",
+          "region": "eu",
+          "surname": "Vane"
+        },
+        "lines": [
+          "🔵 Erstes blaues Item: **[Wappen des Kommandanten](https://www.wowhead.com/forever/de/item=6320)** (Off Hand)"
+        ],
+        "snap": {
+          "class": "Warrior",
+          "level": 21
+        }
+      },
       "eu:doc-samedi": {
         "c": {
           "name": "Doc",
@@ -52567,6 +52597,7 @@
     "Orange Mageweave Shirt": "Oranges Magiestoffhemd",
     "Orb of Lorica": "Kugel von Lorica",
     "Orb of the Forgotten Seer": "Kugel des vergessenen Sehers",
+    "Orcish Battle Bow": "Orc-Kampfbogen",
     "Orcish War Chain": "Orc-Kriegskette",
     "Orcish War Leggings": "Orc-Kriegsgamaschen",
     "Ornate Blunderbuss": "Verschnörkelte Donnerbüchse",
@@ -55402,7 +55433,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1796866544,
+  "saved_at": 1796867488,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
