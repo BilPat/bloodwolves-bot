@@ -3553,11 +3553,11 @@
       },
       "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6841/211/171932371-avatar.jpg",
       "best_item": {
-        "id": 5970,
+        "id": 6461,
         "ilvl": null,
-        "name": "Serpent Gloves",
+        "name": "Slime-encrusted Pads",
         "quality": "RARE",
-        "slot": "Hands"
+        "slot": "Shoulders"
       },
       "boss_kills": {
         "15027": {
@@ -3586,12 +3586,16 @@
         "5970": {
           "name": "Serpent Gloves",
           "quality": "RARE"
+        },
+        "6461": {
+          "name": "Slime-encrusted Pads",
+          "quality": "RARE"
         }
       },
       "ilvl": null,
       "last_explored": "Durotar",
-      "last_login": 1796909592000,
-      "level": 19,
+      "last_login": 1796926423000,
+      "level": 21,
       "level_at": {
         "10": 1796318366,
         "13": 1796345759,
@@ -3600,17 +3604,61 @@
         "16": 1796478867,
         "17": 1796595258,
         "18": 1796743000,
-        "19": 1796774171
+        "19": 1796774171,
+        "21": 1796926882
       },
       "professions": {
+        "Alchemy": 40,
         "Cooking": 1,
         "First Aid": 77,
         "Fishing": 1,
-        "Herbalism": 48
+        "Herbalism": 51
       },
       "race": "Troll",
       "raids": {},
       "recipes": {
+        "Alchemy": [
+          {
+            "id": 1832,
+            "name": "Minor Troll's Blood Elixir"
+          },
+          {
+            "id": 1378,
+            "name": "Elixir of Minor Strength"
+          },
+          {
+            "id": 1379,
+            "name": "Minor Mana Potion"
+          },
+          {
+            "id": 1380,
+            "name": "Minor Rejuvenation Potion"
+          },
+          {
+            "id": 4178,
+            "name": "Elixir of Minor Defense"
+          },
+          {
+            "id": 52646,
+            "name": "Mana Well"
+          },
+          {
+            "id": 54453,
+            "name": "Cerulean Dye"
+          },
+          {
+            "id": 54456,
+            "name": "Sulfuric Acid"
+          },
+          {
+            "id": 54210,
+            "name": "Minor Arcane Elixir"
+          },
+          {
+            "id": 54211,
+            "name": "Elixir of Minor Force"
+          }
+        ],
         "Cooking": [
           {
             "id": 1535,
@@ -3675,64 +3723,70 @@
       "reputations": {
         "Booty Bay": {
           "name": "Neutral",
-          "raw": 1470,
+          "raw": 2014,
           "tier": 3
         },
         "Darkspear Trolls": {
-          "name": "Friendly",
-          "raw": 8970,
-          "tier": 4
+          "name": "Honored",
+          "raw": 9188,
+          "tier": 5
+        },
+        "Durotar Supply and Logistics": {
+          "name": "Neutral",
+          "raw": 0,
+          "tier": 3
         },
         "Everlook": {
           "name": "Neutral",
-          "raw": 1470,
+          "raw": 2014,
           "tier": 3
         },
         "Gadgetzan": {
           "name": "Neutral",
-          "raw": 1470,
+          "raw": 2014,
           "tier": 3
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 9838,
+          "raw": 10188,
           "tier": 5
         },
         "Powderfuse": {
           "name": "Neutral",
-          "raw": 1470,
+          "raw": 2014,
           "tier": 3
         },
         "Ratchet": {
-          "name": "Neutral",
-          "raw": 2840,
-          "tier": 3
+          "name": "Friendly",
+          "raw": 3929,
+          "tier": 4
         },
         "Thunder Bluff": {
           "name": "Friendly",
-          "raw": 4467,
+          "raw": 4611,
           "tier": 4
         },
         "Undercity": {
           "name": "Neutral",
-          "raw": 1608,
+          "raw": 1752,
           "tier": 3
         }
       },
       "spec": "Affliction",
       "stats": {
         "critters": 17,
-        "deaths": 16,
-        "flights": 4,
-        "food": 2,
-        "health_potions": 7,
-        "hearths": 10,
-        "killing_blows": 741,
+        "deaths": 18,
+        "drinks": 1,
+        "flights": 9,
+        "food": 6,
+        "health_potions": 8,
+        "hearths": 14,
+        "killing_blows": 919,
         "mana_potions": 1,
-        "mobs": 1412,
-        "quests": 118
+        "mobs": 1591,
+        "quests": 143
       },
-      "xp": 5112
+      "xp": 3573
     },
     "eu:ayahuas-ca": {
       "achievements": {
@@ -17682,7 +17736,7 @@
       },
       "ilvl": null,
       "last_explored": "The Barrens",
-      "last_login": 1796925348000,
+      "last_login": 1796926518000,
       "level": 53,
       "level_at": {
         "50": 1796678089,
@@ -47111,6 +47165,7 @@
     "us:aeri-moonglow": {
       "achievements": {
         "61502": "Novice Druid",
+        "61503": "Experienced Druid",
         "61989": "Novice Hunter",
         "62024": "Journeyman Leatherworker",
         "62028": "Journeyman Tailor",
@@ -47167,6 +47222,11 @@
           "count": 1,
           "instance": "Gnomeregan"
         },
+        "6142": {
+          "boss": "Archaedas",
+          "count": 1,
+          "instance": "Uldaman"
+        },
         "63572": {
           "boss": "Shade of the Archmage",
           "count": 2,
@@ -47187,6 +47247,10 @@
       "dungeons": {},
       "first_seen": 1795218860,
       "gear": {
+        "11118": {
+          "name": "Archaedic Stone of the Boar",
+          "quality": "RARE"
+        },
         "1264": {
           "name": "Headbasher",
           "quality": "RARE"
@@ -47262,8 +47326,8 @@
       },
       "ilvl": 31,
       "last_explored": "Badlands",
-      "last_login": 1796858277000,
-      "level": 44,
+      "last_login": 1796925451000,
+      "level": 45,
       "level_at": {
         "29": 1795218860,
         "30": 1795295607,
@@ -47280,12 +47344,13 @@
         "41": 1796592345,
         "42": 1796685995,
         "43": 1796692642,
-        "44": 1796707725
+        "44": 1796707725,
+        "45": 1796926882
       },
       "professions": {
         "Cooking": 29,
-        "Herbalism": 265,
-        "Skinning": 261
+        "Herbalism": 276,
+        "Skinning": 263
       },
       "race": "High Order Skyborne",
       "raids": {},
@@ -47368,9 +47433,14 @@
           "raw": 2075,
           "tier": 3
         },
+        "Bloodsail Buccaneers": {
+          "name": "Hated",
+          "raw": -7250,
+          "tier": 0
+        },
         "Booty Bay": {
           "name": "Neutral",
-          "raw": 1510,
+          "raw": 1660,
           "tier": 3
         },
         "Brotherhood of the Horse": {
@@ -47385,17 +47455,17 @@
         },
         "Darnassus": {
           "name": "Honored",
-          "raw": 9158,
+          "raw": 9402,
           "tier": 5
         },
         "Everlook": {
           "name": "Neutral",
-          "raw": 1435,
+          "raw": 1510,
           "tier": 3
         },
         "Gadgetzan": {
           "name": "Neutral",
-          "raw": 1535,
+          "raw": 1610,
           "tier": 3
         },
         "Gelkis Clan Centaur": {
@@ -47405,7 +47475,7 @@
         },
         "Gnomeregan Exiles": {
           "name": "Friendly",
-          "raw": 7288,
+          "raw": 7645,
           "tier": 4
         },
         "High Order": {
@@ -47415,7 +47485,7 @@
         },
         "Ironforge": {
           "name": "Honored",
-          "raw": 10096,
+          "raw": 10883,
           "tier": 5
         },
         "Kirin Tor": {
@@ -47435,17 +47505,17 @@
         },
         "Powderfuse": {
           "name": "Neutral",
-          "raw": 1920,
+          "raw": 1995,
           "tier": 3
         },
         "Ratchet": {
           "name": "Neutral",
-          "raw": 1511,
+          "raw": 1586,
           "tier": 3
         },
         "Stormwind": {
           "name": "Honored",
-          "raw": 12002,
+          "raw": 12321,
           "tier": 5
         },
         "Wildhammer Clan": {
@@ -47459,17 +47529,17 @@
         "critters": 57,
         "deaths": 83,
         "drinks": 32,
-        "flights": 94,
+        "flights": 102,
         "food": 55,
-        "health_potions": 48,
+        "health_potions": 52,
         "hearths": 55,
         "honorable_kills": 3,
-        "killing_blows": 3699,
+        "killing_blows": 3863,
         "mana_potions": 5,
-        "mobs": 6417,
-        "quests": 494
+        "mobs": 6827,
+        "quests": 515
       },
-      "xp": 104473
+      "xp": 101272
     },
     "us:devil-latterday": {
       "achievements": {
@@ -50859,6 +50929,21 @@
           "level": 40
         }
       },
+      "eu:aya-nazume": {
+        "c": {
+          "name": "Aya",
+          "region": "eu",
+          "surname": "Nazume"
+        },
+        "lines": [
+          "📜 Neuer Beruf: **Alchemie**",
+          "🤝 **Wohlwollend** bei Darkspear"
+        ],
+        "snap": {
+          "class": "Warlock",
+          "level": 21
+        }
+      },
       "eu:beast-eye": {
         "c": {
           "name": "Beast",
@@ -51039,6 +51124,21 @@
           "level": 23
         }
       },
+      "us:aeri-moonglow": {
+        "c": {
+          "name": "aeri",
+          "region": "us",
+          "surname": "moonglow"
+        },
+        "lines": [
+          "🗝️ **[Uldaman](https://www.wowhead.com/forever/de/search?q=Uldaman)** zum ersten Mal abgeschlossen",
+          "🎖️ [Experienced Druid](https://www.wowhead.com/forever/de/achievement=61503)"
+        ],
+        "snap": {
+          "class": "Druid",
+          "level": 45
+        }
+      },
       "us:pwanage-ownage": {
         "c": {
           "name": "pwanage",
@@ -51179,6 +51279,7 @@
     "Archaedas kills (Uldaman)": "Siege über Archaedas (Uldaman)",
     "Archaedic Stone of Intellect": "Archaedischer Stein der Intelligenz",
     "Archaedic Stone of the Bandit": "Archaedischer Stein des Banditen",
+    "Archaedic Stone of the Boar": "Archaedischer Stein des Ebers",
     "Archaedic Stone of the Falcon": "Archaedischer Stein des Falken",
     "Archaedic Stone of the Sorcerer": "Archaedischer Stein des Zauberers",
     "Archer's Boots of the Monkey": "Bogenschützen-Stiefel des Affen",
@@ -52517,6 +52618,7 @@
     "Iron Shield Spike": "Eisenschildstachel",
     "Iron Star": "Eiserner Stern",
     "Ironaya's Bracers of the Knight": "Ironayas Armschienen des Ritters",
+    "Ironforge Agent's Gloves": "Handschuhe des Agenten von Ironforge",
     "Ironhide Legguards of the Physician": "Eisenhautbeinschützer des Heilers",
     "Ironpatch Blade": "Verzahnte Klinge",
     "Ironspine's Eye": "Eisenrückenauge",
@@ -52957,6 +53059,7 @@
     "Pyroblast": "Pyroschlag",
     "Quagmire Galoshes": "Morastgaloschen",
     "Quartz Ring of Agility": "Quarzring der Beweglichkeit",
+    "Quartz Ring of Frost Protection": "Quarzring des Frostschutzes",
     "Quests abandoned": "Quests abgebrochen",
     "Quests completed": "Quests abgeschlossen",
     "Quickblade's Dagger": "Dolch der Schnellklinge",
@@ -53967,7 +54070,8 @@
         "eu:lotiph-banane",
         "eu:devastator-vane",
         "eu:dokhan-eisenfaust",
-        "eu:mendias-blutwurst"
+        "eu:mendias-blutwurst",
+        "eu:aya-nazume"
       ],
       "30": [
         "eu:fred-feuersturm",
@@ -55675,7 +55779,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1796925415,
+  "saved_at": 1796926884,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
