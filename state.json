@@ -442,6 +442,11 @@
           "count": 2,
           "instance": "City of Dalaran"
         },
+        "63575": {
+          "boss": "Blazeroar",
+          "count": 2,
+          "instance": "Alcaz Prison"
+        },
         "63589": {
           "boss": "Lyn the Ignored",
           "count": 1,
@@ -581,6 +586,14 @@
           "name": "Cloak of the Tidemistress",
           "quality": "RARE"
         },
+        "276743": {
+          "name": "Fingerbreaker Stamp",
+          "quality": "RARE"
+        },
+        "279831": {
+          "name": "Fatebound Buckler",
+          "quality": "RARE"
+        },
         "279842": {
           "name": "Battle Spaulders",
           "quality": "RARE"
@@ -640,8 +653,8 @@
       },
       "ilvl": 29,
       "last_explored": "Un'Goro Crater",
-      "last_login": 1796940193000,
-      "level": 51,
+      "last_login": 1796946784000,
+      "level": 52,
       "level_at": {
         "26": 1794866470,
         "27": 1794957233,
@@ -666,7 +679,8 @@
         "48": 1796690138,
         "49": 1796773212,
         "50": 1796827518,
-        "51": 1796863277
+        "51": 1796863277,
+        "52": 1796946978
       },
       "professions": {
         "Blacksmithing": 200,
@@ -1087,7 +1101,7 @@
         },
         "Bloodsail Buccaneers": {
           "name": "Hated",
-          "raw": -21200,
+          "raw": -21700,
           "tier": 0
         },
         "Bolder'ok Clan": {
@@ -1097,12 +1111,12 @@
         },
         "Booty Bay": {
           "name": "Friendly",
-          "raw": 7120,
+          "raw": 7220,
           "tier": 4
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 10852,
+          "raw": 10990,
           "tier": 5
         },
         "Durotar Supply and Logistics": {
@@ -1117,37 +1131,37 @@
         },
         "Everlook": {
           "name": "Friendly",
-          "raw": 5447,
+          "raw": 5497,
           "tier": 4
         },
         "Gadgetzan": {
           "name": "Friendly",
-          "raw": 6955,
+          "raw": 7005,
           "tier": 4
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 11911,
+          "raw": 12461,
           "tier": 5
         },
         "Powderfuse": {
           "name": "Friendly",
-          "raw": 6640,
+          "raw": 6690,
           "tier": 4
         },
         "Ratchet": {
           "name": "Friendly",
-          "raw": 5722,
+          "raw": 5772,
           "tier": 4
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 9110,
+          "raw": 9247,
           "tier": 5
         },
         "Undercity": {
           "name": "Revered",
-          "raw": 22938,
+          "raw": 23076,
           "tier": 6
         }
       },
@@ -1155,18 +1169,18 @@
       "stats": {
         "critters": 168,
         "deaths": 55,
-        "drinks": 229,
-        "flights": 134,
+        "drinks": 232,
+        "flights": 138,
         "food": 17,
         "health_potions": 25,
-        "hearths": 48,
+        "hearths": 50,
         "honorable_kills": 17,
-        "killing_blows": 5201,
+        "killing_blows": 5224,
         "mana_potions": 14,
-        "mobs": 11065,
-        "quests": 584
+        "mobs": 11209,
+        "quests": 594
       },
-      "xp": 115679
+      "xp": 47573
     },
     "eu:anna-graufuss": {
       "achievements": {
@@ -50993,6 +51007,21 @@
   },
   "daily_digest": {
     "items": {
+      "eu:alto-belli": {
+        "c": {
+          "name": "Alto",
+          "rank_name": "Gildenmitglied",
+          "region": "eu",
+          "surname": "Belli"
+        },
+        "lines": [
+          "⚔️ Erster Kill: **[Blazeroar](https://www.wowhead.com/forever/de/search?q=Blazeroar)** (Alcaz Prison)"
+        ],
+        "snap": {
+          "class": "Paladin",
+          "level": 52
+        }
+      },
       "eu:broxer-vandalson": {
         "c": {
           "name": "Broxer",
@@ -51984,6 +52013,7 @@
     "Fine Leather Pants": "Feine Lederhose",
     "Fine Leather Tunic": "Feine Ledertunika",
     "Fine Scimitar": "Feiner Krummsäbel",
+    "Fingerbreaker Stamp": "Fingerbrecherhandstempel",
     "Fingers of Frost": "Eisige Finger",
     "Finscale Soles": "Flossenschuppensohlen",
     "Fire": "Feuer",
@@ -53139,6 +53169,7 @@
     "Scarlet Retribution": "Scharlachrote Vergeltung",
     "Scarlet Wristguards": "Scharlachroter Handgelenksschutz",
     "Scatter Shot": "Streuschuss",
+    "Scepter of the Abandoned": "Szepter des Verlasseneren",
     "Scholarly Robes": "Gelehrtenroben",
     "Scorching Sash": "Versengerschärpe",
     "Scorching Wand": "Zauberstab des Versengens",
@@ -54767,7 +54798,7 @@
       {
         "class": null,
         "guild": true,
-        "level": 51,
+        "level": 52,
         "name": "Alto",
         "rank": 2,
         "region": "eu",
@@ -55460,7 +55491,7 @@
       {
         "class": null,
         "guild": true,
-        "level": 14,
+        "level": 15,
         "name": "Efrye",
         "rank": 2,
         "region": "eu",
@@ -55633,7 +55664,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1796946127,
+  "saved_at": 1796946981,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
