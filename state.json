@@ -9566,9 +9566,14 @@
           "count": 1,
           "instance": "Zul'Farrak"
         },
+        "1095": {
+          "boss": "Emperor Dagran Thaurissan",
+          "count": 1,
+          "instance": "Blackrock Depths"
+        },
         "1096": {
           "boss": "General Drakkisath",
-          "count": 2,
+          "count": 3,
           "instance": "Upper Blackrock Spire"
         },
         "15028": {
@@ -9655,6 +9660,10 @@
           "name": "Dal'Rend's Sacred Charge",
           "quality": "RARE"
         },
+        "13098": {
+          "name": "Painweaver Band",
+          "quality": "RARE"
+        },
         "13166": {
           "name": "Slamshot Shoulders",
           "quality": "RARE"
@@ -9665,6 +9674,14 @@
         },
         "13965": {
           "name": "Blackhand's Breadth",
+          "quality": "RARE"
+        },
+        "16730": {
+          "name": "Breastplate of Valor",
+          "quality": "RARE"
+        },
+        "16733": {
+          "name": "Spaulders of Valor",
           "quality": "RARE"
         },
         "16735": {
@@ -9722,7 +9739,7 @@
       },
       "ilvl": null,
       "last_explored": "Mount Hyjal",
-      "last_login": 1796930940000,
+      "last_login": 1796942432000,
       "level": 60,
       "level_at": {
         "60": 1796577188
@@ -9981,17 +9998,17 @@
       },
       "spec": "Protection",
       "stats": {
-        "critters": 160,
-        "deaths": 75,
+        "critters": 165,
+        "deaths": 79,
         "drinks": 6,
-        "flights": 208,
-        "food": 342,
-        "health_potions": 88,
-        "hearths": 59,
+        "flights": 213,
+        "food": 345,
+        "health_potions": 90,
+        "hearths": 60,
         "honorable_kills": 5,
-        "killing_blows": 8710,
-        "mobs": 14205,
-        "quests": 949
+        "killing_blows": 8842,
+        "mobs": 14907,
+        "quests": 951
       },
       "xp": 0
     },
@@ -50961,6 +50978,20 @@
   },
   "daily_digest": {
     "items": {
+      "eu:broxer-vandalson": {
+        "c": {
+          "name": "Broxer",
+          "region": "eu",
+          "surname": "Vandalson"
+        },
+        "lines": [
+          "🗝️ **[Schwarzfelstiefen](https://www.wowhead.com/forever/de/search?q=Schwarzfelstiefen)** zum ersten Mal abgeschlossen"
+        ],
+        "snap": {
+          "class": "Warrior",
+          "level": 60
+        }
+      },
       "eu:mosho-mosho": {
         "c": {
           "name": "Mosho",
@@ -55583,7 +55614,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1796941842,
+  "saved_at": 1796942519,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
