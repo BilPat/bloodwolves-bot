@@ -402,11 +402,6 @@
           "count": 2,
           "instance": "Zul'Farrak"
         },
-        "15027": {
-          "boss": "Bazzalan",
-          "count": 1,
-          "instance": "Ragefire Chasm"
-        },
         "15028": {
           "boss": "Mutanus the Devourer",
           "count": 2,
@@ -582,6 +577,10 @@
           "name": "Krol'dok Warplate Chest",
           "quality": "RARE"
         },
+        "276737": {
+          "name": "Cloak of the Tidemistress",
+          "quality": "RARE"
+        },
         "279842": {
           "name": "Battle Spaulders",
           "quality": "RARE"
@@ -641,7 +640,7 @@
       },
       "ilvl": 29,
       "last_explored": "Un'Goro Crater",
-      "last_login": 1796910857000,
+      "last_login": 1796940193000,
       "level": 51,
       "level_at": {
         "26": 1794866470,
@@ -1155,19 +1154,19 @@
       "spec": "Protection",
       "stats": {
         "critters": 168,
-        "deaths": 54,
-        "drinks": 228,
-        "flights": 132,
+        "deaths": 55,
+        "drinks": 229,
+        "flights": 134,
         "food": 17,
         "health_potions": 25,
         "hearths": 48,
         "honorable_kills": 17,
-        "killing_blows": 5190,
+        "killing_blows": 5201,
         "mana_potions": 14,
-        "mobs": 11001,
+        "mobs": 11065,
         "quests": 584
       },
-      "xp": 108073
+      "xp": 115679
     },
     "eu:anna-graufuss": {
       "achievements": {
@@ -7731,11 +7730,6 @@
           "count": 1,
           "instance": "Shadowfang Keep"
         },
-        "15027": {
-          "boss": "Bazzalan",
-          "count": 1,
-          "instance": "Ragefire Chasm"
-        },
         "15028": {
           "boss": "Mutanus the Devourer",
           "count": 1,
@@ -7792,7 +7786,7 @@
       },
       "ilvl": null,
       "last_explored": "Thousand Needles",
-      "last_login": 1796849540000,
+      "last_login": 1796939763000,
       "level": 32,
       "level_at": {
         "30": 1796252188,
@@ -8131,9 +8125,14 @@
           "raw": 2006,
           "tier": 3
         },
+        "Darkmoon Faire": {
+          "name": "Neutral",
+          "raw": 0,
+          "tier": 3
+        },
         "Darkspear Trolls": {
           "name": "Friendly",
-          "raw": 5472,
+          "raw": 5628,
           "tier": 4
         },
         "Earthen Ring": {
@@ -8158,7 +8157,7 @@
         },
         "Orgrimmar": {
           "name": "Friendly",
-          "raw": 7767,
+          "raw": 7961,
           "tier": 4
         },
         "Powderfuse": {
@@ -8173,12 +8172,12 @@
         },
         "Thunder Bluff": {
           "name": "Friendly",
-          "raw": 8670,
+          "raw": 8826,
           "tier": 4
         },
         "Undercity": {
           "name": "Friendly",
-          "raw": 5591,
+          "raw": 6178,
           "tier": 4
         },
         "Windshapers": {
@@ -8190,18 +8189,18 @@
       "spec": "Fury",
       "stats": {
         "critters": 58,
-        "deaths": 81,
+        "deaths": 82,
         "drinks": 11,
-        "flights": 69,
-        "food": 67,
-        "health_potions": 20,
-        "hearths": 12,
+        "flights": 70,
+        "food": 68,
+        "health_potions": 22,
+        "hearths": 13,
         "honorable_kills": 1,
-        "killing_blows": 2049,
-        "mobs": 3342,
-        "quests": 270
+        "killing_blows": 2070,
+        "mobs": 3363,
+        "quests": 278
       },
-      "xp": 38502
+      "xp": 54018
     },
     "eu:blut-leiche": {
       "achievements": {
@@ -20053,11 +20052,6 @@
           "count": 1,
           "instance": "Shadowfang Keep"
         },
-        "15027": {
-          "boss": "Bazzalan",
-          "count": 1,
-          "instance": "Ragefire Chasm"
-        },
         "15028": {
           "boss": "Mutanus the Devourer",
           "count": 1,
@@ -20143,7 +20137,7 @@
       },
       "ilvl": null,
       "last_explored": "Stonetalon Mountains",
-      "last_login": 1796895372000,
+      "last_login": 1796940429000,
       "level": 32,
       "level_at": {
         "14": 1795904001,
@@ -20398,7 +20392,7 @@
         "killing_blows": 2394,
         "mana_potions": 5,
         "mobs": 3902,
-        "quests": 327
+        "quests": 328
       },
       "xp": 6088
     },
@@ -31592,7 +31586,7 @@
       },
       "ilvl": 5,
       "last_explored": "Mount Hyjal",
-      "last_login": 1796845717000,
+      "last_login": 1796939992000,
       "level": 10,
       "level_at": {
         "10": 1795316059
@@ -51495,6 +51489,7 @@
     "Clever Shapeshifter": "Gerissener Gestaltwandler",
     "Clink Shield": "Klink-Schild",
     "Cloak of the Cult": "Umhang des Kults",
+    "Cloak of the Tidemistress": "Umhang der Gezeitenherrin",
     "Cloaked Hood": "Kapuzenmantel",
     "Clobrok's Block Rock": "Clobroks Brockenfels",
     "Cloth": "Stoff",
@@ -55592,7 +55587,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1796939740,
+  "saved_at": 1796941051,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
