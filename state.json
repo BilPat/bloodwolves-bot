@@ -14208,7 +14208,7 @@
       },
       "ilvl": 3,
       "last_explored": "Hillsbrad Foothills",
-      "last_login": 1796931995000,
+      "last_login": 1796932816000,
       "level": 14,
       "level_at": {
         "10": 1795051505,
@@ -14473,7 +14473,7 @@
         "critters": 3,
         "deaths": 5,
         "drinks": 55,
-        "flights": 1,
+        "flights": 2,
         "food": 34,
         "hearths": 7,
         "killing_blows": 341,
@@ -14512,13 +14512,13 @@
       },
       "ilvl": 11,
       "last_explored": "Stonetalon Mountains",
-      "last_login": 1796923621000,
+      "last_login": 1796932763000,
       "level": 20,
       "level_at": {
         "20": 1794866470
       },
       "professions": {
-        "Alchemy": 45,
+        "Alchemy": 76,
         "Blacksmithing": 122,
         "Cooking": 40,
         "First Aid": 76,
@@ -14535,6 +14535,14 @@
           {
             "id": 1379,
             "name": "Minor Mana Potion"
+          },
+          {
+            "id": 1382,
+            "name": "Elixir of Minor Fortitude"
+          },
+          {
+            "id": 1383,
+            "name": "Swiftness Potion"
           },
           {
             "id": 4178,
@@ -27826,11 +27834,6 @@
           "count": 1,
           "instance": "Zul'Farrak"
         },
-        "15027": {
-          "boss": "Bazzalan",
-          "count": 1,
-          "instance": "Ragefire Chasm"
-        },
         "15028": {
           "boss": "Mutanus the Devourer",
           "count": 1,
@@ -27954,7 +27957,7 @@
       },
       "ilvl": null,
       "last_explored": "Thousand Needles",
-      "last_login": 1796928211000,
+      "last_login": 1796932942000,
       "level": 50,
       "level_at": {
         "50": 1796768074
@@ -28113,6 +28116,10 @@
           {
             "id": 5315,
             "name": "Heavy Mithril Shoulder"
+          },
+          {
+            "id": 5318,
+            "name": "Heavy Mithril Pants"
           },
           {
             "id": 5338,
@@ -44520,11 +44527,6 @@
         "slot": "Shoulders"
       },
       "boss_kills": {
-        "15027": {
-          "boss": "Bazzalan",
-          "count": 2,
-          "instance": "Ragefire Chasm"
-        },
         "15028": {
           "boss": "Mutanus the Devourer",
           "count": 1,
@@ -44584,7 +44586,7 @@
       },
       "ilvl": null,
       "last_explored": "Swamp of Sorrows",
-      "last_login": 1796920672000,
+      "last_login": 1796933362000,
       "level": 52,
       "level_at": {
         "50": 1796663720,
@@ -45103,7 +45105,7 @@
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 15566,
+          "raw": 15666,
           "tier": 5
         },
         "Durotar Supply and Logistics": {
@@ -45138,7 +45140,7 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 19788,
+          "raw": 19813,
           "tier": 5
         },
         "Powderfuse": {
@@ -45153,7 +45155,7 @@
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 12107,
+          "raw": 12132,
           "tier": 5
         },
         "Timbermaw Hold": {
@@ -45163,7 +45165,7 @@
         },
         "Undercity": {
           "name": "Friendly",
-          "raw": 6883,
+          "raw": 6908,
           "tier": 4
         }
       },
@@ -45171,17 +45173,17 @@
       "stats": {
         "critters": 26,
         "deaths": 83,
-        "drinks": 373,
-        "flights": 320,
+        "drinks": 376,
+        "flights": 322,
         "food": 330,
         "health_potions": 61,
         "hearths": 43,
-        "killing_blows": 7938,
+        "killing_blows": 7985,
         "mana_potions": 17,
-        "mobs": 9073,
-        "quests": 598
+        "mobs": 9161,
+        "quests": 603
       },
-      "xp": 68086
+      "xp": 103257
     },
     "eu:viego-heigari": {
       "achievements": {
@@ -50919,307 +50921,8 @@
     ]
   },
   "daily_digest": {
-    "items": {
-      "eu:alto-belli": {
-        "c": {
-          "name": "Alto",
-          "rank_name": "Gildenmitglied",
-          "region": "eu",
-          "surname": "Belli"
-        },
-        "lines": [
-          "🎖️ [Erkundet Krater von Un'Goro](https://www.wowhead.com/forever/de/achievement=854)",
-          "🤝 **Wohlwollend** bei Donnerfels"
-        ],
-        "snap": {
-          "class": "Paladin",
-          "level": 51
-        }
-      },
-      "eu:aristides-soulreaper": {
-        "c": {
-          "name": "Aristides",
-          "region": "eu",
-          "surname": "Soulreaper"
-        },
-        "lines": [
-          "Neues Reittier: **[Schwarzes Skelettpferd](https://www.wowhead.com/forever/de/search?q=Schwarzes%20Skelettpferd)**",
-          "Neues Reittier: **[Schlachtross beschwören](https://www.wowhead.com/forever/de/search?q=Schlachtross%20beschw%C3%B6ren)**"
-        ],
-        "snap": {
-          "class": "Paladin",
-          "level": 40
-        }
-      },
-      "eu:aya-nazume": {
-        "c": {
-          "name": "Aya",
-          "region": "eu",
-          "surname": "Nazume"
-        },
-        "lines": [
-          "📜 Neuer Beruf: **Alchemie**",
-          "🤝 **Wohlwollend** bei Darkspear"
-        ],
-        "snap": {
-          "class": "Warlock",
-          "level": 21
-        }
-      },
-      "eu:beast-eye": {
-        "c": {
-          "name": "Beast",
-          "region": "eu",
-          "surname": "Eye"
-        },
-        "lines": [
-          "🛠️ **Kochkunst** auf 225"
-        ],
-        "snap": {
-          "class": "Hunter",
-          "level": 41
-        }
-      },
-      "eu:broxer-vandalson": {
-        "c": {
-          "name": "Broxer",
-          "region": "eu",
-          "surname": "Vandalson"
-        },
-        "lines": [
-          "🗝️ **[Untere Schwarzfelsspitze](https://www.wowhead.com/forever/de/search?q=Untere%20Schwarzfelsspitze)** zum ersten Mal abgeschlossen"
-        ],
-        "snap": {
-          "class": "Warrior",
-          "level": 60
-        }
-      },
-      "eu:devastator-vane": {
-        "c": {
-          "name": "Devastator",
-          "region": "eu",
-          "surname": "Vane"
-        },
-        "lines": [
-          "🔵 Erstes blaues Item: **[Wappen des Kommandanten](https://www.wowhead.com/forever/de/item=6320)** (Off Hand)"
-        ],
-        "snap": {
-          "class": "Warrior",
-          "level": 21
-        }
-      },
-      "eu:doc-samedi": {
-        "c": {
-          "name": "Doc",
-          "region": "eu",
-          "surname": "Samedi"
-        },
-        "lines": [
-          "🗝️ **[Kral von Razorfen](https://www.wowhead.com/forever/de/search?q=Kral%20von%20Razorfen)** zum ersten Mal abgeschlossen",
-          "🤝 **Wohlwollend** bei Donnerfels",
-          "🤝 **Wohlwollend** bei Unterstadt"
-        ],
-        "snap": {
-          "class": "Shaman",
-          "level": 33
-        }
-      },
-      "eu:efrye-frostmage": {
-        "c": {
-          "name": "Efrye",
-          "rank_name": "Gildenmitglied",
-          "region": "eu",
-          "surname": "Frostmage"
-        },
-        "lines": [
-          "🔵 Erstes blaues Item: **[Kristallene Manschetten](https://www.wowhead.com/forever/de/item=14148)** (Wrist)"
-        ],
-        "snap": {
-          "class": "Mage",
-          "level": 14
-        }
-      },
-      "eu:ellena-lederriemen": {
-        "c": {
-          "name": "Ellena",
-          "region": "eu",
-          "surname": "Lederriemen"
-        },
-        "lines": [
-          "📜 Neuer Beruf: **Alchemie**",
-          "🎖️ [Erkundet Steinkrallengebirge](https://www.wowhead.com/forever/de/achievement=847)",
-          "🎖️ [Novice Druid](https://www.wowhead.com/forever/de/achievement=61502)",
-          "🎖️ [Novice Mage](https://www.wowhead.com/forever/de/achievement=61994)",
-          "🎖️ [Journeyman Enchanter](https://www.wowhead.com/forever/de/achievement=62018)"
-        ],
-        "snap": {
-          "class": "Paladin",
-          "level": 20
-        }
-      },
-      "eu:gnom-brecher": {
-        "c": {
-          "name": "Gnom",
-          "region": "eu",
-          "surname": "Brecher"
-        },
-        "lines": [
-          "🗝️ **[Kral von Razorfen](https://www.wowhead.com/forever/de/search?q=Kral%20von%20Razorfen)** zum ersten Mal abgeschlossen",
-          "🎖️ [Erkundet Steinkrallengebirge](https://www.wowhead.com/forever/de/achievement=847)"
-        ],
-        "snap": {
-          "class": "Paladin",
-          "level": 31
-        }
-      },
-      "eu:kamah-suhtrah": {
-        "c": {
-          "name": "Kamah",
-          "region": "eu",
-          "surname": "Suhtrah"
-        },
-        "lines": [
-          "🛠️ **Schmiedekunst** auf 150",
-          "🛠️ **Bergbau** auf 150",
-          "🎖️ [Journeyman Blacksmith](https://www.wowhead.com/forever/de/achievement=62015)"
-        ],
-        "snap": {
-          "class": "Paladin",
-          "level": 36
-        }
-      },
-      "eu:kellki-h%C3%B6llenhorst": {
-        "c": {
-          "name": "Kellki",
-          "region": "eu",
-          "surname": "Höllenhorst"
-        },
-        "lines": [
-          "🤝 **Wohlwollend** bei Ratchet",
-          "🛠️ **Kochkunst** auf 300"
-        ],
-        "snap": {
-          "class": "Warlock",
-          "level": 56
-        }
-      },
-      "eu:krakmor-ci%C3%B3rdan": {
-        "c": {
-          "name": "Krakmor",
-          "region": "eu",
-          "surname": "Ciórdan"
-        },
-        "lines": [
-          "🎖️ [Experienced Shaman](https://www.wowhead.com/forever/de/achievement=62007)",
-          "🎖️ [Expert Leatherworker](https://www.wowhead.com/forever/de/achievement=62025)"
-        ],
-        "snap": {
-          "class": "Druid",
-          "level": 60
-        }
-      },
-      "eu:mosho-mosho": {
-        "c": {
-          "name": "Mosho",
-          "region": "eu",
-          "surname": "Mosho"
-        },
-        "lines": [
-          "🗝️ **[Versunkener Tempel](https://www.wowhead.com/forever/de/search?q=Versunkener%20Tempel)** zum ersten Mal abgeschlossen"
-        ],
-        "snap": {
-          "class": "Warrior",
-          "level": 51
-        }
-      },
-      "eu:pfeil-gail": {
-        "c": {
-          "name": "Pfeil",
-          "rank_name": "Gildenmitglied",
-          "region": "eu",
-          "surname": "Gail"
-        },
-        "lines": [
-          "🎖️ [Expert Alchemist](https://www.wowhead.com/forever/de/achievement=62013)"
-        ],
-        "snap": {
-          "class": "Hunter",
-          "level": 25
-        }
-      },
-      "eu:pippilotta-viktualiah": {
-        "c": {
-          "name": "Pippilotta",
-          "region": "eu",
-          "surname": "Viktualiah"
-        },
-        "lines": [
-          "🛠️ **Kürschnerei** auf 150"
-        ],
-        "snap": {
-          "class": "Shaman",
-          "level": 23
-        }
-      },
-      "us:aeri-moonglow": {
-        "c": {
-          "name": "aeri",
-          "region": "us",
-          "surname": "moonglow"
-        },
-        "lines": [
-          "🗝️ **[Uldaman](https://www.wowhead.com/forever/de/search?q=Uldaman)** zum ersten Mal abgeschlossen",
-          "🎖️ [Experienced Druid](https://www.wowhead.com/forever/de/achievement=61503)"
-        ],
-        "snap": {
-          "class": "Druid",
-          "level": 45
-        }
-      },
-      "us:pwanage-ownage": {
-        "c": {
-          "name": "pwanage",
-          "region": "us",
-          "surname": "ownage"
-        },
-        "lines": [
-          "🗝️ **[Uldaman](https://www.wowhead.com/forever/de/search?q=Uldaman)** zum ersten Mal abgeschlossen"
-        ],
-        "snap": {
-          "class": "Druid",
-          "level": 44
-        }
-      },
-      "us:steel-appeal": {
-        "c": {
-          "name": "steel",
-          "region": "us",
-          "surname": "appeal"
-        },
-        "lines": [
-          "🎖️ [Journeyman Tailor](https://www.wowhead.com/forever/de/achievement=62028)"
-        ],
-        "snap": {
-          "class": "Warrior",
-          "level": 46
-        }
-      },
-      "us:whizz-aard": {
-        "c": {
-          "name": "whizz",
-          "region": "us",
-          "surname": "aard"
-        },
-        "lines": [
-          "Neues Reittier: **[Schecke](https://www.wowhead.com/forever/de/search?q=Schecke)**"
-        ],
-        "snap": {
-          "class": "Mage",
-          "level": 44
-        }
-      }
-    },
-    "last": "2026-12-09"
+    "items": {},
+    "last": "2026-12-10"
   },
   "de_names": {
     "Abomination Bones": "Monstrositätenknochen",
@@ -55823,7 +55526,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1796932519,
+  "saved_at": 1796933860,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
