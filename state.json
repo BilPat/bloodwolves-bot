@@ -14147,11 +14147,11 @@
       },
       "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6947/42/91759402-avatar.jpg",
       "best_item": {
-        "id": 14096,
+        "id": 14148,
         "ilvl": null,
-        "name": "Native Vest of Intellect",
-        "quality": "UNCOMMON",
-        "slot": "Chest"
+        "name": "Crystalline Cuffs",
+        "quality": "RARE",
+        "slot": "Wrist"
       },
       "boss_kills": {
         "15027": {
@@ -14163,10 +14163,15 @@
       "class": "Mage",
       "dungeons": {},
       "first_seen": 1795051505,
-      "gear": {},
+      "gear": {
+        "14148": {
+          "name": "Crystalline Cuffs",
+          "quality": "RARE"
+        }
+      },
       "ilvl": 3,
       "last_explored": "Hillsbrad Foothills",
-      "last_login": 1796853001000,
+      "last_login": 1796919767000,
       "level": 14,
       "level_at": {
         "10": 1795051505,
@@ -25082,7 +25087,7 @@
       },
       "ilvl": null,
       "last_explored": "Felwood",
-      "last_login": 1796912473000,
+      "last_login": 1796920296000,
       "level": 57,
       "level_at": {
         "50": 1796649522,
@@ -26011,6 +26016,11 @@
           "raw": 1090,
           "tier": 3
         },
+        "Barkskin Burrow": {
+          "name": "Hostile",
+          "raw": -3110,
+          "tier": 1
+        },
         "Bloodsail Buccaneers": {
           "name": "Hated",
           "raw": -20625,
@@ -26105,19 +26115,19 @@
       "spec": "Affliction",
       "stats": {
         "critters": 35,
-        "deaths": 89,
-        "drinks": 468,
+        "deaths": 90,
+        "drinks": 472,
         "flights": 203,
-        "food": 375,
+        "food": 381,
         "health_potions": 106,
         "hearths": 69,
         "honorable_kills": 1,
-        "killing_blows": 7438,
+        "killing_blows": 7473,
         "mana_potions": 56,
-        "mobs": 10161,
-        "quests": 794
+        "mobs": 10194,
+        "quests": 798
       },
-      "xp": 7155
+      "xp": 34333
     },
     "eu:keta-f%C3%A4se": {
       "achievements": {
@@ -50874,6 +50884,21 @@
           "level": 32
         }
       },
+      "eu:efrye-frostmage": {
+        "c": {
+          "name": "Efrye",
+          "rank_name": "Gildenmitglied",
+          "region": "eu",
+          "surname": "Frostmage"
+        },
+        "lines": [
+          "🔵 Erstes blaues Item: **[Kristallene Manschetten](https://www.wowhead.com/forever/de/item=14148)** (Wrist)"
+        ],
+        "snap": {
+          "class": "Mage",
+          "level": 14
+        }
+      },
       "eu:gnom-brecher": {
         "c": {
           "name": "Gnom",
@@ -51916,6 +51941,7 @@
     "Fel Domination": "Teufelsbeherrschung",
     "Fel Vitality": "Teuflische Vitalität",
     "Felbough Arm": "Teufelsastwaffe",
+    "Felflick's Fire Flicker": "Felflicks Feuerflackern",
     "Feline Mantle": "Felinen-Mantel",
     "Female": "Weiblich",
     "Fen Ring of the Beast": "Moorring der Bestie",
@@ -55597,7 +55623,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1796919551,
+  "saved_at": 1796920400,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
