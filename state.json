@@ -48065,9 +48065,9 @@
       },
       "avatar": "https://render.worldofwarcraft.com/forever-us/character/6925/49/20858161-avatar.jpg",
       "best_item": {
-        "id": 275002,
+        "id": 7720,
         "ilvl": null,
-        "name": "War Handler's Gaze",
+        "name": "Whitemane's Chapeau",
         "quality": "RARE",
         "slot": "Head"
       },
@@ -48111,6 +48111,11 @@
           "boss": "Amnennar the Coldbringer",
           "count": 1,
           "instance": "Razorfen Downs"
+        },
+        "6142": {
+          "boss": "Archaedas",
+          "count": 1,
+          "instance": "Uldaman"
         },
         "63570": {
           "boss": "Edwin VanCleef",
@@ -48214,6 +48219,14 @@
           "name": "War Handler's Gaze",
           "quality": "RARE"
         },
+        "279850": {
+          "name": "Curio-Adorned Necklace",
+          "quality": "RARE"
+        },
+        "279853": {
+          "name": "Stick No Rock",
+          "quality": "RARE"
+        },
         "279878": {
           "name": "Apprentice Sorcerer's Slacks",
           "quality": "RARE"
@@ -48253,7 +48266,7 @@
       },
       "ilvl": 28,
       "last_explored": "Arathi Highlands",
-      "last_login": 1796772395000,
+      "last_login": 1796873964000,
       "level": 44,
       "level_at": {
         "26": 1794965196,
@@ -48280,7 +48293,7 @@
         "Cooking": 206,
         "First Aid": 236,
         "Fishing": 115,
-        "Herbalism": 273
+        "Herbalism": 274
       },
       "race": "Night Elf",
       "raids": {},
@@ -48667,6 +48680,10 @@
             "name": "Healing Potion"
           },
           {
+            "id": 55742,
+            "name": "Leather Tourniquet"
+          },
+          {
             "id": 55743,
             "name": "Woolen Tourniquet"
           },
@@ -48737,7 +48754,7 @@
         },
         "Darnassus": {
           "name": "Honored",
-          "raw": 17862,
+          "raw": 18050,
           "tier": 5
         },
         "Everlook": {
@@ -48757,12 +48774,12 @@
         },
         "Gnomeregan Exiles": {
           "name": "Honored",
-          "raw": 9351,
+          "raw": 9538,
           "tier": 5
         },
         "Ironforge": {
           "name": "Honored",
-          "raw": 9300,
+          "raw": 10050,
           "tier": 5
         },
         "Kirin Tor": {
@@ -48787,26 +48804,26 @@
         },
         "Stormwind": {
           "name": "Honored",
-          "raw": 14357,
+          "raw": 14545,
           "tier": 5
         }
       },
-      "spec": "Feral Combat",
+      "spec": "Restoration",
       "stats": {
         "critters": 143,
         "deaths": 70,
-        "drinks": 197,
-        "flights": 111,
+        "drinks": 198,
+        "flights": 113,
         "food": 105,
         "health_potions": 95,
-        "hearths": 47,
+        "hearths": 49,
         "honorable_kills": 5,
-        "killing_blows": 1966,
+        "killing_blows": 1992,
         "mana_potions": 80,
-        "mobs": 6680,
-        "quests": 480
+        "mobs": 6987,
+        "quests": 490
       },
-      "xp": 44498
+      "xp": 104054
     },
     "us:steel-appeal": {
       "achievements": {
@@ -50844,6 +50861,20 @@
         "snap": {
           "class": "Shaman",
           "level": 23
+        }
+      },
+      "us:pwanage-ownage": {
+        "c": {
+          "name": "pwanage",
+          "region": "us",
+          "surname": "ownage"
+        },
+        "lines": [
+          "🗝️ **[Uldaman](https://www.wowhead.com/forever/de/search?q=Uldaman)** zum ersten Mal abgeschlossen"
+        ],
+        "snap": {
+          "class": "Druid",
+          "level": 44
         }
       }
     },
@@ -55433,7 +55464,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1796873030,
+  "saved_at": 1796874505,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
