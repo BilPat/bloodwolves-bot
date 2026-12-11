@@ -10880,7 +10880,7 @@
         "62015": "Journeyman Blacksmith",
         "750": "Explore The Barrens"
       },
-      "avatar": "https://render.worldofwarcraft.com/forever-eu/character/148/12731796-avatar.jpg",
+      "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6937/148/12731796-avatar.jpg",
       "best_item": {
         "id": 250528,
         "ilvl": null,
@@ -10889,11 +10889,6 @@
         "slot": "Head"
       },
       "boss_kills": {
-        "15027": {
-          "boss": "Bazzalan",
-          "count": 1,
-          "instance": "Ragefire Chasm"
-        },
         "15028": {
           "boss": "Mutanus the Devourer",
           "count": 2,
@@ -10920,6 +10915,10 @@
           "name": "Veteran's Silvered Chain Helm",
           "quality": "RARE"
         },
+        "284383": {
+          "name": "Faerie Dragon's Skin",
+          "quality": "RARE"
+        },
         "6459": {
           "name": "Savage Trodders",
           "quality": "RARE"
@@ -10927,7 +10926,7 @@
       },
       "ilvl": null,
       "last_explored": "The Barrens",
-      "last_login": 1796839470000,
+      "last_login": 1797027815000,
       "level": 27,
       "level_at": {
         "24": 1795983333,
@@ -11361,17 +11360,17 @@
       },
       "spec": "Protection",
       "stats": {
-        "critters": 58,
-        "deaths": 29,
-        "flights": 73,
-        "food": 32,
-        "health_potions": 15,
-        "hearths": 47,
-        "killing_blows": 3352,
-        "mobs": 5467,
+        "critters": 59,
+        "deaths": 30,
+        "flights": 77,
+        "food": 33,
+        "health_potions": 16,
+        "hearths": 48,
+        "killing_blows": 3427,
+        "mobs": 5598,
         "quests": 214
       },
-      "xp": 16544
+      "xp": 29657
     },
     "eu:devastator-vane": {
       "achievements": {
@@ -44614,6 +44613,7 @@
     },
     "eu:thorandir-unberogen": {
       "achievements": {
+        "61502": "Novice Druid",
         "61997": "Novice Paladin",
         "62006": "Novice Shaman",
         "728": "Explore Durotar",
@@ -44635,7 +44635,7 @@
       "gear": {},
       "ilvl": null,
       "last_explored": "Mulgore",
-      "last_login": 1796680086000,
+      "last_login": 1797028009000,
       "level": 27,
       "level_at": {
         "26": 1796252188,
@@ -44761,12 +44761,12 @@
         "critters": 2,
         "deaths": 24,
         "drinks": 8,
-        "flights": 28,
+        "flights": 29,
         "food": 2,
         "hearths": 6,
         "killing_blows": 1844,
         "mana_potions": 2,
-        "mobs": 2240,
+        "mobs": 2242,
         "quests": 222
       },
       "xp": 24622
@@ -47616,7 +47616,7 @@
       },
       "ilvl": 31,
       "last_explored": "Badlands",
-      "last_login": 1797025392000,
+      "last_login": 1797027484000,
       "level": 46,
       "level_at": {
         "29": 1795218860,
@@ -47731,7 +47731,7 @@
         },
         "Booty Bay": {
           "name": "Neutral",
-          "raw": 1978,
+          "raw": 2118,
           "tier": 3
         },
         "Brotherhood of the Horse": {
@@ -47751,12 +47751,12 @@
         },
         "Everlook": {
           "name": "Neutral",
-          "raw": 1828,
+          "raw": 1968,
           "tier": 3
         },
         "Gadgetzan": {
           "name": "Neutral",
-          "raw": 1928,
+          "raw": 2068,
           "tier": 3
         },
         "Gelkis Clan Centaur": {
@@ -47796,12 +47796,12 @@
         },
         "Powderfuse": {
           "name": "Neutral",
-          "raw": 2630,
+          "raw": 2910,
           "tier": 3
         },
         "Ratchet": {
           "name": "Neutral",
-          "raw": 1903,
+          "raw": 2043,
           "tier": 3
         },
         "Stormwind": {
@@ -47820,17 +47820,17 @@
         "critters": 58,
         "deaths": 84,
         "drinks": 32,
-        "flights": 107,
+        "flights": 109,
         "food": 55,
         "health_potions": 56,
         "hearths": 55,
         "honorable_kills": 3,
-        "killing_blows": 3944,
+        "killing_blows": 3946,
         "mana_potions": 5,
-        "mobs": 6925,
-        "quests": 539
+        "mobs": 6927,
+        "quests": 541
       },
-      "xp": 56329
+      "xp": 65102
     },
     "us:devil-latterday": {
       "achievements": {
@@ -51270,6 +51270,20 @@
           "class": "Shaman",
           "level": 33
         }
+      },
+      "eu:thorandir-unberogen": {
+        "c": {
+          "name": "Thorandir",
+          "region": "eu",
+          "surname": "Unberogen"
+        },
+        "lines": [
+          "🎖️ [Novice Druid](https://www.wowhead.com/forever/de/achievement=61502)"
+        ],
+        "snap": {
+          "class": "Paladin",
+          "level": 27
+        }
       }
     },
     "last": "2026-12-11"
@@ -52786,6 +52800,7 @@
     "Lacerate": "Aufschlitzen",
     "Lagrave's Seal": "Lagraves Siegel",
     "Lambent Scale Boots": "Züngelnde Schuppenstiefel",
+    "Lambent Scale Bracers": "Züngelnde Schuppenarmschienen",
     "Laminated Recurve Bow": "Laminierter Doppelbogen",
     "Lancer Boots": "Lanzer-Stiefel",
     "Laquered Wooden Plate Legplates": "Versiegelte Holzplattenbeinschienen",
@@ -55903,7 +55918,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1797027505,
+  "saved_at": 1797028191,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
