@@ -13095,6 +13095,7 @@
         "62028": "Journeyman Tailor",
         "62029": "Expert Tailor",
         "62030": "Artisan Tailor",
+        "728": "Explore Durotar",
         "768": "Explore Tirisfal Glades",
         "772": "Explore Hillsbrad Foothills"
       },
@@ -13208,8 +13209,8 @@
         }
       },
       "ilvl": 25,
-      "last_explored": "Hillsbrad Foothills",
-      "last_login": 1796952186000,
+      "last_explored": "Durotar",
+      "last_login": 1796986373000,
       "level": 35,
       "level_at": {
         "22": 1794866470,
@@ -13557,12 +13558,20 @@
             "name": "Black Mageweave Shoulders"
           },
           {
+            "id": 6606,
+            "name": "Lavender Mageweave Shirt"
+          },
+          {
             "id": 6608,
             "name": "Simple Black Dress"
           },
           {
             "id": 6609,
             "name": "Red Mageweave Shoulders"
+          },
+          {
+            "id": 6611,
+            "name": "Pink Mageweave Shirt"
           },
           {
             "id": 55423,
@@ -14134,14 +14143,9 @@
           "raw": 2022,
           "tier": 3
         },
-        "Darkmoon Faire": {
-          "name": "Neutral",
-          "raw": 0,
-          "tier": 3
-        },
         "Darkspear Trolls": {
           "name": "Friendly",
-          "raw": 5662,
+          "raw": 8670,
           "tier": 4
         },
         "Durotar Supply and Logistics": {
@@ -14165,9 +14169,9 @@
           "tier": 3
         },
         "Orgrimmar": {
-          "name": "Friendly",
-          "raw": 7031,
-          "tier": 4
+          "name": "Honored",
+          "raw": 10301,
+          "tier": 5
         },
         "Powderfuse": {
           "name": "Neutral",
@@ -14181,12 +14185,12 @@
         },
         "Thunder Bluff": {
           "name": "Friendly",
-          "raw": 4726,
+          "raw": 4763,
           "tier": 4
         },
         "Undercity": {
           "name": "Honored",
-          "raw": 13558,
+          "raw": 13596,
           "tier": 5
         }
       },
@@ -14198,13 +14202,13 @@
         "flights": 228,
         "food": 270,
         "health_potions": 16,
-        "hearths": 150,
-        "killing_blows": 1887,
+        "hearths": 151,
+        "killing_blows": 2057,
         "mana_potions": 69,
-        "mobs": 4603,
-        "quests": 266
+        "mobs": 4786,
+        "quests": 302
       },
-      "xp": 36056
+      "xp": 46190
     },
     "eu:efrye-frostmage": {
       "achievements": {
@@ -14215,6 +14219,7 @@
         "62028": "Journeyman Tailor",
         "62029": "Expert Tailor",
         "62030": "Artisan Tailor",
+        "728": "Explore Durotar",
         "768": "Explore Tirisfal Glades",
         "772": "Explore Hillsbrad Foothills"
       },
@@ -14237,8 +14242,8 @@
         }
       },
       "ilvl": 3,
-      "last_explored": "Hillsbrad Foothills",
-      "last_login": 1796949342000,
+      "last_explored": "Durotar",
+      "last_login": 1796986388000,
       "level": 16,
       "level_at": {
         "10": 1795051505,
@@ -16326,11 +16331,6 @@
           "count": 2,
           "instance": "Zul'Farrak"
         },
-        "15027": {
-          "boss": "Bazzalan",
-          "count": 1,
-          "instance": "Ragefire Chasm"
-        },
         "15028": {
           "boss": "Mutanus the Devourer",
           "count": 1,
@@ -16509,7 +16509,7 @@
       },
       "ilvl": 32,
       "last_explored": "Tirisfal Glades",
-      "last_login": 1796673426000,
+      "last_login": 1796986137000,
       "level": 47,
       "level_at": {
         "28": 1794866470,
@@ -16537,7 +16537,7 @@
         "Cooking": 279,
         "Enchanting": 265,
         "Fishing": 225,
-        "Tailoring": 237
+        "Tailoring": 238
       },
       "race": "Undead",
       "raids": {},
@@ -17269,7 +17269,7 @@
         "critters": 108,
         "deaths": 30,
         "drinks": 1121,
-        "flights": 89,
+        "flights": 90,
         "food": 412,
         "health_potions": 47,
         "hearths": 34,
@@ -51074,6 +51074,22 @@
           "level": 60
         }
       },
+      "eu:efrye-frostheal": {
+        "c": {
+          "name": "Efrye",
+          "rank_name": "Gildenmitglied",
+          "region": "eu",
+          "surname": "Frostheal"
+        },
+        "lines": [
+          "🤝 **Wohlwollend** bei Orgrimmar",
+          "🎖️ [Erkundet Durotar](https://www.wowhead.com/forever/de/achievement=728)"
+        ],
+        "snap": {
+          "class": "Priest",
+          "level": 35
+        }
+      },
       "eu:efrye-frostmage": {
         "c": {
           "name": "Efrye",
@@ -51082,7 +51098,8 @@
           "surname": "Frostmage"
         },
         "lines": [
-          "🤝 **Wohlwollend** bei Unterstadt"
+          "🤝 **Wohlwollend** bei Unterstadt",
+          "🎖️ [Erkundet Durotar](https://www.wowhead.com/forever/de/achievement=728)"
         ],
         "snap": {
           "class": "Mage",
@@ -55794,7 +55811,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1796985868,
+  "saved_at": 1796986552,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
