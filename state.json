@@ -21115,7 +21115,7 @@
       },
       "ilvl": null,
       "last_explored": "Moonglade",
-      "last_login": 1796985268000,
+      "last_login": 1796987078000,
       "level": 54,
       "level_at": {
         "52": 1796577188,
@@ -21559,7 +21559,7 @@
         },
         "Frostwolf Clan": {
           "name": "Revered",
-          "raw": 22715,
+          "raw": 23658,
           "tier": 6
         },
         "Gadgetzan": {
@@ -21616,19 +21616,19 @@
       "spec": "Retribution",
       "stats": {
         "critters": 57,
-        "deaths": 140,
+        "deaths": 143,
         "drinks": 242,
         "flights": 192,
         "food": 160,
         "health_potions": 68,
         "hearths": 48,
-        "honorable_kills": 673,
+        "honorable_kills": 691,
         "killing_blows": 5987,
         "mana_potions": 32,
-        "mobs": 10715,
+        "mobs": 10732,
         "quests": 681
       },
-      "xp": 78188
+      "xp": 78430
     },
     "eu:howard-wolowitzard": {
       "achievements": {
@@ -30879,8 +30879,10 @@
     "eu:lethian-helvegen": {
       "achievements": {
         "61989": "Novice Hunter",
+        "61994": "Novice Mage",
         "62009": "Novice Warlock",
         "62021": "Journeyman Engineer",
+        "62024": "Journeyman Leatherworker",
         "62031": "Novice Spelunker",
         "728": "Explore Durotar",
         "769": "Explore Silverpine Forest",
@@ -30905,11 +30907,6 @@
           "boss": "Scarlet Commander Mograine",
           "count": 1,
           "instance": "Scarlet Monastery"
-        },
-        "15027": {
-          "boss": "Bazzalan",
-          "count": 1,
-          "instance": "Ragefire Chasm"
         },
         "6137": {
           "boss": "Aku'mai",
@@ -30994,20 +30991,21 @@
       },
       "ilvl": null,
       "last_explored": "Thousand Needles",
-      "last_login": 1796840360000,
-      "level": 42,
+      "last_login": 1796986811000,
+      "level": 43,
       "level_at": {
         "39": 1796080490,
         "40": 1796134828,
         "41": 1796140604,
-        "42": 1796203379
+        "42": 1796203379,
+        "43": 1796987899
       },
       "professions": {
         "Cooking": 50,
         "Engineering": 198,
         "First Aid": 213,
         "Fishing": 64,
-        "Mining": 184
+        "Mining": 186
       },
       "race": "Undead",
       "raids": {},
@@ -31417,19 +31415,19 @@
       },
       "spec": "Demonology",
       "stats": {
-        "critters": 39,
-        "deaths": 33,
-        "drinks": 109,
+        "critters": 40,
+        "deaths": 37,
+        "drinks": 113,
         "flights": 96,
-        "food": 61,
-        "health_potions": 39,
+        "food": 63,
+        "health_potions": 40,
         "hearths": 26,
         "honorable_kills": 1,
-        "killing_blows": 3109,
-        "mobs": 4712,
-        "quests": 442
+        "killing_blows": 3149,
+        "mobs": 4801,
+        "quests": 446
       },
-      "xp": 64655
+      "xp": 497
     },
     "eu:liquider-nasenb%C3%A4r": {
       "achievements": {
@@ -51134,6 +51132,21 @@
           "level": 60
         }
       },
+      "eu:lethian-helvegen": {
+        "c": {
+          "name": "Lethian",
+          "region": "eu",
+          "surname": "Helvegen"
+        },
+        "lines": [
+          "🎖️ [Novice Mage](https://www.wowhead.com/forever/de/achievement=61994)",
+          "🎖️ [Journeyman Leatherworker](https://www.wowhead.com/forever/de/achievement=62024)"
+        ],
+        "snap": {
+          "class": "Warlock",
+          "level": 43
+        }
+      },
       "eu:mosho-mosho": {
         "c": {
           "name": "Mosho",
@@ -55811,7 +55824,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1796986552,
+  "saved_at": 1796987901,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
