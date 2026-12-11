@@ -12271,6 +12271,7 @@
     },
     "eu:dokhan-eisenfaust": {
       "achievements": {
+        "61499": "Novice Warrior",
         "728": "Explore Durotar",
         "736": "Explore Mulgore",
         "855": "Explore Moonglade"
@@ -12288,11 +12289,6 @@
           "boss": "Archmage Arugal",
           "count": 1,
           "instance": "Shadowfang Keep"
-        },
-        "15027": {
-          "boss": "Bazzalan",
-          "count": 2,
-          "instance": "Ragefire Chasm"
         },
         "15028": {
           "boss": "Mutanus the Devourer",
@@ -12319,6 +12315,10 @@
         },
         "250514": {
           "name": "Guard's Chain Belt",
+          "quality": "RARE"
+        },
+        "250525": {
+          "name": "Protector's Silvered Chain Leggings",
           "quality": "RARE"
         },
         "250530": {
@@ -12372,22 +12372,23 @@
       },
       "ilvl": null,
       "last_explored": "Durotar",
-      "last_login": 1796856908000,
-      "level": 24,
+      "last_login": 1797029507000,
+      "level": 25,
       "level_at": {
         "17": 1796577188,
         "18": 1796581007,
         "19": 1796589594,
         "20": 1796603891,
         "22": 1796772417,
-        "24": 1796856972
+        "24": 1796856972,
+        "25": 1797029748
       },
       "professions": {
-        "Blacksmithing": 122,
+        "Blacksmithing": 126,
         "Cooking": 73,
         "First Aid": 97,
         "Fishing": 1,
-        "Mining": 121
+        "Mining": 124
       },
       "race": "Orc",
       "raids": {},
@@ -12618,6 +12619,10 @@
             "name": "Guard's Chain Belt"
           },
           {
+            "id": 54737,
+            "name": "Protector's Silvered Chain Leggings"
+          },
+          {
             "id": 54742,
             "name": "Protector's Silvered Chain Helm"
           },
@@ -12737,19 +12742,14 @@
           "raw": 1878,
           "tier": 3
         },
-        "Darkspear Raiders": {
-          "name": "Neutral",
-          "raw": 0,
-          "tier": 3
-        },
         "Darkspear Trolls": {
           "name": "Friendly",
-          "raw": 8640,
+          "raw": 8927,
           "tier": 4
         },
         "Durotar Supply and Logistics": {
           "name": "Neutral",
-          "raw": 2000,
+          "raw": 2175,
           "tier": 3
         },
         "Everlook": {
@@ -12764,7 +12764,7 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 12241,
+          "raw": 12847,
           "tier": 5
         },
         "Powderfuse": {
@@ -12779,12 +12779,12 @@
         },
         "Thunder Bluff": {
           "name": "Friendly",
-          "raw": 4985,
+          "raw": 5366,
           "tier": 4
         },
         "Undercity": {
           "name": "Neutral",
-          "raw": 2463,
+          "raw": 2676,
           "tier": 3
         }
       },
@@ -12792,15 +12792,15 @@
       "stats": {
         "critters": 29,
         "deaths": 3,
-        "flights": 20,
+        "flights": 25,
         "food": 19,
-        "health_potions": 21,
-        "hearths": 15,
-        "killing_blows": 1129,
-        "mobs": 1839,
-        "quests": 145
+        "health_potions": 22,
+        "hearths": 18,
+        "killing_blows": 1217,
+        "mobs": 1937,
+        "quests": 156
       },
-      "xp": 3665
+      "xp": 5404
     },
     "eu:dumdidirm-derbins": {
       "achievements": {
@@ -51293,6 +51293,20 @@
           "level": 33
         }
       },
+      "eu:dokhan-eisenfaust": {
+        "c": {
+          "name": "Dokhan",
+          "region": "eu",
+          "surname": "Eisenfaust"
+        },
+        "lines": [
+          "🎖️ [Novice Warrior](https://www.wowhead.com/forever/de/achievement=61499)"
+        ],
+        "snap": {
+          "class": "Warrior",
+          "level": 25
+        }
+      },
       "eu:thorandir-unberogen": {
         "c": {
           "name": "Thorandir",
@@ -55945,7 +55959,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1797028855,
+  "saved_at": 1797029750,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
