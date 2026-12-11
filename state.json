@@ -42149,6 +42149,7 @@
         "769": "Explore Silverpine Forest",
         "774": "Explore Searing Gorge",
         "846": "Explore Thousand Needles",
+        "847": "Explore Stonetalon Mountains",
         "854": "Explore Un'Goro Crater",
         "855": "Explore Moonglade"
       },
@@ -42175,11 +42176,6 @@
           "boss": "Chief Ukorz Sandscalp",
           "count": 1,
           "instance": "Zul'Farrak"
-        },
-        "15027": {
-          "boss": "Bazzalan",
-          "count": 1,
-          "instance": "Ragefire Chasm"
         },
         "15028": {
           "boss": "Mutanus the Devourer",
@@ -42271,8 +42267,8 @@
         }
       },
       "ilvl": null,
-      "last_explored": "Mount Hyjal",
-      "last_login": 1796854349000,
+      "last_explored": "Stonetalon Mountains",
+      "last_login": 1796968960000,
       "level": 60,
       "level_at": {
         "57": 1795968947,
@@ -51131,6 +51127,20 @@
           "level": 51
         }
       },
+      "eu:sloth-pride": {
+        "c": {
+          "name": "Sloth",
+          "region": "eu",
+          "surname": "Pride"
+        },
+        "lines": [
+          "🎖️ [Erkundet Steinkrallengebirge](https://www.wowhead.com/forever/de/achievement=847)"
+        ],
+        "snap": {
+          "class": "Paladin",
+          "level": 60
+        }
+      },
       "us:pwanage-ownage": {
         "c": {
           "name": "pwanage",
@@ -55777,7 +55787,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1796968652,
+  "saved_at": 1796970579,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
