@@ -6399,6 +6399,10 @@
           "name": "Frosty Blunderbuss",
           "quality": "RARE"
         },
+        "275001": {
+          "name": "Bloodied Gutslicer",
+          "quality": "RARE"
+        },
         "4253": {
           "name": "Toughened Leather Gloves",
           "quality": "RARE"
@@ -6434,8 +6438,8 @@
       },
       "ilvl": null,
       "last_explored": "Durotar",
-      "last_login": 1797004654000,
-      "level": 43,
+      "last_login": 1797028322000,
+      "level": 44,
       "level_at": {
         "21": 1795806742,
         "24": 1795818303,
@@ -6457,13 +6461,14 @@
         "40": 1796819131,
         "41": 1796921134,
         "42": 1796929026,
-        "43": 1797006033
+        "43": 1797006033,
+        "44": 1797028853
       },
       "professions": {
         "Cooking": 239,
         "Enchanting": 225,
         "First Aid": 150,
-        "Herbalism": 209
+        "Herbalism": 217
       },
       "race": "Orc",
       "raids": {},
@@ -6472,6 +6477,10 @@
           {
             "id": 8618,
             "name": "Roast Raptor"
+          },
+          {
+            "id": 12236,
+            "name": "Tender Wolf Steak"
           },
           {
             "id": 1875,
@@ -6516,6 +6525,10 @@
           {
             "id": 1545,
             "name": "Dry Pork Ribs"
+          },
+          {
+            "id": 3927,
+            "name": "Scorpid Surprise"
           },
           {
             "id": 11997,
@@ -6850,12 +6863,12 @@
         },
         "Bolder'ok Clan": {
           "name": "Neutral",
-          "raw": 1851,
+          "raw": 2361,
           "tier": 3
         },
         "Booty Bay": {
           "name": "Friendly",
-          "raw": 3478,
+          "raw": 4178,
           "tier": 4
         },
         "Darkmoon Faire": {
@@ -6879,14 +6892,14 @@
           "tier": 3
         },
         "Everlook": {
-          "name": "Neutral",
-          "raw": 2960,
-          "tier": 3
+          "name": "Friendly",
+          "raw": 3660,
+          "tier": 4
         },
         "Gadgetzan": {
-          "name": "Neutral",
-          "raw": 2960,
-          "tier": 3
+          "name": "Friendly",
+          "raw": 4305,
+          "tier": 4
         },
         "Orgrimmar": {
           "name": "Honored",
@@ -6895,12 +6908,12 @@
         },
         "Powderfuse": {
           "name": "Friendly",
-          "raw": 3845,
+          "raw": 4600,
           "tier": 4
         },
         "Ratchet": {
           "name": "Friendly",
-          "raw": 4118,
+          "raw": 4818,
           "tier": 4
         },
         "The Defilers": {
@@ -6927,19 +6940,19 @@
       "spec": "Marksmanship",
       "stats": {
         "critters": 94,
-        "deaths": 63,
-        "drinks": 434,
-        "flights": 58,
-        "food": 273,
+        "deaths": 66,
+        "drinks": 481,
+        "flights": 60,
+        "food": 293,
         "health_potions": 34,
-        "hearths": 23,
+        "hearths": 24,
         "honorable_kills": 498,
-        "killing_blows": 4300,
+        "killing_blows": 4470,
         "mana_potions": 13,
-        "mobs": 6377,
-        "quests": 365
+        "mobs": 6662,
+        "quests": 383
       },
-      "xp": 41017
+      "xp": 61289
     },
     "eu:blck-jck": {
       "achievements": {
@@ -21169,7 +21182,7 @@
       },
       "ilvl": null,
       "last_explored": "Moonglade",
-      "last_login": 1797000892000,
+      "last_login": 1797028159000,
       "level": 54,
       "level_at": {
         "52": 1796577188,
@@ -21180,7 +21193,7 @@
         "Blacksmithing": 210,
         "Cooking": 221,
         "First Aid": 243,
-        "Fishing": 190,
+        "Fishing": 202,
         "Mining": 259
       },
       "race": "Undead",
@@ -21593,7 +21606,7 @@
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 10388,
+          "raw": 10540,
           "tier": 5
         },
         "Durotar Supply and Logistics": {
@@ -21613,7 +21626,7 @@
         },
         "Frostwolf Clan": {
           "name": "Revered",
-          "raw": 26939,
+          "raw": 35600,
           "tier": 6
         },
         "Gadgetzan": {
@@ -21623,7 +21636,7 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 14012,
+          "raw": 14617,
           "tier": 5
         },
         "Powderfuse": {
@@ -21648,7 +21661,7 @@
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 9732,
+          "raw": 9883,
           "tier": 5
         },
         "Timbermaw Hold": {
@@ -21658,7 +21671,7 @@
         },
         "Undercity": {
           "name": "Revered",
-          "raw": 23922,
+          "raw": 24073,
           "tier": 6
         },
         "Warsong Outriders": {
@@ -21670,19 +21683,19 @@
       "spec": "Retribution",
       "stats": {
         "critters": 57,
-        "deaths": 145,
-        "drinks": 242,
-        "flights": 192,
+        "deaths": 151,
+        "drinks": 244,
+        "flights": 194,
         "food": 160,
         "health_potions": 69,
-        "hearths": 48,
-        "honorable_kills": 718,
-        "killing_blows": 6035,
+        "hearths": 49,
+        "honorable_kills": 827,
+        "killing_blows": 6200,
         "mana_potions": 32,
-        "mobs": 10816,
-        "quests": 681
+        "mobs": 11127,
+        "quests": 683
       },
-      "xp": 91782
+      "xp": 162005
     },
     "eu:howard-wolowitzard": {
       "achievements": {
@@ -25247,7 +25260,7 @@
       },
       "ilvl": null,
       "last_explored": "Felwood",
-      "last_login": 1797019923000,
+      "last_login": 1797028701000,
       "level": 57,
       "level_at": {
         "50": 1796649522,
@@ -25261,7 +25274,7 @@
         "Cooking": 300,
         "Enchanting": 250,
         "First Aid": 126,
-        "Fishing": 236,
+        "Fishing": 237,
         "Tailoring": 231
       },
       "race": "Undead",
@@ -26177,9 +26190,9 @@
           "tier": 3
         },
         "Barkskin Burrow": {
-          "name": "Unfriendly",
-          "raw": -2275,
-          "tier": 2
+          "name": "Neutral",
+          "raw": 1560,
+          "tier": 3
         },
         "Bloodsail Buccaneers": {
           "name": "Hated",
@@ -26276,18 +26289,18 @@
       "stats": {
         "critters": 35,
         "deaths": 91,
-        "drinks": 474,
-        "flights": 204,
-        "food": 383,
-        "health_potions": 106,
+        "drinks": 491,
+        "flights": 205,
+        "food": 391,
+        "health_potions": 108,
         "hearths": 71,
         "honorable_kills": 1,
-        "killing_blows": 7512,
-        "mana_potions": 57,
-        "mobs": 10232,
-        "quests": 803
+        "killing_blows": 7647,
+        "mana_potions": 60,
+        "mobs": 10360,
+        "quests": 812
       },
-      "xp": 71411
+      "xp": 147926
     },
     "eu:keta-f%C3%A4se": {
       "achievements": {
@@ -34159,11 +34172,6 @@
           "count": 1,
           "instance": "Shadowfang Keep"
         },
-        "15027": {
-          "boss": "Bazzalan",
-          "count": 2,
-          "instance": "Ragefire Chasm"
-        },
         "15028": {
           "boss": "Mutanus the Devourer",
           "count": 1,
@@ -34176,7 +34184,7 @@
         },
         "63571": {
           "boss": "Rath'mael",
-          "count": 1,
+          "count": 2,
           "instance": "Ruins of Lordaeron"
         }
       },
@@ -34239,12 +34247,16 @@
         "7133": {
           "name": "Brutal Hauberk",
           "quality": "RARE"
+        },
+        "7747": {
+          "name": "Vile Protector",
+          "quality": "RARE"
         }
       },
       "ilvl": 17,
       "last_explored": null,
-      "last_login": 1796513547000,
-      "level": 33,
+      "last_login": 1797028434000,
+      "level": 34,
       "level_at": {
         "20": 1794866470,
         "21": 1794938124,
@@ -34257,12 +34269,13 @@
         "29": 1795907657,
         "31": 1796330102,
         "32": 1796414129,
-        "33": 1796514049
+        "33": 1796514049,
+        "34": 1797028853
       },
       "professions": {
         "Blacksmithing": 90,
         "Cooking": 76,
-        "First Aid": 173,
+        "First Aid": 192,
         "Fishing": 6,
         "Mining": 122
       },
@@ -34479,6 +34492,10 @@
             "name": "Silk Bandage"
           },
           {
+            "id": 4415,
+            "name": "Heavy Silk Bandage"
+          },
+          {
             "id": 4417,
             "name": "Anti-Venom"
           },
@@ -34572,9 +34589,14 @@
           "raw": 2114,
           "tier": 3
         },
+        "Darkmoon Faire": {
+          "name": "Neutral",
+          "raw": 50,
+          "tier": 3
+        },
         "Darkspear Trolls": {
           "name": "Friendly",
-          "raw": 6016,
+          "raw": 6216,
           "tier": 4
         },
         "Earthen Ring": {
@@ -34594,7 +34616,7 @@
         },
         "Orgrimmar": {
           "name": "Friendly",
-          "raw": 7497,
+          "raw": 7897,
           "tier": 4
         },
         "Powderfuse": {
@@ -34609,28 +34631,28 @@
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 12217,
+          "raw": 12492,
           "tier": 5
         },
         "Undercity": {
           "name": "Friendly",
-          "raw": 5591,
+          "raw": 5791,
           "tier": 4
         }
       },
       "spec": "Protection",
       "stats": {
-        "critters": 44,
-        "deaths": 47,
-        "flights": 69,
-        "food": 54,
-        "health_potions": 63,
-        "hearths": 29,
-        "killing_blows": 1797,
-        "mobs": 3025,
-        "quests": 249
+        "critters": 48,
+        "deaths": 48,
+        "flights": 74,
+        "food": 57,
+        "health_potions": 64,
+        "hearths": 31,
+        "killing_blows": 1948,
+        "mobs": 3190,
+        "quests": 259
       },
-      "xp": 13
+      "xp": 3924
     },
     "eu:mosho-mosho": {
       "achievements": {
@@ -51357,6 +51379,7 @@
     "Apprentice Sorcerer's Slacks": "Beinkleider des Zauberlehrlings",
     "Apprentice's Shirt": "Lehrlingshemd",
     "Aquadynamic Fish Lens": "Aquadynamische Fischlinse",
+    "Aquamarine Ring of the Whale": "Aquamarinring des Wals",
     "Aquarius Belt": "Wassermann-Gürtel",
     "Arachnid Gloves of the Champion": "Arachnidenhandschuhe des Champions",
     "Arathi Armbands": "Armbänder der Arathi",
@@ -51601,6 +51624,7 @@
     "Bloodforged Bindings of the Champion": "Blutgeschmiedete Bindungen des Champions",
     "Bloodforged Shoulder Pads of Magic": "Blutgeschmiedete Schulterpolster der Magie",
     "Bloodied Chestwraps": "Blutige Brustwickel",
+    "Bloodied Gutslicer": "Blutiger Eingeweideschlitzer",
     "Bloodlust Bracelets": "Kampfrauscharmreifen",
     "Bloodmage Mantle": "Blutmagier-Mantel",
     "Bloodmaster's Ring": "Blutmeisterring",
@@ -51728,6 +51752,7 @@
     "Canvas Shoulderpads": "Segeltuchschulterpolster",
     "Cape of the Brotherhood": "Cape der Bruderschaft",
     "Captain Rackmore's Tiller": "Käpt'n Rackmores Pinne",
+    "Captain's Bracers of the Bandit": "Hauptmanns-Armschienen des Banditen",
     "Captain's Cloak of the Owl": "Hauptmanns-Umhang der Eule",
     "Carapace of Tuten'kash": "Knochenpanzer von Tuten'kash",
     "Careful Aim": "Sorgfältiges Zielen",
@@ -52747,6 +52772,7 @@
     "Ironspine's Eye": "Eisenrückenauge",
     "Ironspine's Ribcage": "Eisenrückenbrustkorb",
     "Irradiated Shield": "Bestrahlter Schild",
+    "Irresistible Scent": "Unwiderstehlicher Geruch",
     "Items disenchanted": "Entzauberte Gegenstände",
     "Ivory Band of the Tiger": "Elfenbeinband des Tigers",
     "Ivy Cuffs": "Efeu-Manschetten",
@@ -53419,6 +53445,7 @@
     "Scarlet Retribution": "Scharlachrote Vergeltung",
     "Scarlet Wristguards": "Scharlachroter Handgelenksschutz",
     "Scatter Shot": "Streuschuss",
+    "Scented Runewood Brooch": "Duftende Runenwaldbrosche",
     "Scepter of the Abandoned": "Szepter des Verlasseneren",
     "Scholarly Robes": "Gelehrtenroben",
     "Scorching Sash": "Versengerschärpe",
@@ -55918,7 +55945,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1797028191,
+  "saved_at": 1797028855,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
