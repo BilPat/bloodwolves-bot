@@ -11542,7 +11542,9 @@
         "61502": "Novice Druid",
         "61989": "Novice Hunter",
         "62006": "Novice Shaman",
+        "62021": "Journeyman Engineer",
         "62024": "Journeyman Leatherworker",
+        "62031": "Novice Spelunker",
         "728": "Explore Durotar",
         "750": "Explore The Barrens",
         "769": "Explore Silverpine Forest",
@@ -11566,11 +11568,6 @@
           "boss": "Archmage Arugal",
           "count": 1,
           "instance": "Shadowfang Keep"
-        },
-        "15027": {
-          "boss": "Bazzalan",
-          "count": 1,
-          "instance": "Ragefire Chasm"
         },
         "15028": {
           "boss": "Mutanus the Devourer",
@@ -11696,7 +11693,7 @@
       },
       "ilvl": null,
       "last_explored": "The Barrens",
-      "last_login": 1796927940000,
+      "last_login": 1797023973000,
       "level": 33,
       "level_at": {
         "23": 1796381696,
@@ -12170,7 +12167,7 @@
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 12556,
+          "raw": 12575,
           "tier": 5
         },
         "Durotar Supply and Logistics": {
@@ -12195,7 +12192,7 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 14820,
+          "raw": 14895,
           "tier": 5
         },
         "Powderfuse": {
@@ -12210,12 +12207,12 @@
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 9958,
+          "raw": 9977,
           "tier": 5
         },
         "Undercity": {
           "name": "Honored",
-          "raw": 9147,
+          "raw": 9166,
           "tier": 5
         }
       },
@@ -12230,9 +12227,9 @@
         "hearths": 28,
         "killing_blows": 2437,
         "mobs": 4203,
-        "quests": 320
+        "quests": 321
       },
-      "xp": 21651
+      "xp": 25359
     },
     "eu:dokhan-eisenfaust": {
       "achievements": {
@@ -31695,7 +31692,7 @@
       },
       "ilvl": 5,
       "last_explored": "Mount Hyjal",
-      "last_login": 1796939992000,
+      "last_login": 1797024241000,
       "level": 10,
       "level_at": {
         "10": 1795316059
@@ -51215,7 +51212,23 @@
     ]
   },
   "daily_digest": {
-    "items": {},
+    "items": {
+      "eu:doc-samedi": {
+        "c": {
+          "name": "Doc",
+          "region": "eu",
+          "surname": "Samedi"
+        },
+        "lines": [
+          "🎖️ [Journeyman Engineer](https://www.wowhead.com/forever/de/achievement=62021)",
+          "🎖️ [Novice Spelunker](https://www.wowhead.com/forever/de/achievement=62031)"
+        ],
+        "snap": {
+          "class": "Shaman",
+          "level": 33
+        }
+      }
+    },
     "last": "2026-12-11"
   },
   "de_names": {
@@ -55844,7 +55857,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1797023801,
+  "saved_at": 1797024452,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
