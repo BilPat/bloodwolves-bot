@@ -3827,11 +3827,6 @@
           "count": 1,
           "instance": "Zul'Farrak"
         },
-        "15027": {
-          "boss": "Bazzalan",
-          "count": 1,
-          "instance": "Ragefire Chasm"
-        },
         "15028": {
           "boss": "Mutanus the Devourer",
           "count": 2,
@@ -3943,7 +3938,7 @@
       },
       "ilvl": null,
       "last_explored": "Shen'dralas",
-      "last_login": 1796928492000,
+      "last_login": 1797009094000,
       "level": 48,
       "level_at": {
         "44": 1796577188,
@@ -3956,7 +3951,7 @@
         "First Aid": 270,
         "Fishing": 122,
         "Leatherworking": 198,
-        "Skinning": 282
+        "Skinning": 283
       },
       "race": "Orc",
       "raids": {},
@@ -4545,12 +4540,12 @@
         },
         "Gelkis Clan Centaur": {
           "name": "Friendly",
-          "raw": 3910,
+          "raw": 4050,
           "tier": 4
         },
         "Magram Clan Centaur": {
           "name": "Hated",
-          "raw": -7650,
+          "raw": -8350,
           "tier": 0
         },
         "Orgrimmar": {
@@ -4567,6 +4562,11 @@
           "name": "Friendly",
           "raw": 5404,
           "tier": 4
+        },
+        "Shen'dralar": {
+          "name": "Neutral",
+          "raw": 0,
+          "tier": 3
         },
         "Thunder Bluff": {
           "name": "Honored",
@@ -4587,19 +4587,19 @@
       "spec": "Enhancement",
       "stats": {
         "critters": 151,
-        "deaths": 34,
-        "drinks": 201,
+        "deaths": 37,
+        "drinks": 203,
         "flights": 120,
-        "food": 191,
-        "health_potions": 25,
+        "food": 193,
+        "health_potions": 26,
         "hearths": 18,
-        "honorable_kills": 50,
-        "killing_blows": 3929,
+        "honorable_kills": 52,
+        "killing_blows": 3994,
         "mana_potions": 3,
-        "mobs": 7085,
-        "quests": 544
+        "mobs": 7148,
+        "quests": 557
       },
-      "xp": 32071
+      "xp": 75860
     },
     "eu:barbariana-hunter": {
       "achievements": {
@@ -19056,6 +19056,7 @@
     "eu:garret-aschwind": {
       "achievements": {
         "61502": "Novice Druid",
+        "61503": "Experienced Druid",
         "61997": "Novice Paladin",
         "61998": "Experienced Paladin",
         "62012": "Journeyman Alchemist",
@@ -19093,11 +19094,6 @@
           "boss": "Chief Ukorz Sandscalp",
           "count": 1,
           "instance": "Zul'Farrak"
-        },
-        "15027": {
-          "boss": "Bazzalan",
-          "count": 1,
-          "instance": "Ragefire Chasm"
         },
         "15028": {
           "boss": "Mutanus the Devourer",
@@ -19145,6 +19141,10 @@
         },
         "13071": {
           "name": "Plated Fist of Hakoo",
+          "quality": "RARE"
+        },
+        "19159": {
+          "name": "Woven Ivy Necklace",
           "quality": "RARE"
         },
         "250497": {
@@ -19202,8 +19202,8 @@
       },
       "ilvl": 43,
       "last_explored": "Moonglade",
-      "last_login": 1796844894000,
-      "level": 49,
+      "last_login": 1797009171000,
+      "level": 50,
       "level_at": {
         "40": 1794866470,
         "41": 1795031689,
@@ -19214,7 +19214,8 @@
         "46": 1795344897,
         "47": 1795364128,
         "48": 1795378504,
-        "49": 1796476408
+        "49": 1796476408,
+        "50": 1797009430
       },
       "professions": {
         "Blacksmithing": 225,
@@ -19861,17 +19862,17 @@
         "critters": 107,
         "deaths": 12,
         "drinks": 131,
-        "flights": 90,
+        "flights": 91,
         "food": 123,
         "health_potions": 41,
         "hearths": 36,
         "honorable_kills": 2,
-        "killing_blows": 4503,
+        "killing_blows": 4505,
         "mana_potions": 4,
-        "mobs": 7310,
-        "quests": 607
+        "mobs": 7312,
+        "quests": 612
       },
-      "xp": 136967
+      "xp": 25517
     },
     "eu:gaul-jin": {
       "achievements": {},
@@ -51224,6 +51225,20 @@
           "level": 16
         }
       },
+      "eu:garret-aschwind": {
+        "c": {
+          "name": "Garret",
+          "region": "eu",
+          "surname": "Aschwind"
+        },
+        "lines": [
+          "🎖️ [Experienced Druid](https://www.wowhead.com/forever/de/achievement=61503)"
+        ],
+        "snap": {
+          "class": "Paladin",
+          "level": 50
+        }
+      },
       "eu:haxor-andersguat": {
         "c": {
           "name": "Haxor",
@@ -54333,7 +54348,8 @@
         "eu:h%C3%A4uptling-blutmacht",
         "eu:vlad-impalar",
         "eu:thalia-mondrabe",
-        "eu:alto-belli"
+        "eu:alto-belli",
+        "eu:garret-aschwind"
       ],
       "60": [
         "eu:krakmor-ci%C3%B3rdan",
@@ -54344,8 +54360,8 @@
     }
   },
   "group_board": {
-    "last": "2026-12-10",
-    "message_id": "1580634867824074803"
+    "last": "2026-12-11",
+    "message_id": "1580996891997376675"
   },
   "officer_board": {
     "message_ids": [
@@ -55981,7 +55997,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1797008236,
+  "saved_at": 1797009432,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
