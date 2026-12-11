@@ -50134,6 +50134,7 @@
       "achievements": {
         "61994": "Novice Mage",
         "62018": "Journeyman Enchanter",
+        "62019": "Expert Enchanter",
         "62028": "Journeyman Tailor",
         "62031": "Novice Spelunker",
         "62032": "Experienced Spelunker",
@@ -50236,6 +50237,10 @@
           "name": "Novice Ardent's Sash",
           "quality": "RARE"
         },
+        "254005": {
+          "name": "Fiery Slippers",
+          "quality": "RARE"
+        },
         "270036": {
           "name": "Magistrate's Pantaloons",
           "quality": "RARE"
@@ -50327,7 +50332,7 @@
       },
       "ilvl": 25,
       "last_explored": "Redridge Mountains",
-      "last_login": 1796954695000,
+      "last_login": 1796961611000,
       "level": 44,
       "level_at": {
         "28": 1794965196,
@@ -50349,7 +50354,7 @@
       },
       "professions": {
         "Cooking": 65,
-        "Enchanting": 223,
+        "Enchanting": 235,
         "First Aid": 80,
         "Tailoring": 150
       },
@@ -51138,6 +51143,21 @@
         "snap": {
           "class": "Druid",
           "level": 45
+        }
+      },
+      "us:whizz-aard": {
+        "c": {
+          "name": "whizz",
+          "region": "us",
+          "surname": "aard"
+        },
+        "lines": [
+          "🛠️ **Verzauberkunst** auf 225",
+          "🎖️ [Expert Enchanter](https://www.wowhead.com/forever/de/achievement=62019)"
+        ],
+        "snap": {
+          "class": "Mage",
+          "level": 44
         }
       }
     },
@@ -52097,6 +52117,7 @@
     "Field Plate Helmet of the Beast": "Feldplattenhelm der Bestie",
     "Field Plate Pauldrons of the Gorilla": "Feldplattenschulterstücke des Gorillas",
     "Fiery Blaze Enchantment": "Feuerverzauberung",
+    "Fiery Slippers": "Feurige Pantoffeln",
     "Fighter Broadsword of the Elder": "Kämpferbreitschwert des Ältesten",
     "Filigreed Shining Circlet": "Filigraner glänzender Reif",
     "Fine Leather Belt": "Feiner Ledergürtel",
@@ -55756,7 +55777,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1796961435,
+  "saved_at": 1796962945,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
