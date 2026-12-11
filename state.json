@@ -3878,6 +3878,11 @@
           "count": 3,
           "instance": "Uldaman"
         },
+        "6143": {
+          "boss": "Princess Theradras",
+          "count": 1,
+          "instance": "Maraudon"
+        },
         "63570": {
           "boss": "Edwin VanCleef",
           "count": 1,
@@ -3910,6 +3915,18 @@
       "gear": {
         "10330": {
           "name": "Scarlet Leggings",
+          "quality": "RARE"
+        },
+        "17713": {
+          "name": "Blackstone Ring",
+          "quality": "RARE"
+        },
+        "17728": {
+          "name": "Albino Crocscale Boots",
+          "quality": "RARE"
+        },
+        "17736": {
+          "name": "Rockgrip Gauntlets",
           "quality": "RARE"
         },
         "270032": {
@@ -3959,20 +3976,21 @@
       },
       "ilvl": null,
       "last_explored": "Shen'dralas",
-      "last_login": 1797009094000,
-      "level": 48,
+      "last_login": 1797025480000,
+      "level": 49,
       "level_at": {
         "44": 1796577188,
         "46": 1796586002,
         "47": 1796833296,
-        "48": 1796840457
+        "48": 1796840457,
+        "49": 1797026223
       },
       "professions": {
         "Cooking": 234,
         "First Aid": 270,
         "Fishing": 122,
         "Leatherworking": 198,
-        "Skinning": 283
+        "Skinning": 286
       },
       "race": "Orc",
       "raids": {},
@@ -4529,6 +4547,11 @@
           "raw": 4018,
           "tier": 4
         },
+        "Cenarion Circle": {
+          "name": "Neutral",
+          "raw": 0,
+          "tier": 3
+        },
         "Darkmoon Faire": {
           "name": "Neutral",
           "raw": 50,
@@ -4536,7 +4559,7 @@
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 14388,
+          "raw": 14413,
           "tier": 5
         },
         "Durotar Supply and Logistics": {
@@ -4571,7 +4594,7 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 18603,
+          "raw": 18628,
           "tier": 5
         },
         "Powderfuse": {
@@ -4584,19 +4607,14 @@
           "raw": 5404,
           "tier": 4
         },
-        "Shen'dralar": {
-          "name": "Neutral",
-          "raw": 0,
-          "tier": 3
-        },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 11937,
+          "raw": 12037,
           "tier": 5
         },
         "Undercity": {
           "name": "Friendly",
-          "raw": 8351,
+          "raw": 8376,
           "tier": 4
         },
         "Warsong Outriders": {
@@ -4607,20 +4625,20 @@
       },
       "spec": "Enhancement",
       "stats": {
-        "critters": 151,
+        "critters": 165,
         "deaths": 37,
-        "drinks": 203,
-        "flights": 120,
-        "food": 193,
-        "health_potions": 26,
+        "drinks": 218,
+        "flights": 122,
+        "food": 201,
+        "health_potions": 28,
         "hearths": 18,
         "honorable_kills": 52,
-        "killing_blows": 3994,
+        "killing_blows": 4155,
         "mana_potions": 3,
-        "mobs": 7148,
-        "quests": 557
+        "mobs": 7667,
+        "quests": 561
       },
-      "xp": 75860
+      "xp": 25077
     },
     "eu:barbariana-hunter": {
       "achievements": {
@@ -28057,7 +28075,7 @@
       },
       "ilvl": null,
       "last_explored": "Thousand Needles",
-      "last_login": 1797018215000,
+      "last_login": 1797025695000,
       "level": 50,
       "level_at": {
         "50": 1796768074
@@ -28367,7 +28385,7 @@
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 13681,
+          "raw": 13700,
           "tier": 5
         },
         "Durotar Supply and Logistics": {
@@ -28402,7 +28420,7 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 15187,
+          "raw": 15262,
           "tier": 5
         },
         "Powderfuse": {
@@ -28417,12 +28435,12 @@
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 10757,
+          "raw": 10776,
           "tier": 5
         },
         "Undercity": {
           "name": "Honored",
-          "raw": 9411,
+          "raw": 9430,
           "tier": 5
         }
       },
@@ -28439,9 +28457,9 @@
         "killing_blows": 3111,
         "mana_potions": 3,
         "mobs": 8072,
-        "quests": 500
+        "quests": 501
       },
-      "xp": 65808
+      "xp": 75799
     },
     "eu:krakmor-ci%C3%B3rdan": {
       "achievements": {
@@ -47603,7 +47621,7 @@
       },
       "ilvl": 31,
       "last_explored": "Badlands",
-      "last_login": 1797007356000,
+      "last_login": 1797025392000,
       "level": 46,
       "level_at": {
         "29": 1795218860,
@@ -51229,6 +51247,20 @@
   },
   "daily_digest": {
     "items": {
+      "eu:ayahuas-ca": {
+        "c": {
+          "name": "Ayahuas",
+          "region": "eu",
+          "surname": "Ca"
+        },
+        "lines": [
+          "🗝️ **[Maraudon](https://www.wowhead.com/forever/de/search?q=Maraudon)** zum ersten Mal abgeschlossen"
+        ],
+        "snap": {
+          "class": "Shaman",
+          "level": 49
+        }
+      },
       "eu:doc-samedi": {
         "c": {
           "name": "Doc",
@@ -51273,6 +51305,7 @@
     "Aku'mai": "Aku'mai",
     "Aku'mai kills (Blackfathom Deeps)": "Siege über Aku'mai (Blackfathom-Tiefe)",
     "Alacritous Treads": "Heitere Treter",
+    "Albino Crocscale Boots": "Albinokrokschuppenstiefel",
     "Alcaz Prison": "Das Gefängnis von Alcaz",
     "Alcaz Willcrusher": "Willensbrecher von Alcaz",
     "Alchemy Recipes learned": "Erlernte Alchemierezepte",
@@ -53285,6 +53318,7 @@
     "Robust Shoulders of the Knight": "Robuste Schultern des Ritters",
     "Rock on Stick": "Stein auf Stock",
     "Rock to the Face": "Stein ins Gesicht",
+    "Rockgrip Gauntlets": "Felsengriffstulpen",
     "Rockslicer": "Steinschneider",
     "Rod of Molten Fire": "Rute des flüssigen Feuers",
     "Rogue": "Schurke",
@@ -55874,7 +55908,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1797025266,
+  "saved_at": 1797026224,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
