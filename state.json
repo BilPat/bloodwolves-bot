@@ -39533,19 +39533,20 @@
       },
       "ilvl": null,
       "last_explored": "Thousand Needles",
-      "last_login": 1796938817000,
-      "level": 36,
+      "last_login": 1797032465000,
+      "level": 37,
       "level_at": {
         "34": 1796649522,
         "35": 1796672319,
-        "36": 1796752580
+        "36": 1796752580,
+        "37": 1797033345
       },
       "professions": {
-        "Blacksmithing": 158,
+        "Blacksmithing": 164,
         "Cooking": 91,
         "First Aid": 150,
         "Fishing": 28,
-        "Mining": 192
+        "Mining": 204
       },
       "race": "Tauren",
       "raids": {},
@@ -39566,6 +39567,10 @@
           {
             "id": 1998,
             "name": "Green Iron Leggings"
+          },
+          {
+            "id": 2000,
+            "name": "Green Iron Hauberk"
           },
           {
             "id": 7836,
@@ -39650,6 +39655,10 @@
           {
             "id": 6636,
             "name": "Rough Copper Vest"
+          },
+          {
+            "id": 8636,
+            "name": "Glinting Steel Dagger"
           },
           {
             "id": 1631,
@@ -39756,6 +39765,10 @@
             "name": "Barbaric Iron Breastplate"
           },
           {
+            "id": 5309,
+            "name": "Barbaric Iron Boots"
+          },
+          {
             "id": 5338,
             "name": "Copper Claymore"
           },
@@ -39770,6 +39783,10 @@
           {
             "id": 5341,
             "name": "Bronze Battle Axe"
+          },
+          {
+            "id": 4206,
+            "name": "Golden Scale Bracers"
           },
           {
             "id": 4285,
@@ -39810,6 +39827,10 @@
           {
             "id": 54772,
             "name": "Justicar's Belt"
+          },
+          {
+            "id": 54817,
+            "name": "Steel Spear"
           },
           {
             "id": 54212,
@@ -39948,16 +39969,16 @@
             "name": "Mining"
           },
           {
+            "id": 5487,
+            "name": "Mining"
+          },
+          {
             "id": 1599,
             "name": "Smelt Silver"
           },
           {
             "id": 1600,
             "name": "Smelt Bronze"
-          },
-          {
-            "id": 2036,
-            "name": "Mining"
           },
           {
             "id": 2037,
@@ -39985,17 +40006,17 @@
         },
         "Bloodsail Buccaneers": {
           "name": "Hated",
-          "raw": -8375,
+          "raw": -8875,
           "tier": 0
         },
         "Booty Bay": {
-          "name": "Neutral",
-          "raw": 2901,
-          "tier": 3
+          "name": "Friendly",
+          "raw": 3041,
+          "tier": 4
         },
         "Darkspear Trolls": {
           "name": "Friendly",
-          "raw": 7568,
+          "raw": 7706,
           "tier": 4
         },
         "Durotar Supply and Logistics": {
@@ -40010,54 +40031,54 @@
         },
         "Everlook": {
           "name": "Neutral",
-          "raw": 2683,
+          "raw": 2753,
           "tier": 3
         },
         "Gadgetzan": {
           "name": "Neutral",
-          "raw": 2683,
+          "raw": 2753,
           "tier": 3
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 10313,
+          "raw": 10488,
           "tier": 5
         },
         "Powderfuse": {
           "name": "Neutral",
-          "raw": 2683,
+          "raw": 2753,
           "tier": 3
         },
         "Ratchet": {
           "name": "Friendly",
-          "raw": 4649,
+          "raw": 4719,
           "tier": 4
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 15587,
+          "raw": 15650,
           "tier": 5
         },
         "Undercity": {
           "name": "Friendly",
-          "raw": 5550,
+          "raw": 5612,
           "tier": 4
         }
       },
       "spec": "Protection",
       "stats": {
         "critters": 47,
-        "deaths": 34,
+        "deaths": 36,
         "drinks": 1,
-        "flights": 68,
-        "food": 97,
-        "health_potions": 53,
-        "hearths": 34,
-        "killing_blows": 3531,
-        "mobs": 5130,
-        "quests": 311
+        "flights": 75,
+        "food": 99,
+        "health_potions": 58,
+        "hearths": 36,
+        "killing_blows": 3688,
+        "mobs": 5281,
+        "quests": 321
       },
-      "xp": 68732
+      "xp": 40998
     },
     "eu:rausmit-deviechers": {
       "achievements": {
@@ -51521,6 +51542,7 @@
     "Barbaric Cloth Cloak": "Barbarischer Stoffumhang",
     "Barbaric Crossbow": "Barbarische Armbrust",
     "Barbaric Harness": "Barbarischer Harnisch",
+    "Barbaric Iron Boots": "Barbarische Eisenstiefel",
     "Barbaric Iron Helm": "Barbarischer Eisenhelm",
     "Barbaric Leggings": "Barbarische Gamaschen",
     "Barbaric Linen Vest": "Barbarische Leinenweste",
@@ -52496,6 +52518,7 @@
     "Greed rolls made on loot": "Würfe für Gier bei Plünderungen",
     "Green Iron Bracers": "Grüne Eisenarmschienen",
     "Green Iron Hauberk": "Grüne Eisenhalsberge",
+    "Green Iron Helm": "Grüner Eisenhelm",
     "Green Iron Leggings": "Grüne Eisengamaschen",
     "Green Leather Armor": "Grüne Lederrüstung",
     "Green Leather Belt": "Grüner Ledergürtel",
@@ -55986,7 +56009,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1797032418,
+  "saved_at": 1797033346,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
