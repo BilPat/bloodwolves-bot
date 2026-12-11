@@ -3602,8 +3602,8 @@
       },
       "ilvl": null,
       "last_explored": "Durotar",
-      "last_login": 1796937247000,
-      "level": 21,
+      "last_login": 1797015039000,
+      "level": 22,
       "level_at": {
         "10": 1796318366,
         "13": 1796345759,
@@ -3613,14 +3613,15 @@
         "17": 1796595258,
         "18": 1796743000,
         "19": 1796774171,
-        "21": 1796926882
+        "21": 1796926882,
+        "22": 1797015344
       },
       "professions": {
-        "Alchemy": 58,
+        "Alchemy": 93,
         "Cooking": 1,
         "First Aid": 77,
         "Fishing": 1,
-        "Herbalism": 66
+        "Herbalism": 97
       },
       "race": "Troll",
       "raids": {},
@@ -3641,6 +3642,18 @@
           {
             "id": 1380,
             "name": "Minor Rejuvenation Potion"
+          },
+          {
+            "id": 1382,
+            "name": "Elixir of Minor Fortitude"
+          },
+          {
+            "id": 4393,
+            "name": "Blackmouth Oil"
+          },
+          {
+            "id": 4007,
+            "name": "Rage Potion"
           },
           {
             "id": 4178,
@@ -3715,81 +3728,81 @@
         ],
         "Herbalism": [
           {
-            "id": 54114,
+            "id": 1419,
+            "name": "Herbalism"
+          },
+          {
+            "id": 54115,
             "name": "Herbalism"
           },
           {
             "id": 52642,
             "name": "Incense Candle"
-          },
-          {
-            "id": 56960,
-            "name": "Herbalism"
           }
         ]
       },
       "reputations": {
         "Booty Bay": {
           "name": "Neutral",
-          "raw": 2014,
+          "raw": 2184,
           "tier": 3
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 9213,
+          "raw": 9357,
           "tier": 5
         },
         "Everlook": {
           "name": "Neutral",
-          "raw": 2014,
+          "raw": 2184,
           "tier": 3
         },
         "Gadgetzan": {
           "name": "Neutral",
-          "raw": 2014,
+          "raw": 2184,
           "tier": 3
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 10270,
+          "raw": 10563,
           "tier": 5
         },
         "Powderfuse": {
           "name": "Neutral",
-          "raw": 2014,
+          "raw": 2184,
           "tier": 3
         },
         "Ratchet": {
           "name": "Friendly",
-          "raw": 3929,
+          "raw": 4269,
           "tier": 4
         },
         "Thunder Bluff": {
           "name": "Friendly",
-          "raw": 4655,
+          "raw": 4855,
           "tier": 4
         },
         "Undercity": {
           "name": "Neutral",
-          "raw": 1777,
+          "raw": 1921,
           "tier": 3
         }
       },
       "spec": "Affliction",
       "stats": {
-        "critters": 17,
-        "deaths": 25,
+        "critters": 18,
+        "deaths": 28,
         "drinks": 1,
-        "flights": 10,
-        "food": 10,
+        "flights": 11,
+        "food": 12,
         "health_potions": 10,
-        "hearths": 14,
-        "killing_blows": 965,
+        "hearths": 17,
+        "killing_blows": 1125,
         "mana_potions": 1,
-        "mobs": 1636,
-        "quests": 146
+        "mobs": 1801,
+        "quests": 151
       },
-      "xp": 6682
+      "xp": 1756
     },
     "eu:ayahuas-ca": {
       "achievements": {
@@ -51200,6 +51213,21 @@
           "level": 52
         }
       },
+      "eu:aya-nazume": {
+        "c": {
+          "name": "Aya",
+          "region": "eu",
+          "surname": "Nazume"
+        },
+        "lines": [
+          "🛠️ **Alchemie** auf 75",
+          "🛠️ **Kräuterkunde** auf 75"
+        ],
+        "snap": {
+          "class": "Warlock",
+          "level": 22
+        }
+      },
       "eu:broxer-vandalson": {
         "c": {
           "name": "Broxer",
@@ -56033,7 +56061,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1797014704,
+  "saved_at": 1797015345,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
