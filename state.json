@@ -13214,7 +13214,7 @@
       },
       "ilvl": 25,
       "last_explored": "Durotar",
-      "last_login": 1796994436000,
+      "last_login": 1796998474000,
       "level": 35,
       "level_at": {
         "22": 1794866470,
@@ -28715,7 +28715,7 @@
       },
       "ilvl": 53,
       "last_explored": "Mount Hyjal",
-      "last_login": 1796947324000,
+      "last_login": 1796998487000,
       "level": 60,
       "level_at": {
         "45": 1794866470,
@@ -29340,11 +29340,6 @@
           "raw": 7739,
           "tier": 4
         },
-        "Guardians of Hyjal": {
-          "name": "Neutral",
-          "raw": 0,
-          "tier": 3
-        },
         "Orgrimmar": {
           "name": "Honored",
           "raw": 20108,
@@ -29394,7 +29389,7 @@
         "killing_blows": 6092,
         "mana_potions": 10,
         "mobs": 15530,
-        "quests": 967
+        "quests": 966
       },
       "xp": 0
     },
@@ -31004,6 +30999,10 @@
           "name": "Violet Sorcerer's Robes",
           "quality": "RARE"
         },
+        "275043": {
+          "name": "Bloodmaster's Ring",
+          "quality": "RARE"
+        },
         "279843": {
           "name": "Enchanted Sandals",
           "quality": "RARE"
@@ -31023,7 +31022,7 @@
       },
       "ilvl": null,
       "last_explored": "Thousand Needles",
-      "last_login": 1796986811000,
+      "last_login": 1796998248000,
       "level": 43,
       "level_at": {
         "39": 1796080490,
@@ -31037,7 +31036,7 @@
         "Engineering": 198,
         "First Aid": 213,
         "Fishing": 64,
-        "Mining": 186
+        "Mining": 187
       },
       "race": "Undead",
       "raids": {},
@@ -31385,9 +31384,9 @@
           "tier": 0
         },
         "Bolder'ok Clan": {
-          "name": "Neutral",
-          "raw": 1451,
-          "tier": 3
+          "name": "Friendly",
+          "raw": 3361,
+          "tier": 4
         },
         "Booty Bay": {
           "name": "Friendly",
@@ -31450,16 +31449,16 @@
         "critters": 40,
         "deaths": 37,
         "drinks": 113,
-        "flights": 96,
+        "flights": 97,
         "food": 63,
         "health_potions": 40,
-        "hearths": 26,
+        "hearths": 27,
         "honorable_kills": 1,
-        "killing_blows": 3149,
-        "mobs": 4801,
-        "quests": 446
+        "killing_blows": 3158,
+        "mobs": 4810,
+        "quests": 452
       },
-      "xp": 497
+      "xp": 25068
     },
     "eu:liquider-nasenb%C3%A4r": {
       "achievements": {
@@ -36489,16 +36488,20 @@
         "61503": "Experienced Druid",
         "61504": "Master Druid",
         "62006": "Novice Shaman",
+        "62007": "Experienced Shaman",
         "62012": "Journeyman Alchemist",
         "62013": "Expert Alchemist",
         "62014": "Artisan Alchemist",
         "62018": "Journeyman Enchanter",
         "62024": "Journeyman Leatherworker",
+        "62025": "Expert Leatherworker",
         "62028": "Journeyman Tailor",
         "62029": "Expert Tailor",
         "62031": "Novice Spelunker",
         "62032": "Experienced Spelunker",
         "62354": "Explore Riverglades",
+        "62356": "Explore Mount Hyjal",
+        "63684": "Explore Shen'dralas",
         "728": "Explore Durotar",
         "750": "Explore The Barrens",
         "761": "Explore Arathi Highlands",
@@ -36528,19 +36531,20 @@
       "first_seen": 1796340008,
       "gear": {},
       "ilvl": null,
-      "last_explored": "Arathi Highlands",
-      "last_login": 1796685034000,
-      "level": 12,
+      "last_explored": "Mount Hyjal",
+      "last_login": 1796998294000,
+      "level": 13,
       "level_at": {
         "11": 1796340008,
-        "12": 1796469186
+        "12": 1796469186,
+        "13": 1796998775
       },
       "professions": {
-        "Cooking": 1,
-        "Engineering": 44,
+        "Cooking": 4,
+        "Engineering": 61,
         "First Aid": 47,
         "Fishing": 1,
-        "Mining": 20
+        "Mining": 42
       },
       "race": "Undead",
       "raids": {},
@@ -36575,6 +36579,34 @@
           {
             "id": 2415,
             "name": "Crafted Light Shot"
+          },
+          {
+            "id": 2417,
+            "name": "Handful of Copper Bolts"
+          },
+          {
+            "id": 2418,
+            "name": "Rough Copper Bomb"
+          },
+          {
+            "id": 2419,
+            "name": "Copper Tube"
+          },
+          {
+            "id": 2420,
+            "name": "Rough Boomstick"
+          },
+          {
+            "id": 2421,
+            "name": "Crude Scope"
+          },
+          {
+            "id": 4294,
+            "name": "Arclight Spanner"
+          },
+          {
+            "id": 52650,
+            "name": "Reagent Bot"
           }
         ],
         "First Aid": [
@@ -36605,6 +36637,10 @@
           {
             "id": 3324,
             "name": "Smelt Copper"
+          },
+          {
+            "id": 52643,
+            "name": "Lodestone"
           }
         ]
       },
@@ -36616,37 +36652,38 @@
         },
         "Darkspear Trolls": {
           "name": "Neutral",
-          "raw": 2087,
+          "raw": 2156,
           "tier": 3
         },
         "Orgrimmar": {
           "name": "Neutral",
-          "raw": 2087,
+          "raw": 2306,
           "tier": 3
         },
         "Thunder Bluff": {
           "name": "Neutral",
-          "raw": 587,
+          "raw": 656,
           "tier": 3
         },
         "Undercity": {
           "name": "Friendly",
-          "raw": 7710,
+          "raw": 8235,
           "tier": 4
         }
       },
       "spec": "Retribution",
       "stats": {
-        "deaths": 1,
+        "deaths": 5,
         "drinks": 1,
-        "food": 1,
+        "flights": 1,
+        "food": 2,
         "health_potions": 4,
         "hearths": 2,
-        "killing_blows": 343,
-        "mobs": 342,
-        "quests": 51
+        "killing_blows": 360,
+        "mobs": 360,
+        "quests": 64
       },
-      "xp": 1600
+      "xp": 1106
     },
     "eu:palad%C3%ADrne-mageshard": {
       "achievements": {
@@ -51207,6 +51244,23 @@
           "level": 51
         }
       },
+      "eu:palacetamol-sechshundert": {
+        "c": {
+          "name": "Palacetamol",
+          "region": "eu",
+          "surname": "Sechshundert"
+        },
+        "lines": [
+          "🎖️ [Experienced Shaman](https://www.wowhead.com/forever/de/achievement=62007)",
+          "🎖️ [Expert Leatherworker](https://www.wowhead.com/forever/de/achievement=62025)",
+          "🎖️ [Erkundet Mount Hyjal](https://www.wowhead.com/forever/de/achievement=62356)",
+          "🎖️ [Erkundet Shen'dralas](https://www.wowhead.com/forever/de/achievement=63684)"
+        ],
+        "snap": {
+          "class": "Paladin",
+          "level": 13
+        }
+      },
       "eu:sloth-pride": {
         "c": {
           "name": "Sloth",
@@ -51420,6 +51474,7 @@
     "Bane": "Dunkle Macht",
     "Barbaric Bracers": "Barbarische Armschienen",
     "Barbaric Cloth Boots": "Barbarische Stoffstiefel",
+    "Barbaric Cloth Cloak": "Barbarischer Stoffumhang",
     "Barbaric Crossbow": "Barbarische Armbrust",
     "Barbaric Harness": "Barbarischer Harnisch",
     "Barbaric Iron Helm": "Barbarischer Eisenhelm",
@@ -51644,6 +51699,7 @@
     "Bristlecone": "Borstenzapfen",
     "Bristlecone Cloak": "Borstenzapfenumhang",
     "Bristlepelt Vest": "Borstenfellweste",
+    "Brog's Friendship Bracelet": "Brogs Freundschaftsband",
     "Bronze Greatsword": "Bronzenes Großschwert",
     "Bronze Shortsword": "Bronzenes Kurzschwert",
     "Bronze Warhammer": "Bronzener Kriegshammer",
@@ -52995,9 +53051,11 @@
     "Nocturnal Sash of the Bandit": "Nächtliche Schärpe des Banditen",
     "Nogg's Gold Ring": "Noggs Goldring",
     "Nomad Bands": "Reisebänder",
+    "Nomad Buckler of the Hierophant": "Reiserundschild des Hierophanten",
     "Nomad Gloves": "Reisehandschuhe",
     "Nomad Sash": "Reiseschärpe",
     "Nomad Trousers": "Reisebeinkleider",
+    "Notched Shortsword of Power": "Schartiges Kurzschwert der Macht",
     "Notched Shortsword of the Owl": "Schartiges Kurzschwert der Eule",
     "Novice Arcanist's Sash": "Schärpe des Novizenarkanisten",
     "Novice Ardent's Sash": "Schärpe des inbrünstigen Novizen",
@@ -55870,7 +55928,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1796997377,
+  "saved_at": 1796998777,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
