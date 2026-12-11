@@ -14238,14 +14238,15 @@
       },
       "ilvl": 3,
       "last_explored": "Hillsbrad Foothills",
-      "last_login": 1796943494000,
-      "level": 15,
+      "last_login": 1796949342000,
+      "level": 16,
       "level_at": {
         "10": 1795051505,
         "11": 1796788628,
         "13": 1796797841,
         "14": 1796853387,
-        "15": 1796944736
+        "15": 1796944736,
+        "16": 1796949654
       },
       "professions": {
         "Alchemy": 150,
@@ -14478,19 +14479,14 @@
           "raw": 1050,
           "tier": 3
         },
-        "Darkmoon Faire": {
-          "name": "Neutral",
-          "raw": 0,
-          "tier": 3
-        },
         "Darkspear Trolls": {
           "name": "Friendly",
-          "raw": 3093,
+          "raw": 3256,
           "tier": 4
         },
         "Orgrimmar": {
           "name": "Friendly",
-          "raw": 3243,
+          "raw": 3706,
           "tier": 4
         },
         "Ratchet": {
@@ -14500,28 +14496,28 @@
         },
         "Thunder Bluff": {
           "name": "Neutral",
-          "raw": 768,
+          "raw": 987,
           "tier": 3
         },
         "Undercity": {
-          "name": "Friendly",
-          "raw": 8825,
-          "tier": 4
+          "name": "Honored",
+          "raw": 9118,
+          "tier": 5
         }
       },
       "spec": "Frost",
       "stats": {
         "critters": 3,
         "deaths": 5,
-        "drinks": 55,
-        "flights": 2,
-        "food": 34,
+        "drinks": 61,
+        "flights": 3,
+        "food": 41,
         "hearths": 7,
-        "killing_blows": 424,
-        "mobs": 593,
-        "quests": 86
+        "killing_blows": 493,
+        "mobs": 662,
+        "quests": 93
       },
-      "xp": 5685
+      "xp": 2571
     },
     "eu:ellena-lederriemen": {
       "achievements": {
@@ -24304,9 +24300,9 @@
       },
       "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6949/1/156326145-avatar.jpg",
       "best_item": {
-        "id": 252448,
+        "id": 7720,
         "ilvl": null,
-        "name": "Totemic Leather Hood",
+        "name": "Whitemane's Chapeau",
         "quality": "RARE",
         "slot": "Head"
       },
@@ -24318,13 +24314,8 @@
         },
         "1093": {
           "boss": "Scarlet Commander Mograine",
-          "count": 2,
+          "count": 7,
           "instance": "Scarlet Monastery"
-        },
-        "15027": {
-          "boss": "Bazzalan",
-          "count": 1,
-          "instance": "Ragefire Chasm"
         },
         "15028": {
           "boss": "Mutanus the Devourer",
@@ -24358,7 +24349,7 @@
         },
         "6786": {
           "boss": "High Inquisitor Whitemane",
-          "count": 2,
+          "count": 7,
           "instance": "Scarlet Monastery"
         }
       },
@@ -24513,11 +24504,23 @@
         "7714": {
           "name": "Hypnotic Blade",
           "quality": "RARE"
+        },
+        "7720": {
+          "name": "Whitemane's Chapeau",
+          "quality": "RARE"
+        },
+        "7722": {
+          "name": "Triune Amulet",
+          "quality": "RARE"
+        },
+        "7728": {
+          "name": "Beguiler Robes",
+          "quality": "RARE"
         }
       },
       "ilvl": null,
       "last_explored": "Thousand Needles",
-      "last_login": 1796844362000,
+      "last_login": 1796947146000,
       "level": 39,
       "level_at": {
         "20": 1795912769,
@@ -25044,21 +25047,21 @@
           "tier": 4
         }
       },
-      "spec": "Enhancement",
+      "spec": "Elemental Combat",
       "stats": {
-        "critters": 81,
+        "critters": 85,
         "deaths": 15,
-        "drinks": 235,
+        "drinks": 253,
         "flights": 64,
-        "food": 136,
+        "food": 142,
         "health_potions": 34,
         "hearths": 21,
-        "killing_blows": 2849,
+        "killing_blows": 2923,
         "mana_potions": 7,
-        "mobs": 5364,
+        "mobs": 5720,
         "quests": 286
       },
-      "xp": 23593
+      "xp": 66807
     },
     "eu:kellki-h%C3%B6llenhorst": {
       "achievements": {
@@ -28397,6 +28400,7 @@
         "62031": "Novice Spelunker",
         "62032": "Experienced Spelunker",
         "62354": "Explore Riverglades",
+        "62356": "Explore Mount Hyjal",
         "63684": "Explore Shen'dralas",
         "728": "Explore Durotar",
         "750": "Explore The Barrens",
@@ -28682,8 +28686,8 @@
         }
       },
       "ilvl": 53,
-      "last_explored": "Shen'dralas",
-      "last_login": 1796936064000,
+      "last_explored": "Mount Hyjal",
+      "last_login": 1796947324000,
       "level": 60,
       "level_at": {
         "45": 1794866470,
@@ -29255,12 +29259,12 @@
       "reputations": {
         "Argent Dawn": {
           "name": "Friendly",
-          "raw": 4272,
+          "raw": 4322,
           "tier": 4
         },
         "Barkskin Burrow": {
           "name": "Unfriendly",
-          "raw": -1400,
+          "raw": -915,
           "tier": 2
         },
         "Bloodsail Buccaneers": {
@@ -29308,6 +29312,11 @@
           "raw": 7739,
           "tier": 4
         },
+        "Guardians of Hyjal": {
+          "name": "Neutral",
+          "raw": 0,
+          "tier": 3
+        },
         "Orgrimmar": {
           "name": "Honored",
           "raw": 20108,
@@ -29347,17 +29356,17 @@
       "spec": "Feral Combat",
       "stats": {
         "critters": 294,
-        "deaths": 75,
-        "drinks": 377,
-        "flights": 344,
-        "food": 339,
+        "deaths": 76,
+        "drinks": 381,
+        "flights": 348,
+        "food": 342,
         "health_potions": 92,
-        "hearths": 90,
+        "hearths": 92,
         "honorable_kills": 1,
-        "killing_blows": 5975,
+        "killing_blows": 6092,
         "mana_potions": 10,
-        "mobs": 15413,
-        "quests": 936
+        "mobs": 15530,
+        "quests": 967
       },
       "xp": 0
     },
@@ -50149,11 +50158,6 @@
           "count": 1,
           "instance": "Scarlet Monastery"
         },
-        "15027": {
-          "boss": "Bazzalan",
-          "count": 1,
-          "instance": "Ragefire Chasm"
-        },
         "15028": {
           "boss": "Mutanus the Devourer",
           "count": 1,
@@ -50321,7 +50325,7 @@
       },
       "ilvl": 25,
       "last_explored": "Redridge Mountains",
-      "last_login": 1796926780000,
+      "last_login": 1796947458000,
       "level": 44,
       "level_at": {
         "28": 1794965196,
@@ -50343,7 +50347,7 @@
       },
       "professions": {
         "Cooking": 65,
-        "Enchanting": 208,
+        "Enchanting": 222,
         "First Aid": 80,
         "Tailoring": 150
       },
@@ -50454,16 +50458,40 @@
             "name": "Enchant Boots - Lesser Stamina"
           },
           {
+            "id": 7510,
+            "name": "Enchant Bracer - Stamina"
+          },
+          {
             "id": 7513,
             "name": "Enchant Cloak - Fire Resistance"
+          },
+          {
+            "id": 7521,
+            "name": "Enchant Shield - Spirit"
           },
           {
             "id": 7426,
             "name": "Enchant Weapon - Lesser Striking"
           },
           {
+            "id": 7657,
+            "name": "Enchant Cloak - Greater Defense"
+          },
+          {
             "id": 7658,
             "name": "Enchant Cloak - Resistance"
+          },
+          {
+            "id": 7661,
+            "name": "Enchant Bracer - Intellect"
+          },
+          {
+            "id": 7662,
+            "name": "Enchant Boots - Stamina"
+          },
+          {
+            "id": 7529,
+            "name": "Enchant Weapon - Striking"
           },
           {
             "id": 7530,
@@ -50492,6 +50520,10 @@
           {
             "id": 13138,
             "name": "Minor Mana Oil"
+          },
+          {
+            "id": 13139,
+            "name": "Lesser Wizard Oil"
           },
           {
             "id": 4352,
@@ -50536,6 +50568,18 @@
           {
             "id": 7456,
             "name": "Enchant Bracer - Lesser Strength"
+          },
+          {
+            "id": 7533,
+            "name": "Runed Truesilver Rod"
+          },
+          {
+            "id": 7659,
+            "name": "Enchant Gloves - Agility"
+          },
+          {
+            "id": 7665,
+            "name": "Enchant Chest - Superior Stamina"
           },
           {
             "id": 7316,
@@ -51036,6 +51080,35 @@
           "level": 60
         }
       },
+      "eu:efrye-frostmage": {
+        "c": {
+          "name": "Efrye",
+          "rank_name": "Gildenmitglied",
+          "region": "eu",
+          "surname": "Frostmage"
+        },
+        "lines": [
+          "🤝 **Wohlwollend** bei Unterstadt"
+        ],
+        "snap": {
+          "class": "Mage",
+          "level": 16
+        }
+      },
+      "eu:krakmor-ci%C3%B3rdan": {
+        "c": {
+          "name": "Krakmor",
+          "region": "eu",
+          "surname": "Ciórdan"
+        },
+        "lines": [
+          "🎖️ [Erkundet Mount Hyjal](https://www.wowhead.com/forever/de/achievement=62356)"
+        ],
+        "snap": {
+          "class": "Druid",
+          "level": 60
+        }
+      },
       "eu:mosho-mosho": {
         "c": {
           "name": "Mosho",
@@ -51285,6 +51358,7 @@
     "Beaststalker's Pants": "Bestienjägerhose",
     "Beaststalker's Tunic": "Bestienjägertunika",
     "Beaten Battle Axe": "Gehämmerte Streitaxt",
+    "Beguiler Robes": "Täuscher-Roben",
     "Belt of Arugal": "Gürtel von Arugal",
     "Belt of Valor": "Gürtel der Ehre",
     "Belt of Vindication": "Gürtel der Rechtfertigung",
@@ -51837,6 +51911,7 @@
     "Elemental Combat": "Elementarkampf",
     "Elemental Devastation": "Elementarverwüstung",
     "Elemental Focus": "Elementarfokus",
+    "Elemental Fury": "Elementarfuror",
     "Elemental Weapons": "Elementarwaffen",
     "Elite Peacekeeper's Leggings": "Elite-Gamaschen des Friedensbewahrers",
     "Elixirs consumed": "Elixiere verbraucht",
@@ -53615,6 +53690,7 @@
     "Trinket 1": "Schmuckstück 1",
     "Trinket 2": "Schmuckstück 2",
     "Triprunner Dungarees": "Stolperläufer-Latzhose",
+    "Triune Amulet": "Triunen-Amulett",
     "Trueshot Aura": "Aura des Volltreffers",
     "Truesilver Breastplate": "Echtsilberbrustplatte",
     "Truesilver Gauntlets": "Echtsilberstulpen",
@@ -55664,7 +55740,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1796946981,
+  "saved_at": 1796949656,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
