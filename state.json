@@ -427,6 +427,11 @@
           "count": 1,
           "instance": "Uldaman"
         },
+        "6144": {
+          "boss": "Shade of Eranikus",
+          "count": 1,
+          "instance": "Sunken Temple"
+        },
         "63570": {
           "boss": "Edwin VanCleef",
           "count": 1,
@@ -657,7 +662,7 @@
       },
       "ilvl": 29,
       "last_explored": "Un'Goro Crater",
-      "last_login": 1797035669000,
+      "last_login": 1797067994000,
       "level": 53,
       "level_at": {
         "26": 1794866470,
@@ -1172,20 +1177,20 @@
       },
       "spec": "Protection",
       "stats": {
-        "critters": 168,
+        "critters": 179,
         "deaths": 59,
-        "drinks": 233,
-        "flights": 144,
+        "drinks": 241,
+        "flights": 145,
         "food": 17,
         "health_potions": 26,
-        "hearths": 51,
+        "hearths": 52,
         "honorable_kills": 19,
-        "killing_blows": 5357,
+        "killing_blows": 5421,
         "mana_potions": 14,
-        "mobs": 11435,
-        "quests": 613
+        "mobs": 11820,
+        "quests": 616
       },
-      "xp": 3010
+      "xp": 58433
     },
     "eu:anna-graufuss": {
       "achievements": {
@@ -3862,7 +3867,9 @@
         "62354": "Explore Riverglades",
         "63684": "Explore Shen'dralas",
         "728": "Explore Durotar",
-        "846": "Explore Thousand Needles"
+        "844": "Explore Darkshore",
+        "846": "Explore Thousand Needles",
+        "855": "Explore Moonglade"
       },
       "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6841/46/12572974-avatar.jpg",
       "best_item": {
@@ -3977,6 +3984,10 @@
           "name": "Corpsefeeder's Shedding",
           "quality": "RARE"
         },
+        "272186": {
+          "name": "Overgrown Cuffs",
+          "quality": "RARE"
+        },
         "273643": {
           "name": "Worgenbane Talisman",
           "quality": "RARE"
@@ -4015,8 +4026,8 @@
         }
       },
       "ilvl": null,
-      "last_explored": "Shen'dralas",
-      "last_login": 1797025480000,
+      "last_explored": "Moonglade",
+      "last_login": 1797068427000,
       "level": 49,
       "level_at": {
         "44": 1796577188,
@@ -4030,7 +4041,7 @@
         "First Aid": 270,
         "Fishing": 122,
         "Leatherworking": 198,
-        "Skinning": 286
+        "Skinning": 287
       },
       "race": "Orc",
       "raids": {},
@@ -4589,7 +4600,7 @@
         },
         "Cenarion Circle": {
           "name": "Neutral",
-          "raw": 0,
+          "raw": 300,
           "tier": 3
         },
         "Darkmoon Faire": {
@@ -4599,7 +4610,7 @@
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 14413,
+          "raw": 14638,
           "tier": 5
         },
         "Durotar Supply and Logistics": {
@@ -4609,7 +4620,7 @@
         },
         "Earthen Ring": {
           "name": "Neutral",
-          "raw": 1900,
+          "raw": 2200,
           "tier": 3
         },
         "Everlook": {
@@ -4634,7 +4645,7 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 18628,
+          "raw": 18816,
           "tier": 5
         },
         "Powderfuse": {
@@ -4647,14 +4658,24 @@
           "raw": 5404,
           "tier": 4
         },
+        "Shen'dralar": {
+          "name": "Neutral",
+          "raw": 0,
+          "tier": 3
+        },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 12037,
+          "raw": 12300,
           "tier": 5
+        },
+        "Timbermaw Hold": {
+          "name": "Unfriendly",
+          "raw": -2925,
+          "tier": 2
         },
         "Undercity": {
           "name": "Friendly",
-          "raw": 8376,
+          "raw": 8488,
           "tier": 4
         },
         "Warsong Outriders": {
@@ -4666,19 +4687,19 @@
       "spec": "Enhancement",
       "stats": {
         "critters": 165,
-        "deaths": 37,
+        "deaths": 39,
         "drinks": 218,
-        "flights": 122,
+        "flights": 124,
         "food": 201,
         "health_potions": 28,
         "hearths": 18,
         "honorable_kills": 52,
-        "killing_blows": 4155,
+        "killing_blows": 4186,
         "mana_potions": 3,
-        "mobs": 7667,
-        "quests": 561
+        "mobs": 7751,
+        "quests": 575
       },
-      "xp": 25077
+      "xp": 126576
     },
     "eu:barbariana-hunter": {
       "achievements": {
@@ -11775,7 +11796,7 @@
       },
       "ilvl": null,
       "last_explored": "The Barrens",
-      "last_login": 1797023973000,
+      "last_login": 1797068074000,
       "level": 33,
       "level_at": {
         "23": 1796381696,
@@ -12249,7 +12270,7 @@
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 12575,
+          "raw": 12650,
           "tier": 5
         },
         "Durotar Supply and Logistics": {
@@ -12274,7 +12295,7 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 14895,
+          "raw": 14970,
           "tier": 5
         },
         "Powderfuse": {
@@ -12289,12 +12310,12 @@
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 9977,
+          "raw": 10277,
           "tier": 5
         },
         "Undercity": {
           "name": "Honored",
-          "raw": 9166,
+          "raw": 9241,
           "tier": 5
         }
       },
@@ -12303,15 +12324,15 @@
         "critters": 67,
         "deaths": 16,
         "drinks": 6,
-        "flights": 118,
+        "flights": 119,
         "food": 45,
         "health_potions": 1,
         "hearths": 28,
-        "killing_blows": 2437,
-        "mobs": 4203,
-        "quests": 321
+        "killing_blows": 2494,
+        "mobs": 4270,
+        "quests": 324
       },
-      "xp": 25359
+      "xp": 36827
     },
     "eu:dokhan-eisenfaust": {
       "achievements": {
@@ -13308,7 +13329,7 @@
       },
       "ilvl": 25,
       "last_explored": "Durotar",
-      "last_login": 1797062188000,
+      "last_login": 1797068313000,
       "level": 35,
       "level_at": {
         "22": 1794866470,
@@ -14652,17 +14673,17 @@
       },
       "ilvl": 11,
       "last_explored": "Stonetalon Mountains",
-      "last_login": 1797003303000,
+      "last_login": 1797068406000,
       "level": 20,
       "level_at": {
         "20": 1794866470
       },
       "professions": {
         "Alchemy": 81,
-        "Blacksmithing": 122,
         "Cooking": 40,
         "First Aid": 76,
-        "Fishing": 52
+        "Fishing": 52,
+        "Herbalism": 1
       },
       "race": "Undead",
       "raids": {},
@@ -14711,144 +14732,6 @@
           {
             "id": 54211,
             "name": "Elixir of Minor Force"
-          }
-        ],
-        "Blacksmithing": [
-          {
-            "id": 1798,
-            "name": "Rough Weightstone"
-          },
-          {
-            "id": 1799,
-            "name": "Heavy Weightstone"
-          },
-          {
-            "id": 1800,
-            "name": "Coarse Weightstone"
-          },
-          {
-            "id": 1855,
-            "name": "Copper Chain Boots"
-          },
-          {
-            "id": 1856,
-            "name": "Rough Grinding Stone"
-          },
-          {
-            "id": 1858,
-            "name": "Runed Copper Gauntlets"
-          },
-          {
-            "id": 1859,
-            "name": "Runed Copper Pants"
-          },
-          {
-            "id": 1861,
-            "name": "Coarse Grinding Stone"
-          },
-          {
-            "id": 1862,
-            "name": "Rough Bronze Shoulders"
-          },
-          {
-            "id": 1868,
-            "name": "Heavy Grinding Stone"
-          },
-          {
-            "id": 6636,
-            "name": "Rough Copper Vest"
-          },
-          {
-            "id": 1631,
-            "name": "Rough Sharpening Stone"
-          },
-          {
-            "id": 1632,
-            "name": "Copper Chain Belt"
-          },
-          {
-            "id": 1633,
-            "name": "Copper Chain Pants"
-          },
-          {
-            "id": 1634,
-            "name": "Copper Bracers"
-          },
-          {
-            "id": 1635,
-            "name": "Runed Copper Bracers"
-          },
-          {
-            "id": 1636,
-            "name": "Coarse Sharpening Stone"
-          },
-          {
-            "id": 1637,
-            "name": "Runed Copper Belt"
-          },
-          {
-            "id": 1639,
-            "name": "Rough Bronze Leggings"
-          },
-          {
-            "id": 1640,
-            "name": "Rough Bronze Cuirass"
-          },
-          {
-            "id": 1644,
-            "name": "Heavy Sharpening Stone"
-          },
-          {
-            "id": 1646,
-            "name": "Copper Mace"
-          },
-          {
-            "id": 1649,
-            "name": "Bronze Mace"
-          },
-          {
-            "id": 1652,
-            "name": "Copper Shortsword"
-          },
-          {
-            "id": 1653,
-            "name": "Bronze Shortsword"
-          },
-          {
-            "id": 4390,
-            "name": "Silver Rod"
-          },
-          {
-            "id": 11183,
-            "name": "Silver Skeleton Key"
-          },
-          {
-            "id": 4910,
-            "name": "Copper Dagger"
-          },
-          {
-            "id": 5338,
-            "name": "Copper Claymore"
-          },
-          {
-            "id": 4285,
-            "name": "Heavy Copper Maul"
-          },
-          {
-            "id": 52645,
-            "name": "Sharpening Wheel"
-          },
-          {
-            "id": 54692,
-            "name": "Gemmed Copper Boots"
-          },
-          {
-            "id": 54694,
-            "name": "Glowing Copper Boots"
-          },
-          {
-            "id": 54212,
-            "name": "Copper Rod"
           }
         ],
         "Cooking": [
@@ -14907,6 +14790,16 @@
           {
             "id": 52639,
             "name": "Fish Bowl"
+          }
+        ],
+        "Herbalism": [
+          {
+            "id": 54114,
+            "name": "Herbalism"
+          },
+          {
+            "id": 56960,
+            "name": "Herbalism"
           }
         ]
       },
@@ -20286,7 +20179,7 @@
       },
       "ilvl": null,
       "last_explored": "Stonetalon Mountains",
-      "last_login": 1796979410000,
+      "last_login": 1797068060000,
       "level": 32,
       "level_at": {
         "14": 1795904001,
@@ -20541,7 +20434,7 @@
         "killing_blows": 2420,
         "mana_potions": 5,
         "mobs": 3930,
-        "quests": 328
+        "quests": 329
       },
       "xp": 17877
     },
@@ -51459,6 +51352,21 @@
   },
   "daily_digest": {
     "items": {
+      "eu:alto-belli": {
+        "c": {
+          "name": "Alto",
+          "rank_name": "Gildenmitglied",
+          "region": "eu",
+          "surname": "Belli"
+        },
+        "lines": [
+          "🗝️ **[Versunkener Tempel](https://www.wowhead.com/forever/de/search?q=Versunkener%20Tempel)** zum ersten Mal abgeschlossen"
+        ],
+        "snap": {
+          "class": "Paladin",
+          "level": 53
+        }
+      },
       "eu:ayahuas-ca": {
         "c": {
           "name": "Ayahuas",
@@ -51466,7 +51374,9 @@
           "surname": "Ca"
         },
         "lines": [
-          "🗝️ **[Maraudon](https://www.wowhead.com/forever/de/search?q=Maraudon)** zum ersten Mal abgeschlossen"
+          "🗝️ **[Maraudon](https://www.wowhead.com/forever/de/search?q=Maraudon)** zum ersten Mal abgeschlossen",
+          "🎖️ [Erkundet Dunkelküste](https://www.wowhead.com/forever/de/achievement=844)",
+          "🎖️ [Erkundet Mondlichtung](https://www.wowhead.com/forever/de/achievement=855)"
         ],
         "snap": {
           "class": "Shaman",
@@ -51500,6 +51410,20 @@
         "snap": {
           "class": "Warrior",
           "level": 25
+        }
+      },
+      "eu:ellena-lederriemen": {
+        "c": {
+          "name": "Ellena",
+          "region": "eu",
+          "surname": "Lederriemen"
+        },
+        "lines": [
+          "📜 Neuer Beruf: **Kräuterkunde**"
+        ],
+        "snap": {
+          "class": "Paladin",
+          "level": 20
         }
       },
       "eu:ogmar-donnerhammer": {
@@ -53055,6 +52979,7 @@
     "Jinxed Hoodoo Skin": "Verwunschene Hoodoohaut",
     "Journeyman's Vest": "Gesellenweste",
     "Jouster's Chestplate": "Tjoster-Brustplatte",
+    "Juggernaut Leggings": "Kampfschiff-Gamaschen",
     "Jumanza Grips": "Jumanza Handschutz",
     "Jungle Boots": "Dschungel-Stiefel",
     "Justicar's Belt": "Gürtel des Rechtsprechers",
@@ -53073,6 +52998,7 @@
     "Kodobone Necklace": "Kodoknochenhalskette",
     "Kolkar Bow": "Bogen der Kolkar",
     "Kolkar Hammer": "Hammer der Kolkar",
+    "Kolkar Marauder Chain": "Marodeurskette der Kolkar",
     "Kor'kron Battle Gauntlets": "Kampfstulpen der Kor'kron",
     "Korg Bat": "Eisenprügel",
     "Kresh's Back": "Kreshs Rücken",
@@ -55581,7 +55507,7 @@
       {
         "class": null,
         "guild": true,
-        "level": 47,
+        "level": 48,
         "name": "Fred",
         "rank": 5,
         "region": "eu",
@@ -56175,7 +56101,7 @@
       {
         "class": null,
         "guild": true,
-        "level": 22,
+        "level": 23,
         "name": "Aya",
         "rank": 5,
         "region": "eu",
@@ -56213,7 +56139,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1797067973,
+  "saved_at": 1797068540,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
