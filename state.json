@@ -13383,6 +13383,7 @@
         "62012": "Journeyman Alchemist",
         "62015": "Journeyman Blacksmith",
         "62018": "Journeyman Enchanter",
+        "62021": "Journeyman Engineer",
         "62028": "Journeyman Tailor",
         "62029": "Expert Tailor",
         "62030": "Artisan Tailor",
@@ -13501,7 +13502,7 @@
       },
       "ilvl": 25,
       "last_explored": "Durotar",
-      "last_login": 1797112258000,
+      "last_login": 1797118342000,
       "level": 35,
       "level_at": {
         "22": 1794866470,
@@ -14488,18 +14489,18 @@
       "spec": "Holy",
       "stats": {
         "critters": 39,
-        "deaths": 154,
-        "drinks": 232,
-        "flights": 228,
-        "food": 270,
+        "deaths": 156,
+        "drinks": 234,
+        "flights": 230,
+        "food": 271,
         "health_potions": 16,
-        "hearths": 151,
-        "killing_blows": 2057,
-        "mana_potions": 69,
-        "mobs": 4786,
+        "hearths": 152,
+        "killing_blows": 2066,
+        "mana_potions": 72,
+        "mobs": 4822,
         "quests": 302
       },
-      "xp": 46190
+      "xp": 51708
     },
     "eu:efrye-frostmage": {
       "achievements": {
@@ -34389,6 +34390,11 @@
           "count": 1,
           "instance": "Shadowfang Keep"
         },
+        "1093": {
+          "boss": "Scarlet Commander Mograine",
+          "count": 1,
+          "instance": "Scarlet Monastery"
+        },
         "15028": {
           "boss": "Mutanus the Devourer",
           "count": 1,
@@ -34403,12 +34409,21 @@
           "boss": "Rath'mael",
           "count": 2,
           "instance": "Ruins of Lordaeron"
+        },
+        "6786": {
+          "boss": "High Inquisitor Whitemane",
+          "count": 1,
+          "instance": "Scarlet Monastery"
         }
       },
       "class": "Warrior",
       "dungeons": {},
       "first_seen": 1794866470,
       "gear": {
+        "10329": {
+          "name": "Scarlet Belt",
+          "quality": "RARE"
+        },
         "14145": {
           "name": "Cursed Felblade",
           "quality": "RARE"
@@ -34472,8 +34487,8 @@
       },
       "ilvl": 17,
       "last_explored": null,
-      "last_login": 1797098105000,
-      "level": 35,
+      "last_login": 1797118150000,
+      "level": 36,
       "level_at": {
         "20": 1794866470,
         "21": 1794938124,
@@ -34488,14 +34503,15 @@
         "32": 1796414129,
         "33": 1796514049,
         "34": 1797028853,
-        "35": 1797099653
+        "35": 1797099653,
+        "36": 1797118878
       },
       "professions": {
         "Blacksmithing": 90,
         "Cooking": 76,
-        "First Aid": 192,
+        "First Aid": 205,
         "Fishing": 6,
-        "Mining": 135
+        "Mining": 142
       },
       "race": "Tauren",
       "raids": {},
@@ -34807,12 +34823,12 @@
         },
         "Bloodsail Buccaneers": {
           "name": "Hated",
-          "raw": -6525,
+          "raw": -7275,
           "tier": 0
         },
         "Booty Bay": {
           "name": "Neutral",
-          "raw": 2114,
+          "raw": 2264,
           "tier": 3
         },
         "Darkmoon Faire": {
@@ -34822,7 +34838,7 @@
         },
         "Darkspear Trolls": {
           "name": "Friendly",
-          "raw": 6216,
+          "raw": 6503,
           "tier": 4
         },
         "Earthen Ring": {
@@ -34832,58 +34848,53 @@
         },
         "Everlook": {
           "name": "Neutral",
-          "raw": 2114,
+          "raw": 2189,
           "tier": 3
         },
         "Gadgetzan": {
           "name": "Neutral",
-          "raw": 2114,
+          "raw": 2189,
           "tier": 3
         },
         "Orgrimmar": {
           "name": "Friendly",
-          "raw": 7897,
+          "raw": 8185,
           "tier": 4
         },
         "Powderfuse": {
           "name": "Neutral",
-          "raw": 2114,
+          "raw": 2189,
           "tier": 3
         },
         "Ratchet": {
           "name": "Friendly",
-          "raw": 4027,
+          "raw": 4102,
           "tier": 4
-        },
-        "The Defilers": {
-          "name": "Neutral",
-          "raw": 0,
-          "tier": 3
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 12492,
+          "raw": 12630,
           "tier": 5
         },
         "Undercity": {
           "name": "Friendly",
-          "raw": 5791,
+          "raw": 6041,
           "tier": 4
         }
       },
       "spec": "Protection",
       "stats": {
-        "critters": 48,
-        "deaths": 50,
-        "flights": 75,
-        "food": 60,
-        "health_potions": 64,
-        "hearths": 31,
-        "killing_blows": 2090,
-        "mobs": 3525,
-        "quests": 268
+        "critters": 50,
+        "deaths": 52,
+        "flights": 78,
+        "food": 70,
+        "health_potions": 66,
+        "hearths": 33,
+        "killing_blows": 2222,
+        "mobs": 3786,
+        "quests": 283
       },
-      "xp": 8537
+      "xp": 20845
     },
     "eu:mosho-mosho": {
       "achievements": {
@@ -50782,7 +50793,7 @@
         },
         "6142": {
           "boss": "Archaedas",
-          "count": 2,
+          "count": 3,
           "instance": "Uldaman"
         },
         "63570": {
@@ -50802,7 +50813,7 @@
         },
         "63573": {
           "boss": "Durgen Dirgehammer",
-          "count": 1,
+          "count": 2,
           "instance": "Hall of Thanes"
         },
         "6786": {
@@ -50934,7 +50945,7 @@
       },
       "ilvl": 25,
       "last_explored": "Redridge Mountains",
-      "last_login": 1797091374000,
+      "last_login": 1797118689000,
       "level": 45,
       "level_at": {
         "28": 1794965196,
@@ -50957,7 +50968,7 @@
       },
       "professions": {
         "Cooking": 65,
-        "Enchanting": 249,
+        "Enchanting": 264,
         "First Aid": 80,
         "Tailoring": 150
       },
@@ -51052,8 +51063,16 @@
             "name": "Runed Golden Rod"
           },
           {
+            "id": 7503,
+            "name": "Enchant Shield - Lesser Stamina"
+          },
+          {
             "id": 7504,
             "name": "Enchant Cloak - Defense"
+          },
+          {
+            "id": 7505,
+            "name": "Enchant Boots - Lesser Agility"
           },
           {
             "id": 7506,
@@ -51112,6 +51131,30 @@
             "name": "Enchant Boots - Minor Speed"
           },
           {
+            "id": 7671,
+            "name": "Enchant Shield - Greater Spirit"
+          },
+          {
+            "id": 7673,
+            "name": "Enchant Chest - Superior Intellect"
+          },
+          {
+            "id": 7676,
+            "name": "Enchant Bracer - Deflection"
+          },
+          {
+            "id": 7680,
+            "name": "Enchant Bracer - Greater Strength"
+          },
+          {
+            "id": 7681,
+            "name": "Enchant Chest - Stats"
+          },
+          {
+            "id": 7682,
+            "name": "Enchant Weapon - Greater Striking"
+          },
+          {
             "id": 7529,
             "name": "Enchant Weapon - Striking"
           },
@@ -51132,6 +51175,10 @@
             "name": "Greater Magic Wand"
           },
           {
+            "id": 8001,
+            "name": "Lesser Mystic Wand"
+          },
+          {
             "id": 8002,
             "name": "Greater Mystic Wand"
           },
@@ -51144,8 +51191,20 @@
             "name": "Minor Mana Oil"
           },
           {
+            "id": 13140,
+            "name": "Lesser Mana Oil"
+          },
+          {
             "id": 13139,
             "name": "Lesser Wizard Oil"
+          },
+          {
+            "id": 9597,
+            "name": "Enchanted Leather"
+          },
+          {
+            "id": 9598,
+            "name": "Enchanted Thorium"
           },
           {
             "id": 4352,
@@ -51188,6 +51247,10 @@
             "name": "Enchant Cloak - Lesser Fire Resistance"
           },
           {
+            "id": 11374,
+            "name": "Enchant Boots - Greater Stamina"
+          },
+          {
             "id": 7456,
             "name": "Enchant Bracer - Lesser Strength"
           },
@@ -51202,6 +51265,18 @@
           {
             "id": 7665,
             "name": "Enchant Chest - Superior Stamina"
+          },
+          {
+            "id": 7678,
+            "name": "Enchant Boots - Agility"
+          },
+          {
+            "id": 7679,
+            "name": "Enchant 2H Weapon - Greater Impact"
+          },
+          {
+            "id": 7685,
+            "name": "Enchant Gloves - Minor Haste"
           },
           {
             "id": 7316,
@@ -51577,7 +51652,7 @@
         },
         "Azeroth Commerce Authority": {
           "name": "Neutral",
-          "raw": 2000,
+          "raw": 2450,
           "tier": 3
         },
         "Bloodsail Buccaneers": {
@@ -51602,7 +51677,7 @@
         },
         "Darnassus": {
           "name": "Honored",
-          "raw": 10851,
+          "raw": 10901,
           "tier": 5
         },
         "Everlook": {
@@ -51617,12 +51692,12 @@
         },
         "Gnomeregan Exiles": {
           "name": "Friendly",
-          "raw": 8718,
+          "raw": 8768,
           "tier": 4
         },
         "Ironforge": {
           "name": "Honored",
-          "raw": 11797,
+          "raw": 11997,
           "tier": 5
         },
         "Kirin Tor": {
@@ -51642,26 +51717,31 @@
         },
         "Stormwind": {
           "name": "Honored",
-          "raw": 18408,
+          "raw": 18458,
           "tier": 5
+        },
+        "Thorium Brotherhood": {
+          "name": "Neutral",
+          "raw": 0,
+          "tier": 3
         }
       },
       "spec": "Fire",
       "stats": {
-        "critters": 106,
-        "deaths": 98,
-        "drinks": 1784,
-        "flights": 99,
-        "food": 312,
-        "health_potions": 59,
+        "critters": 110,
+        "deaths": 99,
+        "drinks": 1822,
+        "flights": 102,
+        "food": 317,
+        "health_potions": 61,
         "hearths": 32,
         "honorable_kills": 1,
-        "killing_blows": 3355,
-        "mana_potions": 29,
-        "mobs": 7874,
-        "quests": 496
+        "killing_blows": 3475,
+        "mana_potions": 31,
+        "mobs": 8213,
+        "quests": 499
       },
-      "xp": 76799
+      "xp": 106237
     }
   },
   "craft_board": {
@@ -51701,6 +51781,21 @@
         "snap": {
           "class": "Hunter",
           "level": 45
+        }
+      },
+      "eu:efrye-frostheal": {
+        "c": {
+          "name": "Efrye",
+          "rank_name": "Gildenmitglied",
+          "region": "eu",
+          "surname": "Frostheal"
+        },
+        "lines": [
+          "🎖️ [Journeyman Engineer](https://www.wowhead.com/forever/de/achievement=62021)"
+        ],
+        "snap": {
+          "class": "Priest",
+          "level": 35
         }
       },
       "eu:gnom-brecher": {
@@ -51759,6 +51854,20 @@
         "snap": {
           "class": "Warlock",
           "level": 44
+        }
+      },
+      "eu:mimisiku-meatshield": {
+        "c": {
+          "name": "Mimisiku",
+          "region": "eu",
+          "surname": "Meatshield"
+        },
+        "lines": [
+          "🗝️ **[Scarlet Monastery: Cathedral](https://www.wowhead.com/forever/de/search?q=Scarlet%20Monastery%3A%20Cathedral)** zum ersten Mal abgeschlossen"
+        ],
+        "snap": {
+          "class": "Warrior",
+          "level": 36
         }
       },
       "eu:sloth-pride": {
@@ -52574,6 +52683,7 @@
     "Efficient Strikes": "Effiziente Schläge",
     "Elder's Boots of the Owl": "Ältestenstiefel der Eule",
     "Elder's Bracers of the Elder": "Ältestenarmschienen des Ältesten",
+    "Elder's Pants": "Ältestenhose",
     "Elder's Tunic": "Tunika des Ältesten",
     "Electrocutioner Leg": "Elektrokutionatorbein",
     "Electrostatic Charge": "Elektrostatische Aufladung",
@@ -53419,6 +53529,7 @@
     "Mana potions consumed": "Manatränke verbraucht",
     "Mana-Warped Chain Shirt": "Manaverformtes Kettenhemd",
     "Manascale Treads": "Manaschuppentreter",
+    "Manaweave Robe": "Managewirkte Robe",
     "Manslayer": "Menschentöter",
     "Mantis Boots": "Mantis-Stiefel",
     "Mantle of Doan": "Mantel von Doan",
@@ -53620,6 +53731,7 @@
     "Patchwing Pants": "Flickenflügelhose",
     "Patchwork Armor": "Flickwerkrüstung",
     "Patchwork Belt": "Flickwerkgürtel",
+    "Patchwork Bracers": "Flickwerkarmschienen",
     "Patchwork Gloves": "Flickwerkhandschuhe",
     "Patchwork Shoes": "Flickwerkschuhe",
     "Pathfinder Cloak of Healing": "Pfadfinderumhang der Heilung",
@@ -53807,6 +53919,7 @@
     "Resurrection": "Wiederbelebung",
     "Reticulated Bone Gauntlets": "Genetzte Knochenstulpen",
     "Retribution": "Vergeltung",
+    "Revelosh's Gloves": "Reveloshs Handschuhe",
     "Revelosh's Spaulders of the Eagle": "Reveloshs Schiftung des Adlers",
     "Revenant Boots of Stamina": "Klagegeiststiefel der Ausdauer",
     "Revenant Gauntlets": "Klagegeiststulpen",
@@ -54602,6 +54715,7 @@
     "Windshapers": "Windformer",
     "Windsong Drape": "Windsongtuch",
     "Windswept Slippers": "Windgepeitschte Pantoffeln",
+    "Wine-stained Cloak": "Weinbefleckter Umhang",
     "Wingblade": "Flügelklinge",
     "Winter's Chill": "Winterkälte",
     "Wisdom's Leather Pants": "Lederhose der Weisheit",
@@ -56448,7 +56562,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1797118089,
+  "saved_at": 1797118880,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
