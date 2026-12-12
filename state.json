@@ -657,8 +657,8 @@
       },
       "ilvl": 29,
       "last_explored": "Un'Goro Crater",
-      "last_login": 1796993417000,
-      "level": 52,
+      "last_login": 1797035669000,
+      "level": 53,
       "level_at": {
         "26": 1794866470,
         "27": 1794957233,
@@ -684,12 +684,13 @@
         "49": 1796773212,
         "50": 1796827518,
         "51": 1796863277,
-        "52": 1796946978
+        "52": 1796946978,
+        "53": 1797036037
       },
       "professions": {
         "Blacksmithing": 200,
         "Cooking": 12,
-        "Mining": 249
+        "Mining": 259
       },
       "race": "Undead",
       "raids": {},
@@ -1105,7 +1106,7 @@
         },
         "Bloodsail Buccaneers": {
           "name": "Hated",
-          "raw": -21700,
+          "raw": -22200,
           "tier": 0
         },
         "Bolder'ok Clan": {
@@ -1115,12 +1116,12 @@
         },
         "Booty Bay": {
           "name": "Friendly",
-          "raw": 7220,
+          "raw": 7382,
           "tier": 4
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 10990,
+          "raw": 11227,
           "tier": 5
         },
         "Durotar Supply and Logistics": {
@@ -1135,56 +1136,56 @@
         },
         "Everlook": {
           "name": "Friendly",
-          "raw": 5497,
+          "raw": 5610,
           "tier": 4
         },
         "Gadgetzan": {
           "name": "Friendly",
-          "raw": 7005,
+          "raw": 7180,
           "tier": 4
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 12461,
+          "raw": 12736,
           "tier": 5
         },
         "Powderfuse": {
           "name": "Friendly",
-          "raw": 6690,
+          "raw": 6802,
           "tier": 4
         },
         "Ratchet": {
           "name": "Friendly",
-          "raw": 5772,
+          "raw": 5885,
           "tier": 4
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 9247,
+          "raw": 9410,
           "tier": 5
         },
         "Undercity": {
           "name": "Revered",
-          "raw": 23076,
+          "raw": 23538,
           "tier": 6
         }
       },
       "spec": "Protection",
       "stats": {
         "critters": 168,
-        "deaths": 58,
+        "deaths": 59,
         "drinks": 233,
-        "flights": 139,
+        "flights": 144,
         "food": 17,
         "health_potions": 26,
-        "hearths": 50,
-        "honorable_kills": 17,
-        "killing_blows": 5234,
+        "hearths": 51,
+        "honorable_kills": 19,
+        "killing_blows": 5357,
         "mana_potions": 14,
-        "mobs": 11245,
-        "quests": 596
+        "mobs": 11435,
+        "quests": 613
       },
-      "xp": 72425
+      "xp": 3010
     },
     "eu:anna-graufuss": {
       "achievements": {
@@ -3574,13 +3575,18 @@
       },
       "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6841/211/171932371-avatar.jpg",
       "best_item": {
-        "id": 6461,
+        "id": 273457,
         "ilvl": null,
-        "name": "Slime-encrusted Pads",
+        "name": "Sorcerer Collar",
         "quality": "RARE",
-        "slot": "Shoulders"
+        "slot": "Neck"
       },
       "boss_kills": {
+        "1092": {
+          "boss": "Archmage Arugal",
+          "count": 1,
+          "instance": "Shadowfang Keep"
+        },
         "15028": {
           "boss": "Mutanus the Devourer",
           "count": 1,
@@ -3595,22 +3601,38 @@
           "name": "Subterranean Cape",
           "quality": "RARE"
         },
+        "15109": {
+          "name": "Staff of Soran'ruk",
+          "quality": "RARE"
+        },
         "15444": {
           "name": "Staff of Orgrimmar",
+          "quality": "RARE"
+        },
+        "273457": {
+          "name": "Sorcerer Collar",
           "quality": "RARE"
         },
         "5970": {
           "name": "Serpent Gloves",
           "quality": "RARE"
         },
+        "6226": {
+          "name": "Bloody Apron",
+          "quality": "RARE"
+        },
         "6461": {
           "name": "Slime-encrusted Pads",
+          "quality": "RARE"
+        },
+        "6908": {
+          "name": "Ghamoo-ra's Bind",
           "quality": "RARE"
         }
       },
       "ilvl": null,
       "last_explored": "Durotar",
-      "last_login": 1797015039000,
+      "last_login": 1797033567000,
       "level": 22,
       "level_at": {
         "10": 1796318366,
@@ -3625,16 +3647,20 @@
         "22": 1797015344
       },
       "professions": {
-        "Alchemy": 93,
+        "Alchemy": 107,
         "Cooking": 1,
         "First Aid": 77,
         "Fishing": 1,
-        "Herbalism": 97
+        "Herbalism": 114
       },
       "race": "Troll",
       "raids": {},
       "recipes": {
         "Alchemy": [
+          {
+            "id": 1814,
+            "name": "Elixir of Wisdom"
+          },
           {
             "id": 1832,
             "name": "Minor Troll's Blood Elixir"
@@ -3757,8 +3783,13 @@
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 9357,
+          "raw": 9435,
           "tier": 5
+        },
+        "Earthen Ring": {
+          "name": "Neutral",
+          "raw": 100,
+          "tier": 3
         },
         "Everlook": {
           "name": "Neutral",
@@ -3772,7 +3803,7 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 10563,
+          "raw": 10697,
           "tier": 5
         },
         "Powderfuse": {
@@ -3787,30 +3818,30 @@
         },
         "Thunder Bluff": {
           "name": "Friendly",
-          "raw": 4855,
+          "raw": 4996,
           "tier": 4
         },
         "Undercity": {
           "name": "Neutral",
-          "raw": 1921,
+          "raw": 1980,
           "tier": 3
         }
       },
       "spec": "Affliction",
       "stats": {
-        "critters": 18,
-        "deaths": 28,
+        "critters": 23,
+        "deaths": 31,
         "drinks": 1,
-        "flights": 11,
-        "food": 12,
+        "flights": 15,
+        "food": 15,
         "health_potions": 10,
-        "hearths": 17,
-        "killing_blows": 1125,
+        "hearths": 20,
+        "killing_blows": 1230,
         "mana_potions": 1,
-        "mobs": 1801,
-        "quests": 151
+        "mobs": 2262,
+        "quests": 160
       },
-      "xp": 1756
+      "xp": 17056
     },
     "eu:ayahuas-ca": {
       "achievements": {
@@ -13264,7 +13295,7 @@
       },
       "ilvl": 25,
       "last_explored": "Durotar",
-      "last_login": 1797012676000,
+      "last_login": 1797034910000,
       "level": 35,
       "level_at": {
         "22": 1794866470,
@@ -36271,13 +36302,18 @@
       },
       "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6937/92/52935260-avatar.jpg",
       "best_item": {
-        "id": 280604,
+        "id": 6321,
         "ilvl": null,
-        "name": "Rage of the Storm",
+        "name": "Silverlaine's Family Seal",
         "quality": "RARE",
-        "slot": "Main Hand"
+        "slot": "Ring 2"
       },
       "boss_kills": {
+        "1092": {
+          "boss": "Archmage Arugal",
+          "count": 1,
+          "instance": "Shadowfang Keep"
+        },
         "15028": {
           "boss": "Mutanus the Devourer",
           "count": 1,
@@ -36297,6 +36333,10 @@
           "name": "Barbaric Bracers",
           "quality": "RARE"
         },
+        "273643": {
+          "name": "Worgenbane Talisman",
+          "quality": "RARE"
+        },
         "280604": {
           "name": "Rage of the Storm",
           "quality": "RARE"
@@ -36304,12 +36344,16 @@
         "285330": {
           "name": "Signet of the Zhevra",
           "quality": "RARE"
+        },
+        "6321": {
+          "name": "Silverlaine's Family Seal",
+          "quality": "RARE"
         }
       },
       "ilvl": 15,
       "last_explored": "Thousand Needles",
-      "last_login": 1797007586000,
-      "level": 42,
+      "last_login": 1797033564000,
+      "level": 43,
       "level_at": {
         "15": 1794866470,
         "16": 1795034370,
@@ -36336,19 +36380,36 @@
         "39": 1796581007,
         "40": 1796655340,
         "41": 1796743000,
-        "42": 1796928447
+        "42": 1796928447,
+        "43": 1797036037
       },
       "professions": {
         "Cooking": 300,
         "First Aid": 46,
-        "Fishing": 167,
+        "Fishing": 168,
         "Mining": 116,
-        "Skinning": 277
+        "Skinning": 278
       },
       "race": "Orc",
       "raids": {},
       "recipes": {
         "Cooking": [
+          {
+            "id": 1901,
+            "name": "Big Bear Steak"
+          },
+          {
+            "id": 1902,
+            "name": "Hot Lion Chops"
+          },
+          {
+            "id": 1904,
+            "name": "Soothing Turtle Bisque"
+          },
+          {
+            "id": 11873,
+            "name": "Mithril Headed Trout"
+          },
           {
             "id": 1535,
             "name": "Charred Wolf Meat"
@@ -36376,6 +36437,10 @@
           {
             "id": 11997,
             "name": "Spider Sausage"
+          },
+          {
+            "id": 3931,
+            "name": "Dig Rat Stew"
           },
           {
             "id": 10245,
@@ -36416,6 +36481,14 @@
           {
             "id": 54504,
             "name": "Tasty Raptor Bites"
+          },
+          {
+            "id": 58468,
+            "name": "Briny Seafood Stew"
+          },
+          {
+            "id": 58469,
+            "name": "Plain Ol' Paletusk"
           }
         ],
         "First Aid": [
@@ -36496,12 +36569,12 @@
         },
         "Bolder'ok Clan": {
           "name": "Neutral",
-          "raw": 1111,
+          "raw": 1531,
           "tier": 3
         },
         "Booty Bay": {
           "name": "Friendly",
-          "raw": 3535,
+          "raw": 4000,
           "tier": 4
         },
         "Darkmoon Faire": {
@@ -36526,12 +36599,12 @@
         },
         "Everlook": {
           "name": "Friendly",
-          "raw": 3110,
+          "raw": 3575,
           "tier": 4
         },
         "Gadgetzan": {
           "name": "Friendly",
-          "raw": 3110,
+          "raw": 3575,
           "tier": 4
         },
         "Gelkis Clan Centaur": {
@@ -36551,12 +36624,12 @@
         },
         "Powderfuse": {
           "name": "Friendly",
-          "raw": 3115,
+          "raw": 4045,
           "tier": 4
         },
         "Ratchet": {
           "name": "Friendly",
-          "raw": 5691,
+          "raw": 6156,
           "tier": 4
         },
         "Thunder Bluff": {
@@ -36572,19 +36645,19 @@
       },
       "spec": "Enhancement",
       "stats": {
-        "critters": 56,
-        "deaths": 51,
-        "drinks": 231,
-        "flights": 101,
-        "food": 64,
-        "health_potions": 35,
+        "critters": 60,
+        "deaths": 56,
+        "drinks": 250,
+        "flights": 106,
+        "food": 79,
+        "health_potions": 40,
         "hearths": 21,
-        "killing_blows": 4504,
-        "mana_potions": 5,
-        "mobs": 5145,
-        "quests": 449
+        "killing_blows": 4929,
+        "mana_potions": 10,
+        "mobs": 5616,
+        "quests": 466
       },
-      "xp": 83232
+      "xp": 46038
     },
     "eu:palacetamol-sechshundert": {
       "achievements": {
@@ -48048,7 +48121,7 @@
       },
       "ilvl": 23,
       "last_explored": "Duskwood",
-      "last_login": 1796941311000,
+      "last_login": 1797035358000,
       "level": 37,
       "level_at": {
         "18": 1795149590,
@@ -51354,6 +51427,20 @@
           "level": 25
         }
       },
+      "eu:ogmar-donnerhammer": {
+        "c": {
+          "name": "Ogmar",
+          "region": "eu",
+          "surname": "Donnerhammer"
+        },
+        "lines": [
+          "🗝️ **[Burg Schattenfang](https://www.wowhead.com/forever/de/search?q=Burg%20Schattenfang)** zum ersten Mal abgeschlossen"
+        ],
+        "snap": {
+          "class": "Shaman",
+          "level": 43
+        }
+      },
       "eu:thorandir-unberogen": {
         "c": {
           "name": "Thorandir",
@@ -51707,6 +51794,7 @@
     "Bloodsport Band": "Blutsportring",
     "Bloodthirst": "Blutdurst",
     "Bloodthrill": "Rausch des Blutes",
+    "Bloody Apron": "Blutige Schürze",
     "Bloody Brass Knuckles": "Blutiger Messingschlagring",
     "Bloom": "Blüte",
     "Blue Skeletal Horse": "Blaues Skelettpferd",
@@ -53755,6 +53843,7 @@
     "Staff": "Stab",
     "Staff of Dar'Orahil": "Stab von Dar'Orahil",
     "Staff of Orgrimmar": "Stab von Orgrimmar",
+    "Staff of Soran'ruk": "Stab von Soran'ruk",
     "Staff of Westfall": "Stab von Westfall",
     "Stalker's Mail Boots": "Panzerstiefel des Pirschers",
     "Stalker's Mail Gauntlets": "Panzerstulpen des Pirschers",
@@ -56009,7 +56098,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1797033346,
+  "saved_at": 1797036039,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
