@@ -11004,7 +11004,7 @@
       },
       "ilvl": null,
       "last_explored": "The Barrens",
-      "last_login": 1797027815000,
+      "last_login": 1797076530000,
       "level": 27,
       "level_at": {
         "24": 1795983333,
@@ -13329,7 +13329,7 @@
       },
       "ilvl": 25,
       "last_explored": "Durotar",
-      "last_login": 1797073099000,
+      "last_login": 1797075747000,
       "level": 35,
       "level_at": {
         "22": 1794866470,
@@ -18345,6 +18345,7 @@
       "achievements": {
         "61502": "Novice Druid",
         "62024": "Journeyman Leatherworker",
+        "750": "Explore The Barrens",
         "761": "Explore Arathi Highlands",
         "776": "Explore Elwynn Forest",
         "846": "Explore Thousand Needles",
@@ -18352,11 +18353,11 @@
       },
       "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6947/222/17890014-avatar.jpg",
       "best_item": {
-        "id": 252460,
+        "id": 10824,
         "ilvl": null,
-        "name": "Warden's Leather Belt",
+        "name": "Amberglow Talisman",
         "quality": "RARE",
-        "slot": "Waist"
+        "slot": "Neck"
       },
       "boss_kills": {
         "1092": {
@@ -18379,6 +18380,11 @@
           "count": 1,
           "instance": "Razorfen Kraul"
         },
+        "6141": {
+          "boss": "Amnennar the Coldbringer",
+          "count": 1,
+          "instance": "Razorfen Downs"
+        },
         "6786": {
           "boss": "High Inquisitor Whitemane",
           "count": 1,
@@ -18391,6 +18397,10 @@
       "gear": {
         "10410": {
           "name": "Leggings of the Fang",
+          "quality": "RARE"
+        },
+        "10824": {
+          "name": "Amberglow Talisman",
           "quality": "RARE"
         },
         "19508": {
@@ -18431,9 +18441,9 @@
         }
       },
       "ilvl": 27,
-      "last_explored": "Arathi Highlands",
-      "last_login": 1797069889000,
-      "level": 42,
+      "last_explored": "The Barrens",
+      "last_login": 1797076698000,
+      "level": 43,
       "level_at": {
         "27": 1794866470,
         "28": 1794950735,
@@ -18449,7 +18459,8 @@
         "39": 1795904001,
         "40": 1795941078,
         "41": 1796151031,
-        "42": 1796553584
+        "42": 1796553584,
+        "43": 1797078215
       },
       "professions": {
         "Cooking": 246,
@@ -18982,14 +18993,9 @@
           "raw": 2960,
           "tier": 3
         },
-        "Darkspear Raiders": {
-          "name": "Neutral",
-          "raw": 0,
-          "tier": 3
-        },
         "Darkspear Trolls": {
           "name": "Friendly",
-          "raw": 8326,
+          "raw": 8401,
           "tier": 4
         },
         "Durotar Supply and Logistics": {
@@ -18999,7 +19005,7 @@
         },
         "Earthen Ring": {
           "name": "Neutral",
-          "raw": 450,
+          "raw": 750,
           "tier": 3
         },
         "Everlook": {
@@ -19024,7 +19030,7 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 10930,
+          "raw": 11005,
           "tier": 5
         },
         "Powderfuse": {
@@ -19039,12 +19045,12 @@
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 16098,
+          "raw": 16286,
           "tier": 5
         },
         "Undercity": {
           "name": "Friendly",
-          "raw": 7597,
+          "raw": 7785,
           "tier": 4
         },
         "Warsong Outriders": {
@@ -19055,20 +19061,20 @@
       },
       "spec": "Feral Combat",
       "stats": {
-        "critters": 57,
+        "critters": 69,
         "deaths": 56,
-        "drinks": 75,
-        "flights": 93,
-        "food": 233,
+        "drinks": 77,
+        "flights": 96,
+        "food": 236,
         "health_potions": 37,
-        "hearths": 46,
+        "hearths": 47,
         "honorable_kills": 71,
-        "killing_blows": 3500,
+        "killing_blows": 3503,
         "mana_potions": 4,
-        "mobs": 4636,
-        "quests": 402
+        "mobs": 4881,
+        "quests": 405
       },
-      "xp": 90784
+      "xp": 27542
     },
     "eu:garret-aschwind": {
       "achievements": {
@@ -39561,7 +39567,7 @@
       },
       "ilvl": null,
       "last_explored": "Thousand Needles",
-      "last_login": 1797032465000,
+      "last_login": 1797075978000,
       "level": 37,
       "level_at": {
         "34": 1796649522,
@@ -39574,7 +39580,7 @@
         "Cooking": 91,
         "First Aid": 150,
         "Fishing": 28,
-        "Mining": 204
+        "Mining": 206
       },
       "race": "Tauren",
       "raids": {},
@@ -40044,7 +40050,7 @@
         },
         "Darkspear Trolls": {
           "name": "Friendly",
-          "raw": 7706,
+          "raw": 7708,
           "tier": 4
         },
         "Durotar Supply and Logistics": {
@@ -40069,7 +40075,7 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 10488,
+          "raw": 10498,
           "tier": 5
         },
         "Powderfuse": {
@@ -40084,29 +40090,29 @@
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 15650,
+          "raw": 15652,
           "tier": 5
         },
         "Undercity": {
           "name": "Friendly",
-          "raw": 5612,
+          "raw": 5615,
           "tier": 4
         }
       },
       "spec": "Protection",
       "stats": {
         "critters": 47,
-        "deaths": 36,
+        "deaths": 38,
         "drinks": 1,
         "flights": 75,
         "food": 99,
-        "health_potions": 58,
+        "health_potions": 60,
         "hearths": 36,
-        "killing_blows": 3688,
-        "mobs": 5281,
-        "quests": 321
+        "killing_blows": 3740,
+        "mobs": 5341,
+        "quests": 324
       },
-      "xp": 40998
+      "xp": 54651
     },
     "eu:rausmit-deviechers": {
       "achievements": {
@@ -51465,11 +51471,13 @@
           "surname": "Winterhoof"
         },
         "lines": [
-          "🗝️ **[Scarlet Monastery: Cathedral](https://www.wowhead.com/forever/de/search?q=Scarlet%20Monastery%3A%20Cathedral)** zum ersten Mal abgeschlossen"
+          "🗝️ **[Scarlet Monastery: Cathedral](https://www.wowhead.com/forever/de/search?q=Scarlet%20Monastery%3A%20Cathedral)** zum ersten Mal abgeschlossen",
+          "🗝️ **[Hügel von Razorfen](https://www.wowhead.com/forever/de/search?q=H%C3%BCgel%20von%20Razorfen)** zum ersten Mal abgeschlossen",
+          "🎖️ [Erkundet Brachland](https://www.wowhead.com/forever/de/achievement=750)"
         ],
         "snap": {
           "class": "Druid",
-          "level": 42
+          "level": 43
         }
       },
       "eu:ogmar-donnerhammer": {
@@ -56186,7 +56194,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1797075671,
+  "saved_at": 1797078217,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
