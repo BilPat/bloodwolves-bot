@@ -39624,6 +39624,7 @@
         "728": "Explore Durotar",
         "736": "Explore Mulgore",
         "750": "Explore The Barrens",
+        "769": "Explore Silverpine Forest",
         "846": "Explore Thousand Needles",
         "847": "Explore Stonetalon Mountains"
       },
@@ -39696,21 +39697,22 @@
         }
       },
       "ilvl": null,
-      "last_explored": "Thousand Needles",
-      "last_login": 1797075978000,
-      "level": 37,
+      "last_explored": "Silverpine Forest",
+      "last_login": 1797100480000,
+      "level": 38,
       "level_at": {
         "34": 1796649522,
         "35": 1796672319,
         "36": 1796752580,
-        "37": 1797033345
+        "37": 1797033345,
+        "38": 1797100600
       },
       "professions": {
-        "Blacksmithing": 164,
+        "Blacksmithing": 167,
         "Cooking": 91,
         "First Aid": 150,
         "Fishing": 28,
-        "Mining": 206
+        "Mining": 209
       },
       "race": "Tauren",
       "raids": {},
@@ -40180,7 +40182,7 @@
         },
         "Darkspear Trolls": {
           "name": "Friendly",
-          "raw": 7708,
+          "raw": 7765,
           "tier": 4
         },
         "Durotar Supply and Logistics": {
@@ -40198,6 +40200,11 @@
           "raw": 2753,
           "tier": 3
         },
+        "Frostwolf Clan": {
+          "name": "Neutral",
+          "raw": 0,
+          "tier": 3
+        },
         "Gadgetzan": {
           "name": "Neutral",
           "raw": 2753,
@@ -40205,7 +40212,7 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 10498,
+          "raw": 10573,
           "tier": 5
         },
         "Powderfuse": {
@@ -40220,12 +40227,12 @@
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 15652,
+          "raw": 15858,
           "tier": 5
         },
         "Undercity": {
           "name": "Friendly",
-          "raw": 5615,
+          "raw": 5671,
           "tier": 4
         }
       },
@@ -40234,15 +40241,15 @@
         "critters": 47,
         "deaths": 38,
         "drinks": 1,
-        "flights": 75,
+        "flights": 78,
         "food": 99,
         "health_potions": 60,
-        "hearths": 36,
-        "killing_blows": 3740,
-        "mobs": 5341,
-        "quests": 324
+        "hearths": 37,
+        "killing_blows": 3811,
+        "mobs": 5413,
+        "quests": 329
       },
-      "xp": 54651
+      "xp": 7386
     },
     "eu:rausmit-deviechers": {
       "achievements": {
@@ -51690,6 +51697,20 @@
           "level": 45
         }
       },
+      "eu:rammsie-durchdiewand": {
+        "c": {
+          "name": "Rammsie",
+          "region": "eu",
+          "surname": "Durchdiewand"
+        },
+        "lines": [
+          "🎖️ [Erkundet Silberwald](https://www.wowhead.com/forever/de/achievement=769)"
+        ],
+        "snap": {
+          "class": "Warrior",
+          "level": 38
+        }
+      },
       "eu:sloth-pride": {
         "c": {
           "name": "Sloth",
@@ -56394,7 +56415,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1797099654,
+  "saved_at": 1797100602,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
