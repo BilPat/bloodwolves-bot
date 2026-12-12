@@ -662,7 +662,7 @@
       },
       "ilvl": 29,
       "last_explored": "Un'Goro Crater",
-      "last_login": 1797067994000,
+      "last_login": 1797069331000,
       "level": 53,
       "level_at": {
         "26": 1794866470,
@@ -1180,7 +1180,7 @@
         "critters": 179,
         "deaths": 59,
         "drinks": 241,
-        "flights": 145,
+        "flights": 146,
         "food": 17,
         "health_potions": 26,
         "hearths": 52,
@@ -5129,7 +5129,7 @@
         },
         "1096": {
           "boss": "General Drakkisath",
-          "count": 13,
+          "count": 14,
           "instance": "Upper Blackrock Spire"
         },
         "15028": {
@@ -5571,7 +5571,7 @@
       },
       "ilvl": 50,
       "last_explored": "Thousand Needles",
-      "last_login": 1797063139000,
+      "last_login": 1797070459000,
       "level": 60,
       "level_at": {
         "38": 1794866470,
@@ -6333,17 +6333,17 @@
       },
       "spec": "Restoration",
       "stats": {
-        "critters": 1254,
-        "deaths": 133,
-        "drinks": 1666,
+        "critters": 1260,
+        "deaths": 134,
+        "drinks": 1688,
         "flights": 216,
         "food": 278,
         "health_potions": 87,
         "hearths": 88,
-        "killing_blows": 5247,
+        "killing_blows": 5250,
         "mana_potions": 59,
-        "mobs": 30487,
-        "quests": 645
+        "mobs": 30689,
+        "quests": 648
       },
       "xp": 0
     },
@@ -18359,6 +18359,11 @@
           "count": 1,
           "instance": "Shadowfang Keep"
         },
+        "1093": {
+          "boss": "Scarlet Commander Mograine",
+          "count": 1,
+          "instance": "Scarlet Monastery"
+        },
         "15028": {
           "boss": "Mutanus the Devourer",
           "count": 1,
@@ -18368,6 +18373,11 @@
           "boss": "Charlga Razorflank",
           "count": 1,
           "instance": "Razorfen Kraul"
+        },
+        "6786": {
+          "boss": "High Inquisitor Whitemane",
+          "count": 1,
+          "instance": "Scarlet Monastery"
         }
       },
       "class": "Druid",
@@ -18378,8 +18388,16 @@
           "name": "Leggings of the Fang",
           "quality": "RARE"
         },
+        "19508": {
+          "name": "Branded Leather Bracers",
+          "quality": "RARE"
+        },
         "252460": {
           "name": "Warden's Leather Belt",
+          "quality": "RARE"
+        },
+        "252531": {
+          "name": "Skulker's Leather Shoes",
           "quality": "RARE"
         },
         "271766": {
@@ -18409,7 +18427,7 @@
       },
       "ilvl": 27,
       "last_explored": "Arathi Highlands",
-      "last_login": 1797058402000,
+      "last_login": 1797069889000,
       "level": 42,
       "level_at": {
         "27": 1794866470,
@@ -18432,7 +18450,7 @@
         "Cooking": 246,
         "First Aid": 20,
         "Fishing": 225,
-        "Leatherworking": 200,
+        "Leatherworking": 201,
         "Skinning": 280
       },
       "race": "Tauren",
@@ -18854,6 +18872,10 @@
             "name": "Camp Tent"
           },
           {
+            "id": 55124,
+            "name": "Skulker's Leather Shoes"
+          },
+          {
             "id": 55136,
             "name": "Mender's Leather Belt"
           },
@@ -18955,9 +18977,14 @@
           "raw": 2960,
           "tier": 3
         },
+        "Darkspear Raiders": {
+          "name": "Neutral",
+          "raw": 0,
+          "tier": 3
+        },
         "Darkspear Trolls": {
           "name": "Friendly",
-          "raw": 8276,
+          "raw": 8326,
           "tier": 4
         },
         "Durotar Supply and Logistics": {
@@ -18992,7 +19019,7 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 10880,
+          "raw": 10930,
           "tier": 5
         },
         "Powderfuse": {
@@ -19007,12 +19034,12 @@
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 16048,
+          "raw": 16098,
           "tier": 5
         },
         "Undercity": {
           "name": "Friendly",
-          "raw": 7397,
+          "raw": 7597,
           "tier": 4
         },
         "Warsong Outriders": {
@@ -19023,20 +19050,20 @@
       },
       "spec": "Feral Combat",
       "stats": {
-        "critters": 56,
+        "critters": 57,
         "deaths": 56,
         "drinks": 75,
-        "flights": 92,
-        "food": 231,
+        "flights": 93,
+        "food": 233,
         "health_potions": 37,
-        "hearths": 45,
+        "hearths": 46,
         "honorable_kills": 71,
-        "killing_blows": 3471,
+        "killing_blows": 3500,
         "mana_potions": 4,
-        "mobs": 4559,
-        "quests": 401
+        "mobs": 4636,
+        "quests": 402
       },
-      "xp": 62067
+      "xp": 90784
     },
     "eu:garret-aschwind": {
       "achievements": {
@@ -44898,7 +44925,7 @@
       },
       "ilvl": null,
       "last_explored": "Swamp of Sorrows",
-      "last_login": 1797020403000,
+      "last_login": 1797069979000,
       "level": 53,
       "level_at": {
         "50": 1796663720,
@@ -45487,7 +45514,7 @@
         "critters": 26,
         "deaths": 85,
         "drinks": 380,
-        "flights": 331,
+        "flights": 332,
         "food": 333,
         "health_potions": 61,
         "hearths": 44,
@@ -51426,6 +51453,20 @@
           "level": 20
         }
       },
+      "eu:garm-winterhoof": {
+        "c": {
+          "name": "Garm",
+          "region": "eu",
+          "surname": "Winterhoof"
+        },
+        "lines": [
+          "🗝️ **[Scarlet Monastery: Cathedral](https://www.wowhead.com/forever/de/search?q=Scarlet%20Monastery%3A%20Cathedral)** zum ersten Mal abgeschlossen"
+        ],
+        "snap": {
+          "class": "Druid",
+          "level": 42
+        }
+      },
       "eu:ogmar-donnerhammer": {
         "c": {
           "name": "Ogmar",
@@ -53783,6 +53824,7 @@
     "Skinning Knife": "Kürschnermesser",
     "Skinning Skill": "Kürschnerfertigkeit",
     "Skulker's Leather Belt": "Ledergürtel des Schleichers",
+    "Skulker's Leather Shoes": "Lederschuhe des Schleichers",
     "Skull Ring": "Schädelring",
     "Skullance Shield": "Schild der leeren Augen",
     "Skullbreaker": "Schädelbrecher",
@@ -56139,7 +56181,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1797069313,
+  "saved_at": 1797070646,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
