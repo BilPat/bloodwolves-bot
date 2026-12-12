@@ -5106,6 +5106,7 @@
         "62031": "Novice Spelunker",
         "62032": "Experienced Spelunker",
         "62033": "Master Spelunker",
+        "62054": "Lord Valthalak Laid to Rest",
         "728": "Explore Durotar",
         "846": "Explore Thousand Needles",
         "847": "Explore Stonetalon Mountains",
@@ -5113,11 +5114,11 @@
       },
       "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6937/86/5697366-avatar.jpg",
       "best_item": {
-        "id": 226781,
+        "id": 226786,
         "ilvl": null,
-        "name": "Feralheart Sandals",
+        "name": "Feralheart Headdress",
         "quality": "EPIC",
-        "slot": "Feet"
+        "slot": "Head"
       },
       "boss_kills": {
         "1092": {
@@ -5441,6 +5442,10 @@
           "name": "Feralheart Bindings",
           "quality": "RARE"
         },
+        "226783": {
+          "name": "Feralheart Embrace",
+          "quality": "EPIC"
+        },
         "226784": {
           "name": "Feralheart Gauntlets",
           "quality": "EPIC"
@@ -5448,6 +5453,10 @@
         "226785": {
           "name": "Feralheart Mantle",
           "quality": "RARE"
+        },
+        "226786": {
+          "name": "Feralheart Headdress",
+          "quality": "EPIC"
         },
         "226787": {
           "name": "Feralheart Pants",
@@ -5584,7 +5593,7 @@
       },
       "ilvl": 50,
       "last_explored": "Thousand Needles",
-      "last_login": 1797070459000,
+      "last_login": 1797086329000,
       "level": 60,
       "level_at": {
         "38": 1794866470,
@@ -6151,6 +6160,10 @@
             "name": "Prowler's Leather Shoes"
           },
           {
+            "id": 55134,
+            "name": "Forceful Thick Armor Kit"
+          },
+          {
             "id": 55136,
             "name": "Mender's Leather Belt"
           },
@@ -6275,7 +6288,12 @@
         },
         "Darkspear Trolls": {
           "name": "Friendly",
-          "raw": 8311,
+          "raw": 8336,
+          "tier": 4
+        },
+        "Durotar Supply and Logistics": {
+          "name": "Friendly",
+          "raw": 8100,
           "tier": 4
         },
         "Earthen Ring": {
@@ -6300,7 +6318,7 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 10197,
+          "raw": 10297,
           "tier": 5
         },
         "Powderfuse": {
@@ -6325,7 +6343,7 @@
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 11130,
+          "raw": 11155,
           "tier": 5
         },
         "Timbermaw Hold": {
@@ -6335,7 +6353,7 @@
         },
         "Undercity": {
           "name": "Honored",
-          "raw": 9196,
+          "raw": 9221,
           "tier": 5
         },
         "Windshapers": {
@@ -6349,14 +6367,14 @@
         "critters": 1260,
         "deaths": 134,
         "drinks": 1688,
-        "flights": 216,
+        "flights": 228,
         "food": 278,
         "health_potions": 87,
-        "hearths": 88,
+        "hearths": 89,
         "killing_blows": 5250,
         "mana_potions": 59,
         "mobs": 30689,
-        "quests": 648
+        "quests": 670
       },
       "xp": 0
     },
@@ -31785,7 +31803,7 @@
       },
       "ilvl": 5,
       "last_explored": "Mount Hyjal",
-      "last_login": 1797085598000,
+      "last_login": 1797085936000,
       "level": 10,
       "level_at": {
         "10": 1795316059
@@ -51485,6 +51503,22 @@
           "level": 49
         }
       },
+      "eu:baumora-axiom": {
+        "c": {
+          "name": "Baumora",
+          "region": "eu",
+          "surname": "Axiom"
+        },
+        "lines": [
+          "🎖️ [Lord Valthalak Laid to Rest](https://www.wowhead.com/forever/de/achievement=62054)",
+          "🟣 Neu angelegt: **[Kopfputz des ungezähmten Herzens](https://www.wowhead.com/forever/de/item=226786)** (Head)",
+          "🟣 Neu angelegt: **[Umarmung des ungezähmten Herzens](https://www.wowhead.com/forever/de/item=226783)** (Chest)"
+        ],
+        "snap": {
+          "class": "Druid",
+          "level": 60
+        }
+      },
       "eu:doc-samedi": {
         "c": {
           "name": "Doc",
@@ -52567,9 +52601,11 @@
     "Feralheart Boots": "Stiefel des ungezähmten Herzens",
     "Feralheart Chest": "Brustteil des ungezähmten Herzens",
     "Feralheart Cord": "Kordel des ungezähmten Herzens",
+    "Feralheart Embrace": "Umarmung des ungezähmten Herzens",
     "Feralheart Gauntlets": "Stulpen des ungezähmten Herzens",
     "Feralheart Gloves": "Handschuhe des ungezähmten Herzens",
     "Feralheart Grips": "Handschutz des ungezähmten Herzens",
+    "Feralheart Headdress": "Kopfputz des ungezähmten Herzens",
     "Feralheart Helm": "Helm des ungezähmten Herzens",
     "Feralheart Legguards": "Beinschützer des ungezähmten Herzens",
     "Feralheart Legs": "Beinteile des ungezähmten Herzens",
@@ -56274,7 +56310,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1797085824,
+  "saved_at": 1797086477,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
