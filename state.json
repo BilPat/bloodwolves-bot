@@ -4048,7 +4048,7 @@
       },
       "ilvl": null,
       "last_explored": "Desolace",
-      "last_login": 1797100803000,
+      "last_login": 1797109785000,
       "level": 50,
       "level_at": {
         "44": 1796577188,
@@ -4059,11 +4059,11 @@
         "50": 1797101200
       },
       "professions": {
-        "Cooking": 234,
+        "Cooking": 244,
         "First Aid": 270,
         "Fishing": 122,
-        "Leatherworking": 198,
-        "Skinning": 287
+        "Leatherworking": 210,
+        "Skinning": 295
       },
       "race": "Orc",
       "raids": {},
@@ -4276,6 +4276,18 @@
         ],
         "Leatherworking": [
           {
+            "id": 2502,
+            "name": "Raptor Hide Harness"
+          },
+          {
+            "id": 8056,
+            "name": "Quickdraw Quiver"
+          },
+          {
+            "id": 8057,
+            "name": "Thick Leather Ammo Pouch"
+          },
+          {
             "id": 4419,
             "name": "Deviate Scale Belt"
           },
@@ -4350,6 +4362,22 @@
           {
             "id": 5672,
             "name": "Turtle Scale Breastplate"
+          },
+          {
+            "id": 5685,
+            "name": "Nightscape Pants"
+          },
+          {
+            "id": 5687,
+            "name": "Turtle Scale Helm"
+          },
+          {
+            "id": 5690,
+            "name": "Turtle Scale Leggings"
+          },
+          {
+            "id": 5691,
+            "name": "Nightscape Boots"
           },
           {
             "id": 4987,
@@ -4532,6 +4560,14 @@
             "name": "Camp Tent"
           },
           {
+            "id": 55069,
+            "name": "Mender's Mail Boots"
+          },
+          {
+            "id": 55121,
+            "name": "Mender's Leather Shoes"
+          },
+          {
             "id": 55136,
             "name": "Mender's Leather Belt"
           },
@@ -4617,7 +4653,7 @@
         },
         "Booty Bay": {
           "name": "Friendly",
-          "raw": 4022,
+          "raw": 4259,
           "tier": 4
         },
         "Cenarion Circle": {
@@ -4632,7 +4668,7 @@
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 14688,
+          "raw": 14816,
           "tier": 5
         },
         "Durotar Supply and Logistics": {
@@ -4647,12 +4683,12 @@
         },
         "Everlook": {
           "name": "Friendly",
-          "raw": 3809,
+          "raw": 4047,
           "tier": 4
         },
         "Gadgetzan": {
           "name": "Friendly",
-          "raw": 4362,
+          "raw": 4837,
           "tier": 4
         },
         "Gelkis Clan Centaur": {
@@ -4667,27 +4703,27 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 19016,
+          "raw": 19068,
           "tier": 5
         },
         "Powderfuse": {
           "name": "Friendly",
-          "raw": 4852,
+          "raw": 5089,
           "tier": 4
         },
         "Ratchet": {
           "name": "Friendly",
-          "raw": 5411,
+          "raw": 5649,
           "tier": 4
         },
-        "Shen'dralar": {
+        "Ravasaur Trainers": {
           "name": "Neutral",
           "raw": 0,
           "tier": 3
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 12350,
+          "raw": 12485,
           "tier": 5
         },
         "Timbermaw Hold": {
@@ -4697,7 +4733,7 @@
         },
         "Undercity": {
           "name": "Friendly",
-          "raw": 8538,
+          "raw": 8591,
           "tier": 4
         },
         "Warsong Outriders": {
@@ -4710,18 +4746,18 @@
       "stats": {
         "critters": 165,
         "deaths": 39,
-        "drinks": 221,
-        "flights": 128,
-        "food": 205,
+        "drinks": 222,
+        "flights": 131,
+        "food": 206,
         "health_potions": 28,
         "hearths": 18,
         "honorable_kills": 52,
-        "killing_blows": 4268,
+        "killing_blows": 4295,
         "mana_potions": 3,
-        "mobs": 7848,
-        "quests": 580
+        "mobs": 7875,
+        "quests": 595
       },
-      "xp": 18066
+      "xp": 91141
     },
     "eu:barbariana-hunter": {
       "achievements": {
@@ -6390,6 +6426,7 @@
     "eu:beast-eye": {
       "achievements": {
         "61989": "Novice Hunter",
+        "61992": "Experienced Hunter",
         "62003": "Novice Rogue",
         "62009": "Novice Warlock",
         "62012": "Journeyman Alchemist",
@@ -6422,6 +6459,11 @@
           "boss": "Scarlet Commander Mograine",
           "count": 2,
           "instance": "Scarlet Monastery"
+        },
+        "1094": {
+          "boss": "Chief Ukorz Sandscalp",
+          "count": 1,
+          "instance": "Zul'Farrak"
         },
         "15028": {
           "boss": "Mutanus the Devourer",
@@ -6504,6 +6546,10 @@
           "name": "Frosty Blunderbuss",
           "quality": "RARE"
         },
+        "274646": {
+          "name": "Arch of the Covenant",
+          "quality": "RARE"
+        },
         "275001": {
           "name": "Bloodied Gutslicer",
           "quality": "RARE"
@@ -6536,6 +6582,10 @@
           "name": "Dog Training Gloves",
           "quality": "RARE"
         },
+        "9533": {
+          "name": "Masons Fraternity Ring",
+          "quality": "RARE"
+        },
         "9624": {
           "name": "Triprunner Dungarees",
           "quality": "RARE"
@@ -6543,8 +6593,8 @@
       },
       "ilvl": null,
       "last_explored": "Durotar",
-      "last_login": 1797028322000,
-      "level": 44,
+      "last_login": 1797109348000,
+      "level": 45,
       "level_at": {
         "21": 1795806742,
         "24": 1795818303,
@@ -6567,13 +6617,14 @@
         "41": 1796921134,
         "42": 1796929026,
         "43": 1797006033,
-        "44": 1797028853
+        "44": 1797028853,
+        "45": 1797110161
       },
       "professions": {
-        "Cooking": 239,
+        "Cooking": 278,
         "Enchanting": 225,
         "First Aid": 150,
-        "Herbalism": 217
+        "Herbalism": 223
       },
       "race": "Orc",
       "raids": {},
@@ -6973,7 +7024,7 @@
         },
         "Booty Bay": {
           "name": "Friendly",
-          "raw": 4178,
+          "raw": 4490,
           "tier": 4
         },
         "Darkmoon Faire": {
@@ -6998,12 +7049,12 @@
         },
         "Everlook": {
           "name": "Friendly",
-          "raw": 3660,
+          "raw": 3973,
           "tier": 4
         },
         "Gadgetzan": {
           "name": "Friendly",
-          "raw": 4305,
+          "raw": 4930,
           "tier": 4
         },
         "Orgrimmar": {
@@ -7013,12 +7064,12 @@
         },
         "Powderfuse": {
           "name": "Friendly",
-          "raw": 4600,
+          "raw": 4913,
           "tier": 4
         },
         "Ratchet": {
           "name": "Friendly",
-          "raw": 4818,
+          "raw": 5131,
           "tier": 4
         },
         "The Defilers": {
@@ -7045,19 +7096,19 @@
       "spec": "Marksmanship",
       "stats": {
         "critters": 94,
-        "deaths": 66,
-        "drinks": 481,
+        "deaths": 67,
+        "drinks": 505,
         "flights": 60,
-        "food": 293,
-        "health_potions": 34,
-        "hearths": 24,
+        "food": 305,
+        "health_potions": 35,
+        "hearths": 25,
         "honorable_kills": 498,
-        "killing_blows": 4470,
-        "mana_potions": 13,
-        "mobs": 6662,
-        "quests": 383
+        "killing_blows": 4568,
+        "mana_potions": 17,
+        "mobs": 6935,
+        "quests": 387
       },
-      "xp": 61289
+      "xp": 16030
     },
     "eu:blck-jck": {
       "achievements": {
@@ -13439,7 +13490,7 @@
       },
       "ilvl": 25,
       "last_explored": "Durotar",
-      "last_login": 1797102427000,
+      "last_login": 1797109436000,
       "level": 35,
       "level_at": {
         "22": 1794866470,
@@ -51548,7 +51599,23 @@
     ]
   },
   "daily_digest": {
-    "items": {},
+    "items": {
+      "eu:beast-eye": {
+        "c": {
+          "name": "Beast",
+          "region": "eu",
+          "surname": "Eye"
+        },
+        "lines": [
+          "🗝️ **[Zul'Farrak](https://www.wowhead.com/forever/de/search?q=Zul%27Farrak)** zum ersten Mal abgeschlossen",
+          "🎖️ [Experienced Hunter](https://www.wowhead.com/forever/de/achievement=61992)"
+        ],
+        "snap": {
+          "class": "Hunter",
+          "level": 45
+        }
+      }
+    },
     "last": "2026-12-12"
   },
   "de_names": {
@@ -51645,6 +51712,7 @@
     "Arcane Staff": "Arkaner Stab",
     "Arcane Wrath": "Arkaner Zorn",
     "Arced War Axe": "Gekrümmte Kriegsaxt",
+    "Arch of the Covenant": "Bogen des Pakts",
     "Archaedas": "Archaedas",
     "Archaedas kills (Uldaman)": "Siege über Archaedas (Uldaman)",
     "Archaedic Stone of Intellect": "Archaedischer Stein der Intelligenz",
@@ -52149,6 +52217,7 @@
     "Cryptwalker Boots": "Gruftwandler-Stiefel",
     "Crystal Thread Cloak": "Kristallfadenumhang",
     "Crystal in the Mountains": "Kristall in den Bergen",
+    "Crystal-flecked Waistguard": "Kristallgesprenkelter Taillenschutz",
     "Crystalline Cuffs": "Kristallene Manschetten",
     "Cultist's Armguards": "Armschützer des Kultisten",
     "Curio-Adorned Necklace": "Kuriositätenverzierte Halskette",
@@ -56211,7 +56280,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1797108910,
+  "saved_at": 1797110162,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
