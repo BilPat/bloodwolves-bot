@@ -31137,6 +31137,7 @@
         "62021": "Journeyman Engineer",
         "62024": "Journeyman Leatherworker",
         "62031": "Novice Spelunker",
+        "62032": "Experienced Spelunker",
         "728": "Explore Durotar",
         "769": "Explore Silverpine Forest",
         "846": "Explore Thousand Needles",
@@ -31225,12 +31226,20 @@
           "name": "Violet Sorcerer's Robes",
           "quality": "RARE"
         },
+        "275004": {
+          "name": "Chain of the Corruptor",
+          "quality": "RARE"
+        },
         "275043": {
           "name": "Bloodmaster's Ring",
           "quality": "RARE"
         },
         "279843": {
           "name": "Enchanted Sandals",
+          "quality": "RARE"
+        },
+        "286429": {
+          "name": "Big-Belly Belt",
           "quality": "RARE"
         },
         "6903": {
@@ -31248,14 +31257,15 @@
       },
       "ilvl": null,
       "last_explored": "Thousand Needles",
-      "last_login": 1797000621000,
-      "level": 43,
+      "last_login": 1797115872000,
+      "level": 44,
       "level_at": {
         "39": 1796080490,
         "40": 1796134828,
         "41": 1796140604,
         "42": 1796203379,
-        "43": 1796987899
+        "43": 1796987899,
+        "44": 1797116179
       },
       "professions": {
         "Cooking": 50,
@@ -31674,17 +31684,17 @@
       "stats": {
         "critters": 40,
         "deaths": 37,
-        "drinks": 113,
+        "drinks": 117,
         "flights": 97,
-        "food": 63,
+        "food": 64,
         "health_potions": 41,
         "hearths": 27,
         "honorable_kills": 1,
-        "killing_blows": 3167,
-        "mobs": 4819,
-        "quests": 457
+        "killing_blows": 3195,
+        "mobs": 4987,
+        "quests": 461
       },
-      "xp": 43285
+      "xp": 412
     },
     "eu:liquider-nasenb%C3%A4r": {
       "achievements": {
@@ -51651,6 +51661,20 @@
           "level": 45
         }
       },
+      "eu:lethian-helvegen": {
+        "c": {
+          "name": "Lethian",
+          "region": "eu",
+          "surname": "Helvegen"
+        },
+        "lines": [
+          "🎖️ [Experienced Spelunker](https://www.wowhead.com/forever/de/achievement=62032)"
+        ],
+        "snap": {
+          "class": "Warlock",
+          "level": 44
+        }
+      },
       "eu:sloth-pride": {
         "c": {
           "name": "Sloth",
@@ -56325,7 +56349,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1797115274,
+  "saved_at": 1797116181,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
