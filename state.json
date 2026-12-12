@@ -666,7 +666,7 @@
       },
       "ilvl": 29,
       "last_explored": "Un'Goro Crater",
-      "last_login": 1797083442000,
+      "last_login": 1797087692000,
       "level": 53,
       "level_at": {
         "26": 1794866470,
@@ -1130,7 +1130,7 @@
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 11265,
+          "raw": 11365,
           "tier": 5
         },
         "Durotar Supply and Logistics": {
@@ -1155,7 +1155,7 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 12886,
+          "raw": 12911,
           "tier": 5
         },
         "Powderfuse": {
@@ -1170,12 +1170,12 @@
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 9447,
+          "raw": 9472,
           "tier": 5
         },
         "Undercity": {
           "name": "Revered",
-          "raw": 23576,
+          "raw": 23601,
           "tier": 6
         }
       },
@@ -1184,17 +1184,17 @@
         "critters": 190,
         "deaths": 60,
         "drinks": 247,
-        "flights": 149,
+        "flights": 150,
         "food": 17,
         "health_potions": 26,
         "hearths": 53,
         "honorable_kills": 19,
-        "killing_blows": 5477,
+        "killing_blows": 5482,
         "mana_potions": 14,
-        "mobs": 12185,
-        "quests": 619
+        "mobs": 12190,
+        "quests": 621
       },
-      "xp": 122062
+      "xp": 131159
     },
     "eu:anna-graufuss": {
       "achievements": {
@@ -38126,6 +38126,7 @@
     "eu:quantino-pralino": {
       "achievements": {
         "61502": "Novice Druid",
+        "61503": "Experienced Druid",
         "61997": "Novice Paladin",
         "62021": "Journeyman Engineer",
         "62024": "Journeyman Leatherworker",
@@ -38234,6 +38235,10 @@
           "name": "Ogre Horn Ring",
           "quality": "RARE"
         },
+        "279480": {
+          "name": "Bigger Rock on Bigger Stick",
+          "quality": "RARE"
+        },
         "4253": {
           "name": "Toughened Leather Gloves",
           "quality": "RARE"
@@ -38261,8 +38266,8 @@
       },
       "ilvl": 29,
       "last_explored": "The Barrens",
-      "last_login": 1797026522000,
-      "level": 44,
+      "last_login": 1797087435000,
+      "level": 45,
       "level_at": {
         "28": 1795369205,
         "31": 1795372085,
@@ -38275,13 +38280,14 @@
         "40": 1795883986,
         "41": 1795963208,
         "43": 1796573688,
-        "44": 1797027503
+        "44": 1797027503,
+        "45": 1797088551
       },
       "professions": {
         "Cooking": 4,
         "Fishing": 9,
         "Leatherworking": 168,
-        "Skinning": 266
+        "Skinning": 267
       },
       "race": "Tauren",
       "raids": {},
@@ -38620,12 +38626,12 @@
         },
         "Bolder'ok Clan": {
           "name": "Friendly",
-          "raw": 3811,
+          "raw": 3961,
           "tier": 4
         },
         "Booty Bay": {
           "name": "Friendly",
-          "raw": 3680,
+          "raw": 3970,
           "tier": 4
         },
         "Cenarion Circle": {
@@ -38650,12 +38656,12 @@
         },
         "Everlook": {
           "name": "Friendly",
-          "raw": 3330,
+          "raw": 3620,
           "tier": 4
         },
         "Gadgetzan": {
           "name": "Friendly",
-          "raw": 3330,
+          "raw": 3620,
           "tier": 4
         },
         "Gelkis Clan Centaur": {
@@ -38675,12 +38681,12 @@
         },
         "Powderfuse": {
           "name": "Friendly",
-          "raw": 3940,
+          "raw": 4520,
           "tier": 4
         },
         "Ratchet": {
           "name": "Friendly",
-          "raw": 5051,
+          "raw": 5341,
           "tier": 4
         },
         "Thunder Bluff": {
@@ -38704,12 +38710,12 @@
         "health_potions": 27,
         "hearths": 26,
         "honorable_kills": 1,
-        "killing_blows": 3907,
+        "killing_blows": 3941,
         "mana_potions": 6,
-        "mobs": 6014,
-        "quests": 475
+        "mobs": 6214,
+        "quests": 485
       },
-      "xp": 84039
+      "xp": 60490
     },
     "eu:radiesschen-z%C3%A4hler": {
       "achievements": {
@@ -40766,7 +40772,7 @@
       },
       "ilvl": 23,
       "last_explored": "The Barrens",
-      "last_login": 1797011115000,
+      "last_login": 1797088423000,
       "level": 41,
       "level_at": {
         "25": 1794866470,
@@ -40878,8 +40884,20 @@
             "name": "Magic Resistance Potion"
           },
           {
+            "id": 6007,
+            "name": "Philosopher's Stone"
+          },
+          {
             "id": 6008,
             "name": "Draught of Detect Undead"
+          },
+          {
+            "id": 6020,
+            "name": "Transmute: Iron to Gold"
+          },
+          {
+            "id": 6021,
+            "name": "Transmute: Mithril to Truesilver"
           },
           {
             "id": 8596,
@@ -41235,16 +41253,16 @@
         "critters": 65,
         "deaths": 35,
         "drinks": 20,
-        "flights": 94,
-        "food": 73,
+        "flights": 98,
+        "food": 74,
         "health_potions": 19,
-        "hearths": 49,
-        "killing_blows": 2510,
+        "hearths": 50,
+        "killing_blows": 2530,
         "mana_potions": 1,
-        "mobs": 4890,
-        "quests": 358
+        "mobs": 4910,
+        "quests": 359
       },
-      "xp": 34212
+      "xp": 45631
     },
     "eu:satarion-zed": {
       "achievements": {
@@ -51607,6 +51625,20 @@
           "level": 43
         }
       },
+      "eu:quantino-pralino": {
+        "c": {
+          "name": "Quantino",
+          "region": "eu",
+          "surname": "Pralino"
+        },
+        "lines": [
+          "🎖️ [Experienced Druid](https://www.wowhead.com/forever/de/achievement=61503)"
+        ],
+        "snap": {
+          "class": "Druid",
+          "level": 45
+        }
+      },
       "eu:sloth-pride": {
         "c": {
           "name": "Sloth",
@@ -56310,7 +56342,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1797087382,
+  "saved_at": 1797088553,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
