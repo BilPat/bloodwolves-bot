@@ -3582,7 +3582,9 @@
     },
     "eu:aya-nazume": {
       "achievements": {
-        "728": "Explore Durotar"
+        "62009": "Novice Warlock",
+        "728": "Explore Durotar",
+        "847": "Explore Stonetalon Mountains"
       },
       "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6841/211/171932371-avatar.jpg",
       "best_item": {
@@ -3650,9 +3652,9 @@
         }
       },
       "ilvl": null,
-      "last_explored": "Durotar",
-      "last_login": 1797095707000,
-      "level": 24,
+      "last_explored": "Stonetalon Mountains",
+      "last_login": 1797113098000,
+      "level": 25,
       "level_at": {
         "10": 1796318366,
         "13": 1796345759,
@@ -3665,14 +3667,15 @@
         "21": 1796926882,
         "22": 1797015344,
         "23": 1797043509,
-        "24": 1797083757
+        "24": 1797083757,
+        "25": 1797113787
       },
       "professions": {
-        "Alchemy": 122,
+        "Alchemy": 142,
         "Cooking": 1,
         "First Aid": 77,
         "Fishing": 1,
-        "Herbalism": 131
+        "Herbalism": 140
       },
       "race": "Troll",
       "raids": {},
@@ -3681,6 +3684,10 @@
           {
             "id": 1814,
             "name": "Elixir of Wisdom"
+          },
+          {
+            "id": 1816,
+            "name": "Lesser Mana Potion"
           },
           {
             "id": 1832,
@@ -3729,6 +3736,10 @@
           {
             "id": 54453,
             "name": "Cerulean Dye"
+          },
+          {
+            "id": 54454,
+            "name": "Magenta Dye"
           },
           {
             "id": 54456,
@@ -3817,7 +3828,7 @@
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 9985,
+          "raw": 10460,
           "tier": 5
         },
         "Earthen Ring": {
@@ -3837,7 +3848,7 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 11660,
+          "raw": 11928,
           "tier": 5
         },
         "Powderfuse": {
@@ -3852,30 +3863,30 @@
         },
         "Thunder Bluff": {
           "name": "Friendly",
-          "raw": 6483,
+          "raw": 6952,
           "tier": 4
         },
         "Undercity": {
           "name": "Neutral",
-          "raw": 2455,
+          "raw": 2648,
           "tier": 3
         }
       },
       "spec": "Affliction",
       "stats": {
         "critters": 25,
-        "deaths": 38,
+        "deaths": 40,
         "drinks": 1,
-        "flights": 25,
-        "food": 17,
-        "health_potions": 11,
-        "hearths": 23,
-        "killing_blows": 1504,
-        "mana_potions": 5,
-        "mobs": 2547,
-        "quests": 181
+        "flights": 27,
+        "food": 25,
+        "health_potions": 13,
+        "hearths": 25,
+        "killing_blows": 1648,
+        "mana_potions": 10,
+        "mobs": 2743,
+        "quests": 192
       },
-      "xp": 21157
+      "xp": 27745
     },
     "eu:ayahuas-ca": {
       "achievements": {
@@ -30409,11 +30420,6 @@
           "count": 1,
           "instance": "Scarlet Monastery"
         },
-        "15027": {
-          "boss": "Bazzalan",
-          "count": 1,
-          "instance": "Ragefire Chasm"
-        },
         "15028": {
           "boss": "Mutanus the Devourer",
           "count": 1,
@@ -30557,7 +30563,7 @@
       },
       "ilvl": 32,
       "last_explored": "Thousand Needles",
-      "last_login": 1796903683000,
+      "last_login": 1797112702000,
       "level": 41,
       "level_at": {
         "24": 1794866470,
@@ -39737,6 +39743,10 @@
           "name": "Sentinel's Belt",
           "quality": "RARE"
         },
+        "271719": {
+          "name": "Furs of the Earthen Ring",
+          "quality": "RARE"
+        },
         "2870": {
           "name": "Shining Silver Breastplate",
           "quality": "RARE"
@@ -39756,7 +39766,7 @@
       },
       "ilvl": null,
       "last_explored": "Silverpine Forest",
-      "last_login": 1797100480000,
+      "last_login": 1797113396000,
       "level": 38,
       "level_at": {
         "34": 1796649522,
@@ -39770,7 +39780,7 @@
         "Cooking": 91,
         "First Aid": 150,
         "Fishing": 28,
-        "Mining": 209
+        "Mining": 210
       },
       "race": "Tauren",
       "raids": {},
@@ -40111,6 +40121,10 @@
             "name": "Basic Campfire"
           },
           {
+            "id": 54502,
+            "name": "Twice-Spiced Raptor Slice"
+          },
+          {
             "id": 54504,
             "name": "Tasty Raptor Bites"
           }
@@ -40258,11 +40272,6 @@
           "raw": 2753,
           "tier": 3
         },
-        "Frostwolf Clan": {
-          "name": "Neutral",
-          "raw": 0,
-          "tier": 3
-        },
         "Gadgetzan": {
           "name": "Neutral",
           "raw": 2753,
@@ -40283,6 +40292,11 @@
           "raw": 4719,
           "tier": 4
         },
+        "The Defilers": {
+          "name": "Neutral",
+          "raw": 0,
+          "tier": 3
+        },
         "Thunder Bluff": {
           "name": "Honored",
           "raw": 15858,
@@ -40292,22 +40306,27 @@
           "name": "Friendly",
           "raw": 5671,
           "tier": 4
+        },
+        "Windshapers": {
+          "name": "Neutral",
+          "raw": 0,
+          "tier": 3
         }
       },
       "spec": "Protection",
       "stats": {
-        "critters": 47,
+        "critters": 50,
         "deaths": 38,
         "drinks": 1,
-        "flights": 78,
+        "flights": 82,
         "food": 99,
-        "health_potions": 60,
-        "hearths": 37,
-        "killing_blows": 3811,
-        "mobs": 5413,
-        "quests": 329
+        "health_potions": 61,
+        "hearths": 38,
+        "killing_blows": 3830,
+        "mobs": 5500,
+        "quests": 334
       },
-      "xp": 7386
+      "xp": 22468
     },
     "eu:rausmit-deviechers": {
       "achievements": {
@@ -42598,7 +42617,9 @@
         "62013": "Expert Alchemist",
         "62014": "Artisan Alchemist",
         "62018": "Journeyman Enchanter",
+        "62024": "Journeyman Leatherworker",
         "62028": "Journeyman Tailor",
+        "62031": "Novice Spelunker",
         "62356": "Explore Mount Hyjal",
         "728": "Explore Durotar",
         "760": "Explore Alterac Mountains",
@@ -42728,7 +42749,7 @@
       },
       "ilvl": null,
       "last_explored": "Eastern Plaguelands",
-      "last_login": 1797074456000,
+      "last_login": 1797112475000,
       "level": 60,
       "level_at": {
         "57": 1795968947,
@@ -51600,6 +51621,21 @@
   },
   "daily_digest": {
     "items": {
+      "eu:aya-nazume": {
+        "c": {
+          "name": "Aya",
+          "region": "eu",
+          "surname": "Nazume"
+        },
+        "lines": [
+          "🎖️ [Erkundet Steinkrallengebirge](https://www.wowhead.com/forever/de/achievement=847)",
+          "🎖️ [Novice Warlock](https://www.wowhead.com/forever/de/achievement=62009)"
+        ],
+        "snap": {
+          "class": "Warlock",
+          "level": 25
+        }
+      },
       "eu:beast-eye": {
         "c": {
           "name": "Beast",
@@ -51613,6 +51649,21 @@
         "snap": {
           "class": "Hunter",
           "level": 45
+        }
+      },
+      "eu:sloth-pride": {
+        "c": {
+          "name": "Sloth",
+          "region": "eu",
+          "surname": "Pride"
+        },
+        "lines": [
+          "🎖️ [Journeyman Leatherworker](https://www.wowhead.com/forever/de/achievement=62024)",
+          "🎖️ [Novice Spelunker](https://www.wowhead.com/forever/de/achievement=62031)"
+        ],
+        "snap": {
+          "class": "Paladin",
+          "level": 60
         }
       }
     },
@@ -56274,7 +56325,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1797112505,
+  "saved_at": 1797113789,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
