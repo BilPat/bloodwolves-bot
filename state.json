@@ -3342,15 +3342,16 @@
       },
       "ilvl": null,
       "last_explored": "Thousand Needles",
-      "last_login": 1797097292000,
-      "level": 35,
+      "last_login": 1797099442000,
+      "level": 36,
       "level_at": {
         "30": 1796252188,
         "31": 1796341425,
         "32": 1796556352,
         "33": 1796611310,
         "34": 1796757246,
-        "35": 1796860593
+        "35": 1796860593,
+        "36": 1797099653
       },
       "professions": {
         "Alchemy": 79,
@@ -3566,18 +3567,18 @@
       "stats": {
         "critters": 11,
         "deaths": 117,
-        "drinks": 342,
+        "drinks": 349,
         "flights": 149,
-        "food": 219,
+        "food": 227,
         "health_potions": 18,
         "hearths": 58,
         "honorable_kills": 1,
-        "killing_blows": 2293,
+        "killing_blows": 2300,
         "mana_potions": 6,
-        "mobs": 4438,
+        "mobs": 4445,
         "quests": 305
       },
-      "xp": 66464
+      "xp": 992
     },
     "eu:aya-nazume": {
       "achievements": {
@@ -34355,8 +34356,8 @@
       },
       "ilvl": 17,
       "last_explored": null,
-      "last_login": 1797028434000,
-      "level": 34,
+      "last_login": 1797098105000,
+      "level": 35,
       "level_at": {
         "20": 1794866470,
         "21": 1794938124,
@@ -34370,14 +34371,15 @@
         "31": 1796330102,
         "32": 1796414129,
         "33": 1796514049,
-        "34": 1797028853
+        "34": 1797028853,
+        "35": 1797099653
       },
       "professions": {
         "Blacksmithing": 90,
         "Cooking": 76,
         "First Aid": 192,
         "Fishing": 6,
-        "Mining": 122
+        "Mining": 135
       },
       "race": "Tauren",
       "raids": {},
@@ -34648,6 +34650,10 @@
         ],
         "Mining": [
           {
+            "id": 1847,
+            "name": "Smelt Iron"
+          },
+          {
             "id": 1848,
             "name": "Smelt Tin"
           },
@@ -34662,6 +34668,10 @@
           {
             "id": 1600,
             "name": "Smelt Bronze"
+          },
+          {
+            "id": 2036,
+            "name": "Mining"
           },
           {
             "id": 3324,
@@ -34729,6 +34739,11 @@
           "raw": 4027,
           "tier": 4
         },
+        "The Defilers": {
+          "name": "Neutral",
+          "raw": 0,
+          "tier": 3
+        },
         "Thunder Bluff": {
           "name": "Honored",
           "raw": 12492,
@@ -34743,16 +34758,16 @@
       "spec": "Protection",
       "stats": {
         "critters": 48,
-        "deaths": 48,
-        "flights": 74,
-        "food": 57,
+        "deaths": 50,
+        "flights": 75,
+        "food": 60,
         "health_potions": 64,
         "hearths": 31,
-        "killing_blows": 1948,
-        "mobs": 3190,
-        "quests": 259
+        "killing_blows": 2090,
+        "mobs": 3525,
+        "quests": 268
       },
-      "xp": 3924
+      "xp": 8537
     },
     "eu:mosho-mosho": {
       "achievements": {
@@ -56379,7 +56394,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1797098129,
+  "saved_at": 1797099654,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
