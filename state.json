@@ -3889,6 +3889,7 @@
         "728": "Explore Durotar",
         "844": "Explore Darkshore",
         "846": "Explore Thousand Needles",
+        "848": "Explore Desolace",
         "855": "Explore Moonglade"
       },
       "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6841/46/12572974-avatar.jpg",
@@ -4046,15 +4047,16 @@
         }
       },
       "ilvl": null,
-      "last_explored": "Moonglade",
-      "last_login": 1797093357000,
-      "level": 49,
+      "last_explored": "Desolace",
+      "last_login": 1797100803000,
+      "level": 50,
       "level_at": {
         "44": 1796577188,
         "46": 1796586002,
         "47": 1796833296,
         "48": 1796840457,
-        "49": 1797026223
+        "49": 1797026223,
+        "50": 1797101200
       },
       "professions": {
         "Cooking": 234,
@@ -4615,7 +4617,7 @@
         },
         "Booty Bay": {
           "name": "Friendly",
-          "raw": 4018,
+          "raw": 4022,
           "tier": 4
         },
         "Cenarion Circle": {
@@ -4630,7 +4632,7 @@
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 14638,
+          "raw": 14688,
           "tier": 5
         },
         "Durotar Supply and Logistics": {
@@ -4645,12 +4647,12 @@
         },
         "Everlook": {
           "name": "Friendly",
-          "raw": 3806,
+          "raw": 3809,
           "tier": 4
         },
         "Gadgetzan": {
           "name": "Friendly",
-          "raw": 4358,
+          "raw": 4362,
           "tier": 4
         },
         "Gelkis Clan Centaur": {
@@ -4665,22 +4667,27 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 18816,
+          "raw": 19016,
           "tier": 5
         },
         "Powderfuse": {
           "name": "Friendly",
-          "raw": 4848,
+          "raw": 4852,
           "tier": 4
         },
         "Ratchet": {
           "name": "Friendly",
-          "raw": 5404,
+          "raw": 5411,
           "tier": 4
+        },
+        "Shen'dralar": {
+          "name": "Neutral",
+          "raw": 0,
+          "tier": 3
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 12300,
+          "raw": 12350,
           "tier": 5
         },
         "Timbermaw Hold": {
@@ -4690,7 +4697,7 @@
         },
         "Undercity": {
           "name": "Friendly",
-          "raw": 8488,
+          "raw": 8538,
           "tier": 4
         },
         "Warsong Outriders": {
@@ -4703,18 +4710,18 @@
       "stats": {
         "critters": 165,
         "deaths": 39,
-        "drinks": 218,
-        "flights": 125,
-        "food": 201,
+        "drinks": 221,
+        "flights": 128,
+        "food": 205,
         "health_potions": 28,
         "hearths": 18,
         "honorable_kills": 52,
-        "killing_blows": 4186,
+        "killing_blows": 4268,
         "mana_potions": 3,
-        "mobs": 7751,
-        "quests": 575
+        "mobs": 7848,
+        "quests": 580
       },
-      "xp": 126576
+      "xp": 18066
     },
     "eu:barbariana-hunter": {
       "achievements": {
@@ -51558,11 +51565,12 @@
         "lines": [
           "🗝️ **[Maraudon](https://www.wowhead.com/forever/de/search?q=Maraudon)** zum ersten Mal abgeschlossen",
           "🎖️ [Erkundet Dunkelküste](https://www.wowhead.com/forever/de/achievement=844)",
-          "🎖️ [Erkundet Mondlichtung](https://www.wowhead.com/forever/de/achievement=855)"
+          "🎖️ [Erkundet Mondlichtung](https://www.wowhead.com/forever/de/achievement=855)",
+          "🎖️ [Erkundet Desolace](https://www.wowhead.com/forever/de/achievement=848)"
         ],
         "snap": {
           "class": "Shaman",
-          "level": 49
+          "level": 50
         }
       },
       "eu:baumora-axiom": {
@@ -51803,6 +51811,7 @@
     "Ammo": "Munition",
     "Amnennar the Coldbringer": "Amnennar den Kältebringer",
     "Amnennar the Coldbringer kills (Razorfen Downs)": "Siege über Amnennar den Kältebringer (Hügel von Razorfen)",
+    "Amulet of Vengeance": "Amulett der Vergeltung",
     "Ancestral Boots": "Vorfahren-Stiefel",
     "Ancestral Healing": "Heilung der Ahnen",
     "Ancestral Knowledge": "Wissen der Ahnen",
@@ -54767,7 +54776,8 @@
         "eu:vlad-impalar",
         "eu:thalia-mondrabe",
         "eu:alto-belli",
-        "eu:garret-aschwind"
+        "eu:garret-aschwind",
+        "eu:ayahuas-ca"
       ],
       "60": [
         "eu:krakmor-ci%C3%B3rdan",
@@ -56415,7 +56425,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1797100602,
+  "saved_at": 1797101201,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
