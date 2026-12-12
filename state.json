@@ -25304,7 +25304,7 @@
       },
       "ilvl": null,
       "last_explored": "Felwood",
-      "last_login": 1797055639000,
+      "last_login": 1797058176000,
       "level": 57,
       "level_at": {
         "50": 1796649522,
@@ -25319,7 +25319,7 @@
         "Enchanting": 250,
         "First Aid": 126,
         "Fishing": 237,
-        "Tailoring": 231
+        "Tailoring": 235
       },
       "race": "Undead",
       "raids": {},
@@ -26334,7 +26334,7 @@
         "critters": 35,
         "deaths": 91,
         "drinks": 491,
-        "flights": 205,
+        "flights": 206,
         "food": 391,
         "health_potions": 108,
         "hearths": 71,
@@ -50494,6 +50494,7 @@
     "us:whizz-aard": {
       "achievements": {
         "61994": "Novice Mage",
+        "61995": "Experienced Mage",
         "62018": "Journeyman Enchanter",
         "62019": "Expert Enchanter",
         "62028": "Journeyman Tailor",
@@ -50505,11 +50506,11 @@
       },
       "avatar": "https://render.worldofwarcraft.com/forever-us/character/6931/151/7402647-avatar.jpg",
       "best_item": {
-        "id": 7673,
+        "id": 270099,
         "ilvl": null,
-        "name": "Talvash's Enhancing Necklace",
+        "name": "Magister Cowl",
         "quality": "RARE",
-        "slot": "Neck"
+        "slot": "Head"
       },
       "boss_kills": {
         "1092": {
@@ -50521,6 +50522,11 @@
           "boss": "Scarlet Commander Mograine",
           "count": 1,
           "instance": "Scarlet Monastery"
+        },
+        "1094": {
+          "boss": "Chief Ukorz Sandscalp",
+          "count": 1,
+          "instance": "Zul'Farrak"
         },
         "15028": {
           "boss": "Mutanus the Devourer",
@@ -50590,6 +50596,10 @@
           "name": "Lavishly Jeweled Ring",
           "quality": "RARE"
         },
+        "18083": {
+          "name": "Jumanza Grips",
+          "quality": "RARE"
+        },
         "2042": {
           "name": "Staff of Westfall",
           "quality": "RARE"
@@ -50604,6 +50614,10 @@
         },
         "270036": {
           "name": "Magistrate's Pantaloons",
+          "quality": "RARE"
+        },
+        "270099": {
+          "name": "Magister Cowl",
           "quality": "RARE"
         },
         "270261": {
@@ -50693,8 +50707,8 @@
       },
       "ilvl": 25,
       "last_explored": "Redridge Mountains",
-      "last_login": 1797046423000,
-      "level": 44,
+      "last_login": 1797057569000,
+      "level": 45,
       "level_at": {
         "28": 1794965196,
         "29": 1795061895,
@@ -50711,11 +50725,12 @@
         "40": 1796665288,
         "42": 1796706999,
         "43": 1796781328,
-        "44": 1796876499
+        "44": 1796876499,
+        "45": 1797058363
       },
       "professions": {
         "Cooking": 65,
-        "Enchanting": 244,
+        "Enchanting": 245,
         "First Aid": 80,
         "Tailoring": 150
       },
@@ -51345,7 +51360,7 @@
         },
         "Booty Bay": {
           "name": "Friendly",
-          "raw": 3073,
+          "raw": 3223,
           "tier": 4
         },
         "Brotherhood of the Horse": {
@@ -51360,66 +51375,66 @@
         },
         "Darnassus": {
           "name": "Honored",
-          "raw": 10807,
+          "raw": 10851,
           "tier": 5
         },
         "Everlook": {
           "name": "Neutral",
-          "raw": 2575,
+          "raw": 2725,
           "tier": 3
         },
         "Gadgetzan": {
           "name": "Neutral",
-          "raw": 2675,
+          "raw": 2975,
           "tier": 3
         },
         "Gnomeregan Exiles": {
           "name": "Friendly",
-          "raw": 8675,
+          "raw": 8718,
           "tier": 4
         },
         "Ironforge": {
           "name": "Honored",
-          "raw": 11622,
+          "raw": 11797,
           "tier": 5
         },
         "Kirin Tor": {
           "name": "Friendly",
-          "raw": 4115,
+          "raw": 4415,
           "tier": 4
         },
         "Powderfuse": {
-          "name": "Neutral",
-          "raw": 2980,
-          "tier": 3
+          "name": "Friendly",
+          "raw": 3130,
+          "tier": 4
         },
         "Ratchet": {
           "name": "Friendly",
-          "raw": 3448,
+          "raw": 3598,
           "tier": 4
         },
         "Stormwind": {
           "name": "Honored",
-          "raw": 18365,
+          "raw": 18408,
           "tier": 5
         }
       },
       "spec": "Fire",
       "stats": {
         "critters": 106,
-        "deaths": 97,
-        "drinks": 1751,
-        "flights": 95,
-        "food": 311,
+        "deaths": 98,
+        "drinks": 1784,
+        "flights": 99,
+        "food": 312,
         "health_potions": 59,
         "hearths": 32,
         "honorable_kills": 1,
-        "killing_blows": 3291,
-        "mana_potions": 27,
-        "mobs": 7593,
-        "quests": 487
+        "killing_blows": 3354,
+        "mana_potions": 29,
+        "mobs": 7873,
+        "quests": 496
       },
-      "xp": 84503
+      "xp": 76007
     }
   },
   "craft_board": {
@@ -51500,6 +51515,21 @@
         "snap": {
           "class": "Paladin",
           "level": 27
+        }
+      },
+      "us:whizz-aard": {
+        "c": {
+          "name": "whizz",
+          "region": "us",
+          "surname": "aard"
+        },
+        "lines": [
+          "🗝️ **[Zul'Farrak](https://www.wowhead.com/forever/de/search?q=Zul%27Farrak)** zum ersten Mal abgeschlossen",
+          "🎖️ [Experienced Mage](https://www.wowhead.com/forever/de/achievement=61995)"
+        ],
+        "snap": {
+          "class": "Mage",
+          "level": 45
         }
       }
     },
@@ -52328,6 +52358,7 @@
     "Enamored Water Spirit": "Entzückter Wassergeist",
     "Enchant Boots - Lesser Agility": "Stiefel - Geringe Beweglichkeit",
     "Enchant Boots - Lesser Stamina": "Stiefel - Geringe Ausdauer",
+    "Enchant Boots - Minor Speed": "Stiefel - Schwaches Tempo",
     "Enchant Boots - Minor Stamina": "Stiefel - Schwache Ausdauer",
     "Enchant Boots - Stamina": "Stiefel - Ausdauer",
     "Enchant Bracer - Greater Stamina": "Armschiene - Große Ausdauer",
@@ -52348,6 +52379,7 @@
     "Enchant Chest - Inferior Stamina": "Brust - Minderwertige Ausdauer",
     "Enchant Chest - Intellect": "Brust - Intelligenz",
     "Enchant Chest - Lesser Stamina": "Brust - Geringe Ausdauer",
+    "Enchant Chest - Lesser Stats": "Brust - Geringe Werte",
     "Enchant Chest - Minor Absorption": "Brust - Schwache Absorption",
     "Enchant Chest - Minor Intellect": "Brust - Schwache Intelligenz",
     "Enchant Chest - Minor Stats": "Brust - Schwache Werte",
@@ -56152,7 +56184,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1797056820,
+  "saved_at": 1797058364,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
