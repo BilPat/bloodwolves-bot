@@ -2383,8 +2383,8 @@
       },
       "ilvl": 22,
       "last_explored": "Teldrassil",
-      "last_login": 1797024611000,
-      "level": 40,
+      "last_login": 1797092351000,
+      "level": 41,
       "level_at": {
         "23": 1795383606,
         "25": 1795394361,
@@ -2399,14 +2399,15 @@
         "37": 1796568055,
         "38": 1796683214,
         "39": 1796752580,
-        "40": 1796864849
+        "40": 1796864849,
+        "41": 1797093099
       },
       "professions": {
         "Blacksmithing": 200,
         "Cooking": 5,
         "First Aid": 120,
         "Fishing": 1,
-        "Mining": 214
+        "Mining": 215
       },
       "race": "Undead",
       "raids": {},
@@ -2913,7 +2914,7 @@
         },
         "Darkspear Trolls": {
           "name": "Friendly",
-          "raw": 7796,
+          "raw": 7958,
           "tier": 4
         },
         "Durotar Supply and Logistics": {
@@ -2938,7 +2939,7 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 10666,
+          "raw": 10941,
           "tier": 5
         },
         "Powderfuse": {
@@ -2953,30 +2954,30 @@
         },
         "Thunder Bluff": {
           "name": "Friendly",
-          "raw": 7085,
+          "raw": 7172,
           "tier": 4
         },
         "Undercity": {
           "name": "Honored",
-          "raw": 20336,
+          "raw": 20423,
           "tier": 5
         }
       },
       "spec": "Retribution",
       "stats": {
-        "critters": 29,
-        "deaths": 25,
-        "drinks": 92,
-        "flights": 93,
+        "critters": 30,
+        "deaths": 26,
+        "drinks": 100,
+        "flights": 94,
         "food": 35,
-        "health_potions": 69,
-        "hearths": 45,
-        "killing_blows": 3972,
-        "mana_potions": 12,
-        "mobs": 4587,
-        "quests": 402
+        "health_potions": 71,
+        "hearths": 46,
+        "killing_blows": 4026,
+        "mana_potions": 17,
+        "mobs": 4646,
+        "quests": 407
       },
-      "xp": 76914
+      "xp": 22695
     },
     "eu:aru-tai": {
       "achievements": {
@@ -3649,7 +3650,7 @@
       },
       "ilvl": null,
       "last_explored": "Durotar",
-      "last_login": 1797083427000,
+      "last_login": 1797092616000,
       "level": 24,
       "level_at": {
         "10": 1796318366,
@@ -3670,7 +3671,7 @@
         "Cooking": 1,
         "First Aid": 77,
         "Fishing": 1,
-        "Herbalism": 124
+        "Herbalism": 131
       },
       "race": "Troll",
       "raids": {},
@@ -3808,9 +3809,14 @@
           "raw": 2346,
           "tier": 3
         },
+        "Darkmoon Faire": {
+          "name": "Neutral",
+          "raw": 0,
+          "tier": 3
+        },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 9891,
+          "raw": 9935,
           "tier": 5
         },
         "Earthen Ring": {
@@ -3830,7 +3836,7 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 11566,
+          "raw": 11610,
           "tier": 5
         },
         "Powderfuse": {
@@ -3845,30 +3851,30 @@
         },
         "Thunder Bluff": {
           "name": "Friendly",
-          "raw": 6108,
+          "raw": 6283,
           "tier": 4
         },
         "Undercity": {
           "name": "Neutral",
-          "raw": 2361,
+          "raw": 2405,
           "tier": 3
         }
       },
       "spec": "Affliction",
       "stats": {
-        "critters": 24,
-        "deaths": 36,
+        "critters": 25,
+        "deaths": 38,
         "drinks": 1,
-        "flights": 23,
+        "flights": 24,
         "food": 17,
-        "health_potions": 10,
-        "hearths": 22,
-        "killing_blows": 1413,
-        "mana_potions": 4,
-        "mobs": 2457,
-        "quests": 175
+        "health_potions": 11,
+        "hearths": 23,
+        "killing_blows": 1500,
+        "mana_potions": 5,
+        "mobs": 2543,
+        "quests": 178
       },
-      "xp": 155
+      "xp": 15923
     },
     "eu:ayahuas-ca": {
       "achievements": {
@@ -12990,6 +12996,11 @@
           "boss": "Archaedas",
           "count": 1,
           "instance": "Uldaman"
+        },
+        "6144": {
+          "boss": "Shade of Eranikus",
+          "count": 1,
+          "instance": "Sunken Temple"
         }
       },
       "class": "Shaman",
@@ -12998,6 +13009,26 @@
       "gear": {
         "10765": {
           "name": "Bonefingers",
+          "quality": "RARE"
+        },
+        "10829": {
+          "name": "Dragon's Eye",
+          "quality": "RARE"
+        },
+        "10843": {
+          "name": "Featherskin Cape",
+          "quality": "RARE"
+        },
+        "11123": {
+          "name": "Rainstrider Leggings",
+          "quality": "RARE"
+        },
+        "20369": {
+          "name": "Azurite Fists",
+          "quality": "RARE"
+        },
+        "20503": {
+          "name": "Enamored Water Spirit",
           "quality": "RARE"
         },
         "270081": {
@@ -13031,18 +13062,19 @@
       },
       "ilvl": null,
       "last_explored": "Arathi Highlands",
-      "last_login": 1797010968000,
-      "level": 52,
+      "last_login": 1797092730000,
+      "level": 53,
       "level_at": {
         "50": 1796577188,
         "51": 1796750806,
-        "52": 1797011751
+        "52": 1797011751,
+        "53": 1797093099
       },
       "professions": {
         "Alchemy": 96,
         "Cooking": 5,
         "First Aid": 96,
-        "Herbalism": 277
+        "Herbalism": 287
       },
       "race": "Troll",
       "raids": {},
@@ -13255,7 +13287,7 @@
         },
         "Timbermaw Hold": {
           "name": "Hostile",
-          "raw": -3300,
+          "raw": -3005,
           "tier": 1
         },
         "Undercity": {
@@ -13266,19 +13298,19 @@
       },
       "spec": "Restoration",
       "stats": {
-        "critters": 45,
-        "deaths": 103,
-        "drinks": 1178,
-        "flights": 141,
-        "food": 228,
+        "critters": 58,
+        "deaths": 104,
+        "drinks": 1220,
+        "flights": 150,
+        "food": 236,
         "health_potions": 56,
-        "hearths": 28,
-        "killing_blows": 4298,
+        "hearths": 29,
+        "killing_blows": 4376,
         "mana_potions": 63,
-        "mobs": 7257,
-        "quests": 657
+        "mobs": 7753,
+        "quests": 672
       },
-      "xp": 86630
+      "xp": 87734
     },
     "eu:efrye-frostheal": {
       "achievements": {
@@ -51566,6 +51598,20 @@
           "level": 25
         }
       },
+      "eu:dumdidirm-derbins": {
+        "c": {
+          "name": "Dumdidirm",
+          "region": "eu",
+          "surname": "Derbins"
+        },
+        "lines": [
+          "🗝️ **[Versunkener Tempel](https://www.wowhead.com/forever/de/search?q=Versunkener%20Tempel)** zum ersten Mal abgeschlossen"
+        ],
+        "snap": {
+          "class": "Shaman",
+          "level": 53
+        }
+      },
       "eu:ellena-lederriemen": {
         "c": {
           "name": "Ellena",
@@ -56342,7 +56388,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1797092295,
+  "saved_at": 1797093100,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
