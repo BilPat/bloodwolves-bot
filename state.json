@@ -20292,9 +20292,9 @@
       },
       "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6937/149/143941525-avatar.jpg",
       "best_item": {
-        "id": 6686,
+        "id": 274291,
         "ilvl": null,
-        "name": "Tusken Helm",
+        "name": "Polished Skullcap",
         "quality": "RARE",
         "slot": "Head"
       },
@@ -20358,6 +20358,10 @@
           "name": "Twilight Maul",
           "quality": "RARE"
         },
+        "274291": {
+          "name": "Polished Skullcap",
+          "quality": "RARE"
+        },
         "284715": {
           "name": "First Mate Band",
           "quality": "RARE"
@@ -20389,8 +20393,8 @@
       },
       "ilvl": null,
       "last_explored": "Stonetalon Mountains",
-      "last_login": 1797068060000,
-      "level": 32,
+      "last_login": 1797117971000,
+      "level": 33,
       "level_at": {
         "14": 1795904001,
         "15": 1795906481,
@@ -20409,7 +20413,8 @@
         "29": 1796690138,
         "30": 1796724969,
         "31": 1796820568,
-        "32": 1796896583
+        "32": 1796896583,
+        "33": 1797118087
       },
       "professions": {
         "Blacksmithing": 117,
@@ -20582,12 +20587,12 @@
         },
         "Darkspear Trolls": {
           "name": "Friendly",
-          "raw": 6758,
+          "raw": 6908,
           "tier": 4
         },
         "Durotar Supply and Logistics": {
           "name": "Friendly",
-          "raw": 5075,
+          "raw": 5250,
           "tier": 4
         },
         "Earthen Ring": {
@@ -20606,9 +20611,9 @@
           "tier": 3
         },
         "Orgrimmar": {
-          "name": "Friendly",
-          "raw": 8990,
-          "tier": 4
+          "name": "Honored",
+          "raw": 9252,
+          "tier": 5
         },
         "Powderfuse": {
           "name": "Neutral",
@@ -20622,31 +20627,31 @@
         },
         "Thunder Bluff": {
           "name": "Friendly",
-          "raw": 7368,
+          "raw": 7631,
           "tier": 4
         },
         "Undercity": {
           "name": "Honored",
-          "raw": 18642,
+          "raw": 19017,
           "tier": 5
         }
       },
       "spec": "Retribution",
       "stats": {
-        "critters": 32,
+        "critters": 33,
         "deaths": 22,
-        "drinks": 25,
-        "flights": 62,
+        "drinks": 29,
+        "flights": 65,
         "food": 35,
         "health_potions": 16,
-        "hearths": 17,
+        "hearths": 18,
         "honorable_kills": 1,
-        "killing_blows": 2420,
+        "killing_blows": 2446,
         "mana_potions": 5,
-        "mobs": 3930,
-        "quests": 329
+        "mobs": 4068,
+        "quests": 334
       },
-      "xp": 17877
+      "xp": 5269
     },
     "eu:h%C3%A4uptling-blutmacht": {
       "achievements": {
@@ -21212,17 +21217,18 @@
         "61997": "Novice Paladin",
         "61998": "Experienced Paladin",
         "62015": "Journeyman Blacksmith",
+        "62046": "Master of Alterac Valley",
         "760": "Explore Alterac Mountains",
         "782": "Explore Swamp of Sorrows",
         "855": "Explore Moonglade"
       },
       "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6945/174/13081774-avatar.jpg",
       "best_item": {
-        "id": 274644,
+        "id": 19323,
         "ilvl": null,
-        "name": "Undying Headdress",
-        "quality": "RARE",
-        "slot": "Head"
+        "name": "The Unstoppable Force",
+        "quality": "EPIC",
+        "slot": "Main Hand"
       },
       "boss_kills": {
         "1092": {
@@ -21293,12 +21299,28 @@
           "name": "Blackstone Ring",
           "quality": "RARE"
         },
+        "19083": {
+          "name": "Frostwolf Legionnaire's Cloak",
+          "quality": "RARE"
+        },
+        "19087": {
+          "name": "Frostwolf Plate Belt",
+          "quality": "RARE"
+        },
         "19159": {
           "name": "Woven Ivy Necklace",
           "quality": "RARE"
         },
+        "19323": {
+          "name": "The Unstoppable Force",
+          "quality": "EPIC"
+        },
         "273025": {
           "name": "Raptorclaw Greaves",
+          "quality": "RARE"
+        },
+        "274231": {
+          "name": "Premier Scaled Headguard",
           "quality": "RARE"
         },
         "274644": {
@@ -21324,19 +21346,20 @@
       },
       "ilvl": null,
       "last_explored": "Moonglade",
-      "last_login": 1797028159000,
-      "level": 54,
+      "last_login": 1797117674000,
+      "level": 55,
       "level_at": {
         "52": 1796577188,
         "53": 1796591709,
-        "54": 1796760962
+        "54": 1796760962,
+        "55": 1797118087
       },
       "professions": {
         "Blacksmithing": 210,
         "Cooking": 221,
         "First Aid": 243,
         "Fishing": 202,
-        "Mining": 259
+        "Mining": 261
       },
       "race": "Undead",
       "raids": {},
@@ -21746,15 +21769,20 @@
           "raw": 300,
           "tier": 3
         },
+        "Darkspear Raiders": {
+          "name": "Neutral",
+          "raw": 70,
+          "tier": 3
+        },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 10540,
+          "raw": 10892,
           "tier": 5
         },
         "Durotar Supply and Logistics": {
-          "name": "Neutral",
-          "raw": 2650,
-          "tier": 3
+          "name": "Friendly",
+          "raw": 3475,
+          "tier": 4
         },
         "Earthen Ring": {
           "name": "Neutral",
@@ -21767,9 +21795,9 @@
           "tier": 4
         },
         "Frostwolf Clan": {
-          "name": "Revered",
-          "raw": 35600,
-          "tier": 6
+          "name": "Exalted",
+          "raw": 42382,
+          "tier": 7
         },
         "Gadgetzan": {
           "name": "Friendly",
@@ -21778,7 +21806,7 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 14617,
+          "raw": 16027,
           "tier": 5
         },
         "Powderfuse": {
@@ -21803,17 +21831,17 @@
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 9883,
+          "raw": 10236,
           "tier": 5
         },
         "Timbermaw Hold": {
           "name": "Hostile",
-          "raw": -3750,
+          "raw": -3825,
           "tier": 1
         },
         "Undercity": {
           "name": "Revered",
-          "raw": 24073,
+          "raw": 24426,
           "tier": 6
         },
         "Warsong Outriders": {
@@ -21825,19 +21853,19 @@
       "spec": "Retribution",
       "stats": {
         "critters": 57,
-        "deaths": 151,
+        "deaths": 167,
         "drinks": 244,
-        "flights": 194,
-        "food": 160,
-        "health_potions": 69,
+        "flights": 199,
+        "food": 162,
+        "health_potions": 74,
         "hearths": 49,
-        "honorable_kills": 827,
-        "killing_blows": 6200,
-        "mana_potions": 32,
-        "mobs": 11127,
-        "quests": 683
+        "honorable_kills": 993,
+        "killing_blows": 6372,
+        "mana_potions": 36,
+        "mobs": 11490,
+        "quests": 692
       },
-      "xp": 162005
+      "xp": 78308
     },
     "eu:howard-wolowitzard": {
       "achievements": {
@@ -24531,6 +24559,11 @@
           "count": 3,
           "instance": "Razorfen Kraul"
         },
+        "6141": {
+          "boss": "Amnennar the Coldbringer",
+          "count": 1,
+          "instance": "Razorfen Downs"
+        },
         "63571": {
           "boss": "Rath'mael",
           "count": 1,
@@ -24556,6 +24589,10 @@
       "dungeons": {},
       "first_seen": 1795912769,
       "gear": {
+        "10329": {
+          "name": "Scarlet Belt",
+          "quality": "RARE"
+        },
         "10330": {
           "name": "Scarlet Leggings",
           "quality": "RARE"
@@ -24566,6 +24603,10 @@
         },
         "10411": {
           "name": "Footpads of the Fang",
+          "quality": "RARE"
+        },
+        "13093": {
+          "name": "Blush Ember Ring",
           "quality": "RARE"
         },
         "17508": {
@@ -24739,8 +24780,8 @@
       },
       "ilvl": null,
       "last_explored": "Thousand Needles",
-      "last_login": 1797072184000,
-      "level": 40,
+      "last_login": 1797117759000,
+      "level": 42,
       "level_at": {
         "20": 1795912769,
         "22": 1795952373,
@@ -24755,7 +24796,8 @@
         "37": 1796693370,
         "38": 1796730918,
         "39": 1796754779,
-        "40": 1796985865
+        "40": 1796985865,
+        "42": 1797118087
       },
       "professions": {
         "Cooking": 114,
@@ -25198,17 +25240,17 @@
         },
         "Bloodsail Buccaneers": {
           "name": "Hated",
-          "raw": -6625,
+          "raw": -6650,
           "tier": 0
         },
         "Booty Bay": {
           "name": "Neutral",
-          "raw": 1800,
+          "raw": 1812,
           "tier": 3
         },
         "Darkspear Trolls": {
           "name": "Friendly",
-          "raw": 8535,
+          "raw": 8610,
           "tier": 4
         },
         "Durotar Supply and Logistics": {
@@ -25218,17 +25260,17 @@
         },
         "Earthen Ring": {
           "name": "Neutral",
-          "raw": 1262,
+          "raw": 1562,
           "tier": 3
         },
         "Everlook": {
           "name": "Neutral",
-          "raw": 1731,
+          "raw": 1741,
           "tier": 3
         },
         "Gadgetzan": {
           "name": "Neutral",
-          "raw": 1731,
+          "raw": 1748,
           "tier": 3
         },
         "Gelkis Clan Centaur": {
@@ -25243,45 +25285,45 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 9963,
+          "raw": 10038,
           "tier": 5
         },
         "Powderfuse": {
           "name": "Neutral",
-          "raw": 1962,
+          "raw": 1972,
           "tier": 3
         },
         "Ratchet": {
           "name": "Neutral",
-          "raw": 2332,
+          "raw": 2342,
           "tier": 3
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 15878,
+          "raw": 16065,
           "tier": 5
         },
         "Undercity": {
           "name": "Friendly",
-          "raw": 7138,
+          "raw": 7325,
           "tier": 4
         }
       },
       "spec": "Enhancement",
       "stats": {
-        "critters": 89,
-        "deaths": 17,
-        "drinks": 287,
-        "flights": 65,
-        "food": 149,
-        "health_potions": 34,
+        "critters": 121,
+        "deaths": 19,
+        "drinks": 299,
+        "flights": 77,
+        "food": 164,
+        "health_potions": 36,
         "hearths": 21,
-        "killing_blows": 3099,
-        "mana_potions": 7,
-        "mobs": 6070,
-        "quests": 307
+        "killing_blows": 3440,
+        "mana_potions": 10,
+        "mobs": 6686,
+        "quests": 325
       },
-      "xp": 85901
+      "xp": 46841
     },
     "eu:kellki-h%C3%B6llenhorst": {
       "achievements": {
@@ -31257,7 +31299,7 @@
       },
       "ilvl": null,
       "last_explored": "Thousand Needles",
-      "last_login": 1797115872000,
+      "last_login": 1797116452000,
       "level": 44,
       "level_at": {
         "39": 1796080490,
@@ -31692,9 +31734,9 @@
         "honorable_kills": 1,
         "killing_blows": 3195,
         "mobs": 4987,
-        "quests": 461
+        "quests": 462
       },
-      "xp": 412
+      "xp": 3712
     },
     "eu:liquider-nasenb%C3%A4r": {
       "achievements": {
@@ -51661,6 +51703,50 @@
           "level": 45
         }
       },
+      "eu:gnom-brecher": {
+        "c": {
+          "name": "Gnom",
+          "region": "eu",
+          "surname": "Brecher"
+        },
+        "lines": [
+          "🤝 **Wohlwollend** bei Orgrimmar"
+        ],
+        "snap": {
+          "class": "Paladin",
+          "level": 33
+        }
+      },
+      "eu:haxor-andersguat": {
+        "c": {
+          "name": "Haxor",
+          "region": "eu",
+          "surname": "Andersguat"
+        },
+        "lines": [
+          "👑 **Ehrfürchtig** bei Frostwolfklan",
+          "🎖️ [Master of Alterac Valley](https://www.wowhead.com/forever/de/achievement=62046)",
+          "🟣 Neu angelegt: **[Die unaufhaltbare Macht](https://www.wowhead.com/forever/de/item=19323)** (Main Hand)"
+        ],
+        "snap": {
+          "class": "Paladin",
+          "level": 55
+        }
+      },
+      "eu:kaya-dawnspirit": {
+        "c": {
+          "name": "Kaya",
+          "region": "eu",
+          "surname": "Dawnspirit"
+        },
+        "lines": [
+          "🗝️ **[Hügel von Razorfen](https://www.wowhead.com/forever/de/search?q=H%C3%BCgel%20von%20Razorfen)** zum ersten Mal abgeschlossen"
+        ],
+        "snap": {
+          "class": "Shaman",
+          "level": 42
+        }
+      },
       "eu:lethian-helvegen": {
         "c": {
           "name": "Lethian",
@@ -52182,6 +52268,7 @@
     "Champion of the Light": "Champion des Lichts",
     "Champion's Bracers of the Bandit": "Championarmschienen des Banditen",
     "Champion's Bracers of the Sorcerer": "Championarmschienen des Zauberers",
+    "Champion's Vindication": "Rechtschaffenheit des Champions",
     "Chanting Blade": "Singende Klinge",
     "Character": "Charakter",
     "Charged Gear of the Channeler": "Aufgeladenes Zahnrad des Kanalisierers",
@@ -52591,6 +52678,7 @@
     "Ethereal Talisman": "Astraler Talisman",
     "Everglow Lantern": "Immerscheinlaterne",
     "Evil Eye Pendant": "Anhänger des Bösen Blicks",
+    "Exalted": "Ehrfürchtig",
     "Excavation Cloak": "Ausgrabungsmantel",
     "Excavation Rod": "Ausgrabungsrute",
     "Excelsior Boots": "Exzelsiorstiefel",
@@ -52767,6 +52855,8 @@
     "Frostbite": "Erfrierung",
     "Frostwolf Clan": "Frostwolfklan",
     "Frostwolf Insignia Rank 2": "Abzeichen der Frostwolf Rang 2",
+    "Frostwolf Legionnaire's Cloak": "Legionärsumhang der Frostwolf",
+    "Frostwolf Plate Belt": "Plattengürtel der Frostwolf",
     "Frosty Blunderbuss": "Frostige Donnerbüchse",
     "Furbolg Rib Protector": "Furbolgrippenschutz",
     "Furious Precision": "Zornige Präzision",
@@ -53399,6 +53489,7 @@
     "Moss Cinch": "Moos-Sattelgurt",
     "Most Alliance factions at Exalted": "Meiste Allianzfraktionen auf Ehrfürchtig",
     "Most Horde factions at Exalted": "Meiste Hordefraktionen auf Ehrfürchtig",
+    "Most factions at Exalted": "Höchste Anzahl Fraktionen auf Ehrfürchtig",
     "Most factions at Honored or higher": "Höchste Anzahl Fraktionen auf Wohlwollend oder höher",
     "Most factions at Revered or higher": "Höchste Anzahl Fraktionen auf Respektvoll oder höher",
     "Mother's Watch": "Mütterlicher Blick",
@@ -53568,6 +53659,12 @@
     "Predatory Discipline": "Disziplin des Raubtiers",
     "Predatory Strikes": "Raubtierschläge",
     "Prelacy Cape": "Prälaturen-Cape",
+    "Premier Scaled Breastplate": "Erstklassige Schuppenbrustplatte",
+    "Premier Scaled Gauntlets": "Erstklassige Schuppenstulpen",
+    "Premier Scaled Headguard": "Erstklassiger Schuppenkopfschutz",
+    "Premier Scaled Leggings": "Erstklassige Schuppengamaschen",
+    "Premier Scaled Sabatons": "Erstklassige Schuppensabatons",
+    "Premier Scaled Shoulders": "Erstklassige Schuppenschultern",
     "Presence of Mind": "Geistesgegenwart",
     "Priest": "Priester",
     "Priestess Cloak": "Umhang der Priesterin",
@@ -54136,6 +54233,7 @@
     "Stromgarde Cuffs": "Manschetten von Stromgarde",
     "Strong Fishing Pole": "Starke Angel",
     "Strongly Scented Hood": "Intensiv duftende Kapuze",
+    "Stun": "Betäuben",
     "Sturdy Cloth Trousers": "Feste Stoffbeinkleider",
     "Sturdy Quarterstaff of Intellect": "Stabiler Bauernstecken der Intelligenz",
     "Sturdy Quarterstaff of the Wolf": "Stabiler Bauernstecken des Wolfs",
@@ -54205,6 +54303,7 @@
     "The Desert Rose": "Die Wüstenrose",
     "The League of Arathor": "Der Bund von Arathor",
     "The Rockpounder": "Der Felstrommler",
+    "The Unstoppable Force": "Die unaufhaltbare Macht",
     "Theka's Last Breath": "Thekas letzter Atemzug",
     "Thendal Novice's Shirt": "Hemd des Novizen von Thendal",
     "Thendal Survivalist's Shirt": "Hemd des Überlebenskünstlers von Thendal",
@@ -56349,7 +56448,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1797116181,
+  "saved_at": 1797118089,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
