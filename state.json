@@ -18466,11 +18466,6 @@
           "count": 1,
           "instance": "Shadowfang Keep"
         },
-        "15027": {
-          "boss": "Bazzalan",
-          "count": 1,
-          "instance": "Ragefire Chasm"
-        },
         "15028": {
           "boss": "Mutanus the Devourer",
           "count": 1,
@@ -18521,7 +18516,7 @@
       },
       "ilvl": 27,
       "last_explored": "Arathi Highlands",
-      "last_login": 1796913946000,
+      "last_login": 1797058402000,
       "level": 42,
       "level_at": {
         "27": 1794866470,
@@ -18545,7 +18540,7 @@
         "First Aid": 20,
         "Fishing": 225,
         "Leatherworking": 200,
-        "Skinning": 277
+        "Skinning": 280
       },
       "race": "Tauren",
       "raids": {},
@@ -19059,7 +19054,7 @@
         },
         "Booty Bay": {
           "name": "Friendly",
-          "raw": 3155,
+          "raw": 3200,
           "tier": 4
         },
         "Cenarion Circle": {
@@ -19069,7 +19064,7 @@
         },
         "Darkspear Trolls": {
           "name": "Friendly",
-          "raw": 8201,
+          "raw": 8276,
           "tier": 4
         },
         "Durotar Supply and Logistics": {
@@ -19084,12 +19079,12 @@
         },
         "Everlook": {
           "name": "Neutral",
-          "raw": 2835,
+          "raw": 2857,
           "tier": 3
         },
         "Gadgetzan": {
           "name": "Neutral",
-          "raw": 2835,
+          "raw": 2857,
           "tier": 3
         },
         "Gelkis Clan Centaur": {
@@ -19104,27 +19099,27 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 10861,
+          "raw": 10880,
           "tier": 5
         },
         "Powderfuse": {
           "name": "Friendly",
-          "raw": 3435,
+          "raw": 3457,
           "tier": 4
         },
         "Ratchet": {
           "name": "Friendly",
-          "raw": 4250,
+          "raw": 4272,
           "tier": 4
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 16030,
+          "raw": 16048,
           "tier": 5
         },
         "Undercity": {
           "name": "Friendly",
-          "raw": 7378,
+          "raw": 7397,
           "tier": 4
         },
         "Warsong Outriders": {
@@ -19137,18 +19132,18 @@
       "stats": {
         "critters": 56,
         "deaths": 56,
-        "drinks": 73,
+        "drinks": 75,
         "flights": 92,
-        "food": 225,
+        "food": 231,
         "health_potions": 37,
         "hearths": 45,
         "honorable_kills": 71,
-        "killing_blows": 3411,
+        "killing_blows": 3471,
         "mana_potions": 4,
-        "mobs": 4499,
-        "quests": 400
+        "mobs": 4559,
+        "quests": 401
       },
-      "xp": 31282
+      "xp": 62067
     },
     "eu:garret-aschwind": {
       "achievements": {
@@ -25304,7 +25299,7 @@
       },
       "ilvl": null,
       "last_explored": "Felwood",
-      "last_login": 1797058176000,
+      "last_login": 1797059040000,
       "level": 57,
       "level_at": {
         "50": 1796649522,
@@ -26269,9 +26264,9 @@
           "tier": 5
         },
         "Durotar Supply and Logistics": {
-          "name": "Neutral",
-          "raw": 2000,
-          "tier": 3
+          "name": "Friendly",
+          "raw": 5000,
+          "tier": 4
         },
         "Earthen Ring": {
           "name": "Neutral",
@@ -26334,7 +26329,7 @@
         "critters": 35,
         "deaths": 91,
         "drinks": 491,
-        "flights": 206,
+        "flights": 209,
         "food": 391,
         "health_potions": 108,
         "hearths": 71,
@@ -42451,6 +42446,7 @@
         "61999": "Master Paladin",
         "62012": "Journeyman Alchemist",
         "62013": "Expert Alchemist",
+        "62014": "Artisan Alchemist",
         "62018": "Journeyman Enchanter",
         "62028": "Journeyman Tailor",
         "62356": "Explore Mount Hyjal",
@@ -42460,6 +42456,7 @@
         "765": "Explore Badlands",
         "768": "Explore Tirisfal Glades",
         "769": "Explore Silverpine Forest",
+        "771": "Explore Eastern Plaguelands",
         "774": "Explore Searing Gorge",
         "846": "Explore Thousand Needles",
         "847": "Explore Stonetalon Mountains",
@@ -42580,8 +42577,8 @@
         }
       },
       "ilvl": null,
-      "last_explored": "Stonetalon Mountains",
-      "last_login": 1797054724000,
+      "last_explored": "Eastern Plaguelands",
+      "last_login": 1797058800000,
       "level": 60,
       "level_at": {
         "57": 1795968947,
@@ -42590,7 +42587,7 @@
         "60": 1796253579
       },
       "professions": {
-        "Alchemy": 288,
+        "Alchemy": 300,
         "Cooking": 270,
         "First Aid": 300,
         "Fishing": 1,
@@ -42727,6 +42724,10 @@
           {
             "id": 9936,
             "name": "Stonescale Oil"
+          },
+          {
+            "id": 9952,
+            "name": "Elixir of the Mongoose"
           },
           {
             "id": 6848,
@@ -43013,7 +43014,7 @@
       "reputations": {
         "Argent Dawn": {
           "name": "Neutral",
-          "raw": 2930,
+          "raw": 2957,
           "tier": 3
         },
         "Barkskin Burrow": {
@@ -43115,15 +43116,15 @@
       "spec": "Protection",
       "stats": {
         "critters": 105,
-        "deaths": 96,
+        "deaths": 97,
         "drinks": 88,
-        "flights": 191,
+        "flights": 192,
         "food": 30,
         "health_potions": 154,
-        "hearths": 61,
-        "killing_blows": 8029,
+        "hearths": 62,
+        "killing_blows": 8036,
         "mana_potions": 81,
-        "mobs": 10690,
+        "mobs": 10697,
         "quests": 1072
       },
       "xp": 0
@@ -51503,6 +51504,22 @@
           "level": 43
         }
       },
+      "eu:sloth-pride": {
+        "c": {
+          "name": "Sloth",
+          "region": "eu",
+          "surname": "Pride"
+        },
+        "lines": [
+          "🛠️ **Alchemie** auf 300",
+          "🎖️ [Erkundet Östliche Pestländer](https://www.wowhead.com/forever/de/achievement=771)",
+          "🎖️ [Artisan Alchemist](https://www.wowhead.com/forever/de/achievement=62014)"
+        ],
+        "snap": {
+          "class": "Paladin",
+          "level": 60
+        }
+      },
       "eu:thorandir-unberogen": {
         "c": {
           "name": "Thorandir",
@@ -56184,7 +56201,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1797058364,
+  "saved_at": 1797059960,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
