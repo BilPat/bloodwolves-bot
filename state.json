@@ -3632,8 +3632,8 @@
       },
       "ilvl": null,
       "last_explored": "Durotar",
-      "last_login": 1797033567000,
-      "level": 22,
+      "last_login": 1797043090000,
+      "level": 23,
       "level_at": {
         "10": 1796318366,
         "13": 1796345759,
@@ -3644,14 +3644,15 @@
         "18": 1796743000,
         "19": 1796774171,
         "21": 1796926882,
-        "22": 1797015344
+        "22": 1797015344,
+        "23": 1797043509
       },
       "professions": {
-        "Alchemy": 107,
+        "Alchemy": 108,
         "Cooking": 1,
         "First Aid": 77,
         "Fishing": 1,
-        "Herbalism": 114
+        "Herbalism": 116
       },
       "race": "Troll",
       "raids": {},
@@ -3686,8 +3687,16 @@
             "name": "Blackmouth Oil"
           },
           {
+            "id": 4395,
+            "name": "Swim Speed Potion"
+          },
+          {
             "id": 4007,
             "name": "Rage Potion"
+          },
+          {
+            "id": 4176,
+            "name": "Draught of Water Breathing"
           },
           {
             "id": 4178,
@@ -3778,12 +3787,12 @@
       "reputations": {
         "Booty Bay": {
           "name": "Neutral",
-          "raw": 2184,
+          "raw": 2259,
           "tier": 3
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 9435,
+          "raw": 9753,
           "tier": 5
         },
         "Earthen Ring": {
@@ -3793,55 +3802,55 @@
         },
         "Everlook": {
           "name": "Neutral",
-          "raw": 2184,
+          "raw": 2259,
           "tier": 3
         },
         "Gadgetzan": {
           "name": "Neutral",
-          "raw": 2184,
+          "raw": 2259,
           "tier": 3
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 10697,
+          "raw": 11241,
           "tier": 5
         },
         "Powderfuse": {
           "name": "Neutral",
-          "raw": 2184,
+          "raw": 2259,
           "tier": 3
         },
         "Ratchet": {
           "name": "Friendly",
-          "raw": 4269,
+          "raw": 4419,
           "tier": 4
         },
         "Thunder Bluff": {
           "name": "Friendly",
-          "raw": 4996,
+          "raw": 6046,
           "tier": 4
         },
         "Undercity": {
           "name": "Neutral",
-          "raw": 1980,
+          "raw": 2298,
           "tier": 3
         }
       },
       "spec": "Affliction",
       "stats": {
-        "critters": 23,
-        "deaths": 31,
+        "critters": 24,
+        "deaths": 33,
         "drinks": 1,
-        "flights": 15,
-        "food": 15,
+        "flights": 19,
+        "food": 16,
         "health_potions": 10,
-        "hearths": 20,
-        "killing_blows": 1230,
-        "mana_potions": 1,
-        "mobs": 2262,
-        "quests": 160
+        "hearths": 21,
+        "killing_blows": 1326,
+        "mana_potions": 3,
+        "mobs": 2373,
+        "quests": 170
       },
-      "xp": 17056
+      "xp": 10865
     },
     "eu:ayahuas-ca": {
       "achievements": {
@@ -27964,11 +27973,11 @@
       },
       "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6949/58/13081914-avatar.jpg",
       "best_item": {
-        "id": 9476,
+        "id": 17734,
         "ilvl": null,
-        "name": "Big Bad Pauldrons",
+        "name": "Helm of the Mountain",
         "quality": "RARE",
-        "slot": "Shoulders"
+        "slot": "Head"
       },
       "boss_kills": {
         "1092": {
@@ -28038,7 +28047,7 @@
         },
         "63575": {
           "boss": "Blazeroar",
-          "count": 1,
+          "count": 2,
           "instance": "Alcaz Prison"
         },
         "6786": {
@@ -28099,6 +28108,10 @@
           "name": "Fingerbreaker Stamp",
           "quality": "RARE"
         },
+        "279831": {
+          "name": "Fatebound Buckler",
+          "quality": "RARE"
+        },
         "7688": {
           "name": "Ironspine's Ribcage",
           "quality": "RARE"
@@ -28122,17 +28135,18 @@
       },
       "ilvl": null,
       "last_explored": "Thousand Needles",
-      "last_login": 1797025695000,
-      "level": 50,
+      "last_login": 1797043107000,
+      "level": 51,
       "level_at": {
-        "50": 1796768074
+        "50": 1796768074,
+        "51": 1797043509
       },
       "professions": {
         "Blacksmithing": 206,
         "Cooking": 5,
         "First Aid": 15,
         "Fishing": 1,
-        "Mining": 217
+        "Mining": 219
       },
       "race": "Orc",
       "raids": {},
@@ -28432,7 +28446,7 @@
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 13700,
+          "raw": 13781,
           "tier": 5
         },
         "Durotar Supply and Logistics": {
@@ -28467,7 +28481,7 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 15262,
+          "raw": 15587,
           "tier": 5
         },
         "Powderfuse": {
@@ -28480,33 +28494,38 @@
           "raw": 5536,
           "tier": 4
         },
+        "Thorium Brotherhood": {
+          "name": "Neutral",
+          "raw": 700,
+          "tier": 3
+        },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 10776,
+          "raw": 10857,
           "tier": 5
         },
         "Undercity": {
           "name": "Honored",
-          "raw": 9430,
+          "raw": 9511,
           "tier": 5
         }
       },
-      "spec": "Fury",
+      "spec": "Protection",
       "stats": {
-        "critters": 167,
-        "deaths": 64,
+        "critters": 169,
+        "deaths": 65,
         "drinks": 2,
-        "flights": 146,
-        "food": 138,
-        "health_potions": 84,
-        "hearths": 44,
+        "flights": 149,
+        "food": 143,
+        "health_potions": 87,
+        "hearths": 45,
         "honorable_kills": 1,
-        "killing_blows": 3111,
+        "killing_blows": 3309,
         "mana_potions": 3,
-        "mobs": 8072,
-        "quests": 501
+        "mobs": 8328,
+        "quests": 524
       },
-      "xp": 75799
+      "xp": 117047
     },
     "eu:krakmor-ci%C3%B3rdan": {
       "achievements": {
@@ -36356,7 +36375,7 @@
       },
       "ilvl": 15,
       "last_explored": "Thousand Needles",
-      "last_login": 1797033564000,
+      "last_login": 1797042473000,
       "level": 43,
       "level_at": {
         "15": 1794866470,
@@ -36568,7 +36587,7 @@
         },
         "Bloodsail Buccaneers": {
           "name": "Hated",
-          "raw": -10225,
+          "raw": -14650,
           "tier": 0
         },
         "Bolder'ok Clan": {
@@ -36578,7 +36597,7 @@
         },
         "Booty Bay": {
           "name": "Friendly",
-          "raw": 4000,
+          "raw": 5152,
           "tier": 4
         },
         "Darkmoon Faire": {
@@ -36603,12 +36622,12 @@
         },
         "Everlook": {
           "name": "Friendly",
-          "raw": 3575,
+          "raw": 4241,
           "tier": 4
         },
         "Gadgetzan": {
           "name": "Friendly",
-          "raw": 3575,
+          "raw": 4241,
           "tier": 4
         },
         "Gelkis Clan Centaur": {
@@ -36628,12 +36647,12 @@
         },
         "Powderfuse": {
           "name": "Friendly",
-          "raw": 4045,
+          "raw": 4891,
           "tier": 4
         },
         "Ratchet": {
           "name": "Friendly",
-          "raw": 6156,
+          "raw": 6822,
           "tier": 4
         },
         "Thunder Bluff": {
@@ -36651,17 +36670,17 @@
       "stats": {
         "critters": 60,
         "deaths": 56,
-        "drinks": 250,
-        "flights": 106,
+        "drinks": 253,
+        "flights": 109,
         "food": 79,
-        "health_potions": 40,
+        "health_potions": 41,
         "hearths": 21,
-        "killing_blows": 4929,
+        "killing_blows": 4993,
         "mana_potions": 10,
-        "mobs": 5616,
-        "quests": 466
+        "mobs": 5715,
+        "quests": 475
       },
-      "xp": 46038
+      "xp": 86651
     },
     "eu:palacetamol-sechshundert": {
       "achievements": {
@@ -52094,6 +52113,7 @@
     "Darkspear Islands victories": "Siege auf den Darkspear-Inseln",
     "Darkspear Raiders": "Darkspear-Räuber",
     "Darkspear Trolls": "Darkspear",
+    "Darktide Cape": "Cape der dunklen Wogen",
     "Darkwater Bracers of Healing": "Dunkelwasserarmschienen der Heilung",
     "Darkwater Talwar": "Dunkelwassertalwar",
     "Deadly Aspects": "Tödliche Aspekte",
@@ -53046,6 +53066,7 @@
     "Lordaeron Forever Tabard": "Wappenrock \"Lordaeron Forever\"",
     "Lorespinner": "Lehrenspinner",
     "Lower Blackrock Spire": "Untere Schwarzfelsspitze",
+    "Luffa": "Luffaschwamm",
     "Lumber Luggers": "Holzschlepper",
     "Lunar Leggings of the Sorcerer": "Lunargamaschen des Zauberers",
     "Lupine Buckler of Spirit": "Werwolf-Rundschild der Willenskraft",
@@ -53495,6 +53516,7 @@
     "Ritual Belt of the Eagle": "Ritueller Gürtel des Adlers",
     "Ritual Belt of the Owl": "Ritueller Gürtel der Eule",
     "Ritual Cape of Intellect": "Rituelles Cape der Intelligenz",
+    "Ritual Sandals of Arcane Protection": "Ritual-Sandalen des Arkanschutzes",
     "Ritual Sandals of the Sorcerer": "Ritual-Sandalen des Zauberers",
     "Riveted Gauntlets": "Nietenstulpen",
     "Roadwatcher's Confidence": "Selbstvertrauen des Wegwächters",
@@ -53627,6 +53649,7 @@
     "Seal of Sylvanas": "Siegel von Sylvanas",
     "Seal of Wrynn": "Siegel von Wrynn",
     "Seal of the Dawn": "Siegel der Dämmerung",
+    "Seared Mail Girdle": "Versengter Panzergurt",
     "Searing Wound": "Sengende Wunde",
     "Seasoned Fighter's Cloak": "Erfahrener Kämpfer-Umhang",
     "Secondary Skills": "Sekundäre Fertigkeiten",
@@ -53759,6 +53782,7 @@
     "Skycaller's Leather Shoes": "Lederschuhe des Himmelsrufers",
     "Skywatcher's Vestments": "Himmelsschauergewänder",
     "Slaghammer": "Schlackenhammer",
+    "Slagplate Leggings": "Gußplattengamaschen",
     "Slain Baron's Signet": "Siegelring des getöteten Barons",
     "Slammed": "Zerschmettert",
     "Slamshot Shoulders": "Schultern des heftigen Schlags",
@@ -56104,7 +56128,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1797042239,
+  "saved_at": 1797043510,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
