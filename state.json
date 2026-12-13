@@ -51265,6 +51265,7 @@
     },
     "us:devil-latterday": {
       "achievements": {
+        "61499": "Novice Warrior",
         "61989": "Novice Hunter",
         "62006": "Novice Shaman",
         "62031": "Novice Spelunker",
@@ -51410,7 +51411,7 @@
       },
       "ilvl": 23,
       "last_explored": "Duskwood",
-      "last_login": 1797180423000,
+      "last_login": 1797197044000,
       "level": 37,
       "level_at": {
         "18": 1795149590,
@@ -51911,7 +51912,7 @@
         "deaths": 40,
         "drinks": 101,
         "flights": 53,
-        "food": 77,
+        "food": 78,
         "health_potions": 20,
         "hearths": 26,
         "honorable_kills": 110,
@@ -54814,7 +54815,22 @@
     ]
   },
   "daily_digest": {
-    "items": {},
+    "items": {
+      "us:devil-latterday": {
+        "c": {
+          "name": "devil",
+          "region": "us",
+          "surname": "latterday"
+        },
+        "lines": [
+          "🎖️ [Novice Warrior](https://www.wowhead.com/forever/de/achievement=61499)"
+        ],
+        "snap": {
+          "class": "Hunter",
+          "level": 37
+        }
+      }
+    },
     "last": "2026-12-13"
   },
   "de_names": {
@@ -56826,7 +56842,7 @@
     "Raincaster Drape": "Regenzauberertuch",
     "Rainstrider Leggings": "Regenschreitergamaschen",
     "Rambling Boots": "Stromer-Stiefel",
-    "Ranged": "Distanzwaffe",
+    "Ranged": "Distanz",
     "Ranged Weapon Specialization": "Distanzwaffen-Spezialisierung",
     "Ranger Wristguards of the Sorcerer": "Waldläuferhandgelenksschutz des Zauberers",
     "Rapid Killing": "Schneller Tod",
@@ -59636,7 +59652,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1797196577,
+  "saved_at": 1797197325,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
