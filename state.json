@@ -13540,7 +13540,7 @@
       },
       "ilvl": 25,
       "last_explored": "Durotar",
-      "last_login": 1797160866000,
+      "last_login": 1797166336000,
       "level": 35,
       "level_at": {
         "22": 1794866470,
@@ -14556,7 +14556,7 @@
         "killing_blows": 2069,
         "mana_potions": 72,
         "mobs": 4822,
-        "quests": 309
+        "quests": 310
       },
       "xp": 56386
     },
@@ -22072,6 +22072,7 @@
         "62015": "Journeyman Blacksmith",
         "62046": "Master of Alterac Valley",
         "760": "Explore Alterac Mountains",
+        "768": "Explore Tirisfal Glades",
         "782": "Explore Swamp of Sorrows",
         "855": "Explore Moonglade"
       },
@@ -22198,21 +22199,22 @@
         }
       },
       "ilvl": null,
-      "last_explored": "Moonglade",
-      "last_login": 1797158592000,
-      "level": 55,
+      "last_explored": "Tirisfal Glades",
+      "last_login": 1797166435000,
+      "level": 56,
       "level_at": {
         "52": 1796577188,
         "53": 1796591709,
         "54": 1796760962,
-        "55": 1797118087
+        "55": 1797118087,
+        "56": 1797166609
       },
       "professions": {
         "Blacksmithing": 210,
         "Cooking": 221,
         "First Aid": 243,
         "Fishing": 202,
-        "Mining": 264
+        "Mining": 266
       },
       "race": "Undead",
       "raids": {},
@@ -22599,7 +22601,7 @@
       "reputations": {
         "Argent Dawn": {
           "name": "Neutral",
-          "raw": 1050,
+          "raw": 1325,
           "tier": 3
         },
         "Bloodsail Buccaneers": {
@@ -22614,12 +22616,17 @@
         },
         "Booty Bay": {
           "name": "Friendly",
-          "raw": 6601,
+          "raw": 6651,
           "tier": 4
         },
         "Cenarion Circle": {
           "name": "Neutral",
           "raw": 300,
+          "tier": 3
+        },
+        "Darkmoon Faire": {
+          "name": "Neutral",
+          "raw": 50,
           "tier": 3
         },
         "Darkspear Raiders": {
@@ -22629,12 +22636,12 @@
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 10992,
+          "raw": 11272,
           "tier": 5
         },
         "Durotar Supply and Logistics": {
           "name": "Friendly",
-          "raw": 3475,
+          "raw": 3775,
           "tier": 4
         },
         "Earthen Ring": {
@@ -22644,7 +22651,7 @@
         },
         "Everlook": {
           "name": "Friendly",
-          "raw": 5023,
+          "raw": 5073,
           "tier": 4
         },
         "Frostwolf Clan": {
@@ -22654,23 +22661,28 @@
         },
         "Gadgetzan": {
           "name": "Friendly",
-          "raw": 6050,
+          "raw": 6150,
           "tier": 4
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 16052,
+          "raw": 16325,
           "tier": 5
         },
         "Powderfuse": {
           "name": "Friendly",
-          "raw": 6145,
+          "raw": 6195,
           "tier": 4
         },
         "Ratchet": {
           "name": "Friendly",
-          "raw": 5817,
+          "raw": 5867,
           "tier": 4
+        },
+        "Ravasaur Trainers": {
+          "name": "Neutral",
+          "raw": 0,
+          "tier": 3
         },
         "The Defilers": {
           "name": "Neutral",
@@ -22684,7 +22696,7 @@
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 10261,
+          "raw": 10541,
           "tier": 5
         },
         "Timbermaw Hold": {
@@ -22694,7 +22706,7 @@
         },
         "Undercity": {
           "name": "Revered",
-          "raw": 24451,
+          "raw": 24926,
           "tier": 6
         },
         "Warsong Outriders": {
@@ -22707,18 +22719,18 @@
       "stats": {
         "critters": 57,
         "deaths": 167,
-        "drinks": 244,
-        "flights": 203,
+        "drinks": 246,
+        "flights": 207,
         "food": 162,
         "health_potions": 74,
-        "hearths": 49,
+        "hearths": 50,
         "honorable_kills": 993,
-        "killing_blows": 6421,
+        "killing_blows": 6490,
         "mana_potions": 36,
-        "mobs": 11544,
-        "quests": 706
+        "mobs": 11613,
+        "quests": 730
       },
-      "xp": 168705
+      "xp": 88473
     },
     "eu:howard-wolowitzard": {
       "achievements": {
@@ -24324,7 +24336,7 @@
       },
       "ilvl": null,
       "last_explored": "Thousand Needles",
-      "last_login": 1797143573000,
+      "last_login": 1797166114000,
       "level": 19,
       "level_at": {
         "19": 1796506827
@@ -53505,11 +53517,12 @@
         "lines": [
           "👑 **Ehrfürchtig** bei Frostwolfklan",
           "🎖️ [Master of Alterac Valley](https://www.wowhead.com/forever/de/achievement=62046)",
-          "🟣 Neu angelegt: **[Die unaufhaltbare Macht](https://www.wowhead.com/forever/de/item=19323)** (Main Hand)"
+          "🟣 Neu angelegt: **[Die unaufhaltbare Macht](https://www.wowhead.com/forever/de/item=19323)** (Main Hand)",
+          "🎖️ [Erkundet Tirisfal](https://www.wowhead.com/forever/de/achievement=768)"
         ],
         "snap": {
           "class": "Paladin",
-          "level": 55
+          "level": 56
         }
       },
       "eu:kamah-forever": {
@@ -58418,7 +58431,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1797166065,
+  "saved_at": 1797166610,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
