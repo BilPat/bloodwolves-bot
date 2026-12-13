@@ -48919,9 +48919,9 @@
       },
       "avatar": "https://render.worldofwarcraft.com/forever-us/character/6925/49/20858161-avatar.jpg",
       "best_item": {
-        "id": 9534,
+        "id": 275002,
         "ilvl": null,
-        "name": "Engineer's Guild Headpiece",
+        "name": "War Handler's Gaze",
         "quality": "RARE",
         "slot": "Head"
       },
@@ -48938,7 +48938,7 @@
         },
         "1094": {
           "boss": "Chief Ukorz Sandscalp",
-          "count": 1,
+          "count": 2,
           "instance": "Zul'Farrak"
         },
         "15028": {
@@ -49140,8 +49140,8 @@
       },
       "ilvl": 28,
       "last_explored": "Arathi Highlands",
-      "last_login": 1797126546000,
-      "level": 46,
+      "last_login": 1797134438000,
+      "level": 47,
       "level_at": {
         "26": 1794965196,
         "27": 1795005720,
@@ -49162,14 +49162,15 @@
         "43": 1796568928,
         "44": 1796640885,
         "45": 1796957837,
-        "46": 1797003172
+        "46": 1797003172,
+        "47": 1797135632
       },
       "professions": {
         "Alchemy": 271,
         "Cooking": 206,
-        "First Aid": 241,
+        "First Aid": 260,
         "Fishing": 115,
-        "Herbalism": 277
+        "Herbalism": 278
       },
       "race": "Night Elf",
       "raids": {},
@@ -49540,6 +49541,10 @@
             "name": "Mageweave Bandage"
           },
           {
+            "id": 5768,
+            "name": "Heavy Mageweave Bandage"
+          },
+          {
             "id": 52641,
             "name": "First Aid Kit"
           },
@@ -49630,7 +49635,7 @@
         },
         "Darnassus": {
           "name": "Honored",
-          "raw": 18400,
+          "raw": 18485,
           "tier": 5
         },
         "Everlook": {
@@ -49650,12 +49655,12 @@
         },
         "Gnomeregan Exiles": {
           "name": "Honored",
-          "raw": 10113,
+          "raw": 10172,
           "tier": 5
         },
         "Ironforge": {
           "name": "Honored",
-          "raw": 11000,
+          "raw": 11208,
           "tier": 5
         },
         "Kirin Tor": {
@@ -49680,26 +49685,26 @@
         },
         "Stormwind": {
           "name": "Honored",
-          "raw": 14857,
+          "raw": 14916,
           "tier": 5
         }
       },
-      "spec": "Restoration",
+      "spec": "Feral Combat",
       "stats": {
         "critters": 143,
         "deaths": 73,
         "drinks": 209,
-        "flights": 124,
+        "flights": 127,
         "food": 106,
-        "health_potions": 95,
-        "hearths": 53,
+        "health_potions": 96,
+        "hearths": 54,
         "honorable_kills": 5,
         "killing_blows": 2000,
         "mana_potions": 80,
-        "mobs": 7534,
-        "quests": 520
+        "mobs": 7849,
+        "quests": 529
       },
-      "xp": 61549
+      "xp": 33413
     },
     "us:steel-appeal": {
       "achievements": {
@@ -51943,6 +51948,20 @@
         "snap": {
           "class": "Paladin",
           "level": 60
+        }
+      },
+      "us:pwanage-ownage": {
+        "c": {
+          "name": "pwanage",
+          "region": "us",
+          "surname": "ownage"
+        },
+        "lines": [
+          "Neues Reittier: **[Gestreifter Nachtsäbler](https://www.wowhead.com/forever/de/search?q=Gestreifter%20Nachts%C3%A4bler)**"
+        ],
+        "snap": {
+          "class": "Druid",
+          "level": 47
         }
       }
     },
@@ -54406,6 +54425,7 @@
     "Strike of the Hydra": "Schlag der Hydra",
     "Striking Staff": "Schlagstab",
     "Striped Frostsaber": "Gestreifter Frostsäbler",
+    "Striped Nightsaber": "Gestreifter Nachtsäbler",
     "Stromgarde Cuffs": "Manschetten von Stromgarde",
     "Strong Fishing Pole": "Starke Angel",
     "Strongly Scented Hood": "Intensiv duftende Kapuze",
@@ -55545,7 +55565,8 @@
     "us:pwanage-ownage": {
       "mounts": {
         "3111": "Cerulean Prideclaw",
-        "3130": "Veteran Adventurer's Loyal Companion"
+        "3130": "Veteran Adventurer's Loyal Companion",
+        "34": "Striped Nightsaber"
       }
     },
     "us:steel-appeal": {
@@ -56625,7 +56646,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1797134242,
+  "saved_at": 1797135634,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
