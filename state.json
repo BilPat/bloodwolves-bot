@@ -21835,6 +21835,11 @@
           "count": 1,
           "instance": "Shadowfang Keep"
         },
+        "1093": {
+          "boss": "Scarlet Commander Mograine",
+          "count": 1,
+          "instance": "Scarlet Monastery"
+        },
         "15028": {
           "boss": "Mutanus the Devourer",
           "count": 1,
@@ -21859,12 +21864,21 @@
           "boss": "Rath'mael",
           "count": 1,
           "instance": "Ruins of Lordaeron"
+        },
+        "6786": {
+          "boss": "High Inquisitor Whitemane",
+          "count": 1,
+          "instance": "Scarlet Monastery"
         }
       },
       "class": "Paladin",
       "dungeons": {},
       "first_seen": 1795904001,
       "gear": {
+        "10711": {
+          "name": "Dragon's Blood Necklace",
+          "quality": "RARE"
+        },
         "14147": {
           "name": "Cavedweller Bracers",
           "quality": "RARE"
@@ -21924,7 +21938,7 @@
       },
       "ilvl": null,
       "last_explored": "Stonetalon Mountains",
-      "last_login": 1797191349000,
+      "last_login": 1797205493000,
       "level": 33,
       "level_at": {
         "14": 1795904001,
@@ -22118,7 +22132,7 @@
         },
         "Darkspear Trolls": {
           "name": "Friendly",
-          "raw": 6908,
+          "raw": 6958,
           "tier": 4
         },
         "Durotar Supply and Logistics": {
@@ -22143,7 +22157,7 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 9252,
+          "raw": 9302,
           "tier": 5
         },
         "Powderfuse": {
@@ -22158,31 +22172,31 @@
         },
         "Thunder Bluff": {
           "name": "Friendly",
-          "raw": 7631,
+          "raw": 7681,
           "tier": 4
         },
         "Undercity": {
           "name": "Honored",
-          "raw": 19017,
+          "raw": 19217,
           "tier": 5
         }
       },
       "spec": "Retribution",
       "stats": {
-        "critters": 33,
+        "critters": 37,
         "deaths": 22,
-        "drinks": 29,
+        "drinks": 32,
         "flights": 65,
-        "food": 35,
-        "health_potions": 16,
-        "hearths": 18,
+        "food": 37,
+        "health_potions": 18,
+        "hearths": 19,
         "honorable_kills": 1,
-        "killing_blows": 2446,
-        "mana_potions": 5,
-        "mobs": 4068,
+        "killing_blows": 2512,
+        "mana_potions": 6,
+        "mobs": 4360,
         "quests": 335
       },
-      "xp": 5269
+      "xp": 49395
     },
     "eu:h%C3%A4uptling-blutmacht": {
       "achievements": {
@@ -55876,7 +55890,7 @@
         },
         "1094": {
           "boss": "Chief Ukorz Sandscalp",
-          "count": 1,
+          "count": 2,
           "instance": "Zul'Farrak"
         },
         "15028": {
@@ -56058,7 +56072,7 @@
       },
       "ilvl": 25,
       "last_explored": "Redridge Mountains",
-      "last_login": 1797183253000,
+      "last_login": 1797205808000,
       "level": 46,
       "level_at": {
         "28": 1794965196,
@@ -56850,19 +56864,19 @@
       "spec": "Fire",
       "stats": {
         "critters": 110,
-        "deaths": 100,
-        "drinks": 1857,
+        "deaths": 101,
+        "drinks": 1921,
         "flights": 103,
-        "food": 317,
-        "health_potions": 61,
+        "food": 318,
+        "health_potions": 64,
         "hearths": 32,
         "honorable_kills": 1,
-        "killing_blows": 3557,
+        "killing_blows": 3667,
         "mana_potions": 31,
-        "mobs": 8483,
-        "quests": 499
+        "mobs": 8868,
+        "quests": 500
       },
-      "xp": 10683
+      "xp": 53053
     }
   },
   "craft_board": {
@@ -56887,6 +56901,20 @@
         "snap": {
           "class": "Paladin",
           "level": 54
+        }
+      },
+      "eu:gnom-brecher": {
+        "c": {
+          "name": "Gnom",
+          "region": "eu",
+          "surname": "Brecher"
+        },
+        "lines": [
+          "🗝️ **[Scarlet Monastery: Cathedral](https://www.wowhead.com/forever/de/search?q=Scarlet%20Monastery%3A%20Cathedral)** zum ersten Mal abgeschlossen"
+        ],
+        "snap": {
+          "class": "Paladin",
+          "level": 33
         }
       },
       "eu:ogmar-donnerhammer": {
@@ -57819,6 +57847,7 @@
     "Enchant Weapon - Lesser Striking": "Waffe - Geringes Schlagen",
     "Enchant Weapon - Minor Striking": "Waffe - Schwaches Schlagen",
     "Enchant Weapon - Recovery": "Waffe - Erholung",
+    "Enchant Weapon - Revelation": "Waffe - Offenbarung",
     "Enchanted Kodo Bracers": "Verzauberte Kodoarmschienen",
     "Enchanted Sandals": "Verzauberte Sandalen",
     "Enchanter's Cowl": "Verzaubererkutte",
@@ -58996,6 +59025,7 @@
     "Rend": "Zerfleischen",
     "Rend and Tear": "Beißen und Reißen",
     "Renegade Bracers of the Tiger": "Renegaten-Armschienen des Tigers",
+    "Renegade Leggings of the Eagle": "Renegaten-Gamaschen des Adlers",
     "Renegotiated Ring": "Nachverhandelter Ring",
     "Repairman's Cape": "Schlossercape",
     "Repentance": "Buße",
@@ -61800,7 +61830,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1797205292,
+  "saved_at": 1797206173,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
