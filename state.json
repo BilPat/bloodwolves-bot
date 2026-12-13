@@ -1202,9 +1202,10 @@
         "62006": "Novice Shaman",
         "62018": "Journeyman Enchanter",
         "728": "Explore Durotar",
-        "847": "Explore Stonetalon Mountains"
+        "847": "Explore Stonetalon Mountains",
+        "855": "Explore Moonglade"
       },
-      "avatar": "https://render.worldofwarcraft.com/forever-eu/character/215/7847127-avatar.jpg",
+      "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6855/215/7847127-avatar.jpg",
       "best_item": {
         "id": 4320,
         "ilvl": null,
@@ -1237,8 +1238,8 @@
         }
       },
       "ilvl": 20,
-      "last_explored": "Stonetalon Mountains",
-      "last_login": 1796240931000,
+      "last_explored": "Moonglade",
+      "last_login": 1797121827000,
       "level": 29,
       "level_at": {
         "24": 1795289063,
@@ -1253,7 +1254,7 @@
         "Enchanting": 170,
         "First Aid": 83,
         "Fishing": 1,
-        "Tailoring": 127
+        "Tailoring": 132
       },
       "race": "Undead",
       "raids": {},
@@ -1814,7 +1815,7 @@
         "critters": 14,
         "deaths": 8,
         "drinks": 78,
-        "flights": 39,
+        "flights": 40,
         "food": 1,
         "health_potions": 24,
         "hearths": 16,
@@ -3583,6 +3584,7 @@
     "eu:aya-nazume": {
       "achievements": {
         "62009": "Novice Warlock",
+        "62012": "Journeyman Alchemist",
         "728": "Explore Durotar",
         "847": "Explore Stonetalon Mountains"
       },
@@ -3653,7 +3655,7 @@
       },
       "ilvl": null,
       "last_explored": "Stonetalon Mountains",
-      "last_login": 1797113098000,
+      "last_login": 1797119202000,
       "level": 25,
       "level_at": {
         "10": 1796318366,
@@ -3671,7 +3673,7 @@
         "25": 1797113787
       },
       "professions": {
-        "Alchemy": 142,
+        "Alchemy": 150,
         "Cooking": 1,
         "First Aid": 77,
         "Fishing": 1,
@@ -3688,6 +3690,14 @@
           {
             "id": 1816,
             "name": "Lesser Mana Potion"
+          },
+          {
+            "id": 1819,
+            "name": "Lesser Troll's Blood Elixir"
+          },
+          {
+            "id": 1820,
+            "name": "Elixir of Lesser Defense"
           },
           {
             "id": 1832,
@@ -3714,8 +3724,16 @@
             "name": "Blackmouth Oil"
           },
           {
+            "id": 4394,
+            "name": "Fire Oil"
+          },
+          {
             "id": 4395,
             "name": "Swim Speed Potion"
+          },
+          {
+            "id": 4396,
+            "name": "Elixir of Fire Power"
           },
           {
             "id": 4007,
@@ -3880,13 +3898,13 @@
         "flights": 27,
         "food": 25,
         "health_potions": 13,
-        "hearths": 25,
+        "hearths": 26,
         "killing_blows": 1648,
         "mana_potions": 10,
         "mobs": 2743,
-        "quests": 192
+        "quests": 194
       },
-      "xp": 27745
+      "xp": 28065
     },
     "eu:ayahuas-ca": {
       "achievements": {
@@ -16158,6 +16176,7 @@
     },
     "eu:finneck-bonewarden": {
       "achievements": {
+        "61499": "Novice Warrior",
         "61989": "Novice Hunter",
         "61997": "Novice Paladin",
         "62006": "Novice Shaman",
@@ -16166,6 +16185,7 @@
         "62024": "Journeyman Leatherworker",
         "728": "Explore Durotar",
         "769": "Explore Silverpine Forest",
+        "846": "Explore Thousand Needles",
         "847": "Explore Stonetalon Mountains"
       },
       "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6841/210/15452114-avatar.jpg",
@@ -16187,6 +16207,11 @@
           "count": 1,
           "instance": "Wailing Caverns"
         },
+        "6137": {
+          "boss": "Aku'mai",
+          "count": 1,
+          "instance": "Blackfathom Deeps"
+        },
         "63571": {
           "boss": "Rath'mael",
           "count": 3,
@@ -16205,6 +16230,10 @@
           "name": "Kresh's Back",
           "quality": "RARE"
         },
+        "16886": {
+          "name": "Outlaw Sabre",
+          "quality": "RARE"
+        },
         "271201": {
           "name": "Atrophic Girdle",
           "quality": "RARE"
@@ -16221,8 +16250,16 @@
           "name": "Vilewalkers",
           "quality": "RARE"
         },
+        "273846": {
+          "name": "Twilight Lord Girdle",
+          "quality": "RARE"
+        },
         "2870": {
           "name": "Shining Silver Breastplate",
+          "quality": "RARE"
+        },
+        "3078": {
+          "name": "Naga Heartpiercer",
           "quality": "RARE"
         },
         "6414": {
@@ -16236,21 +16273,26 @@
         "6629": {
           "name": "Sporid Cape",
           "quality": "RARE"
+        },
+        "7002": {
+          "name": "Arctic Buckler",
+          "quality": "RARE"
         }
       },
       "ilvl": 11,
-      "last_explored": "Silverpine Forest",
-      "last_login": 1796849597000,
-      "level": 24,
+      "last_explored": "Thousand Needles",
+      "last_login": 1797120210000,
+      "level": 27,
       "level_at": {
         "19": 1795904001,
         "21": 1795906481,
         "23": 1796426042,
-        "24": 1796849803
+        "24": 1796849803,
+        "27": 1797122672
       },
       "professions": {
-        "Blacksmithing": 35,
         "Cooking": 41,
+        "Engineering": 30,
         "First Aid": 14,
         "Fishing": 1,
         "Mining": 75
@@ -16258,92 +16300,6 @@
       "race": "Undead",
       "raids": {},
       "recipes": {
-        "Blacksmithing": [
-          {
-            "id": 1798,
-            "name": "Rough Weightstone"
-          },
-          {
-            "id": 1850,
-            "name": "Copper Battle Axe"
-          },
-          {
-            "id": 1855,
-            "name": "Copper Chain Boots"
-          },
-          {
-            "id": 1856,
-            "name": "Rough Grinding Stone"
-          },
-          {
-            "id": 1858,
-            "name": "Runed Copper Gauntlets"
-          },
-          {
-            "id": 1859,
-            "name": "Runed Copper Pants"
-          },
-          {
-            "id": 6636,
-            "name": "Rough Copper Vest"
-          },
-          {
-            "id": 1631,
-            "name": "Rough Sharpening Stone"
-          },
-          {
-            "id": 1632,
-            "name": "Copper Chain Belt"
-          },
-          {
-            "id": 1633,
-            "name": "Copper Chain Pants"
-          },
-          {
-            "id": 1634,
-            "name": "Copper Bracers"
-          },
-          {
-            "id": 1646,
-            "name": "Copper Mace"
-          },
-          {
-            "id": 1651,
-            "name": "Copper Axe"
-          },
-          {
-            "id": 1652,
-            "name": "Copper Shortsword"
-          },
-          {
-            "id": 4910,
-            "name": "Copper Dagger"
-          },
-          {
-            "id": 5338,
-            "name": "Copper Claymore"
-          },
-          {
-            "id": 52645,
-            "name": "Sharpening Wheel"
-          },
-          {
-            "id": 54692,
-            "name": "Gemmed Copper Boots"
-          },
-          {
-            "id": 54693,
-            "name": "Strange Copper Boots"
-          },
-          {
-            "id": 54694,
-            "name": "Glowing Copper Boots"
-          },
-          {
-            "id": 54212,
-            "name": "Copper Rod"
-          }
-        ],
         "Cooking": [
           {
             "id": 8616,
@@ -16372,6 +16328,32 @@
           {
             "id": 52640,
             "name": "Basic Campfire"
+          }
+        ],
+        "Engineering": [
+          {
+            "id": 2413,
+            "name": "Rough Blasting Powder"
+          },
+          {
+            "id": 2414,
+            "name": "Rough Dynamite"
+          },
+          {
+            "id": 2415,
+            "name": "Crafted Light Shot"
+          },
+          {
+            "id": 2417,
+            "name": "Handful of Copper Bolts"
+          },
+          {
+            "id": 2418,
+            "name": "Rough Copper Bomb"
+          },
+          {
+            "id": 52650,
+            "name": "Reagent Bot"
           }
         ],
         "First Aid": [
@@ -16408,7 +16390,7 @@
       "reputations": {
         "Argent Dawn": {
           "name": "Neutral",
-          "raw": 1050,
+          "raw": 1250,
           "tier": 3
         },
         "Booty Bay": {
@@ -16418,8 +16400,13 @@
         },
         "Darkspear Trolls": {
           "name": "Friendly",
-          "raw": 3068,
+          "raw": 3843,
           "tier": 4
+        },
+        "Earthen Ring": {
+          "name": "Neutral",
+          "raw": 450,
+          "tier": 3
         },
         "Everlook": {
           "name": "Neutral",
@@ -16433,7 +16420,7 @@
         },
         "Orgrimmar": {
           "name": "Friendly",
-          "raw": 3068,
+          "raw": 3300,
           "tier": 4
         },
         "Powderfuse": {
@@ -16448,12 +16435,12 @@
         },
         "Thunder Bluff": {
           "name": "Neutral",
-          "raw": 1970,
+          "raw": 2551,
           "tier": 3
         },
         "Undercity": {
           "name": "Honored",
-          "raw": 13233,
+          "raw": 13465,
           "tier": 5
         }
       },
@@ -16461,15 +16448,15 @@
       "stats": {
         "critters": 41,
         "deaths": 6,
-        "flights": 7,
-        "food": 13,
-        "health_potions": 8,
+        "flights": 13,
+        "food": 14,
+        "health_potions": 9,
         "hearths": 9,
-        "killing_blows": 1091,
-        "mobs": 2312,
-        "quests": 144
+        "killing_blows": 1145,
+        "mobs": 2580,
+        "quests": 160
       },
-      "xp": 27016
+      "xp": 2830
     },
     "eu:fred-feuersturm": {
       "achievements": {
@@ -34910,11 +34897,11 @@
       },
       "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/152/12123288-avatar.jpg",
       "best_item": {
-        "id": 19159,
+        "id": 10749,
         "ilvl": null,
-        "name": "Woven Ivy Necklace",
+        "name": "Avenguard Helm",
         "quality": "RARE",
-        "slot": "Neck"
+        "slot": "Head"
       },
       "boss_kills": {
         "1092": {
@@ -34987,6 +34974,14 @@
       "dungeons": {},
       "first_seen": 1796768074,
       "gear": {
+        "10749": {
+          "name": "Avenguard Helm",
+          "quality": "RARE"
+        },
+        "16735": {
+          "name": "Bracers of Valor",
+          "quality": "RARE"
+        },
         "19159": {
           "name": "Woven Ivy Necklace",
           "quality": "RARE"
@@ -35006,17 +35001,18 @@
       },
       "ilvl": null,
       "last_explored": "Badlands",
-      "last_login": 1796936042000,
-      "level": 51,
+      "last_login": 1797119770000,
+      "level": 52,
       "level_at": {
         "50": 1796768074,
-        "51": 1796851009
+        "51": 1796851009,
+        "52": 1797122672
       },
       "professions": {
         "Blacksmithing": 185,
         "Cooking": 5,
         "First Aid": 75,
-        "Mining": 242
+        "Mining": 257
       },
       "race": "Orc",
       "raids": {},
@@ -35441,7 +35437,7 @@
       "reputations": {
         "Argent Dawn": {
           "name": "Neutral",
-          "raw": 410,
+          "raw": 640,
           "tier": 3
         },
         "Bloodsail Buccaneers": {
@@ -35456,7 +35452,7 @@
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 13618,
+          "raw": 13808,
           "tier": 5
         },
         "Earthen Ring": {
@@ -35486,7 +35482,7 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 18846,
+          "raw": 19111,
           "tier": 5
         },
         "Powderfuse": {
@@ -35501,30 +35497,35 @@
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 12270,
+          "raw": 12535,
           "tier": 5
         },
+        "Timbermaw Hold": {
+          "name": "Hostile",
+          "raw": -3220,
+          "tier": 1
+        },
         "Undercity": {
-          "name": "Friendly",
-          "raw": 8533,
-          "tier": 4
+          "name": "Honored",
+          "raw": 9143,
+          "tier": 5
         }
       },
       "spec": "Arms",
       "stats": {
         "critters": 132,
-        "deaths": 50,
+        "deaths": 54,
         "drinks": 1,
-        "flights": 201,
-        "food": 458,
+        "flights": 207,
+        "food": 482,
         "health_potions": 51,
-        "hearths": 46,
+        "hearths": 48,
         "honorable_kills": 1,
-        "killing_blows": 5094,
-        "mobs": 8797,
-        "quests": 565
+        "killing_blows": 5277,
+        "mobs": 8982,
+        "quests": 591
       },
-      "xp": 83917
+      "xp": 111686
     },
     "eu:nekrion-grabw%C3%A4chter": {
       "achievements": {},
@@ -46259,11 +46260,6 @@
           "count": 1,
           "instance": "Zul'Farrak"
         },
-        "15027": {
-          "boss": "Bazzalan",
-          "count": 1,
-          "instance": "Ragefire Chasm"
-        },
         "15028": {
           "boss": "Mutanus the Devourer",
           "count": 1,
@@ -46494,7 +46490,7 @@
       },
       "ilvl": 37,
       "last_explored": "Moonglade",
-      "last_login": 1796852729000,
+      "last_login": 1797119025000,
       "level": 57,
       "level_at": {
         "35": 1794866470,
@@ -46523,7 +46519,7 @@
         "Cooking": 300,
         "First Aid": 62,
         "Fishing": 163,
-        "Mining": 291
+        "Mining": 293
       },
       "race": "Undead",
       "raids": {},
@@ -46990,13 +46986,13 @@
       "reputations": {
         "Argent Dawn": {
           "name": "Neutral",
-          "raw": 1395,
+          "raw": 1525,
           "tier": 3
         },
         "Barkskin Burrow": {
-          "name": "Hostile",
-          "raw": -3200,
-          "tier": 1
+          "name": "Unfriendly",
+          "raw": -2120,
+          "tier": 2
         },
         "Bloodsail Buccaneers": {
           "name": "Hated",
@@ -47010,7 +47006,7 @@
         },
         "Booty Bay": {
           "name": "Friendly",
-          "raw": 4217,
+          "raw": 4267,
           "tier": 4
         },
         "Cenarion Circle": {
@@ -47040,7 +47036,7 @@
         },
         "Everlook": {
           "name": "Friendly",
-          "raw": 3512,
+          "raw": 3612,
           "tier": 4
         },
         "Frostwolf Clan": {
@@ -47050,7 +47046,7 @@
         },
         "Gadgetzan": {
           "name": "Friendly",
-          "raw": 3782,
+          "raw": 3832,
           "tier": 4
         },
         "Gelkis Clan Centaur": {
@@ -47070,12 +47066,12 @@
         },
         "Powderfuse": {
           "name": "Friendly",
-          "raw": 4550,
+          "raw": 4600,
           "tier": 4
         },
         "Ratchet": {
           "name": "Friendly",
-          "raw": 3962,
+          "raw": 4012,
           "tier": 4
         },
         "Thorium Brotherhood": {
@@ -47101,19 +47097,19 @@
       },
       "spec": "Protection",
       "stats": {
-        "critters": 151,
-        "deaths": 75,
-        "drinks": 60,
-        "flights": 178,
-        "food": 114,
-        "health_potions": 64,
-        "hearths": 68,
-        "killing_blows": 5329,
-        "mana_potions": 6,
-        "mobs": 11995,
-        "quests": 728
+        "critters": 157,
+        "deaths": 78,
+        "drinks": 62,
+        "flights": 180,
+        "food": 116,
+        "health_potions": 68,
+        "hearths": 70,
+        "killing_blows": 5452,
+        "mana_potions": 7,
+        "mobs": 12108,
+        "quests": 741
       },
-      "xp": 16020
+      "xp": 85544
     },
     "eu:yun-ary": {
       "achievements": {
@@ -50945,7 +50941,7 @@
       },
       "ilvl": 25,
       "last_explored": "Redridge Mountains",
-      "last_login": 1797118689000,
+      "last_login": 1797121704000,
       "level": 45,
       "level_at": {
         "28": 1794965196,
@@ -51719,11 +51715,6 @@
           "name": "Honored",
           "raw": 18458,
           "tier": 5
-        },
-        "Thorium Brotherhood": {
-          "name": "Neutral",
-          "raw": 0,
-          "tier": 3
         }
       },
       "spec": "Fire",
@@ -51753,6 +51744,21 @@
   },
   "daily_digest": {
     "items": {
+      "eu:anna-graufuss": {
+        "c": {
+          "name": "Anna",
+          "rank_name": "Gildenmitglied",
+          "region": "eu",
+          "surname": "Graufuss"
+        },
+        "lines": [
+          "🎖️ [Erkundet Mondlichtung](https://www.wowhead.com/forever/de/achievement=855)"
+        ],
+        "snap": {
+          "class": "Priest",
+          "level": 29
+        }
+      },
       "eu:aya-nazume": {
         "c": {
           "name": "Aya",
@@ -51761,7 +51767,9 @@
         },
         "lines": [
           "🎖️ [Erkundet Steinkrallengebirge](https://www.wowhead.com/forever/de/achievement=847)",
-          "🎖️ [Novice Warlock](https://www.wowhead.com/forever/de/achievement=62009)"
+          "🎖️ [Novice Warlock](https://www.wowhead.com/forever/de/achievement=62009)",
+          "🛠️ **Alchemie** auf 150",
+          "🎖️ [Journeyman Alchemist](https://www.wowhead.com/forever/de/achievement=62012)"
         ],
         "snap": {
           "class": "Warlock",
@@ -51796,6 +51804,22 @@
         "snap": {
           "class": "Priest",
           "level": 35
+        }
+      },
+      "eu:finneck-bonewarden": {
+        "c": {
+          "name": "Finneck",
+          "region": "eu",
+          "surname": "Bonewarden"
+        },
+        "lines": [
+          "📜 Neuer Beruf: **Ingenieurskunst**",
+          "🎖️ [Erkundet Tausend Nadeln](https://www.wowhead.com/forever/de/achievement=846)",
+          "🎖️ [Novice Warrior](https://www.wowhead.com/forever/de/achievement=61499)"
+        ],
+        "snap": {
+          "class": "Warrior",
+          "level": 27
         }
       },
       "eu:gnom-brecher": {
@@ -51868,6 +51892,20 @@
         "snap": {
           "class": "Warrior",
           "level": 36
+        }
+      },
+      "eu:mosho-mosho": {
+        "c": {
+          "name": "Mosho",
+          "region": "eu",
+          "surname": "Mosho"
+        },
+        "lines": [
+          "🤝 **Wohlwollend** bei Unterstadt"
+        ],
+        "snap": {
+          "class": "Warrior",
+          "level": 52
         }
       },
       "eu:sloth-pride": {
@@ -53290,6 +53328,7 @@
     "Improved Corruption": "Verbesserte Verderbnis",
     "Improved Drains": "Verbessertes Entziehen",
     "Improved Entangling Roots": "Verbesserte Wucherwurzeln",
+    "Improved Execute": "Verbessertes Hinrichten",
     "Improved Fire Blast": "Verbesserter Feuerschlag",
     "Improved Flamestrike": "Verbesserter Flammenstoß",
     "Improved Frostbolt": "Verbesserter Frostblitz",
@@ -53623,6 +53662,7 @@
     "Mystic's Bracelets": "Mystikerarmreifen",
     "Mystic's Cape": "Mystikercape",
     "Mystic's Wrap": "Mystikerwickeltuch",
+    "Naga Heartpiercer": "Nagaherzbohrer",
     "Naga Priestess's Mantle": "Mantel der Nagapriesterin",
     "Nanaya": "Nanaya",
     "Nanaya Kills (Shaper's Terrace)": "Siege über Nanaya (Terrasse des Formers)",
@@ -53745,6 +53785,7 @@
     "Phantom Armor": "Phantom-Rüstung",
     "Physical": "Körperlich",
     "Phytoskin Spaulders": "Phytohaut-Schiftung",
+    "Pierce Heart": "Herz durchstechen",
     "Piercing Howl": "Durchdringendes Heulen",
     "Pillager's Boots of the Tiger": "Plündererstiefel des Tigers",
     "Pinto Horse": "Schecke",
@@ -56562,7 +56603,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1797118880,
+  "saved_at": 1797122673,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
