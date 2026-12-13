@@ -22241,21 +22241,22 @@
       },
       "ilvl": null,
       "last_explored": "Tirisfal Glades",
-      "last_login": 1797170422000,
-      "level": 56,
+      "last_login": 1797186386000,
+      "level": 57,
       "level_at": {
         "52": 1796577188,
         "53": 1796591709,
         "54": 1796760962,
         "55": 1797118087,
-        "56": 1797166609
+        "56": 1797166609,
+        "57": 1797186999
       },
       "professions": {
         "Blacksmithing": 210,
         "Cooking": 221,
-        "First Aid": 243,
+        "First Aid": 300,
         "Fishing": 202,
-        "Mining": 267
+        "Mining": 275
       },
       "race": "Undead",
       "raids": {},
@@ -22550,8 +22551,20 @@
             "name": "Heavy Wool Bandage"
           },
           {
+            "id": 10488,
+            "name": "Runecloth Bandage"
+          },
+          {
+            "id": 10489,
+            "name": "Heavy Runecloth Bandage"
+          },
+          {
             "id": 5767,
             "name": "Mageweave Bandage"
+          },
+          {
+            "id": 5768,
+            "name": "Heavy Mageweave Bandage"
           },
           {
             "id": 52641,
@@ -22642,7 +22655,7 @@
       "reputations": {
         "Argent Dawn": {
           "name": "Neutral",
-          "raw": 1770,
+          "raw": 2740,
           "tier": 3
         },
         "Bloodsail Buccaneers": {
@@ -22657,12 +22670,12 @@
         },
         "Booty Bay": {
           "name": "Friendly",
-          "raw": 6651,
+          "raw": 6851,
           "tier": 4
         },
         "Cenarion Circle": {
           "name": "Neutral",
-          "raw": 375,
+          "raw": 450,
           "tier": 3
         },
         "Darkmoon Faire": {
@@ -22677,7 +22690,7 @@
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 11360,
+          "raw": 11993,
           "tier": 5
         },
         "Durotar Supply and Logistics": {
@@ -22692,32 +22705,32 @@
         },
         "Everlook": {
           "name": "Friendly",
-          "raw": 5073,
+          "raw": 5373,
           "tier": 4
         },
         "Frostwolf Clan": {
           "name": "Exalted",
-          "raw": 42382,
+          "raw": 42582,
           "tier": 7
         },
         "Gadgetzan": {
           "name": "Friendly",
-          "raw": 6150,
+          "raw": 6350,
           "tier": 4
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 16412,
+          "raw": 17203,
           "tier": 5
         },
         "Powderfuse": {
           "name": "Friendly",
-          "raw": 6195,
+          "raw": 6395,
           "tier": 4
         },
         "Ratchet": {
           "name": "Friendly",
-          "raw": 5867,
+          "raw": 6067,
           "tier": 4
         },
         "The Defilers": {
@@ -22732,17 +22745,17 @@
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 10628,
+          "raw": 11187,
           "tier": 5
         },
         "Timbermaw Hold": {
           "name": "Hostile",
-          "raw": -3825,
+          "raw": -3650,
           "tier": 1
         },
         "Undercity": {
           "name": "Revered",
-          "raw": 25276,
+          "raw": 26153,
           "tier": 6
         },
         "Warsong Outriders": {
@@ -22753,20 +22766,20 @@
       },
       "spec": "Retribution",
       "stats": {
-        "critters": 57,
+        "critters": 58,
         "deaths": 167,
-        "drinks": 248,
-        "flights": 207,
+        "drinks": 249,
+        "flights": 214,
         "food": 163,
-        "health_potions": 74,
-        "hearths": 50,
+        "health_potions": 75,
+        "hearths": 51,
         "honorable_kills": 993,
-        "killing_blows": 6568,
+        "killing_blows": 6727,
         "mana_potions": 37,
-        "mobs": 11684,
-        "quests": 739
+        "mobs": 11861,
+        "quests": 767
       },
-      "xp": 143856
+      "xp": 116600
     },
     "eu:howard-wolowitzard": {
       "achievements": {
@@ -25583,6 +25596,10 @@
           "name": "Bloodmaster's Ring",
           "quality": "RARE"
         },
+        "279480": {
+          "name": "Bigger Rock on Bigger Stick",
+          "quality": "RARE"
+        },
         "279843": {
           "name": "Enchanted Sandals",
           "quality": "RARE"
@@ -25686,7 +25703,7 @@
       },
       "ilvl": null,
       "last_explored": "Thousand Needles",
-      "last_login": 1797179017000,
+      "last_login": 1797186075000,
       "level": 44,
       "level_at": {
         "20": 1795912769,
@@ -25712,7 +25729,7 @@
         "First Aid": 91,
         "Fishing": 35,
         "Leatherworking": 190,
-        "Skinning": 225
+        "Skinning": 226
       },
       "race": "Tauren",
       "raids": {},
@@ -26195,7 +26212,7 @@
         ],
         "Skinning": [
           {
-            "id": 4768,
+            "id": 5746,
             "name": "Skinning"
           },
           {
@@ -26217,17 +26234,17 @@
         },
         "Bolder'ok Clan": {
           "name": "Friendly",
-          "raw": 3861,
+          "raw": 3961,
           "tier": 4
         },
         "Booty Bay": {
           "name": "Neutral",
-          "raw": 1830,
+          "raw": 1975,
           "tier": 3
         },
         "Darkspear Trolls": {
           "name": "Friendly",
-          "raw": 8610,
+          "raw": 8635,
           "tier": 4
         },
         "Durotar Supply and Logistics": {
@@ -26242,12 +26259,12 @@
         },
         "Everlook": {
           "name": "Neutral",
-          "raw": 1758,
+          "raw": 1903,
           "tier": 3
         },
         "Gadgetzan": {
           "name": "Neutral",
-          "raw": 1768,
+          "raw": 1913,
           "tier": 3
         },
         "Gelkis Clan Centaur": {
@@ -26262,45 +26279,45 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 10038,
+          "raw": 10063,
           "tier": 5
         },
         "Powderfuse": {
           "name": "Neutral",
-          "raw": 2004,
+          "raw": 2294,
           "tier": 3
         },
         "Ratchet": {
           "name": "Neutral",
-          "raw": 2360,
+          "raw": 2505,
           "tier": 3
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 16065,
+          "raw": 16090,
           "tier": 5
         },
         "Undercity": {
           "name": "Friendly",
-          "raw": 7325,
+          "raw": 7425,
           "tier": 4
         }
       },
       "spec": "Enhancement",
       "stats": {
         "critters": 121,
-        "deaths": 20,
-        "drinks": 306,
-        "flights": 79,
-        "food": 173,
+        "deaths": 22,
+        "drinks": 322,
+        "flights": 80,
+        "food": 174,
         "health_potions": 40,
         "hearths": 21,
-        "killing_blows": 3740,
+        "killing_blows": 3804,
         "mana_potions": 10,
-        "mobs": 7025,
-        "quests": 371
+        "mobs": 7252,
+        "quests": 380
       },
-      "xp": 16153
+      "xp": 87435
     },
     "eu:kellki-h%C3%B6llenhorst": {
       "achievements": {
@@ -50084,7 +50101,7 @@
       },
       "ilvl": 27,
       "last_explored": "Thousand Needles",
-      "last_login": 1796727109000,
+      "last_login": 1797186056000,
       "level": 35,
       "level_at": {
         "21": 1794866470,
@@ -50188,7 +50205,7 @@
         },
         "Darkspear Trolls": {
           "name": "Friendly",
-          "raw": 5667,
+          "raw": 5692,
           "tier": 4
         },
         "Durotar Supply and Logistics": {
@@ -50223,7 +50240,7 @@
         },
         "Orgrimmar": {
           "name": "Friendly",
-          "raw": 6111,
+          "raw": 6211,
           "tier": 4
         },
         "Powderfuse": {
@@ -50238,30 +50255,30 @@
         },
         "Thunder Bluff": {
           "name": "Friendly",
-          "raw": 5417,
+          "raw": 5442,
           "tier": 4
         },
         "Undercity": {
           "name": "Honored",
-          "raw": 15255,
+          "raw": 15280,
           "tier": 5
         }
       },
       "spec": "Fire",
       "stats": {
-        "critters": 82,
+        "critters": 83,
         "deaths": 20,
-        "drinks": 1579,
+        "drinks": 1615,
         "flights": 36,
-        "food": 496,
-        "health_potions": 16,
+        "food": 514,
+        "health_potions": 17,
         "hearths": 38,
-        "killing_blows": 2254,
+        "killing_blows": 2303,
         "mana_potions": 26,
-        "mobs": 3779,
-        "quests": 242
+        "mobs": 3827,
+        "quests": 245
       },
-      "xp": 17569
+      "xp": 45540
     },
     "us:aeri-moonglow": {
       "achievements": {
@@ -54354,11 +54371,12 @@
           "👑 **Ehrfürchtig** bei Frostwolfklan",
           "🎖️ [Master of Alterac Valley](https://www.wowhead.com/forever/de/achievement=62046)",
           "🟣 Neu angelegt: **[Die unaufhaltbare Macht](https://www.wowhead.com/forever/de/item=19323)** (Main Hand)",
-          "🎖️ [Erkundet Tirisfal](https://www.wowhead.com/forever/de/achievement=768)"
+          "🎖️ [Erkundet Tirisfal](https://www.wowhead.com/forever/de/achievement=768)",
+          "🛠️ **Erste Hilfe** auf 300"
         ],
         "snap": {
           "class": "Paladin",
-          "level": 56
+          "level": 57
         }
       },
       "eu:kamah-forever": {
@@ -59359,7 +59377,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1797186090,
+  "saved_at": 1797187001,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
