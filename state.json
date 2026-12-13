@@ -13091,7 +13091,8 @@
         "750": "Explore The Barrens",
         "761": "Explore Arathi Highlands",
         "846": "Explore Thousand Needles",
-        "847": "Explore Stonetalon Mountains"
+        "847": "Explore Stonetalon Mountains",
+        "854": "Explore Un'Goro Crater"
       },
       "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6937/103/17970791-avatar.jpg",
       "best_item": {
@@ -13196,20 +13197,21 @@
         }
       },
       "ilvl": null,
-      "last_explored": "Arathi Highlands",
-      "last_login": 1797152133000,
-      "level": 53,
+      "last_explored": "Un'Goro Crater",
+      "last_login": 1797183717000,
+      "level": 54,
       "level_at": {
         "50": 1796577188,
         "51": 1796750806,
         "52": 1797011751,
-        "53": 1797093099
+        "53": 1797093099,
+        "54": 1797184530
       },
       "professions": {
         "Alchemy": 96,
         "Cooking": 5,
         "First Aid": 96,
-        "Herbalism": 287
+        "Herbalism": 300
       },
       "race": "Troll",
       "raids": {},
@@ -13357,12 +13359,12 @@
         },
         "Booty Bay": {
           "name": "Friendly",
-          "raw": 8627,
+          "raw": 8827,
           "tier": 4
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 18512,
+          "raw": 18660,
           "tier": 5
         },
         "Durotar Supply and Logistics": {
@@ -13377,12 +13379,12 @@
         },
         "Everlook": {
           "name": "Friendly",
-          "raw": 6662,
+          "raw": 6962,
           "tier": 4
         },
         "Gadgetzan": {
           "name": "Friendly",
-          "raw": 7529,
+          "raw": 7779,
           "tier": 4
         },
         "Gelkis Clan Centaur": {
@@ -13397,17 +13399,17 @@
         },
         "Orgrimmar": {
           "name": "Revered",
-          "raw": 22757,
+          "raw": 23100,
           "tier": 6
         },
         "Powderfuse": {
           "name": "Friendly",
-          "raw": 7497,
+          "raw": 7697,
           "tier": 4
         },
         "Ratchet": {
           "name": "Honored",
-          "raw": 9156,
+          "raw": 9406,
           "tier": 5
         },
         "Thorium Brotherhood": {
@@ -13417,35 +13419,35 @@
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 13930,
+          "raw": 14250,
           "tier": 5
         },
         "Timbermaw Hold": {
-          "name": "Hostile",
-          "raw": -3005,
-          "tier": 1
+          "name": "Unfriendly",
+          "raw": -2825,
+          "tier": 2
         },
         "Undercity": {
           "name": "Honored",
-          "raw": 9507,
+          "raw": 9730,
           "tier": 5
         }
       },
       "spec": "Restoration",
       "stats": {
         "critters": 58,
-        "deaths": 104,
-        "drinks": 1232,
-        "flights": 150,
-        "food": 238,
+        "deaths": 108,
+        "drinks": 1273,
+        "flights": 161,
+        "food": 248,
         "health_potions": 56,
         "hearths": 29,
-        "killing_blows": 4404,
+        "killing_blows": 4543,
         "mana_potions": 63,
-        "mobs": 7782,
-        "quests": 672
+        "mobs": 7944,
+        "quests": 713
       },
-      "xp": 106512
+      "xp": 158990
     },
     "eu:efrye-frostheal": {
       "achievements": {
@@ -54267,6 +54269,21 @@
           "level": 25
         }
       },
+      "eu:dumdidirm-derbins": {
+        "c": {
+          "name": "Dumdidirm",
+          "region": "eu",
+          "surname": "Derbins"
+        },
+        "lines": [
+          "🛠️ **Kräuterkunde** auf 300",
+          "🎖️ [Erkundet Krater von Un'Goro](https://www.wowhead.com/forever/de/achievement=854)"
+        ],
+        "snap": {
+          "class": "Shaman",
+          "level": 54
+        }
+      },
       "eu:efrye-frostheal": {
         "c": {
           "name": "Efrye",
@@ -59341,7 +59358,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1797183683,
+  "saved_at": 1797184533,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
