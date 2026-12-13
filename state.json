@@ -30448,6 +30448,8 @@
     },
     "eu:lazy-quinn": {
       "achievements": {
+        "61502": "Novice Druid",
+        "61997": "Novice Paladin",
         "62006": "Novice Shaman",
         "62024": "Journeyman Leatherworker",
         "728": "Explore Durotar",
@@ -30456,11 +30458,11 @@
       },
       "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6855/203/21630411-avatar.jpg",
       "best_item": {
-        "id": 286658,
+        "id": 287009,
         "ilvl": null,
-        "name": "Umbral Scaled Belt",
+        "name": "Twilight Enforcer's Legs",
         "quality": "RARE",
-        "slot": "Waist"
+        "slot": "Legs"
       },
       "boss_kills": {
         "1092": {
@@ -30581,6 +30583,14 @@
           "name": "Umbral Scaled Belt",
           "quality": "RARE"
         },
+        "287009": {
+          "name": "Twilight Enforcer's Legs",
+          "quality": "RARE"
+        },
+        "287010": {
+          "name": "Outrider's Gloves",
+          "quality": "RARE"
+        },
         "4253": {
           "name": "Toughened Leather Gloves",
           "quality": "RARE"
@@ -30616,8 +30626,8 @@
       },
       "ilvl": 32,
       "last_explored": "Thousand Needles",
-      "last_login": 1797112702000,
-      "level": 41,
+      "last_login": 1797151471000,
+      "level": 43,
       "level_at": {
         "24": 1794866470,
         "25": 1794877050,
@@ -30631,14 +30641,15 @@
         "37": 1795672504,
         "39": 1795701276,
         "40": 1796247388,
-        "41": 1796268267
+        "41": 1796268267,
+        "43": 1797152186
       },
       "professions": {
         "Cooking": 150,
         "First Aid": 65,
         "Fishing": 112,
         "Leatherworking": 151,
-        "Skinning": 266
+        "Skinning": 273
       },
       "race": "Troll",
       "raids": {},
@@ -31106,17 +31117,17 @@
         },
         "Bloodsail Buccaneers": {
           "name": "Hated",
-          "raw": -12250,
+          "raw": -19800,
           "tier": 0
         },
         "Booty Bay": {
           "name": "Friendly",
-          "raw": 3729,
+          "raw": 5459,
           "tier": 4
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 13753,
+          "raw": 14215,
           "tier": 5
         },
         "Durotar Supply and Logistics": {
@@ -31130,57 +31141,57 @@
           "tier": 3
         },
         "Everlook": {
-          "name": "Neutral",
-          "raw": 2899,
-          "tier": 3
+          "name": "Friendly",
+          "raw": 3827,
+          "tier": 4
         },
         "Gadgetzan": {
-          "name": "Neutral",
-          "raw": 2912,
-          "tier": 3
+          "name": "Friendly",
+          "raw": 3839,
+          "tier": 4
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 14510,
+          "raw": 15042,
           "tier": 5
         },
         "Powderfuse": {
-          "name": "Neutral",
-          "raw": 2977,
-          "tier": 3
+          "name": "Friendly",
+          "raw": 3879,
+          "tier": 4
         },
         "Ratchet": {
           "name": "Friendly",
-          "raw": 4629,
+          "raw": 5556,
           "tier": 4
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 10241,
+          "raw": 10440,
           "tier": 5
         },
         "Undercity": {
           "name": "Friendly",
-          "raw": 7008,
+          "raw": 7207,
           "tier": 4
         }
       },
       "spec": "Enhancement",
       "stats": {
-        "critters": 102,
-        "deaths": 66,
-        "drinks": 77,
-        "flights": 73,
-        "food": 39,
-        "health_potions": 55,
-        "hearths": 30,
+        "critters": 117,
+        "deaths": 69,
+        "drinks": 92,
+        "flights": 78,
+        "food": 43,
+        "health_potions": 56,
+        "hearths": 32,
         "honorable_kills": 1,
-        "killing_blows": 2928,
-        "mana_potions": 19,
-        "mobs": 5816,
-        "quests": 347
+        "killing_blows": 3082,
+        "mana_potions": 23,
+        "mobs": 6422,
+        "quests": 367
       },
-      "xp": 38261
+      "xp": 30550
     },
     "eu:lethian-helvegen": {
       "achievements": {
@@ -51961,6 +51972,21 @@
           "level": 42
         }
       },
+      "eu:lazy-quinn": {
+        "c": {
+          "name": "Lazy",
+          "region": "eu",
+          "surname": "Quinn"
+        },
+        "lines": [
+          "🎖️ [Novice Druid](https://www.wowhead.com/forever/de/achievement=61502)",
+          "🎖️ [Novice Paladin](https://www.wowhead.com/forever/de/achievement=61997)"
+        ],
+        "snap": {
+          "class": "Shaman",
+          "level": 43
+        }
+      },
       "eu:lethian-helvegen": {
         "c": {
           "name": "Lethian",
@@ -53415,7 +53441,9 @@
     "Hunting Tunic": "Jagdtunika",
     "Huntsman's Armor of the Beast": "Jägersmann-Rüstung der Bestie",
     "Huntsman's Bands of the Tiger": "Jägersmann-Bänder des Tigers",
+    "Huntsman's Belt of Power": "Jägersmann-Gürtel der Macht",
     "Huntsman's Boots of the Gorilla": "Jägersmann-Stiefel des Gorillas",
+    "Huntsman's Boots of the Tiger": "Jägersmann-Stiefel des Tigers",
     "Huntsman's Cape of Healing": "Jägersmann-Cape der Heilung",
     "Hydra Leather Legs": "Hydralederbeinlinge",
     "Hypnotic Blade": "Hypnoseklinge",
@@ -53866,6 +53894,7 @@
     "Ornate Circlet of the Wolf": "Verschnörkelter Reif des Wolfs",
     "Outlaw Sabre": "Gesetzlosensäbel",
     "Outrider Leggings": "Vorhut-Gamaschen",
+    "Outrider's Gloves": "Handschuhe der Vorhut",
     "Outrunner's Cloak of the Bear": "Kundschafter-Umhang des Bären",
     "Outrunner's Cloak of the Owl": "Kundschafter-Umhang der Eule",
     "Outrunner's Cloak of the Whale": "Kundschafter-Umhang des Wals",
@@ -54699,6 +54728,7 @@
     "Twilight Cowl of the Channeler": "Twilightkutte des Kanalisierers",
     "Twilight Cowl of the Hierophant": "Twilightkutte des Hierophanten",
     "Twilight Cowl of the Owl": "Twilightkutte der Eule",
+    "Twilight Enforcer's Legs": "Beine des Twilight-Vollstreckers",
     "Twilight Focus": "Zwielichtfokus",
     "Twilight Gloves of Healing": "Twilighthandschuhe der Heilung",
     "Twilight Initiate's Belt": "Gürtel des Twilight-Initianden",
@@ -56731,7 +56761,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1797151434,
+  "saved_at": 1797152187,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
