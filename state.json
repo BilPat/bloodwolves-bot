@@ -18525,6 +18525,7 @@
     "eu:garm-winterhoof": {
       "achievements": {
         "61502": "Novice Druid",
+        "61989": "Novice Hunter",
         "62024": "Journeyman Leatherworker",
         "750": "Explore The Barrens",
         "761": "Explore Arathi Highlands",
@@ -18623,7 +18624,7 @@
       },
       "ilvl": 27,
       "last_explored": "The Barrens",
-      "last_login": 1797094991000,
+      "last_login": 1797144370000,
       "level": 43,
       "level_at": {
         "27": 1794866470,
@@ -18648,7 +18649,7 @@
         "First Aid": 20,
         "Fishing": 225,
         "Leatherworking": 201,
-        "Skinning": 281
+        "Skinning": 283
       },
       "race": "Tauren",
       "raids": {},
@@ -19243,19 +19244,19 @@
       "spec": "Feral Combat",
       "stats": {
         "critters": 78,
-        "deaths": 58,
+        "deaths": 59,
         "drinks": 87,
         "flights": 97,
-        "food": 243,
-        "health_potions": 37,
+        "food": 244,
+        "health_potions": 38,
         "hearths": 47,
         "honorable_kills": 71,
-        "killing_blows": 3529,
+        "killing_blows": 3542,
         "mana_potions": 5,
-        "mobs": 5202,
+        "mobs": 5215,
         "quests": 408
       },
-      "xp": 79935
+      "xp": 83849
     },
     "eu:garret-aschwind": {
       "achievements": {
@@ -23406,9 +23407,11 @@
         "61997": "Novice Paladin",
         "62009": "Novice Warlock",
         "62012": "Journeyman Alchemist",
+        "62015": "Journeyman Blacksmith",
         "62018": "Journeyman Enchanter",
         "62021": "Journeyman Engineer",
         "62024": "Journeyman Leatherworker",
+        "62028": "Journeyman Tailor",
         "62031": "Novice Spelunker",
         "728": "Explore Durotar",
         "736": "Explore Mulgore",
@@ -23425,11 +23428,6 @@
         "slot": "Neck"
       },
       "boss_kills": {
-        "15027": {
-          "boss": "Bazzalan",
-          "count": 2,
-          "instance": "Ragefire Chasm"
-        },
         "63571": {
           "boss": "Rath'mael",
           "count": 1,
@@ -23483,14 +23481,14 @@
       },
       "ilvl": null,
       "last_explored": "Thousand Needles",
-      "last_login": 1796505684000,
+      "last_login": 1797143573000,
       "level": 19,
       "level_at": {
         "19": 1796506827
       },
       "professions": {
         "Cooking": 41,
-        "Engineering": 1,
+        "Engineering": 28,
         "First Aid": 91,
         "Leatherworking": 103
       },
@@ -23731,6 +23729,10 @@
           {
             "id": 55190,
             "name": "Trapper's Leather Gloves"
+          },
+          {
+            "id": 55192,
+            "name": "Wisdom's Leather Armor"
           },
           {
             "id": 55196,
@@ -44288,7 +44290,7 @@
       },
       "ilvl": 36,
       "last_explored": "Stonetalon Mountains",
-      "last_login": 1797017669000,
+      "last_login": 1797144014000,
       "level": 53,
       "level_at": {
         "38": 1795221303,
@@ -44310,7 +44312,7 @@
         "Cooking": 245,
         "First Aid": 34,
         "Fishing": 185,
-        "Leatherworking": 205,
+        "Leatherworking": 216,
         "Skinning": 300
       },
       "race": "Windshaper Skyborne",
@@ -44602,6 +44604,30 @@
           {
             "id": 5680,
             "name": "Tough Scorpid Gloves"
+          },
+          {
+            "id": 5685,
+            "name": "Nightscape Pants"
+          },
+          {
+            "id": 5687,
+            "name": "Turtle Scale Helm"
+          },
+          {
+            "id": 5689,
+            "name": "Tough Scorpid Boots"
+          },
+          {
+            "id": 5690,
+            "name": "Turtle Scale Leggings"
+          },
+          {
+            "id": 5691,
+            "name": "Nightscape Boots"
+          },
+          {
+            "id": 5692,
+            "name": "Big Voodoo Pants"
           },
           {
             "id": 4987,
@@ -44991,7 +45017,7 @@
         "critters": 73,
         "deaths": 24,
         "drinks": 62,
-        "flights": 269,
+        "flights": 270,
         "food": 173,
         "health_potions": 24,
         "hearths": 66,
@@ -51862,6 +51888,20 @@
           "level": 27
         }
       },
+      "eu:garm-winterhoof": {
+        "c": {
+          "name": "Garm",
+          "region": "eu",
+          "surname": "Winterhoof"
+        },
+        "lines": [
+          "🎖️ [Novice Hunter](https://www.wowhead.com/forever/de/achievement=61989)"
+        ],
+        "snap": {
+          "class": "Druid",
+          "level": 43
+        }
+      },
       "eu:gnom-brecher": {
         "c": {
           "name": "Gnom",
@@ -51890,6 +51930,21 @@
         "snap": {
           "class": "Paladin",
           "level": 55
+        }
+      },
+      "eu:kamah-forever": {
+        "c": {
+          "name": "Kamah",
+          "region": "eu",
+          "surname": "Forever"
+        },
+        "lines": [
+          "🎖️ [Journeyman Blacksmith](https://www.wowhead.com/forever/de/achievement=62015)",
+          "🎖️ [Journeyman Tailor](https://www.wowhead.com/forever/de/achievement=62028)"
+        ],
+        "snap": {
+          "class": "Hunter",
+          "level": 19
         }
       },
       "eu:kaya-dawnspirit": {
@@ -56676,7 +56731,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1797143214,
+  "saved_at": 1797144709,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
