@@ -25413,11 +25413,11 @@
       },
       "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6949/1/156326145-avatar.jpg",
       "best_item": {
-        "id": 252448,
+        "id": 7722,
         "ilvl": null,
-        "name": "Totemic Leather Hood",
+        "name": "Triune Amulet",
         "quality": "RARE",
-        "slot": "Head"
+        "slot": "Neck"
       },
       "boss_kills": {
         "1092": {
@@ -25563,6 +25563,10 @@
           "name": "Heart of the Primeval",
           "quality": "RARE"
         },
+        "275043": {
+          "name": "Bloodmaster's Ring",
+          "quality": "RARE"
+        },
         "279843": {
           "name": "Enchanted Sandals",
           "quality": "RARE"
@@ -25666,8 +25670,8 @@
       },
       "ilvl": null,
       "last_explored": "Thousand Needles",
-      "last_login": 1797165140000,
-      "level": 43,
+      "last_login": 1797179017000,
+      "level": 44,
       "level_at": {
         "20": 1795912769,
         "22": 1795952373,
@@ -25684,19 +25688,32 @@
         "39": 1796754779,
         "40": 1796985865,
         "42": 1797118087,
-        "43": 1797166063
+        "43": 1797166063,
+        "44": 1797179510
       },
       "professions": {
-        "Cooking": 114,
+        "Cooking": 134,
         "First Aid": 91,
         "Fishing": 35,
-        "Leatherworking": 166,
+        "Leatherworking": 190,
         "Skinning": 225
       },
       "race": "Tauren",
       "raids": {},
       "recipes": {
         "Cooking": [
+          {
+            "id": 8617,
+            "name": "Lean Wolf Steak"
+          },
+          {
+            "id": 1901,
+            "name": "Big Bear Steak"
+          },
+          {
+            "id": 13344,
+            "name": "Smoked Sagefish"
+          },
           {
             "id": 1535,
             "name": "Charred Wolf Meat"
@@ -25728,6 +25745,18 @@
           {
             "id": 4353,
             "name": "Brilliant Smallfish"
+          },
+          {
+            "id": 4355,
+            "name": "Longjaw Mud Snapper"
+          },
+          {
+            "id": 4359,
+            "name": "Bristle Whisker Catfish"
+          },
+          {
+            "id": 3963,
+            "name": "Goblin Deviled Clams"
           },
           {
             "id": 3964,
@@ -25872,6 +25901,10 @@
             "name": "Fine Leather Tunic"
           },
           {
+            "id": 5672,
+            "name": "Turtle Scale Breastplate"
+          },
+          {
             "id": 4987,
             "name": "Handstitched Leather Cloak"
           },
@@ -25922,6 +25955,10 @@
           {
             "id": 5053,
             "name": "Dusky Bracers"
+          },
+          {
+            "id": 5055,
+            "name": "Dusky Belt"
           },
           {
             "id": 2172,
@@ -25984,6 +26021,34 @@
             "name": "Heavy Leather"
           },
           {
+            "id": 11758,
+            "name": "Thick Leather"
+          },
+          {
+            "id": 4010,
+            "name": "Barbaric Harness"
+          },
+          {
+            "id": 5666,
+            "name": "Cured Thick Hide"
+          },
+          {
+            "id": 5667,
+            "name": "Thick Armor Kit"
+          },
+          {
+            "id": 5669,
+            "name": "Nightscape Tunic"
+          },
+          {
+            "id": 5670,
+            "name": "Nightscape Headband"
+          },
+          {
+            "id": 5674,
+            "name": "Turtle Scale Bracers"
+          },
+          {
             "id": 5050,
             "name": "Dusky Leather Armor"
           },
@@ -26010,6 +26075,10 @@
           {
             "id": 4163,
             "name": "Barbaric Shoulders"
+          },
+          {
+            "id": 4165,
+            "name": "Guardian Gloves"
           },
           {
             "id": 52647,
@@ -26131,13 +26200,13 @@
           "tier": 0
         },
         "Bolder'ok Clan": {
-          "name": "Neutral",
-          "raw": 411,
-          "tier": 3
+          "name": "Friendly",
+          "raw": 3861,
+          "tier": 4
         },
         "Booty Bay": {
           "name": "Neutral",
-          "raw": 1815,
+          "raw": 1830,
           "tier": 3
         },
         "Darkspear Trolls": {
@@ -26157,12 +26226,12 @@
         },
         "Everlook": {
           "name": "Neutral",
-          "raw": 1743,
+          "raw": 1758,
           "tier": 3
         },
         "Gadgetzan": {
           "name": "Neutral",
-          "raw": 1753,
+          "raw": 1768,
           "tier": 3
         },
         "Gelkis Clan Centaur": {
@@ -26182,12 +26251,12 @@
         },
         "Powderfuse": {
           "name": "Neutral",
-          "raw": 1974,
+          "raw": 2004,
           "tier": 3
         },
         "Ratchet": {
           "name": "Neutral",
-          "raw": 2345,
+          "raw": 2360,
           "tier": 3
         },
         "Thunder Bluff": {
@@ -26204,18 +26273,18 @@
       "spec": "Enhancement",
       "stats": {
         "critters": 121,
-        "deaths": 19,
-        "drinks": 300,
-        "flights": 77,
-        "food": 169,
-        "health_potions": 37,
+        "deaths": 20,
+        "drinks": 306,
+        "flights": 79,
+        "food": 173,
+        "health_potions": 40,
         "hearths": 21,
-        "killing_blows": 3608,
+        "killing_blows": 3740,
         "mana_potions": 10,
-        "mobs": 6856,
-        "quests": 343
+        "mobs": 7025,
+        "quests": 371
       },
-      "xp": 16650
+      "xp": 16153
     },
     "eu:kellki-h%C3%B6llenhorst": {
       "achievements": {
@@ -32647,13 +32716,7 @@
         "855": "Explore Moonglade"
       },
       "avatar": "https://render.worldofwarcraft.com/forever-eu/character/232/14940648-avatar.jpg",
-      "best_item": {
-        "id": 6695,
-        "ilvl": 34,
-        "name": "Stygian Bone Amulet",
-        "quality": "RARE",
-        "slot": "Neck"
-      },
+      "best_item": null,
       "boss_kills": {
         "15027": {
           "boss": "Bazzalan",
@@ -59220,7 +59283,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1797178703,
+  "saved_at": 1797179512,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
