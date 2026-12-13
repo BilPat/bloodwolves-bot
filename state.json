@@ -47316,6 +47316,7 @@
         "62015": "Journeyman Blacksmith",
         "62031": "Novice Spelunker",
         "62032": "Experienced Spelunker",
+        "62356": "Explore Mount Hyjal",
         "63684": "Explore Shen'dralas",
         "768": "Explore Tirisfal Glades",
         "773": "Explore The Hinterlands",
@@ -47534,6 +47535,10 @@
           "name": "Sacrificial Sword",
           "quality": "RARE"
         },
+        "281586": {
+          "name": "Elderwild Construction Hammer",
+          "quality": "RARE"
+        },
         "287012": {
           "name": "Krol'dok Warplate Gauntlets",
           "quality": "RARE"
@@ -47576,8 +47581,8 @@
         }
       },
       "ilvl": 37,
-      "last_explored": "Moonglade",
-      "last_login": 1797180281000,
+      "last_explored": "Mount Hyjal",
+      "last_login": 1797187929000,
       "level": 58,
       "level_at": {
         "35": 1794866470,
@@ -47607,7 +47612,7 @@
         "Cooking": 300,
         "First Aid": 62,
         "Fishing": 163,
-        "Mining": 296
+        "Mining": 299
       },
       "race": "Undead",
       "raids": {},
@@ -48074,12 +48079,12 @@
       "reputations": {
         "Argent Dawn": {
           "name": "Neutral",
-          "raw": 1670,
+          "raw": 1675,
           "tier": 3
         },
         "Barkskin Burrow": {
           "name": "Unfriendly",
-          "raw": -1470,
+          "raw": -980,
           "tier": 2
         },
         "Bloodsail Buccaneers": {
@@ -48142,6 +48147,11 @@
           "raw": 2020,
           "tier": 3
         },
+        "Guardians of Hyjal": {
+          "name": "Neutral",
+          "raw": 0,
+          "tier": 3
+        },
         "Magram Clan Centaur": {
           "name": "Neutral",
           "raw": 1900,
@@ -48185,19 +48195,19 @@
       },
       "spec": "Protection",
       "stats": {
-        "critters": 157,
-        "deaths": 78,
-        "drinks": 62,
-        "flights": 180,
-        "food": 117,
-        "health_potions": 68,
+        "critters": 158,
+        "deaths": 79,
+        "drinks": 64,
+        "flights": 181,
+        "food": 120,
+        "health_potions": 70,
         "hearths": 70,
-        "killing_blows": 5504,
+        "killing_blows": 5534,
         "mana_potions": 7,
-        "mobs": 12164,
-        "quests": 762
+        "mobs": 12242,
+        "quests": 780
       },
-      "xp": 192
+      "xp": 113382
     },
     "eu:voltas-stormseer": {
       "achievements": {
@@ -48257,7 +48267,7 @@
         },
         "15031": {
           "boss": "Baron Rivendare",
-          "count": 1,
+          "count": 2,
           "instance": "Stratholme"
         },
         "6137": {
@@ -48355,6 +48365,10 @@
           "name": "Prowler's Leather Belt",
           "quality": "RARE"
         },
+        "276403": {
+          "name": "Scarlet Bonebreaker",
+          "quality": "RARE"
+        },
         "9533": {
           "name": "Masons Fraternity Ring",
           "quality": "RARE"
@@ -48362,7 +48376,7 @@
       },
       "ilvl": null,
       "last_explored": "Mount Hyjal",
-      "last_login": 1797174324000,
+      "last_login": 1797187629000,
       "level": 60,
       "level_at": {
         "60": 1797161288
@@ -48747,7 +48761,7 @@
       "reputations": {
         "Argent Dawn": {
           "name": "Friendly",
-          "raw": 3552,
+          "raw": 6098,
           "tier": 4
         },
         "Barkskin Burrow": {
@@ -48825,11 +48839,6 @@
           "raw": 9010,
           "tier": 5
         },
-        "Thorium Brotherhood": {
-          "name": "Neutral",
-          "raw": 0,
-          "tier": 3
-        },
         "Thunder Bluff": {
           "name": "Honored",
           "raw": 15940,
@@ -48850,15 +48859,15 @@
       "stats": {
         "critters": 149,
         "deaths": 31,
-        "drinks": 589,
-        "flights": 232,
-        "food": 327,
+        "drinks": 614,
+        "flights": 235,
+        "food": 329,
         "health_potions": 57,
         "hearths": 34,
-        "killing_blows": 7359,
+        "killing_blows": 7579,
         "mana_potions": 13,
-        "mobs": 11825,
-        "quests": 856
+        "mobs": 12601,
+        "quests": 858
       },
       "xp": 0
     },
@@ -50106,7 +50115,7 @@
       },
       "ilvl": 27,
       "last_explored": "Thousand Needles",
-      "last_login": 1797186056000,
+      "last_login": 1797187841000,
       "level": 35,
       "level_at": {
         "21": 1794866470,
@@ -50273,17 +50282,17 @@
       "stats": {
         "critters": 83,
         "deaths": 20,
-        "drinks": 1615,
+        "drinks": 1629,
         "flights": 36,
-        "food": 514,
-        "health_potions": 17,
+        "food": 522,
+        "health_potions": 18,
         "hearths": 38,
-        "killing_blows": 2303,
+        "killing_blows": 2323,
         "mana_potions": 26,
-        "mobs": 3827,
+        "mobs": 3847,
         "quests": 245
       },
-      "xp": 45540
+      "xp": 50805
     },
     "us:aeri-moonglow": {
       "achievements": {
@@ -54544,6 +54553,20 @@
           "level": 54
         }
       },
+      "eu:vlad-impalar": {
+        "c": {
+          "name": "Vlad",
+          "region": "eu",
+          "surname": "Impalar"
+        },
+        "lines": [
+          "🎖️ [Erkundet Mount Hyjal](https://www.wowhead.com/forever/de/achievement=62356)"
+        ],
+        "snap": {
+          "class": "Paladin",
+          "level": 58
+        }
+      },
       "eu:voltas-stormseer": {
         "c": {
           "name": "Voltas",
@@ -55400,6 +55423,7 @@
     "Elder's Bracers of the Elder": "Ältestenarmschienen des Ältesten",
     "Elder's Pants": "Ältestenhose",
     "Elder's Tunic": "Tunika des Ältesten",
+    "Elderwild Construction Hammer": "Konstruktionshammer von Holderwild",
     "Electrocutioner Leg": "Elektrokutionatorbein",
     "Electrostatic Charge": "Elektrostatische Aufladung",
     "Elemental Alacrity": "Elementare Geschwindigkeit",
@@ -56792,6 +56816,7 @@
     "Scaled Leather Headband of Spirit": "Lederschuppenstirnband der Willenskraft",
     "Scaled Leather Headband of the Bandit": "Lederschuppenstirnband des Banditen",
     "Scarlet Belt": "Scharlachroter Gürtel",
+    "Scarlet Bonebreaker": "Scharlachroter Knochenbrecher",
     "Scarlet Boots": "Scharlachrote Stiefel",
     "Scarlet Chestpiece": "Scharlachroter Brustharnisch",
     "Scarlet Commander Mograine": "Kommandant Mograine",
@@ -59383,7 +59408,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1797187627,
+  "saved_at": 1797188188,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
