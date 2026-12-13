@@ -2284,6 +2284,7 @@
         "61997": "Novice Paladin",
         "62000": "Novice Priest",
         "62015": "Journeyman Blacksmith",
+        "761": "Explore Arathi Highlands",
         "769": "Explore Silverpine Forest",
         "776": "Explore Elwynn Forest",
         "780": "Explore Redridge Mountains",
@@ -2383,8 +2384,8 @@
         }
       },
       "ilvl": 22,
-      "last_explored": "Teldrassil",
-      "last_login": 1797092351000,
+      "last_explored": "Arathi Highlands",
+      "last_login": 1797153821000,
       "level": 41,
       "level_at": {
         "23": 1795383606,
@@ -2408,7 +2409,7 @@
         "Cooking": 5,
         "First Aid": 120,
         "Fishing": 1,
-        "Mining": 215
+        "Mining": 218
       },
       "race": "Undead",
       "raids": {},
@@ -2915,7 +2916,7 @@
         },
         "Darkspear Trolls": {
           "name": "Friendly",
-          "raw": 7958,
+          "raw": 8086,
           "tier": 4
         },
         "Durotar Supply and Logistics": {
@@ -2940,7 +2941,7 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 10941,
+          "raw": 11076,
           "tier": 5
         },
         "Powderfuse": {
@@ -2955,12 +2956,12 @@
         },
         "Thunder Bluff": {
           "name": "Friendly",
-          "raw": 7172,
+          "raw": 7225,
           "tier": 4
         },
         "Undercity": {
           "name": "Honored",
-          "raw": 20423,
+          "raw": 20476,
           "tier": 5
         }
       },
@@ -2968,17 +2969,17 @@
       "stats": {
         "critters": 30,
         "deaths": 26,
-        "drinks": 100,
-        "flights": 94,
-        "food": 35,
+        "drinks": 103,
+        "flights": 96,
+        "food": 36,
         "health_potions": 71,
-        "hearths": 46,
-        "killing_blows": 4026,
+        "hearths": 47,
+        "killing_blows": 4043,
         "mana_potions": 17,
-        "mobs": 4646,
-        "quests": 407
+        "mobs": 4663,
+        "quests": 413
       },
-      "xp": 22695
+      "xp": 49337
     },
     "eu:aru-tai": {
       "achievements": {
@@ -20696,11 +20697,6 @@
           "count": 1,
           "instance": "Zul'Farrak"
         },
-        "15027": {
-          "boss": "Bazzalan",
-          "count": 1,
-          "instance": "Ragefire Chasm"
-        },
         "15028": {
           "boss": "Mutanus the Devourer",
           "count": 1,
@@ -20841,7 +20837,7 @@
       },
       "ilvl": 46,
       "last_explored": "Winterspring",
-      "last_login": 1796765221000,
+      "last_login": 1797153558000,
       "level": 60,
       "level_at": {
         "42": 1794866470,
@@ -21218,7 +21214,7 @@
         "hearths": 51,
         "killing_blows": 6480,
         "mobs": 11479,
-        "quests": 957
+        "quests": 958
       },
       "xp": 0
     },
@@ -21356,7 +21352,7 @@
       },
       "ilvl": null,
       "last_explored": "Moonglade",
-      "last_login": 1797117674000,
+      "last_login": 1797153807000,
       "level": 55,
       "level_at": {
         "52": 1796577188,
@@ -21369,7 +21365,7 @@
         "Cooking": 221,
         "First Aid": 243,
         "Fishing": 202,
-        "Mining": 261
+        "Mining": 262
       },
       "race": "Undead",
       "raids": {},
@@ -21870,12 +21866,12 @@
         "health_potions": 74,
         "hearths": 49,
         "honorable_kills": 993,
-        "killing_blows": 6372,
+        "killing_blows": 6381,
         "mana_potions": 36,
-        "mobs": 11490,
-        "quests": 692
+        "mobs": 11500,
+        "quests": 693
       },
-      "xp": 78308
+      "xp": 87899
     },
     "eu:howard-wolowitzard": {
       "achievements": {
@@ -51845,6 +51841,20 @@
           "level": 29
         }
       },
+      "eu:aristides-soulreaper": {
+        "c": {
+          "name": "Aristides",
+          "region": "eu",
+          "surname": "Soulreaper"
+        },
+        "lines": [
+          "🎖️ [Erkundet Arathihochland](https://www.wowhead.com/forever/de/achievement=761)"
+        ],
+        "snap": {
+          "class": "Paladin",
+          "level": 41
+        }
+      },
       "eu:aya-nazume": {
         "c": {
           "name": "Aya",
@@ -56785,7 +56795,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1797153498,
+  "saved_at": 1797154979,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
