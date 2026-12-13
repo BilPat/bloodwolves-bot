@@ -374,6 +374,7 @@
         "62012": "Journeyman Alchemist",
         "62015": "Journeyman Blacksmith",
         "62031": "Novice Spelunker",
+        "768": "Explore Tirisfal Glades",
         "769": "Explore Silverpine Forest",
         "846": "Explore Thousand Needles",
         "854": "Explore Un'Goro Crater"
@@ -665,9 +666,9 @@
         }
       },
       "ilvl": 29,
-      "last_explored": "Un'Goro Crater",
-      "last_login": 1797160850000,
-      "level": 53,
+      "last_explored": "Tirisfal Glades",
+      "last_login": 1797201864000,
+      "level": 54,
       "level_at": {
         "26": 1794866470,
         "27": 1794957233,
@@ -694,12 +695,13 @@
         "50": 1796827518,
         "51": 1796863277,
         "52": 1796946978,
-        "53": 1797036037
+        "53": 1797036037,
+        "54": 1797202610
       },
       "professions": {
         "Blacksmithing": 200,
         "Cooking": 12,
-        "Mining": 264
+        "Mining": 271
       },
       "race": "Undead",
       "raids": {},
@@ -1078,6 +1080,10 @@
             "name": "Mining"
           },
           {
+            "id": 8796,
+            "name": "Smelt Thorium"
+          },
+          {
             "id": 1599,
             "name": "Smelt Silver"
           },
@@ -1110,7 +1116,7 @@
       "reputations": {
         "Argent Dawn": {
           "name": "Neutral",
-          "raw": 1250,
+          "raw": 2496,
           "tier": 3
         },
         "Bloodsail Buccaneers": {
@@ -1130,7 +1136,7 @@
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 11365,
+          "raw": 11820,
           "tier": 5
         },
         "Durotar Supply and Logistics": {
@@ -1155,7 +1161,7 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 12911,
+          "raw": 13366,
           "tier": 5
         },
         "Powderfuse": {
@@ -1170,31 +1176,31 @@
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 9472,
+          "raw": 9927,
           "tier": 5
         },
         "Undercity": {
           "name": "Revered",
-          "raw": 23601,
+          "raw": 24821,
           "tier": 6
         }
       },
       "spec": "Protection",
       "stats": {
-        "critters": 190,
+        "critters": 191,
         "deaths": 60,
         "drinks": 247,
-        "flights": 150,
+        "flights": 151,
         "food": 17,
         "health_potions": 26,
-        "hearths": 53,
+        "hearths": 55,
         "honorable_kills": 19,
-        "killing_blows": 5505,
+        "killing_blows": 5679,
         "mana_potions": 14,
-        "mobs": 12213,
-        "quests": 623
+        "mobs": 12387,
+        "quests": 646
       },
-      "xp": 149099
+      "xp": 129802
     },
     "eu:anna-graufuss": {
       "achievements": {
@@ -54859,6 +54865,21 @@
   },
   "daily_digest": {
     "items": {
+      "eu:alto-belli": {
+        "c": {
+          "name": "Alto",
+          "rank_name": "Gildenmitglied",
+          "region": "eu",
+          "surname": "Belli"
+        },
+        "lines": [
+          "🎖️ [Erkundet Tirisfal](https://www.wowhead.com/forever/de/achievement=768)"
+        ],
+        "snap": {
+          "class": "Paladin",
+          "level": 54
+        }
+      },
       "eu:ogmar-donnerhammer": {
         "c": {
           "name": "Ogmar",
@@ -59710,7 +59731,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1797200936,
+  "saved_at": 1797202612,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
