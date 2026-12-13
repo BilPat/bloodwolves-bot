@@ -50757,6 +50757,7 @@
         "61995": "Experienced Mage",
         "62018": "Journeyman Enchanter",
         "62019": "Expert Enchanter",
+        "62020": "Artisan Enchanter",
         "62028": "Journeyman Tailor",
         "62031": "Novice Spelunker",
         "62032": "Experienced Spelunker",
@@ -50967,7 +50968,7 @@
       },
       "ilvl": 25,
       "last_explored": "Redridge Mountains",
-      "last_login": 1797121704000,
+      "last_login": 1797138026000,
       "level": 45,
       "level_at": {
         "28": 1794965196,
@@ -50990,8 +50991,8 @@
       },
       "professions": {
         "Cooking": 65,
-        "Enchanting": 264,
-        "First Aid": 80,
+        "Enchanting": 300,
+        "First Aid": 82,
         "Tailoring": 150
       },
       "race": "Human",
@@ -51153,6 +51154,10 @@
             "name": "Enchant Boots - Minor Speed"
           },
           {
+            "id": 7670,
+            "name": "Enchant Weapon - Fiery Weapon"
+          },
+          {
             "id": 7671,
             "name": "Enchant Shield - Greater Spirit"
           },
@@ -51221,6 +51226,10 @@
             "name": "Lesser Wizard Oil"
           },
           {
+            "id": 13141,
+            "name": "Wizard Oil"
+          },
+          {
             "id": 9597,
             "name": "Enchanted Leather"
           },
@@ -51271,6 +51280,10 @@
           {
             "id": 11374,
             "name": "Enchant Boots - Greater Stamina"
+          },
+          {
+            "id": 11377,
+            "name": "Enchant Bracer - Superior Spirit"
           },
           {
             "id": 7456,
@@ -51747,7 +51760,7 @@
       "stats": {
         "critters": 110,
         "deaths": 99,
-        "drinks": 1822,
+        "drinks": 1823,
         "flights": 102,
         "food": 317,
         "health_potions": 61,
@@ -51962,6 +51975,21 @@
         "snap": {
           "class": "Druid",
           "level": 47
+        }
+      },
+      "us:whizz-aard": {
+        "c": {
+          "name": "whizz",
+          "region": "us",
+          "surname": "aard"
+        },
+        "lines": [
+          "🛠️ **Verzauberkunst** auf 300",
+          "🎖️ [Artisan Enchanter](https://www.wowhead.com/forever/de/achievement=62020)"
+        ],
+        "snap": {
+          "class": "Mage",
+          "level": 45
         }
       }
     },
@@ -52747,6 +52775,7 @@
     "Dust-covered Leggings": "Staubbedeckte Gamaschen",
     "Dusty Belt": "Staubiger Gürtel",
     "Dusty Mail Boots": "Verstaubte Panzerstiefel",
+    "Dwarven Tome": "Zwergischer Foliant",
     "Earth's Grasp": "Griff der Erde",
     "Earthen Leather Shoulders": "Irdene Lederschultern",
     "Earthen Ring": "Der Irdene Ring",
@@ -52796,6 +52825,7 @@
     "Empyrean Greatsword": "Großschwert des Lichthimmels",
     "Empyrean Treads": "Treter des Lichthimmels",
     "Enamored Water Spirit": "Entzückter Wassergeist",
+    "Enchant Boots - Greater Stamina": "Stiefel - Große Ausdauer",
     "Enchant Boots - Lesser Agility": "Stiefel - Geringe Beweglichkeit",
     "Enchant Boots - Lesser Stamina": "Stiefel - Geringe Ausdauer",
     "Enchant Boots - Minor Speed": "Stiefel - Schwaches Tempo",
@@ -56646,7 +56676,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1797136614,
+  "saved_at": 1797139145,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
