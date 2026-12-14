@@ -17743,7 +17743,8 @@
         "62029": "Expert Tailor",
         "62032": "Experienced Spelunker",
         "768": "Explore Tirisfal Glades",
-        "769": "Explore Silverpine Forest"
+        "769": "Explore Silverpine Forest",
+        "855": "Explore Moonglade"
       },
       "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6937/15/12989711-avatar.jpg",
       "best_item": {
@@ -17799,6 +17800,11 @@
           "count": 4,
           "instance": "Uldaman"
         },
+        "6143": {
+          "boss": "Princess Theradras",
+          "count": 1,
+          "instance": "Maraudon"
+        },
         "63571": {
           "boss": "Rath'mael",
           "count": 2,
@@ -17846,6 +17852,10 @@
         },
         "1716": {
           "name": "Robe of the Magi",
+          "quality": "RARE"
+        },
+        "17719": {
+          "name": "Inventor's Focal Sword",
           "quality": "RARE"
         },
         "19121": {
@@ -17950,9 +17960,9 @@
         }
       },
       "ilvl": 32,
-      "last_explored": "Tirisfal Glades",
-      "last_login": 1797072320000,
-      "level": 48,
+      "last_explored": "Moonglade",
+      "last_login": 1797259603000,
+      "level": 49,
       "level_at": {
         "28": 1794866470,
         "29": 1794907721,
@@ -17974,7 +17984,8 @@
         "45": 1796295412,
         "46": 1796365510,
         "47": 1796546433,
-        "48": 1797072999
+        "48": 1797072999,
+        "49": 1797260180
       },
       "professions": {
         "Cooking": 279,
@@ -18525,6 +18536,10 @@
             "name": "Runecloth Belt"
           },
           {
+            "id": 10408,
+            "name": "Brightcloth Gloves"
+          },
+          {
             "id": 10487,
             "name": "Mooncloth"
           },
@@ -18651,6 +18666,11 @@
           "raw": 4792,
           "tier": 4
         },
+        "Cenarion Circle": {
+          "name": "Neutral",
+          "raw": 300,
+          "tier": 3
+        },
         "Darkmoon Faire": {
           "name": "Neutral",
           "raw": 50,
@@ -18658,7 +18678,7 @@
         },
         "Darkspear Trolls": {
           "name": "Friendly",
-          "raw": 6985,
+          "raw": 7035,
           "tier": 4
         },
         "Durotar Supply and Logistics": {
@@ -18668,7 +18688,7 @@
         },
         "Earthen Ring": {
           "name": "Neutral",
-          "raw": 1350,
+          "raw": 1650,
           "tier": 3
         },
         "Everlook": {
@@ -18683,7 +18703,7 @@
         },
         "Orgrimmar": {
           "name": "Friendly",
-          "raw": 6953,
+          "raw": 7003,
           "tier": 4
         },
         "Powderfuse": {
@@ -18696,33 +18716,38 @@
           "raw": 3847,
           "tier": 4
         },
+        "Thorium Brotherhood": {
+          "name": "Neutral",
+          "raw": 0,
+          "tier": 3
+        },
         "Thunder Bluff": {
           "name": "Friendly",
-          "raw": 5717,
+          "raw": 5917,
           "tier": 4
         },
         "Undercity": {
           "name": "Honored",
-          "raw": 18446,
+          "raw": 18496,
           "tier": 5
         }
       },
       "spec": "Fire",
       "stats": {
-        "critters": 108,
-        "deaths": 34,
-        "drinks": 1141,
-        "flights": 92,
-        "food": 422,
-        "health_potions": 53,
-        "hearths": 34,
+        "critters": 111,
+        "deaths": 37,
+        "drinks": 1180,
+        "flights": 95,
+        "food": 426,
+        "health_potions": 55,
+        "hearths": 35,
         "honorable_kills": 6,
-        "killing_blows": 3809,
-        "mana_potions": 22,
-        "mobs": 8885,
-        "quests": 437
+        "killing_blows": 3907,
+        "mana_potions": 23,
+        "mobs": 9261,
+        "quests": 442
       },
-      "xp": 116510
+      "xp": 95805
     },
     "eu:fred-haudrauf": {
       "achievements": {
@@ -19604,14 +19629,15 @@
       },
       "ilvl": null,
       "last_explored": "The Barrens",
-      "last_login": 1797243914000,
-      "level": 54,
+      "last_login": 1797259642000,
+      "level": 55,
       "level_at": {
         "50": 1796678089,
         "51": 1796753956,
         "52": 1796757940,
         "53": 1796836549,
-        "54": 1797167799
+        "54": 1797167799,
+        "55": 1797260180
       },
       "professions": {
         "Alchemy": 300,
@@ -19875,7 +19901,7 @@
       "reputations": {
         "Argent Dawn": {
           "name": "Neutral",
-          "raw": 1766,
+          "raw": 2001,
           "tier": 3
         },
         "Bloodsail Buccaneers": {
@@ -19890,7 +19916,7 @@
         },
         "Booty Bay": {
           "name": "Friendly",
-          "raw": 8465,
+          "raw": 8490,
           "tier": 4
         },
         "Cenarion Circle": {
@@ -19910,12 +19936,12 @@
         },
         "Everlook": {
           "name": "Friendly",
-          "raw": 6945,
+          "raw": 6995,
           "tier": 4
         },
         "Gadgetzan": {
           "name": "Friendly",
-          "raw": 8607,
+          "raw": 8632,
           "tier": 4
         },
         "Gelkis Clan Centaur": {
@@ -19935,12 +19961,12 @@
         },
         "Powderfuse": {
           "name": "Friendly",
-          "raw": 7537,
+          "raw": 7562,
           "tier": 4
         },
         "Ratchet": {
           "name": "Friendly",
-          "raw": 8865,
+          "raw": 8890,
           "tier": 4
         },
         "Thorium Brotherhood": {
@@ -19967,19 +19993,19 @@
       "spec": "Enhancement",
       "stats": {
         "critters": 42,
-        "deaths": 60,
-        "drinks": 225,
-        "flights": 135,
+        "deaths": 62,
+        "drinks": 228,
+        "flights": 139,
         "food": 77,
         "health_potions": 47,
-        "hearths": 27,
+        "hearths": 28,
         "honorable_kills": 3,
-        "killing_blows": 5362,
+        "killing_blows": 5452,
         "mana_potions": 23,
-        "mobs": 7331,
-        "quests": 687
+        "mobs": 7421,
+        "quests": 697
       },
-      "xp": 158734
+      "xp": 43852
     },
     "eu:garakosh-redwalker": {
       "achievements": {
@@ -58648,6 +58674,21 @@
           "level": 29
         }
       },
+      "eu:fred-feuersturm": {
+        "c": {
+          "name": "Fred",
+          "region": "eu",
+          "surname": "Feuersturm"
+        },
+        "lines": [
+          "🗝️ **[Maraudon](https://www.wowhead.com/forever/de/search?q=Maraudon)** zum ersten Mal abgeschlossen",
+          "🎖️ [Erkundet Mondlichtung](https://www.wowhead.com/forever/de/achievement=855)"
+        ],
+        "snap": {
+          "class": "Mage",
+          "level": 49
+        }
+      },
       "eu:freya-graufuss": {
         "c": {
           "name": "Freya",
@@ -60912,6 +60953,7 @@
     "Refractory Scaleguards": "Lichtbrechende Schuppengamaschen",
     "Regal Cloak of the Prophet": "Königlicher Umhang des Propheten",
     "Regal Gloves of the Prophet": "Königliche Handschuhe des Propheten",
+    "Regal Leggings of the Elder": "Königliche Gamaschen des Ältesten",
     "Regent's Cloak": "Regentenumhang",
     "Reinforced Bow": "Verstärkter Bogen",
     "Reinforced Linen Cape": "Verstärktes Leinencape",
@@ -63785,7 +63827,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1797259560,
+  "saved_at": 1797260182,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
