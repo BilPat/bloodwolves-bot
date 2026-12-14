@@ -6553,7 +6553,7 @@
         },
         "1094": {
           "boss": "Chief Ukorz Sandscalp",
-          "count": 2,
+          "count": 3,
           "instance": "Zul'Farrak"
         },
         "15028": {
@@ -6701,8 +6701,8 @@
       },
       "ilvl": null,
       "last_explored": "Durotar",
-      "last_login": 1797191102000,
-      "level": 47,
+      "last_login": 1797267145000,
+      "level": 48,
       "level_at": {
         "21": 1795806742,
         "24": 1795818303,
@@ -6728,13 +6728,14 @@
         "44": 1797028853,
         "45": 1797110161,
         "46": 1797166063,
-        "47": 1797193134
+        "47": 1797193134,
+        "48": 1797268635
       },
       "professions": {
         "Cooking": 278,
         "Enchanting": 225,
-        "First Aid": 150,
-        "Herbalism": 241
+        "First Aid": 230,
+        "Herbalism": 270
       },
       "race": "Orc",
       "raids": {},
@@ -7069,6 +7070,10 @@
             "name": "Silk Bandage"
           },
           {
+            "id": 4415,
+            "name": "Heavy Silk Bandage"
+          },
+          {
             "id": 4417,
             "name": "Anti-Venom"
           },
@@ -7087,6 +7092,10 @@
           {
             "id": 1841,
             "name": "Heavy Wool Bandage"
+          },
+          {
+            "id": 5767,
+            "name": "Mageweave Bandage"
           },
           {
             "id": 52641,
@@ -7140,7 +7149,7 @@
         },
         "Bloodsail Buccaneers": {
           "name": "Hated",
-          "raw": -11150,
+          "raw": -12275,
           "tier": 0
         },
         "Bolder'ok Clan": {
@@ -7150,7 +7159,7 @@
         },
         "Booty Bay": {
           "name": "Friendly",
-          "raw": 4913,
+          "raw": 5148,
           "tier": 4
         },
         "Cenarion Circle": {
@@ -7165,12 +7174,12 @@
         },
         "Darkspear Raiders": {
           "name": "Neutral",
-          "raw": 100,
+          "raw": 190,
           "tier": 3
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 12410,
+          "raw": 12412,
           "tier": 5
         },
         "Earthen Ring": {
@@ -7180,27 +7189,27 @@
         },
         "Everlook": {
           "name": "Friendly",
-          "raw": 4345,
+          "raw": 4468,
           "tier": 4
         },
         "Gadgetzan": {
           "name": "Friendly",
-          "raw": 5575,
+          "raw": 5708,
           "tier": 4
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 16568,
+          "raw": 16571,
           "tier": 5
         },
         "Powderfuse": {
           "name": "Friendly",
-          "raw": 5285,
+          "raw": 5408,
           "tier": 4
         },
         "Ratchet": {
           "name": "Friendly",
-          "raw": 5553,
+          "raw": 5676,
           "tier": 4
         },
         "The Defilers": {
@@ -7210,41 +7219,36 @@
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 9957,
+          "raw": 9967,
           "tier": 5
         },
         "Undercity": {
           "name": "Friendly",
-          "raw": 7340,
+          "raw": 7342,
           "tier": 4
         },
         "Warsong Outriders": {
           "name": "Neutral",
           "raw": 460,
           "tier": 3
-        },
-        "Windshapers": {
-          "name": "Neutral",
-          "raw": 0,
-          "tier": 3
         }
       },
       "spec": "Beast Mastery",
       "stats": {
         "critters": 101,
-        "deaths": 67,
-        "drinks": 575,
-        "flights": 69,
-        "food": 342,
-        "health_potions": 35,
-        "hearths": 28,
-        "honorable_kills": 498,
-        "killing_blows": 5049,
-        "mana_potions": 24,
-        "mobs": 7917,
-        "quests": 418
+        "deaths": 73,
+        "drinks": 597,
+        "flights": 78,
+        "food": 354,
+        "health_potions": 36,
+        "hearths": 30,
+        "honorable_kills": 546,
+        "killing_blows": 5288,
+        "mana_potions": 25,
+        "mobs": 8349,
+        "quests": 433
       },
-      "xp": 51017
+      "xp": 65331
     },
     "eu:blck-jck": {
       "achievements": {
@@ -16607,7 +16611,7 @@
       "gear": {},
       "ilvl": null,
       "last_explored": "Moonglade",
-      "last_login": 1797206538000,
+      "last_login": 1797267180000,
       "level": 12,
       "level_at": {
         "12": 1797218738
@@ -41223,7 +41227,7 @@
       },
       "ilvl": 15,
       "last_explored": "Stonetalon Mountains",
-      "last_login": 1797264691000,
+      "last_login": 1797267303000,
       "level": 45,
       "level_at": {
         "15": 1794866470,
@@ -53414,7 +53418,7 @@
       },
       "ilvl": null,
       "last_explored": "Un'Goro Crater",
-      "last_login": 1797181583000,
+      "last_login": 1797266934000,
       "level": 51,
       "level_at": {
         "51": 1797175784
@@ -53967,11 +53971,6 @@
           "raw": 8300,
           "tier": 4
         },
-        "Ravasaur Trainers": {
-          "name": "Neutral",
-          "raw": 0,
-          "tier": 3
-        },
         "Thunder Bluff": {
           "name": "Honored",
           "raw": 11251,
@@ -53994,16 +53993,16 @@
         "deaths": 26,
         "drinks": 24,
         "flights": 111,
-        "food": 313,
+        "food": 316,
         "health_potions": 59,
         "hearths": 63,
         "honorable_kills": 1,
-        "killing_blows": 4279,
+        "killing_blows": 4288,
         "mana_potions": 6,
-        "mobs": 7411,
+        "mobs": 7419,
         "quests": 535
       },
-      "xp": 57183
+      "xp": 62219
     },
     "eu:yun-ary": {
       "achievements": {
@@ -58720,6 +58719,20 @@
           "level": 27
         }
       },
+      "eu:beast-eye": {
+        "c": {
+          "name": "Beast",
+          "region": "eu",
+          "surname": "Eye"
+        },
+        "lines": [
+          "🛠️ **Erste Hilfe** auf 225"
+        ],
+        "snap": {
+          "class": "Hunter",
+          "level": 48
+        }
+      },
       "eu:fred-feuersturm": {
         "c": {
           "name": "Fred",
@@ -60976,6 +60989,7 @@
     "Rage of the Farseer": "Zorn des Scharfsehers",
     "Rage of the Storm": "Wut des Sturms",
     "Rageclaw Cloak of the Boar": "Zornprankenumhang des Ebers",
+    "Rageclaw Cloak of the Wolf": "Zornprankenumhang des Wolfs",
     "Rageclaw Shoulder Pads of the Elder": "Zornprankenschultern des Ältesten",
     "Ragefire Chasm": "Flammenschlund",
     "Ragefire Wand": "Zauberstab des Wutfeuers",
@@ -62123,8 +62137,8 @@
     }
   },
   "group_board": {
-    "last": "2026-12-13",
-    "message_id": "1581721574615027876"
+    "last": "2026-12-14",
+    "message_id": "1582084075466920062"
   },
   "officer_board": {
     "message_ids": [
@@ -63908,7 +63922,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1797266804,
+  "saved_at": 1797268637,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
