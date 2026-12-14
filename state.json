@@ -3610,6 +3610,7 @@
         "62009": "Novice Warlock",
         "62012": "Journeyman Alchemist",
         "728": "Explore Durotar",
+        "846": "Explore Thousand Needles",
         "847": "Explore Stonetalon Mountains"
       },
       "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6841/211/171932371-avatar.jpg",
@@ -3683,9 +3684,9 @@
         }
       },
       "ilvl": null,
-      "last_explored": "Stonetalon Mountains",
-      "last_login": 1797260537000,
-      "level": 27,
+      "last_explored": "Thousand Needles",
+      "last_login": 1797275289000,
+      "level": 28,
       "level_at": {
         "10": 1796318366,
         "13": 1796345759,
@@ -3701,7 +3702,8 @@
         "24": 1797083757,
         "25": 1797113787,
         "26": 1797124120,
-        "27": 1797261600
+        "27": 1797261600,
+        "28": 1797275837
       },
       "professions": {
         "Alchemy": 177,
@@ -3891,14 +3893,9 @@
           "raw": 50,
           "tier": 3
         },
-        "Darkspear Raiders": {
-          "name": "Neutral",
-          "raw": 0,
-          "tier": 3
-        },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 11047,
+          "raw": 11085,
           "tier": 5
         },
         "Earthen Ring": {
@@ -3918,7 +3915,7 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 12647,
+          "raw": 12685,
           "tier": 5
         },
         "Powderfuse": {
@@ -3933,30 +3930,30 @@
         },
         "Thunder Bluff": {
           "name": "Friendly",
-          "raw": 8271,
+          "raw": 8421,
           "tier": 4
         },
         "Undercity": {
           "name": "Friendly",
-          "raw": 3086,
+          "raw": 3123,
           "tier": 4
         }
       },
       "spec": "Affliction",
       "stats": {
-        "critters": 26,
-        "deaths": 44,
+        "critters": 29,
+        "deaths": 46,
         "drinks": 5,
-        "flights": 37,
+        "flights": 40,
         "food": 34,
         "health_potions": 14,
-        "hearths": 32,
-        "killing_blows": 1847,
-        "mana_potions": 16,
-        "mobs": 3349,
-        "quests": 222
+        "hearths": 35,
+        "killing_blows": 1905,
+        "mana_potions": 17,
+        "mobs": 3442,
+        "quests": 226
       },
-      "xp": 33438
+      "xp": 9239
     },
     "eu:ayahuas-ca": {
       "achievements": {
@@ -32705,7 +32702,7 @@
       },
       "ilvl": null,
       "last_explored": "Deadwind Pass",
-      "last_login": 1797274236000,
+      "last_login": 1797275556000,
       "level": 60,
       "level_at": {
         "60": 1797204455
@@ -33777,7 +33774,7 @@
         "killing_blows": 8797,
         "mana_potions": 37,
         "mobs": 20785,
-        "quests": 915
+        "quests": 914
       },
       "xp": 0
     },
@@ -45655,8 +45652,8 @@
       },
       "ilvl": 23,
       "last_explored": "The Barrens",
-      "last_login": 1797269455000,
-      "level": 42,
+      "last_login": 1797275052000,
+      "level": 43,
       "level_at": {
         "25": 1794866470,
         "26": 1794994743,
@@ -45675,13 +45672,14 @@
         "39": 1796734513,
         "40": 1796845310,
         "41": 1797011751,
-        "42": 1797162957
+        "42": 1797162957,
+        "43": 1797275837
       },
       "professions": {
         "Alchemy": 235,
         "Cooking": 236,
         "Fishing": 75,
-        "Herbalism": 240
+        "Herbalism": 242
       },
       "race": "Tauren",
       "raids": {},
@@ -46028,6 +46026,10 @@
           {
             "id": 58468,
             "name": "Briny Seafood Stew"
+          },
+          {
+            "id": 58469,
+            "name": "Plain Ol' Paletusk"
           }
         ],
         "Fishing": [
@@ -46067,7 +46069,7 @@
         },
         "Bolder'ok Clan": {
           "name": "Neutral",
-          "raw": 901,
+          "raw": 911,
           "tier": 3
         },
         "Booty Bay": {
@@ -46144,18 +46146,18 @@
       "spec": "Feral Combat",
       "stats": {
         "critters": 65,
-        "deaths": 35,
+        "deaths": 36,
         "drinks": 20,
         "flights": 103,
         "food": 77,
-        "health_potions": 20,
-        "hearths": 52,
-        "killing_blows": 2741,
+        "health_potions": 21,
+        "hearths": 53,
+        "killing_blows": 2799,
         "mana_potions": 1,
-        "mobs": 5174,
-        "quests": 392
+        "mobs": 5235,
+        "quests": 399
       },
-      "xp": 97540
+      "xp": 21183
     },
     "eu:satarion-zed": {
       "achievements": {
@@ -58747,11 +58749,12 @@
           "surname": "Nazume"
         },
         "lines": [
-          "🛠️ **Kräuterkunde** auf 150"
+          "🛠️ **Kräuterkunde** auf 150",
+          "🎖️ [Erkundet Tausend Nadeln](https://www.wowhead.com/forever/de/achievement=846)"
         ],
         "snap": {
           "class": "Warlock",
-          "level": 27
+          "level": 28
         }
       },
       "eu:ayahuas-ca": {
@@ -59066,6 +59069,7 @@
     "Aboriginal Footwraps of Stamina": "Ureinwohnerfußlappen der Ausdauer",
     "Aboriginal Gloves of Intellect": "Ureinwohnerhandschuhe der Intelligenz",
     "Aboriginal Gloves of the Sorcerer": "Ureinwohnerhandschuhe des Zauberers",
+    "Aboriginal Loincloth of Shadow Wrath": "Ureinwohnerlendenschurz des Schattenzorns",
     "Aboriginal Sash of Spirit": "Ureinwohnerschärpe der Willenskraft",
     "Accelerant": "Beschleuniger",
     "Accurate Slugs": "Genaue Patronen",
@@ -59850,6 +59854,9 @@
     "Dungeons & Raids": "Dungeons & Schlachtzüge",
     "Dungeons and Raids": "Dungeons & Schlachtzüge",
     "Durable Bearhide Pauldrons": "Robuste Bärenhautschulterstücke",
+    "Durable Belt of Shadow Wrath": "Haltbarer Gürtel des Schattenzorns",
+    "Durable Boots of Shadow Wrath": "Haltbare Stiefel des Schattenzorns",
+    "Durable Bracers of Shadow Wrath": "Haltbare Armschienen des Schattenzorns",
     "Durable Cape of the Bear": "Haltbares Cape des Bären",
     "Durable Hat of Stamina": "Haltbarer Hut der Ausdauer",
     "Durable Pants of the Owl": "Haltbare Hose der Eule",
@@ -59914,6 +59921,7 @@
     "Empyrean Greatsword": "Großschwert des Lichthimmels",
     "Empyrean Treads": "Treter des Lichthimmels",
     "Enamored Water Spirit": "Entzückter Wassergeist",
+    "Enchant Boots - Greater Agility": "Stiefel - Große Beweglichkeit",
     "Enchant Boots - Greater Stamina": "Stiefel - Große Ausdauer",
     "Enchant Boots - Lesser Agility": "Stiefel - Geringe Beweglichkeit",
     "Enchant Boots - Lesser Stamina": "Stiefel - Geringe Ausdauer",
@@ -59953,6 +59961,7 @@
     "Enchant Cloak - Resistance": "Umhang - Widerstand",
     "Enchant Gloves - Agility": "Handschuhe - Beweglichkeit",
     "Enchant Gloves - Fishing": "Handschuhe - Angeln",
+    "Enchant Gloves - Greater Agility": "Handschuhe - Große Beweglichkeit",
     "Enchant Necklace - Agility": "Halskette - Beweglichkeit",
     "Enchant Shield - Greater Stamina": "Schild - Große Ausdauer",
     "Enchant Shield - Minor Stamina": "Schild - Schwache Ausdauer",
@@ -60952,6 +60961,7 @@
     "Padded Lamellar Boots": "Gefütterte Lamellenstiefel",
     "Pads of the Dread Wolf": "Polster des Schreckenwolfs",
     "Pagan Belt of the Sorcerer": "Heiden-Gürtel des Zauberers",
+    "Pagan Vest of Shadow Wrath": "Heiden-Weste des Schattenzorns",
     "Painwalker Buckler": "Rundschild des Schmerzschreiters",
     "Painweaver Band": "Schmerzenswirkerband",
     "Pale Moon Cloak": "Fahler Mondumhang",
@@ -61277,7 +61287,9 @@
     "Sacrificial Sword": "Opferschwert",
     "Safety Boots": "Sicherheitsstiefel",
     "Sage's Circlet of the Sorcerer": "Weisenreif des Zauberers",
+    "Sage's Gloves of Shadow Wrath": "Weisenhandschuhe des Schattenzorns",
     "Sage's Gloves of the Channeler": "Weisenhandschuhe des Kanalisierers",
+    "Sage's Mantle of Shadow Wrath": "Weisenmantel des Schattenzorns",
     "Sage's Mantle of the Hierophant": "Weisenmantel des Hierophanten",
     "Saltscale Girdle": "Salzschuppengurt",
     "Saltseer's Helm": "Helm des Salzsehers",
@@ -64019,7 +64031,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1797274640,
+  "saved_at": 1797275839,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
