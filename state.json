@@ -18901,7 +18901,7 @@
       },
       "ilvl": null,
       "last_explored": "Thousand Needles",
-      "last_login": 1797196545000,
+      "last_login": 1797265326000,
       "level": 51,
       "level_at": {
         "50": 1797161288,
@@ -18912,7 +18912,7 @@
         "Cooking": 4,
         "First Aid": 260,
         "Fishing": 2,
-        "Herbalism": 298
+        "Herbalism": 300
       },
       "race": "Orc",
       "raids": {},
@@ -19137,6 +19137,11 @@
           "raw": 5868,
           "tier": 4
         },
+        "Frostwolf Clan": {
+          "name": "Neutral",
+          "raw": 0,
+          "tier": 3
+        },
         "Gadgetzan": {
           "name": "Friendly",
           "raw": 7090,
@@ -19172,16 +19177,16 @@
       "stats": {
         "critters": 88,
         "deaths": 50,
-        "flights": 118,
+        "flights": 119,
         "food": 51,
         "health_potions": 42,
         "hearths": 48,
         "honorable_kills": 1,
-        "killing_blows": 4518,
-        "mobs": 7873,
-        "quests": 573
+        "killing_blows": 4565,
+        "mobs": 7930,
+        "quests": 576
       },
-      "xp": 45924
+      "xp": 79526
     },
     "eu:freya-graufuss": {
       "achievements": {
@@ -19656,7 +19661,7 @@
       },
       "ilvl": null,
       "last_explored": "The Barrens",
-      "last_login": 1797259642000,
+      "last_login": 1797265326000,
       "level": 55,
       "level_at": {
         "50": 1796678089,
@@ -19943,7 +19948,7 @@
         },
         "Booty Bay": {
           "name": "Friendly",
-          "raw": 8490,
+          "raw": 8627,
           "tier": 4
         },
         "Cenarion Circle": {
@@ -19963,12 +19968,12 @@
         },
         "Everlook": {
           "name": "Friendly",
-          "raw": 6995,
+          "raw": 7270,
           "tier": 4
         },
         "Gadgetzan": {
           "name": "Friendly",
-          "raw": 8632,
+          "raw": 8770,
           "tier": 4
         },
         "Gelkis Clan Centaur": {
@@ -19988,13 +19993,13 @@
         },
         "Powderfuse": {
           "name": "Friendly",
-          "raw": 7562,
+          "raw": 7700,
           "tier": 4
         },
         "Ratchet": {
-          "name": "Friendly",
-          "raw": 8890,
-          "tier": 4
+          "name": "Honored",
+          "raw": 9027,
+          "tier": 5
         },
         "Thorium Brotherhood": {
           "name": "Neutral",
@@ -20007,9 +20012,9 @@
           "tier": 6
         },
         "Timbermaw Hold": {
-          "name": "Hostile",
-          "raw": -3115,
-          "tier": 1
+          "name": "Unfriendly",
+          "raw": -2795,
+          "tier": 2
         },
         "Undercity": {
           "name": "Honored",
@@ -20019,20 +20024,20 @@
       },
       "spec": "Enhancement",
       "stats": {
-        "critters": 42,
-        "deaths": 62,
-        "drinks": 228,
+        "critters": 43,
+        "deaths": 63,
+        "drinks": 230,
         "flights": 139,
-        "food": 77,
+        "food": 78,
         "health_potions": 47,
         "hearths": 28,
         "honorable_kills": 3,
-        "killing_blows": 5452,
-        "mana_potions": 23,
-        "mobs": 7421,
-        "quests": 697
+        "killing_blows": 5525,
+        "mana_potions": 24,
+        "mobs": 7506,
+        "quests": 703
       },
-      "xp": 43852
+      "xp": 90032
     },
     "eu:garakosh-redwalker": {
       "achievements": {
@@ -25846,7 +25851,7 @@
       },
       "ilvl": null,
       "last_explored": "Thousand Needles",
-      "last_login": 1797166114000,
+      "last_login": 1797265942000,
       "level": 19,
       "level_at": {
         "19": 1796506827
@@ -26328,7 +26333,7 @@
       },
       "ilvl": 22,
       "last_explored": "Thousand Needles",
-      "last_login": 1797010489000,
+      "last_login": 1797266000000,
       "level": 36,
       "level_at": {
         "28": 1794866470,
@@ -58731,6 +58736,20 @@
           "level": 49
         }
       },
+      "eu:fred-haudrauf": {
+        "c": {
+          "name": "Fred",
+          "region": "eu",
+          "surname": "Haudrauf"
+        },
+        "lines": [
+          "🛠️ **Kräuterkunde** auf 300"
+        ],
+        "snap": {
+          "class": "Warrior",
+          "level": 51
+        }
+      },
       "eu:freya-graufuss": {
         "c": {
           "name": "Freya",
@@ -58754,11 +58773,12 @@
           "surname": "Samdschie"
         },
         "lines": [
-          "🤝 **Respektvoll** bei Donnerfels"
+          "🤝 **Respektvoll** bei Donnerfels",
+          "🤝 **Wohlwollend** bei Ratchet"
         ],
         "snap": {
           "class": "Shaman",
-          "level": 54
+          "level": 55
         }
       },
       "eu:gnom-brecher": {
@@ -63874,7 +63894,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1797265244,
+  "saved_at": 1797266096,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
