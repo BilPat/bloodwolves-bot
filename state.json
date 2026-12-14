@@ -38729,6 +38729,11 @@
           "count": 1,
           "instance": "Uldaman"
         },
+        "6143": {
+          "boss": "Princess Theradras",
+          "count": 1,
+          "instance": "Maraudon"
+        },
         "6144": {
           "boss": "Shade of Eranikus",
           "count": 2,
@@ -38806,13 +38811,14 @@
       },
       "ilvl": null,
       "last_explored": "Badlands",
-      "last_login": 1797272677000,
-      "level": 53,
+      "last_login": 1797284897000,
+      "level": 54,
       "level_at": {
         "50": 1796768074,
         "51": 1796851009,
         "52": 1797122672,
-        "53": 1797166063
+        "53": 1797166063,
+        "54": 1797285447
       },
       "professions": {
         "Blacksmithing": 185,
@@ -39260,14 +39266,19 @@
           "raw": 5155,
           "tier": 4
         },
+        "Cenarion Circle": {
+          "name": "Neutral",
+          "raw": 150,
+          "tier": 3
+        },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 13808,
+          "raw": 14011,
           "tier": 5
         },
         "Earthen Ring": {
           "name": "Neutral",
-          "raw": 1350,
+          "raw": 1650,
           "tier": 3
         },
         "Everlook": {
@@ -39292,7 +39303,7 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 19111,
+          "raw": 19238,
           "tier": 5
         },
         "Powderfuse": {
@@ -39307,7 +39318,7 @@
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 12535,
+          "raw": 12970,
           "tier": 5
         },
         "Timbermaw Hold": {
@@ -39317,25 +39328,25 @@
         },
         "Undercity": {
           "name": "Honored",
-          "raw": 9143,
+          "raw": 9271,
           "tier": 5
         }
       },
       "spec": "Arms",
       "stats": {
-        "critters": 143,
+        "critters": 147,
         "deaths": 55,
         "drinks": 1,
-        "flights": 211,
-        "food": 506,
+        "flights": 214,
+        "food": 510,
         "health_potions": 52,
-        "hearths": 50,
+        "hearths": 51,
         "honorable_kills": 1,
-        "killing_blows": 5470,
-        "mobs": 9479,
-        "quests": 599
+        "killing_blows": 5605,
+        "mobs": 9845,
+        "quests": 611
       },
-      "xp": 61489
+      "xp": 342
     },
     "eu:muh-schu": {
       "achievements": {
@@ -58779,6 +58790,20 @@
           "class": "Druid",
           "level": 60
         }
+      },
+      "eu:mosho-mosho": {
+        "c": {
+          "name": "Mosho",
+          "region": "eu",
+          "surname": "Mosho"
+        },
+        "lines": [
+          "🗝️ **[Maraudon](https://www.wowhead.com/forever/de/search?q=Maraudon)** zum ersten Mal abgeschlossen"
+        ],
+        "snap": {
+          "class": "Warrior",
+          "level": 54
+        }
       }
     },
     "last": "2026-12-14"
@@ -59166,6 +59191,7 @@
     "Brackwater Leggings": "Brackwassergamaschen",
     "Brackwater Vest": "Brackwasserweste",
     "Braidfur Gloves": "Geschnürte Fellhandschuhe",
+    "Branchclaw Gauntlets": "Astkrallenstulpen",
     "Branded Leather Bracers": "Gebrandmarkte Lederarmschienen",
     "Branding Rod": "Brandzeichenrute",
     "Brass Scale Pants": "Messingschuppenhose",
@@ -60793,6 +60819,7 @@
     "Prospector's Sash": "Schärpe des Ausgrabungsleiters",
     "Prospector's Woolies": "Wollwäsche des Ausgrabungsleiters",
     "Protection": "Schutz",
+    "Protector Cape": "Beschützercape",
     "Protector's Armguards": "Armschützer des Beschützers",
     "Protector's Silvered Chain Helm": "Versilberter Kettenhelm des Beschützers",
     "Protector's Silvered Chain Leggings": "Versilberte Kettengamaschen des Beschützers",
@@ -63778,7 +63805,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1797284574,
+  "saved_at": 1797285449,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
