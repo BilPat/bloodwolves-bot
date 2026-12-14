@@ -667,8 +667,8 @@
       },
       "ilvl": 29,
       "last_explored": "Tirisfal Glades",
-      "last_login": 1797248962000,
-      "level": 54,
+      "last_login": 1797260678000,
+      "level": 55,
       "level_at": {
         "26": 1794866470,
         "27": 1794957233,
@@ -696,12 +696,13 @@
         "51": 1796863277,
         "52": 1796946978,
         "53": 1797036037,
-        "54": 1797202610
+        "54": 1797202610,
+        "55": 1797261600
       },
       "professions": {
         "Blacksmithing": 200,
         "Cooking": 12,
-        "Mining": 272
+        "Mining": 273
       },
       "race": "Undead",
       "raids": {},
@@ -1115,9 +1116,9 @@
       },
       "reputations": {
         "Argent Dawn": {
-          "name": "Neutral",
-          "raw": 2666,
-          "tier": 3
+          "name": "Friendly",
+          "raw": 3291,
+          "tier": 4
         },
         "Bloodsail Buccaneers": {
           "name": "Hated",
@@ -1141,7 +1142,7 @@
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 11820,
+          "raw": 11970,
           "tier": 5
         },
         "Durotar Supply and Logistics": {
@@ -1166,7 +1167,7 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 13366,
+          "raw": 13516,
           "tier": 5
         },
         "Powderfuse": {
@@ -1181,31 +1182,31 @@
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 9927,
+          "raw": 10077,
           "tier": 5
         },
         "Undercity": {
           "name": "Revered",
-          "raw": 24821,
+          "raw": 24971,
           "tier": 6
         }
       },
       "spec": "Protection",
       "stats": {
         "critters": 191,
-        "deaths": 60,
-        "drinks": 247,
+        "deaths": 61,
+        "drinks": 249,
         "flights": 151,
         "food": 17,
         "health_potions": 26,
         "hearths": 55,
         "honorable_kills": 19,
-        "killing_blows": 5724,
+        "killing_blows": 5804,
         "mana_potions": 14,
-        "mobs": 12431,
-        "quests": 650
+        "mobs": 12526,
+        "quests": 659
       },
-      "xp": 167048
+      "xp": 58149
     },
     "eu:anna-graufuss": {
       "achievements": {
@@ -3679,8 +3680,8 @@
       },
       "ilvl": null,
       "last_explored": "Stonetalon Mountains",
-      "last_login": 1797198594000,
-      "level": 26,
+      "last_login": 1797260537000,
+      "level": 27,
       "level_at": {
         "10": 1796318366,
         "13": 1796345759,
@@ -3695,14 +3696,15 @@
         "23": 1797043509,
         "24": 1797083757,
         "25": 1797113787,
-        "26": 1797124120
+        "26": 1797124120,
+        "27": 1797261600
       },
       "professions": {
-        "Alchemy": 171,
+        "Alchemy": 177,
         "Cooking": 2,
         "First Aid": 77,
         "Fishing": 1,
-        "Herbalism": 146
+        "Herbalism": 150
       },
       "race": "Troll",
       "raids": {},
@@ -3783,6 +3785,10 @@
           {
             "id": 4178,
             "name": "Elixir of Minor Defense"
+          },
+          {
+            "id": 4209,
+            "name": "Fire Protection Potion"
           },
           {
             "id": 52646,
@@ -3873,7 +3879,7 @@
       "reputations": {
         "Booty Bay": {
           "name": "Neutral",
-          "raw": 2396,
+          "raw": 2446,
           "tier": 3
         },
         "Darkmoon Faire": {
@@ -3881,9 +3887,14 @@
           "raw": 50,
           "tier": 3
         },
+        "Darkspear Raiders": {
+          "name": "Neutral",
+          "raw": 0,
+          "tier": 3
+        },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 10766,
+          "raw": 11047,
           "tier": 5
         },
         "Earthen Ring": {
@@ -3893,55 +3904,55 @@
         },
         "Everlook": {
           "name": "Neutral",
-          "raw": 2396,
+          "raw": 2446,
           "tier": 3
         },
         "Gadgetzan": {
           "name": "Neutral",
-          "raw": 2396,
+          "raw": 2446,
           "tier": 3
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 12291,
+          "raw": 12647,
           "tier": 5
         },
         "Powderfuse": {
           "name": "Neutral",
-          "raw": 2396,
+          "raw": 2446,
           "tier": 3
         },
         "Ratchet": {
           "name": "Friendly",
-          "raw": 4692,
+          "raw": 4792,
           "tier": 4
         },
         "Thunder Bluff": {
           "name": "Friendly",
-          "raw": 7221,
+          "raw": 8271,
           "tier": 4
         },
         "Undercity": {
-          "name": "Neutral",
-          "raw": 2805,
-          "tier": 3
+          "name": "Friendly",
+          "raw": 3086,
+          "tier": 4
         }
       },
       "spec": "Affliction",
       "stats": {
-        "critters": 25,
+        "critters": 26,
         "deaths": 44,
-        "drinks": 4,
-        "flights": 32,
-        "food": 33,
+        "drinks": 5,
+        "flights": 37,
+        "food": 34,
         "health_potions": 14,
-        "hearths": 31,
-        "killing_blows": 1777,
-        "mana_potions": 14,
-        "mobs": 3065,
-        "quests": 205
+        "hearths": 32,
+        "killing_blows": 1847,
+        "mana_potions": 16,
+        "mobs": 3349,
+        "quests": 222
       },
-      "xp": 32241
+      "xp": 33438
     },
     "eu:ayahuas-ca": {
       "achievements": {
@@ -17748,10 +17759,10 @@
       },
       "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6937/15/12989711-avatar.jpg",
       "best_item": {
-        "id": 10041,
+        "id": 3075,
         "ilvl": null,
-        "name": "Dreamweave Circlet",
-        "quality": "RARE",
+        "name": "Eye of Flame",
+        "quality": "EPIC",
         "slot": "Head"
       },
       "boss_kills": {
@@ -17862,6 +17873,10 @@
           "name": "Deep Woodlands Cloak",
           "quality": "RARE"
         },
+        "210781": {
+          "name": "Phoenix Bindings",
+          "quality": "RARE"
+        },
         "221344": {
           "name": "Personal Spellbook",
           "quality": "RARE"
@@ -17934,6 +17949,10 @@
           "name": "Violet Sorcerer's Wraps",
           "quality": "RARE"
         },
+        "3075": {
+          "name": "Eye of Flame",
+          "quality": "EPIC"
+        },
         "4197": {
           "name": "Berylline Pads",
           "quality": "RARE"
@@ -17961,7 +17980,7 @@
       },
       "ilvl": 32,
       "last_explored": "Moonglade",
-      "last_login": 1797259603000,
+      "last_login": 1797260429000,
       "level": 49,
       "level_at": {
         "28": 1794866470,
@@ -18716,11 +18735,6 @@
           "raw": 3847,
           "tier": 4
         },
-        "Thorium Brotherhood": {
-          "name": "Neutral",
-          "raw": 0,
-          "tier": 3
-        },
         "Thunder Bluff": {
           "name": "Friendly",
           "raw": 5917,
@@ -18737,7 +18751,7 @@
         "critters": 111,
         "deaths": 37,
         "drinks": 1180,
-        "flights": 95,
+        "flights": 96,
         "food": 426,
         "health_potions": 55,
         "hearths": 35,
@@ -18745,9 +18759,9 @@
         "killing_blows": 3907,
         "mana_potions": 23,
         "mobs": 9261,
-        "quests": 442
+        "quests": 443
       },
-      "xp": 95805
+      "xp": 96455
     },
     "eu:fred-haudrauf": {
       "achievements": {
@@ -41191,7 +41205,7 @@
       },
       "ilvl": 15,
       "last_explored": "Stonetalon Mountains",
-      "last_login": 1797254230000,
+      "last_login": 1797260385000,
       "level": 45,
       "level_at": {
         "15": 1794866470,
@@ -41228,7 +41242,7 @@
         "Cooking": 300,
         "First Aid": 46,
         "Fishing": 169,
-        "Mining": 128,
+        "Mining": 139,
         "Skinning": 289
       },
       "race": "Orc",
@@ -41501,13 +41515,13 @@
         "critters": 61,
         "deaths": 61,
         "drinks": 283,
-        "flights": 117,
+        "flights": 118,
         "food": 85,
         "health_potions": 52,
         "hearths": 21,
-        "killing_blows": 5660,
+        "killing_blows": 5771,
         "mana_potions": 12,
-        "mobs": 6485,
+        "mobs": 6620,
         "quests": 512
       },
       "xp": 45098
@@ -58674,6 +58688,20 @@
           "level": 29
         }
       },
+      "eu:aya-nazume": {
+        "c": {
+          "name": "Aya",
+          "region": "eu",
+          "surname": "Nazume"
+        },
+        "lines": [
+          "🛠️ **Kräuterkunde** auf 150"
+        ],
+        "snap": {
+          "class": "Warlock",
+          "level": 27
+        }
+      },
       "eu:fred-feuersturm": {
         "c": {
           "name": "Fred",
@@ -58682,7 +58710,8 @@
         },
         "lines": [
           "🗝️ **[Maraudon](https://www.wowhead.com/forever/de/search?q=Maraudon)** zum ersten Mal abgeschlossen",
-          "🎖️ [Erkundet Mondlichtung](https://www.wowhead.com/forever/de/achievement=855)"
+          "🎖️ [Erkundet Mondlichtung](https://www.wowhead.com/forever/de/achievement=855)",
+          "🟣 Neu angelegt: **[Flammenauge](https://www.wowhead.com/forever/de/item=3075)** (Head)"
         ],
         "snap": {
           "class": "Mage",
@@ -59402,6 +59431,7 @@
     "Chromite Pauldrons": "Chromitschulterstücke",
     "Cinched Belt": "Sattelgurt-Gürtel",
     "Cinder Wand": "Glutstecken",
+    "Cindercloth Boots": "Aschenstoffstiefel",
     "City of Dalaran": "Dalaran",
     "Civinad Robes": "Civinad-Roben",
     "Clasped Belt": "Schnallengürtel",
@@ -59816,6 +59846,7 @@
     "Explorers' League Commendation": "Forscherliga-Empfehlung",
     "Expose Prey": "Beute aufspüren",
     "Eye for an Eye": "Auge um Auge",
+    "Eye of Flame": "Flammenauge",
     "Eye of the Storm": "Auge des Sturms",
     "Eyepoker": "Augenschüreisen",
     "Ezra's Seal of Authenticity": "Ezras Echtheitssiegel",
@@ -60762,6 +60793,7 @@
     "Overlord's Crown of the Eagle": "Oberherrenkrone des Adlers",
     "Overlord's Spaulders of the Champion": "Oberherrenschiftung des Champions",
     "Overlord's Vambraces of Stamina": "Oberherrenunterarmschienen der Ausdauer",
+    "Owlbeard Bracers": "Eulenbarts Armschienen",
     "Padded Lamellar Boots": "Gefütterte Lamellenstiefel",
     "Pads of the Dread Wolf": "Polster des Schreckenwolfs",
     "Pagan Belt of the Sorcerer": "Heiden-Gürtel des Zauberers",
@@ -60794,6 +60826,7 @@
     "Personal Spellbook": "Persönliches Zauberbuch",
     "Phalanx Cloak of the Hierophant": "Phalanx-Umhang des Hierophanten",
     "Phantom Armor": "Phantom-Rüstung",
+    "Phoenix Bindings": "Phönixbindungen",
     "Physical": "Körperlich",
     "Phytoskin Spaulders": "Phytohaut-Schiftung",
     "Pierce Heart": "Herz durchstechen",
@@ -60944,6 +60977,7 @@
     "Reckoning": "Abrechnung",
     "Reconnaissance Boots": "Aufklärer-Stiefel",
     "Rectangular Shield": "Rechteckiger Schild",
+    "Red Mageweave Pants": "Rote Magiestoffhose",
     "Red Skeletal Horse": "Rotes Skelettpferd",
     "Redeemed by paladins": "Erlösungen durch Paladine",
     "Redemption": "Erlösung",
@@ -63827,7 +63861,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1797260182,
+  "saved_at": 1797261602,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
