@@ -32579,6 +32579,7 @@
         "62046": "Master of Alterac Valley",
         "62356": "Explore Mount Hyjal",
         "63340": "Field of Honor: Week 4",
+        "684": "Conqueror of the Lair",
         "777": "Explore Deadwind Pass",
         "847": "Explore Stonetalon Mountains",
         "854": "Explore Un'Goro Crater",
@@ -32586,11 +32587,11 @@
       },
       "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6937/13/19362829-avatar.jpg",
       "best_item": {
-        "id": 226803,
+        "id": 19491,
         "ilvl": null,
-        "name": "Feralheart Treads",
+        "name": "Amulet of the Darkmoon",
         "quality": "EPIC",
-        "slot": "Feet"
+        "slot": "Neck"
       },
       "boss_kills": {
         "1094": {
@@ -32607,6 +32608,11 @@
           "boss": "General Drakkisath",
           "count": 4,
           "instance": "Upper Blackrock Spire"
+        },
+        "1098": {
+          "boss": "Onyxia",
+          "count": 1,
+          "instance": "Onyxia's Lair"
         },
         "15028": {
           "boss": "Mutanus the Devourer",
@@ -32732,7 +32738,7 @@
       },
       "ilvl": null,
       "last_explored": "Deadwind Pass",
-      "last_login": 1797275556000,
+      "last_login": 1797284132000,
       "level": 60,
       "level_at": {
         "60": 1797204455
@@ -33772,7 +33778,7 @@
         },
         "Timbermaw Hold": {
           "name": "Honored",
-          "raw": 9549,
+          "raw": 9694,
           "tier": 5
         },
         "Undercity": {
@@ -33794,16 +33800,16 @@
       "spec": "Feral Combat",
       "stats": {
         "critters": 363,
-        "deaths": 335,
-        "drinks": 850,
-        "flights": 435,
-        "food": 406,
+        "deaths": 336,
+        "drinks": 860,
+        "flights": 439,
+        "food": 407,
         "health_potions": 50,
-        "hearths": 176,
+        "hearths": 177,
         "honorable_kills": 1485,
-        "killing_blows": 8797,
+        "killing_blows": 8814,
         "mana_potions": 37,
-        "mobs": 20785,
+        "mobs": 20810,
         "quests": 914
       },
       "xp": 0
@@ -54099,7 +54105,7 @@
       "gear": {},
       "ilvl": null,
       "last_explored": "Durotar",
-      "last_login": 1797282601000,
+      "last_login": 1797283861000,
       "level": 16,
       "level_at": {
         "15": 1796521367,
@@ -58759,6 +58765,20 @@
           "class": "Mage",
           "level": 51
         }
+      },
+      "eu:kulia-kohmen": {
+        "c": {
+          "name": "Kulia",
+          "region": "eu",
+          "surname": "Kohmen"
+        },
+        "lines": [
+          "🎖️ [Conqueror of the Lair](https://www.wowhead.com/forever/de/achievement=684)"
+        ],
+        "snap": {
+          "class": "Druid",
+          "level": 60
+        }
       }
     },
     "last": "2026-12-14"
@@ -59647,6 +59667,7 @@
     "Enchant Bracer - Strength": "Armschiene - Stärke",
     "Enchant Chest - Greater Intellect": "Brust - Große Intelligenz",
     "Enchant Chest - Greater Stamina": "Brust - Große Ausdauer",
+    "Enchant Chest - Greater Stats": "Brust - Große Werte",
     "Enchant Chest - Inferior Stamina": "Brust - Minderwertige Ausdauer",
     "Enchant Chest - Intellect": "Brust - Intelligenz",
     "Enchant Chest - Lesser Stamina": "Brust - Geringe Ausdauer",
@@ -60636,6 +60657,9 @@
     "Oilskin Leggings": "Öltuchgamaschen",
     "Old Leather Jacket": "Alte Lederjacke",
     "One-Hand": "Einhändig",
+    "Onyxia": "Onyxia",
+    "Onyxia kills (Onyxia's Lair)": "Siege über Onyxia (Onyxias Hort)",
+    "Onyxia's Lair": "Onyxias Hort",
     "Opaque Wand": "Undurchsichtiger Zauberstab",
     "Operator's Gloves": "Handschuhe des Betreibers",
     "Opulent Cape of the Elder": "Opulentes Cape des Ältesten",
@@ -61812,6 +61836,9 @@
         "Nanaya (Shaper's Terrace)": [
           "eu:krakmor-ci%C3%B3rdan"
         ],
+        "Onyxia (Onyxia's Lair)": [
+          "eu:kulia-kohmen"
+        ],
         "Shade of the Archmage (City of Dalaran)": [
           "eu:fred-feuersturm"
         ]
@@ -61864,7 +61891,16 @@
       },
       "raid": {}
     },
-    "firsts_pending": {},
+    "firsts_pending": {
+      "boss|Onyxia (Onyxia's Lair)": {
+        "keys": [
+          "eu:kulia-kohmen"
+        ],
+        "kind": "boss",
+        "since": 1797284572,
+        "what": "Onyxia (Onyxia's Lair)"
+      }
+    },
     "firsts_reposted": [],
     "milestone_order": {
       "20": [
@@ -63742,7 +63778,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1797283755,
+  "saved_at": 1797284574,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
