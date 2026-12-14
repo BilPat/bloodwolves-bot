@@ -667,7 +667,7 @@
       },
       "ilvl": 29,
       "last_explored": "Tirisfal Glades",
-      "last_login": 1797260678000,
+      "last_login": 1797289038000,
       "level": 55,
       "level_at": {
         "26": 1794866470,
@@ -702,7 +702,7 @@
       "professions": {
         "Blacksmithing": 200,
         "Cooking": 12,
-        "Mining": 273
+        "Mining": 277
       },
       "race": "Undead",
       "raids": {},
@@ -1117,7 +1117,7 @@
       "reputations": {
         "Argent Dawn": {
           "name": "Friendly",
-          "raw": 3291,
+          "raw": 3768,
           "tier": 4
         },
         "Bloodsail Buccaneers": {
@@ -1142,7 +1142,7 @@
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 11970,
+          "raw": 11995,
           "tier": 5
         },
         "Durotar Supply and Logistics": {
@@ -1167,7 +1167,7 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 13516,
+          "raw": 13541,
           "tier": 5
         },
         "Powderfuse": {
@@ -1182,31 +1182,31 @@
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 10077,
+          "raw": 10102,
           "tier": 5
         },
         "Undercity": {
           "name": "Revered",
-          "raw": 24971,
+          "raw": 25071,
           "tier": 6
         }
       },
       "spec": "Protection",
       "stats": {
-        "critters": 191,
-        "deaths": 61,
-        "drinks": 249,
-        "flights": 151,
+        "critters": 192,
+        "deaths": 62,
+        "drinks": 250,
+        "flights": 156,
         "food": 17,
-        "health_potions": 26,
-        "hearths": 55,
-        "honorable_kills": 19,
-        "killing_blows": 5804,
+        "health_potions": 28,
+        "hearths": 56,
+        "honorable_kills": 21,
+        "killing_blows": 5928,
         "mana_potions": 14,
-        "mobs": 12526,
-        "quests": 659
+        "mobs": 12658,
+        "quests": 669
       },
-      "xp": 58149
+      "xp": 138263
     },
     "eu:anna-graufuss": {
       "achievements": {
@@ -7298,11 +7298,6 @@
           "count": 8,
           "instance": "Scarlet Monastery"
         },
-        "15027": {
-          "boss": "Bazzalan",
-          "count": 1,
-          "instance": "Ragefire Chasm"
-        },
         "15028": {
           "boss": "Mutanus the Devourer",
           "count": 1,
@@ -7446,7 +7441,7 @@
       },
       "ilvl": 27,
       "last_explored": "Thousand Needles",
-      "last_login": 1796770857000,
+      "last_login": 1797288882000,
       "level": 43,
       "level_at": {
         "25": 1794884198,
@@ -8025,7 +8020,7 @@
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 9231,
+          "raw": 9298,
           "tier": 5
         },
         "Durotar Supply and Logistics": {
@@ -8050,7 +8045,7 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 9982,
+          "raw": 10050,
           "tier": 5
         },
         "Powderfuse": {
@@ -8065,12 +8060,12 @@
         },
         "Thunder Bluff": {
           "name": "Friendly",
-          "raw": 8302,
+          "raw": 8370,
           "tier": 4
         },
         "Undercity": {
           "name": "Honored",
-          "raw": 20606,
+          "raw": 20876,
           "tier": 5
         }
       },
@@ -8079,17 +8074,17 @@
         "critters": 141,
         "deaths": 116,
         "drinks": 172,
-        "flights": 71,
+        "flights": 74,
         "food": 107,
         "health_potions": 27,
-        "hearths": 58,
+        "hearths": 59,
         "honorable_kills": 7,
-        "killing_blows": 2332,
-        "mana_potions": 25,
-        "mobs": 8361,
-        "quests": 364
+        "killing_blows": 2352,
+        "mana_potions": 26,
+        "mobs": 8419,
+        "quests": 369
       },
-      "xp": 13438
+      "xp": 42470
     },
     "eu:bloodkaiser-nachtj%C3%A4ger": {
       "achievements": {
@@ -16619,30 +16614,42 @@
       },
       "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6855/20/196242708-avatar.jpg",
       "best_item": {
-        "id": 2965,
+        "id": 250620,
         "ilvl": null,
-        "name": "Warrior's Tunic",
-        "quality": "UNCOMMON",
-        "slot": "Chest"
+        "name": "Gemmed Copper Boots",
+        "quality": "RARE",
+        "slot": "Feet"
       },
-      "boss_kills": {},
+      "boss_kills": {
+        "15027": {
+          "boss": "Bazzalan",
+          "count": 1,
+          "instance": "Ragefire Chasm"
+        }
+      },
       "class": "Warrior",
       "dungeons": {},
       "first_seen": 1797218738,
-      "gear": {},
+      "gear": {
+        "250620": {
+          "name": "Gemmed Copper Boots",
+          "quality": "RARE"
+        }
+      },
       "ilvl": null,
       "last_explored": "Moonglade",
-      "last_login": 1797267180000,
-      "level": 12,
+      "last_login": 1797289901000,
+      "level": 15,
       "level_at": {
-        "12": 1797218738
+        "12": 1797218738,
+        "15": 1797290220
       },
       "professions": {
-        "Blacksmithing": 51,
+        "Blacksmithing": 53,
         "Cooking": 6,
-        "First Aid": 69,
+        "First Aid": 76,
         "Fishing": 1,
-        "Mining": 63
+        "Mining": 71
       },
       "race": "Undead",
       "raids": {},
@@ -16829,28 +16836,28 @@
       "reputations": {
         "Argent Dawn": {
           "name": "Neutral",
-          "raw": 650,
+          "raw": 1050,
           "tier": 3
         },
         "Darkspear Trolls": {
           "name": "Neutral",
-          "raw": 2062,
+          "raw": 2193,
           "tier": 3
         },
         "Orgrimmar": {
           "name": "Neutral",
-          "raw": 2062,
+          "raw": 2193,
           "tier": 3
         },
         "Thunder Bluff": {
           "name": "Neutral",
-          "raw": 562,
+          "raw": 881,
           "tier": 3
         },
         "Undercity": {
-          "name": "Friendly",
-          "raw": 8160,
-          "tier": 4
+          "name": "Honored",
+          "raw": 9072,
+          "tier": 5
         }
       },
       "spec": "Fury",
@@ -16858,12 +16865,12 @@
         "critters": 1,
         "food": 1,
         "health_potions": 5,
-        "hearths": 1,
-        "killing_blows": 345,
-        "mobs": 410,
-        "quests": 58
+        "hearths": 3,
+        "killing_blows": 433,
+        "mobs": 579,
+        "quests": 76
       },
-      "xp": 7391
+      "xp": 1825
     },
     "eu:finn-graufuss": {
       "achievements": {
@@ -22703,6 +22710,14 @@
       "dungeons": {},
       "first_seen": 1795904001,
       "gear": {
+        "10329": {
+          "name": "Scarlet Belt",
+          "quality": "RARE"
+        },
+        "10333": {
+          "name": "Scarlet Wristguards",
+          "quality": "RARE"
+        },
         "10711": {
           "name": "Dragon's Blood Necklace",
           "quality": "RARE"
@@ -22766,7 +22781,7 @@
       },
       "ilvl": null,
       "last_explored": "Stonetalon Mountains",
-      "last_login": 1797251562000,
+      "last_login": 1797289768000,
       "level": 34,
       "level_at": {
         "14": 1795904001,
@@ -22795,12 +22810,16 @@
         "Cooking": 22,
         "First Aid": 93,
         "Fishing": 31,
-        "Mining": 150
+        "Mining": 152
       },
       "race": "Undead",
       "raids": {},
       "recipes": {
         "Blacksmithing": [
+          {
+            "id": 7836,
+            "name": "Golden Rod"
+          },
           {
             "id": 1798,
             "name": "Rough Weightstone"
@@ -22828,6 +22847,10 @@
           {
             "id": 1863,
             "name": "Silvered Bronze Shoulders"
+          },
+          {
+            "id": 1866,
+            "name": "Green Iron Boots"
           },
           {
             "id": 1868,
@@ -22918,6 +22941,10 @@
           {
             "id": 4344,
             "name": "Fishing"
+          },
+          {
+            "id": 52639,
+            "name": "Fish Bowl"
           }
         ],
         "Mining": [
@@ -22973,7 +23000,7 @@
         },
         "Darkspear Trolls": {
           "name": "Friendly",
-          "raw": 7296,
+          "raw": 7365,
           "tier": 4
         },
         "Durotar Supply and Logistics": {
@@ -22996,9 +23023,19 @@
           "raw": 2560,
           "tier": 3
         },
+        "Gelkis Clan Centaur": {
+          "name": "Unfriendly",
+          "raw": -3000,
+          "tier": 2
+        },
+        "Magram Clan Centaur": {
+          "name": "Friendly",
+          "raw": 3000,
+          "tier": 4
+        },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 9640,
+          "raw": 9727,
           "tier": 5
         },
         "Powderfuse": {
@@ -23013,12 +23050,12 @@
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 9031,
+          "raw": 9250,
           "tier": 5
         },
         "Undercity": {
           "name": "Honored",
-          "raw": 19555,
+          "raw": 19811,
           "tier": 5
         }
       },
@@ -23027,17 +23064,17 @@
         "critters": 37,
         "deaths": 22,
         "drinks": 33,
-        "flights": 67,
-        "food": 37,
+        "flights": 70,
+        "food": 38,
         "health_potions": 18,
-        "hearths": 20,
+        "hearths": 21,
         "honorable_kills": 1,
-        "killing_blows": 2605,
+        "killing_blows": 2663,
         "mana_potions": 6,
-        "mobs": 4482,
-        "quests": 352
+        "mobs": 4542,
+        "quests": 360
       },
-      "xp": 28790
+      "xp": 54938
     },
     "eu:h%C3%A4uptling-blutmacht": {
       "achievements": {
@@ -40437,11 +40474,11 @@
       },
       "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6939/173/2805933-avatar.jpg",
       "best_item": {
-        "id": 16677,
+        "id": 226883,
         "ilvl": null,
-        "name": "Beaststalker's Cap",
-        "quality": "RARE",
-        "slot": "Head"
+        "name": "Beastmaster's Gauntlets",
+        "quality": "EPIC",
+        "slot": "Hands"
       },
       "boss_kills": {
         "1092": {
@@ -40461,12 +40498,12 @@
         },
         "1095": {
           "boss": "Emperor Dagran Thaurissan",
-          "count": 1,
+          "count": 2,
           "instance": "Blackrock Depths"
         },
         "1096": {
           "boss": "General Drakkisath",
-          "count": 5,
+          "count": 8,
           "instance": "Upper Blackrock Spire"
         },
         "15028": {
@@ -40577,8 +40614,16 @@
           "name": "Heart of Wyrmthalak",
           "quality": "RARE"
         },
+        "226883": {
+          "name": "Beastmaster's Gauntlets",
+          "quality": "EPIC"
+        },
         "226885": {
           "name": "Beastmaster's Bindings",
+          "quality": "RARE"
+        },
+        "226888": {
+          "name": "Beastmaster's Belt",
           "quality": "RARE"
         },
         "272414": {
@@ -40596,7 +40641,7 @@
       },
       "ilvl": null,
       "last_explored": "Silithus",
-      "last_login": 1796944387000,
+      "last_login": 1797288976000,
       "level": 60,
       "level_at": {
         "60": 1796768074
@@ -40605,7 +40650,7 @@
         "Cooking": 6,
         "First Aid": 300,
         "Fishing": 4,
-        "Leatherworking": 273,
+        "Leatherworking": 279,
         "Skinning": 300
       },
       "race": "Troll",
@@ -40751,6 +40796,10 @@
             "name": "Wicked Leather Gauntlets"
           },
           {
+            "id": 10773,
+            "name": "Frostsaber Boots"
+          },
+          {
             "id": 10776,
             "name": "Heavy Scorpid Belt"
           },
@@ -40849,6 +40898,10 @@
           {
             "id": 10790,
             "name": "Ironfeather Breastplate"
+          },
+          {
+            "id": 10801,
+            "name": "Runic Leather Pants"
           },
           {
             "id": 2162,
@@ -41187,6 +41240,10 @@
             "name": "Black Whelp Slippers"
           },
           {
+            "id": 57015,
+            "name": "Tanning Rack"
+          },
+          {
             "id": 58812,
             "name": "Light Leather Reagent Bag"
           }
@@ -41209,7 +41266,7 @@
       "reputations": {
         "Argent Dawn": {
           "name": "Friendly",
-          "raw": 4150,
+          "raw": 4245,
           "tier": 4
         },
         "Barkskin Burrow": {
@@ -41300,17 +41357,17 @@
       },
       "spec": "Beast Mastery",
       "stats": {
-        "critters": 309,
-        "deaths": 74,
-        "drinks": 484,
-        "flights": 229,
-        "food": 36,
+        "critters": 318,
+        "deaths": 78,
+        "drinks": 522,
+        "flights": 240,
+        "food": 39,
         "health_potions": 65,
-        "hearths": 55,
-        "killing_blows": 9003,
+        "hearths": 57,
+        "killing_blows": 9167,
         "mana_potions": 15,
-        "mobs": 17328,
-        "quests": 770
+        "mobs": 18212,
+        "quests": 781
       },
       "xp": 0
     },
@@ -59356,6 +59413,22 @@
   },
   "daily_digest": {
     "items": {
+      "eu:f%C3%A9aral-seelentod": {
+        "c": {
+          "name": "Féaral",
+          "region": "eu",
+          "surname": "Seelentod"
+        },
+        "lines": [
+          "🛠️ **Erste Hilfe** auf 75",
+          "🤝 **Wohlwollend** bei Unterstadt",
+          "🔵 Erstes blaues Item: **[Edelsteinbesetzte Kupferstiefel](https://www.wowhead.com/forever/de/item=250620)** (Feet)"
+        ],
+        "snap": {
+          "class": "Warrior",
+          "level": 15
+        }
+      },
       "eu:gertruda-heckmeck": {
         "c": {
           "name": "Gertruda",
@@ -59424,6 +59497,20 @@
         "snap": {
           "class": "Druid",
           "level": 57
+        }
+      },
+      "eu:ny-vo": {
+        "c": {
+          "name": "Ny",
+          "region": "eu",
+          "surname": "Vo"
+        },
+        "lines": [
+          "🟣 Neu angelegt: **[Stulpen der Tierherrschaft](https://www.wowhead.com/forever/de/item=226883)** (Hands)"
+        ],
+        "snap": {
+          "class": "Hunter",
+          "level": 60
         }
       }
     },
@@ -59652,9 +59739,11 @@
     "Beast Mastery": "Tierherrschaft",
     "Beastculler's Knife": "Messer des Wildtierschlächters",
     "Beastmaster Armor": "Rüstung der Tierherrschaft",
+    "Beastmaster's Belt": "Gürtel der Tierherrschaft",
     "Beastmaster's Bindings": "Bindungen der Tierherrschaft",
     "Beastmaster's Boots": "Stiefel der Tierherrschaft",
     "Beastmaster's Chest": "Brust der Tierherrschaft",
+    "Beastmaster's Gauntlets": "Stulpen der Tierherrschaft",
     "Beastmaster's Girdle": "Bestienmeistergurt",
     "Beastmaster's Gloves": "Handschuhe der Tierherrschaft",
     "Beastmaster's Helm": "Helm der Tierherrschaft",
@@ -60047,6 +60136,7 @@
     "Crystal in the Mountains": "Kristall in den Bergen",
     "Crystal-flecked Waistguard": "Kristallgesprenkelter Taillenschutz",
     "Crystalline Cuffs": "Kristallene Manschetten",
+    "Cult Hunter's Boots": "Kultjägerstiefel",
     "Cultist's Armguards": "Armschützer des Kultisten",
     "Curio-Adorned Necklace": "Kuriositätenverzierte Halskette",
     "Cursed Felblade": "Verfluchte Teufelsklinge",
@@ -60371,6 +60461,7 @@
     "Ethereal Talisman": "Astraler Talisman",
     "Everglow Lantern": "Immerscheinlaterne",
     "Evil Eye Pendant": "Anhänger des Bösen Blicks",
+    "Ex-Commander's Gauntlets": "Stulpen des Ex-Kommandanten",
     "Exalted": "Ehrfürchtig",
     "Excavation Cloak": "Ausgrabungsmantel",
     "Excavation Rod": "Ausgrabungsrute",
@@ -60944,6 +61035,7 @@
     "Incineration": "Verbrennung",
     "Increased Critical 1 - Melee and Ranged": "Kritisch 1 erhöht - Nahkampf und Distanz",
     "Increased Feral Combat": "Verbesserter 'Wilder Kampf'",
+    "Increased Pet Crit +2%": "Kritische Trefferchance des Begleiters +2% erhöht",
     "Increased Regrowth Healing": "Heilungserhöhung für 'Nachwachsen'",
     "Indoctrinated Choker": "Halsreif des Indoktrinierten",
     "Infantry Bracers": "Infanteriearmschienen",
@@ -61370,6 +61462,7 @@
     "Pathfinding": "Orientierung",
     "Patterned Bronze Bracers": "Gemusterte bronzene Armschienen",
     "Peacekeeper Wand": "Stab des Friedensbewahrers",
+    "Peacekeeper's Legguards": "Beinschützer des Friedensbewahrers",
     "Pendant of Myzrael": "Anhänger von Myzrael",
     "Permafrost": "Dauerfrost",
     "Personal Spellbook": "Persönliches Zauberbuch",
@@ -64454,7 +64547,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1797288964,
+  "saved_at": 1797290222,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
