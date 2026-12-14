@@ -27834,6 +27834,7 @@
         "62028": "Journeyman Tailor",
         "62029": "Expert Tailor",
         "62354": "Explore Riverglades",
+        "62356": "Explore Mount Hyjal",
         "728": "Explore Durotar",
         "750": "Explore The Barrens",
         "768": "Explore Tirisfal Glades",
@@ -27943,9 +27944,9 @@
         }
       },
       "ilvl": null,
-      "last_explored": "Felwood",
-      "last_login": 1797272893000,
-      "level": 58,
+      "last_explored": "Mount Hyjal",
+      "last_login": 1797287272000,
+      "level": 59,
       "level_at": {
         "50": 1796649522,
         "51": 1796658923,
@@ -27953,7 +27954,8 @@
         "54": 1796768812,
         "56": 1796863277,
         "57": 1796914007,
-        "58": 1797195338
+        "58": 1797195338,
+        "59": 1797287471
       },
       "professions": {
         "Cooking": 300,
@@ -28121,6 +28123,10 @@
           {
             "id": 54490,
             "name": "Savory Stag Sliders"
+          },
+          {
+            "id": 54496,
+            "name": "Steaming Stag Steak"
           },
           {
             "id": 54498,
@@ -28887,12 +28893,12 @@
       "reputations": {
         "Argent Dawn": {
           "name": "Neutral",
-          "raw": 1200,
+          "raw": 1250,
           "tier": 3
         },
         "Barkskin Burrow": {
           "name": "Neutral",
-          "raw": 1745,
+          "raw": 2070,
           "tier": 3
         },
         "Bloodsail Buccaneers": {
@@ -28940,11 +28946,6 @@
           "raw": 7374,
           "tier": 4
         },
-        "Frostwolf Clan": {
-          "name": "Neutral",
-          "raw": 0,
-          "tier": 3
-        },
         "Gadgetzan": {
           "name": "Friendly",
           "raw": 8959,
@@ -28954,6 +28955,11 @@
           "name": "Friendly",
           "raw": 6830,
           "tier": 4
+        },
+        "Guardians of Hyjal": {
+          "name": "Neutral",
+          "raw": 0,
+          "tier": 3
         },
         "Magram Clan Centaur": {
           "name": "Hated",
@@ -28995,18 +29001,18 @@
       "stats": {
         "critters": 35,
         "deaths": 95,
-        "drinks": 509,
-        "flights": 217,
-        "food": 398,
+        "drinks": 522,
+        "flights": 223,
+        "food": 408,
         "health_potions": 110,
-        "hearths": 74,
+        "hearths": 76,
         "honorable_kills": 1,
-        "killing_blows": 7784,
+        "killing_blows": 7880,
         "mana_potions": 63,
-        "mobs": 10495,
-        "quests": 830
+        "mobs": 10591,
+        "quests": 867
       },
-      "xp": 51939
+      "xp": 39589
     },
     "eu:keta-f%C3%A4se": {
       "achievements": {
@@ -39404,6 +39410,14 @@
       "dungeons": {},
       "first_seen": 1797204455,
       "gear": {
+        "15064": {
+          "name": "Warbear Harness",
+          "quality": "RARE"
+        },
+        "15065": {
+          "name": "Warbear Woolies",
+          "quality": "RARE"
+        },
         "19159": {
           "name": "Woven Ivy Necklace",
           "quality": "RARE"
@@ -39432,8 +39446,16 @@
           "name": "Prowler's Leather Gauntlets",
           "quality": "RARE"
         },
+        "260211": {
+          "name": "Panic Hands",
+          "quality": "RARE"
+        },
         "274642": {
           "name": "Blood Ritual Ring",
+          "quality": "RARE"
+        },
+        "280074": {
+          "name": "Scalding Flamehoof",
           "quality": "RARE"
         },
         "9477": {
@@ -39443,17 +39465,18 @@
       },
       "ilvl": null,
       "last_explored": "Deadwind Pass",
-      "last_login": 1797218557000,
-      "level": 56,
+      "last_login": 1797286590000,
+      "level": 57,
       "level_at": {
         "55": 1797204455,
-        "56": 1797218738
+        "56": 1797218738,
+        "57": 1797287471
       },
       "professions": {
         "Cooking": 300,
-        "First Aid": 150,
+        "First Aid": 300,
         "Fishing": 20,
-        "Leatherworking": 257,
+        "Leatherworking": 296,
         "Skinning": 300
       },
       "race": "Tauren",
@@ -39571,6 +39594,10 @@
             "name": "Silk Bandage"
           },
           {
+            "id": 4415,
+            "name": "Heavy Silk Bandage"
+          },
+          {
             "id": 4417,
             "name": "Anti-Venom"
           },
@@ -39591,6 +39618,22 @@
             "name": "Heavy Wool Bandage"
           },
           {
+            "id": 10488,
+            "name": "Runecloth Bandage"
+          },
+          {
+            "id": 10489,
+            "name": "Heavy Runecloth Bandage"
+          },
+          {
+            "id": 5767,
+            "name": "Mageweave Bandage"
+          },
+          {
+            "id": 5768,
+            "name": "Heavy Mageweave Bandage"
+          },
+          {
             "id": 52641,
             "name": "First Aid Kit"
           },
@@ -39609,6 +39652,10 @@
           {
             "id": 55743,
             "name": "Woolen Tourniquet"
+          },
+          {
+            "id": 55744,
+            "name": "Powerful Poultice"
           },
           {
             "id": 55747,
@@ -39641,6 +39688,14 @@
           {
             "id": 10756,
             "name": "Cured Rugged Hide"
+          },
+          {
+            "id": 10786,
+            "name": "Warbear Woolies"
+          },
+          {
+            "id": 10792,
+            "name": "Wicked Leather Pants"
           },
           {
             "id": 12196,
@@ -39717,6 +39772,10 @@
           {
             "id": 5701,
             "name": "Feathered Breastplate"
+          },
+          {
+            "id": 10775,
+            "name": "Warbear Harness"
           },
           {
             "id": 2162,
@@ -40007,6 +40066,10 @@
             "name": "Charged Scorpid Gauntlets"
           },
           {
+            "id": 55089,
+            "name": "Wicked Leather Boots"
+          },
+          {
             "id": 55094,
             "name": "Warden's Leather Waistguard"
           },
@@ -40144,6 +40207,11 @@
           "raw": 635,
           "tier": 3
         },
+        "Barkskin Burrow": {
+          "name": "Hostile",
+          "raw": -3196,
+          "tier": 1
+        },
         "Bloodsail Buccaneers": {
           "name": "Hated",
           "raw": -9500,
@@ -40171,7 +40239,7 @@
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 12398,
+          "raw": 12678,
           "tier": 5
         },
         "Durotar Supply and Logistics": {
@@ -40201,7 +40269,7 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 16540,
+          "raw": 17089,
           "tier": 5
         },
         "Powderfuse": {
@@ -40221,17 +40289,17 @@
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 20077,
+          "raw": 20625,
           "tier": 5
         },
         "Timbermaw Hold": {
-          "name": "Neutral",
-          "raw": 470,
-          "tier": 3
+          "name": "Friendly",
+          "raw": 3896,
+          "tier": 4
         },
         "Undercity": {
           "name": "Honored",
-          "raw": 12054,
+          "raw": 12258,
           "tier": 5
         },
         "Warsong Outriders": {
@@ -40243,19 +40311,19 @@
       "spec": "Feral Combat",
       "stats": {
         "critters": 24,
-        "deaths": 157,
+        "deaths": 161,
         "drinks": 151,
-        "flights": 267,
-        "food": 73,
-        "health_potions": 27,
-        "hearths": 73,
-        "honorable_kills": 74,
-        "killing_blows": 6662,
-        "mana_potions": 20,
-        "mobs": 9713,
-        "quests": 685
+        "flights": 290,
+        "food": 88,
+        "health_potions": 35,
+        "hearths": 76,
+        "honorable_kills": 75,
+        "killing_blows": 6875,
+        "mana_potions": 23,
+        "mobs": 10226,
+        "quests": 736
       },
-      "xp": 72198
+      "xp": 180210
     },
     "eu:nekrion-grabw%C3%A4chter": {
       "achievements": {},
@@ -54116,7 +54184,7 @@
       "gear": {},
       "ilvl": null,
       "last_explored": "Durotar",
-      "last_login": 1797283861000,
+      "last_login": 1797286922000,
       "level": 16,
       "level_at": {
         "15": 1796521367,
@@ -54126,7 +54194,7 @@
         "Cooking": 1,
         "Fishing": 1,
         "Leatherworking": 40,
-        "Skinning": 114
+        "Skinning": 118
       },
       "race": "Windshaper Skyborne",
       "raids": {},
@@ -54251,22 +54319,22 @@
       "reputations": {
         "Booty Bay": {
           "name": "Neutral",
-          "raw": 525,
+          "raw": 757,
           "tier": 3
         },
         "Darkspear Trolls": {
           "name": "Neutral",
-          "raw": 2825,
+          "raw": 2875,
           "tier": 3
         },
         "Everlook": {
           "name": "Neutral",
-          "raw": 525,
+          "raw": 757,
           "tier": 3
         },
         "Gadgetzan": {
           "name": "Neutral",
-          "raw": 525,
+          "raw": 757,
           "tier": 3
         },
         "Nightclaw Druids": {
@@ -54276,27 +54344,27 @@
         },
         "Orgrimmar": {
           "name": "Friendly",
-          "raw": 3275,
+          "raw": 3400,
           "tier": 4
         },
         "Powderfuse": {
           "name": "Neutral",
-          "raw": 525,
+          "raw": 757,
           "tier": 3
         },
         "Ratchet": {
           "name": "Neutral",
-          "raw": 950,
+          "raw": 1415,
           "tier": 3
         },
         "Thunder Bluff": {
           "name": "Friendly",
-          "raw": 3450,
+          "raw": 3500,
           "tier": 4
         },
         "Undercity": {
           "name": "Neutral",
-          "raw": 700,
+          "raw": 825,
           "tier": 3
         },
         "Windshapers": {
@@ -54307,17 +54375,17 @@
       },
       "spec": "Marksmanship",
       "stats": {
-        "deaths": 13,
+        "deaths": 15,
         "drinks": 8,
-        "flights": 2,
-        "food": 20,
+        "flights": 3,
+        "food": 21,
         "health_potions": 3,
         "hearths": 6,
-        "killing_blows": 659,
-        "mobs": 710,
-        "quests": 115
+        "killing_blows": 684,
+        "mobs": 737,
+        "quests": 121
       },
-      "xp": 6141
+      "xp": 14519
     },
     "eu:zar-crass": {
       "achievements": {
@@ -59292,6 +59360,20 @@
           "level": 51
         }
       },
+      "eu:kellki-h%C3%B6llenhorst": {
+        "c": {
+          "name": "Kellki",
+          "region": "eu",
+          "surname": "Höllenhorst"
+        },
+        "lines": [
+          "🎖️ [Erkundet Mount Hyjal](https://www.wowhead.com/forever/de/achievement=62356)"
+        ],
+        "snap": {
+          "class": "Warlock",
+          "level": 59
+        }
+      },
       "eu:kulia-kohmen": {
         "c": {
           "name": "Kulia",
@@ -59318,6 +59400,20 @@
         "snap": {
           "class": "Warrior",
           "level": 54
+        }
+      },
+      "eu:muh-schu": {
+        "c": {
+          "name": "Muh",
+          "region": "eu",
+          "surname": "Schu"
+        },
+        "lines": [
+          "🛠️ **Erste Hilfe** auf 300"
+        ],
+        "snap": {
+          "class": "Druid",
+          "level": 57
         }
       }
     },
@@ -60039,6 +60135,7 @@
     "Demonic Sacrifice": "Dämonische Opferung",
     "Demonology": "Dämonologie",
     "Dense Weightstone": "Verdichteter Gewichtsstein",
+    "Depleted Eye of Influence": "Trübes Auge des Einflusses",
     "Depleted Ritual Band": "Ausgelaugter Ritualring",
     "Dervish Belt": "Derwischgürtel",
     "Dervish Boots": "Derwischstiefel",
@@ -60276,6 +60373,7 @@
     "Expose Prey": "Beute aufspüren",
     "Eye for an Eye": "Auge um Auge",
     "Eye of Flame": "Flammenauge",
+    "Eye of Influence": "Auge des Einflusses",
     "Eye of the Storm": "Auge des Sturms",
     "Eyepoker": "Augenschüreisen",
     "Ezra's Seal of Authenticity": "Ezras Echtheitssiegel",
@@ -61241,6 +61339,7 @@
     "Pale Moon Cloak": "Fahler Mondumhang",
     "Palestrider Gloves": "Bleichschreiter-Handschuhe",
     "Pandemic": "Pandemie",
+    "Panic Hands": "Panikhände",
     "Panther Armor": "Panther-Rüstung",
     "Panther Hunter Leggings": "Pantherjäger-Gamaschen",
     "Pardoc Grips": "Pardochandschutz",
@@ -62228,6 +62327,7 @@
     "War Torn Pants of the Tiger": "Gebrauchte Hose des Tigers",
     "War Torn Tunic of the Falcon": "Gebrauchte Tunika des Falken",
     "Warbear Harness": "Kriegsbärenharnisch",
+    "Warbear Woolies": "Kriegsbärenwollwäsche",
     "Warbringer's Gauntlets of the Wolf": "Kriegshetzerstulpen des Wolfs",
     "Ward of Zum'rah": "Zauberschutz von Zum'rah",
     "Ward of the Vale": "Schutzschild des Tales",
@@ -64342,7 +64442,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1797286636,
+  "saved_at": 1797287473,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
