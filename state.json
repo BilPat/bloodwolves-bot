@@ -45663,12 +45663,16 @@
       "achievements": {
         "61989": "Novice Hunter",
         "62000": "Novice Priest",
+        "62028": "Journeyman Tailor",
         "62031": "Novice Spelunker",
         "736": "Explore Mulgore",
+        "760": "Explore Alterac Mountains",
+        "761": "Explore Arathi Highlands",
         "769": "Explore Silverpine Forest",
-        "772": "Explore Hillsbrad Foothills"
+        "772": "Explore Hillsbrad Foothills",
+        "846": "Explore Thousand Needles"
       },
-      "avatar": "https://render.worldofwarcraft.com/forever-eu/character/84/13189716-avatar.jpg",
+      "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6937/84/13189716-avatar.jpg",
       "best_item": {
         "id": 5404,
         "ilvl": null,
@@ -45681,11 +45685,6 @@
           "boss": "Archmage Arugal",
           "count": 1,
           "instance": "Shadowfang Keep"
-        },
-        "15027": {
-          "boss": "Bazzalan",
-          "count": 1,
-          "instance": "Ragefire Chasm"
         },
         "15028": {
           "boss": "Mutanus the Devourer",
@@ -45753,8 +45752,8 @@
         }
       },
       "ilvl": 19,
-      "last_explored": "Hillsbrad Foothills",
-      "last_login": 1795738012000,
+      "last_explored": "Thousand Needles",
+      "last_login": 1797361250000,
       "level": 26,
       "level_at": {
         "19": 1794866470,
@@ -60205,6 +60204,24 @@
           "level": 23
         }
       },
+      "eu:rausmit-deviechers": {
+        "c": {
+          "name": "Rausmit",
+          "region": "eu",
+          "surname": "Deviechers"
+        },
+        "lines": [
+          "🎖️ [Erkundet Alteracgebirge](https://www.wowhead.com/forever/de/achievement=760)",
+          "🎖️ [Erkundet Arathihochland](https://www.wowhead.com/forever/de/achievement=761)",
+          "🎖️ [Erkundet Tausend Nadeln](https://www.wowhead.com/forever/de/achievement=846)",
+          "🎖️ [Journeyman Tailor](https://www.wowhead.com/forever/de/achievement=62028)",
+          "Neues Reittier: **[Blaues Skelettpferd](https://www.wowhead.com/forever/de/search?q=Blaues%20Skelettpferd)**"
+        ],
+        "snap": {
+          "class": "Hunter",
+          "level": 26
+        }
+      },
       "eu:zar-crass": {
         "c": {
           "name": "Zar",
@@ -63987,7 +64004,9 @@
       "mounts": {}
     },
     "eu:rausmit-deviechers": {
-      "mounts": {}
+      "mounts": {
+        "66": "Blue Skeletal Horse"
+      }
     },
     "eu:redbully-badbully": {
       "mounts": {}
@@ -65309,7 +65328,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1797361101,
+  "saved_at": 1797362169,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
