@@ -53132,6 +53132,7 @@
       "achievements": {
         "61997": "Novice Paladin",
         "61998": "Experienced Paladin",
+        "61999": "Master Paladin",
         "62015": "Journeyman Blacksmith",
         "62031": "Novice Spelunker",
         "62032": "Experienced Spelunker",
@@ -53139,6 +53140,7 @@
         "63684": "Explore Shen'dralas",
         "768": "Explore Tirisfal Glades",
         "773": "Explore The Hinterlands",
+        "774": "Explore Searing Gorge",
         "846": "Explore Thousand Needles",
         "854": "Explore Un'Goro Crater",
         "855": "Explore Moonglade"
@@ -53409,9 +53411,9 @@
         }
       },
       "ilvl": 37,
-      "last_explored": "Mount Hyjal",
-      "last_login": 1797369229000,
-      "level": 59,
+      "last_explored": "Searing Gorge",
+      "last_login": 1797377183000,
+      "level": 60,
       "level_at": {
         "35": 1794866470,
         "36": 1794909306,
@@ -53434,7 +53436,8 @@
         "56": 1796748216,
         "57": 1796853387,
         "58": 1797180960,
-        "59": 1797341626
+        "59": 1797341626,
+        "60": 1797377437
       },
       "professions": {
         "Blacksmithing": 212,
@@ -53714,6 +53717,14 @@
             "name": "Dry Pork Ribs"
           },
           {
+            "id": 11976,
+            "name": "Egg Nog"
+          },
+          {
+            "id": 11977,
+            "name": "Gingerbread Cookie"
+          },
+          {
             "id": 11997,
             "name": "Spider Sausage"
           },
@@ -53906,6 +53917,14 @@
           {
             "id": 52643,
             "name": "Lodestone"
+          },
+          {
+            "id": 58875,
+            "name": "Smelt Heavy Thorium"
+          },
+          {
+            "id": 59104,
+            "name": "Smelt Azerothium"
           }
         ]
       },
@@ -53932,7 +53951,7 @@
         },
         "Booty Bay": {
           "name": "Friendly",
-          "raw": 4267,
+          "raw": 4642,
           "tier": 4
         },
         "Cenarion Circle": {
@@ -53947,7 +53966,7 @@
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 10532,
+          "raw": 10657,
           "tier": 5
         },
         "Durotar Supply and Logistics": {
@@ -53962,7 +53981,7 @@
         },
         "Everlook": {
           "name": "Friendly",
-          "raw": 3612,
+          "raw": 3987,
           "tier": 4
         },
         "Frostwolf Clan": {
@@ -53972,7 +53991,7 @@
         },
         "Gadgetzan": {
           "name": "Friendly",
-          "raw": 3832,
+          "raw": 4207,
           "tier": 4
         },
         "Gelkis Clan Centaur": {
@@ -53987,17 +54006,17 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 11785,
+          "raw": 12097,
           "tier": 5
         },
         "Powderfuse": {
           "name": "Friendly",
-          "raw": 4600,
+          "raw": 4975,
           "tier": 4
         },
         "Ratchet": {
           "name": "Friendly",
-          "raw": 4012,
+          "raw": 4387,
           "tier": 4
         },
         "Thorium Brotherhood": {
@@ -54007,7 +54026,7 @@
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 9660,
+          "raw": 9897,
           "tier": 5
         },
         "Timbermaw Hold": {
@@ -54017,7 +54036,7 @@
         },
         "Undercity": {
           "name": "Revered",
-          "raw": 23720,
+          "raw": 23920,
           "tier": 6
         }
       },
@@ -54026,16 +54045,16 @@
         "critters": 158,
         "deaths": 89,
         "drinks": 77,
-        "flights": 193,
+        "flights": 198,
         "food": 131,
         "health_potions": 70,
         "hearths": 72,
-        "killing_blows": 5712,
+        "killing_blows": 5722,
         "mana_potions": 9,
-        "mobs": 13072,
-        "quests": 807
+        "mobs": 13082,
+        "quests": 825
       },
-      "xp": 105987
+      "xp": 0
     },
     "eu:voltas-stormseer": {
       "achievements": {
@@ -60825,11 +60844,13 @@
           "surname": "Impalar"
         },
         "lines": [
-          "🗝️ **[Schwarzfelstiefen](https://www.wowhead.com/forever/de/search?q=Schwarzfelstiefen)** zum ersten Mal abgeschlossen"
+          "🗝️ **[Schwarzfelstiefen](https://www.wowhead.com/forever/de/search?q=Schwarzfelstiefen)** zum ersten Mal abgeschlossen",
+          "🎖️ [Erkundet Sengende Schlucht](https://www.wowhead.com/forever/de/achievement=774)",
+          "🎖️ [Master Paladin](https://www.wowhead.com/forever/de/achievement=61999)"
         ],
         "snap": {
           "class": "Paladin",
-          "level": 59
+          "level": 60
         }
       }
     },
@@ -64141,7 +64162,8 @@
         "eu:baumora-axiom",
         "eu:sloth-pride",
         "eu:h%C3%A4uptling-blutmacht",
-        "eu:kellki-h%C3%B6llenhorst"
+        "eu:kellki-h%C3%B6llenhorst",
+        "eu:vlad-impalar"
       ]
     }
   },
@@ -65987,7 +66009,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1797376619,
+  "saved_at": 1797377439,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
