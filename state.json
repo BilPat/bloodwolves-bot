@@ -492,6 +492,14 @@
           "name": "Amberglow Talisman",
           "quality": "RARE"
         },
+        "11632": {
+          "name": "Earthslag Shoulders",
+          "quality": "RARE"
+        },
+        "11802": {
+          "name": "Lavacrest Leggings",
+          "quality": "RARE"
+        },
         "13026": {
           "name": "Heaven's Light",
           "quality": "RARE"
@@ -667,8 +675,8 @@
       },
       "ilvl": 29,
       "last_explored": "Tirisfal Glades",
-      "last_login": 1797289038000,
-      "level": 55,
+      "last_login": 1797373857000,
+      "level": 56,
       "level_at": {
         "26": 1794866470,
         "27": 1794957233,
@@ -697,12 +705,13 @@
         "52": 1796946978,
         "53": 1797036037,
         "54": 1797202610,
-        "55": 1797261600
+        "55": 1797261600,
+        "56": 1797374638
       },
       "professions": {
         "Blacksmithing": 200,
         "Cooking": 12,
-        "Mining": 277
+        "Mining": 281
       },
       "race": "Undead",
       "raids": {},
@@ -1117,7 +1126,7 @@
       "reputations": {
         "Argent Dawn": {
           "name": "Friendly",
-          "raw": 3768,
+          "raw": 3833,
           "tier": 4
         },
         "Bloodsail Buccaneers": {
@@ -1142,7 +1151,7 @@
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 11995,
+          "raw": 12022,
           "tier": 5
         },
         "Durotar Supply and Logistics": {
@@ -1167,7 +1176,7 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 13541,
+          "raw": 13568,
           "tier": 5
         },
         "Powderfuse": {
@@ -1182,31 +1191,31 @@
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 10102,
+          "raw": 10130,
           "tier": 5
         },
         "Undercity": {
           "name": "Revered",
-          "raw": 25071,
+          "raw": 25181,
           "tier": 6
         }
       },
       "spec": "Protection",
       "stats": {
         "critters": 192,
-        "deaths": 62,
-        "drinks": 250,
-        "flights": 156,
+        "deaths": 66,
+        "drinks": 253,
+        "flights": 157,
         "food": 17,
-        "health_potions": 28,
-        "hearths": 56,
+        "health_potions": 29,
+        "hearths": 58,
         "honorable_kills": 21,
-        "killing_blows": 5928,
-        "mana_potions": 14,
-        "mobs": 12658,
-        "quests": 669
+        "killing_blows": 6018,
+        "mana_potions": 16,
+        "mobs": 13109,
+        "quests": 675
       },
-      "xp": 138263
+      "xp": 42606
     },
     "eu:anna-graufuss": {
       "achievements": {
@@ -17249,17 +17258,22 @@
       },
       "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6855/20/196242708-avatar.jpg",
       "best_item": {
-        "id": 250620,
+        "id": 271205,
         "ilvl": null,
-        "name": "Gemmed Copper Boots",
+        "name": "Abomination Bones",
         "quality": "RARE",
-        "slot": "Feet"
+        "slot": "Chest"
       },
       "boss_kills": {
         "15027": {
           "boss": "Bazzalan",
-          "count": 1,
+          "count": 2,
           "instance": "Ragefire Chasm"
+        },
+        "63571": {
+          "boss": "Rath'mael",
+          "count": 3,
+          "instance": "Ruins of Lordaeron"
         }
       },
       "class": "Warrior",
@@ -17269,20 +17283,41 @@
         "250620": {
           "name": "Gemmed Copper Boots",
           "quality": "RARE"
+        },
+        "251533": {
+          "name": "Forsaken Greataxe",
+          "quality": "RARE"
+        },
+        "271205": {
+          "name": "Abomination Bones",
+          "quality": "RARE"
+        },
+        "271208": {
+          "name": "Grip of Fear",
+          "quality": "RARE"
+        },
+        "271209": {
+          "name": "Bonerust Leggings",
+          "quality": "RARE"
+        },
+        "271211": {
+          "name": "Vilewalkers",
+          "quality": "RARE"
         }
       },
       "ilvl": null,
       "last_explored": "Moonglade",
-      "last_login": 1797290980000,
-      "level": 15,
+      "last_login": 1797374455000,
+      "level": 18,
       "level_at": {
         "12": 1797218738,
-        "15": 1797290220
+        "15": 1797290220,
+        "18": 1797374638
       },
       "professions": {
-        "Blacksmithing": 53,
+        "Blacksmithing": 80,
         "Cooking": 6,
-        "First Aid": 76,
+        "First Aid": 84,
         "Fishing": 1,
         "Mining": 71
       },
@@ -17291,12 +17326,20 @@
       "recipes": {
         "Blacksmithing": [
           {
+            "id": 1984,
+            "name": "Big Bronze Knife"
+          },
+          {
             "id": 1798,
             "name": "Rough Weightstone"
           },
           {
             "id": 1800,
             "name": "Coarse Weightstone"
+          },
+          {
+            "id": 1849,
+            "name": "Heavy Copper Broadsword"
           },
           {
             "id": 1850,
@@ -17347,12 +17390,28 @@
             "name": "Copper Bracers"
           },
           {
+            "id": 1635,
+            "name": "Runed Copper Bracers"
+          },
+          {
             "id": 1636,
             "name": "Coarse Sharpening Stone"
           },
           {
             "id": 1637,
             "name": "Runed Copper Belt"
+          },
+          {
+            "id": 1638,
+            "name": "Runed Copper Breastplate"
+          },
+          {
+            "id": 1639,
+            "name": "Rough Bronze Leggings"
+          },
+          {
+            "id": 1640,
+            "name": "Rough Bronze Cuirass"
           },
           {
             "id": 1646,
@@ -17365,6 +17424,18 @@
           {
             "id": 1652,
             "name": "Copper Shortsword"
+          },
+          {
+            "id": 4389,
+            "name": "Rough Bronze Boots"
+          },
+          {
+            "id": 4390,
+            "name": "Silver Rod"
+          },
+          {
+            "id": 11183,
+            "name": "Silver Skeleton Key"
           },
           {
             "id": 4910,
@@ -17393,6 +17464,10 @@
           {
             "id": 54694,
             "name": "Glowing Copper Boots"
+          },
+          {
+            "id": 54703,
+            "name": "Acolyte's Chain Shirt"
           },
           {
             "id": 54212,
@@ -17427,12 +17502,20 @@
         ],
         "First Aid": [
           {
+            "id": 4417,
+            "name": "Anti-Venom"
+          },
+          {
             "id": 1838,
             "name": "Linen Bandage"
           },
           {
             "id": 1839,
             "name": "Heavy Linen Bandage"
+          },
+          {
+            "id": 1840,
+            "name": "Wool Bandage"
           },
           {
             "id": 52641,
@@ -17455,8 +17538,16 @@
         ],
         "Mining": [
           {
+            "id": 1848,
+            "name": "Smelt Tin"
+          },
+          {
             "id": 1570,
             "name": "Mining"
+          },
+          {
+            "id": 1600,
+            "name": "Smelt Bronze"
           },
           {
             "id": 3324,
@@ -17491,7 +17582,7 @@
         },
         "Undercity": {
           "name": "Honored",
-          "raw": 9072,
+          "raw": 9372,
           "tier": 5
         }
       },
@@ -17499,13 +17590,13 @@
       "stats": {
         "critters": 1,
         "food": 1,
-        "health_potions": 5,
-        "hearths": 3,
-        "killing_blows": 433,
-        "mobs": 579,
-        "quests": 76
+        "health_potions": 6,
+        "hearths": 5,
+        "killing_blows": 552,
+        "mobs": 1160,
+        "quests": 82
       },
-      "xp": 1825
+      "xp": 12184
     },
     "eu:finn-graufuss": {
       "achievements": {
@@ -55348,17 +55439,18 @@
       "gear": {},
       "ilvl": null,
       "last_explored": "Durotar",
-      "last_login": 1797286922000,
-      "level": 16,
+      "last_login": 1797374330000,
+      "level": 17,
       "level_at": {
         "15": 1796521367,
-        "16": 1797031784
+        "16": 1797031784,
+        "17": 1797374638
       },
       "professions": {
         "Cooking": 1,
         "Fishing": 1,
         "Leatherworking": 40,
-        "Skinning": 118
+        "Skinning": 124
       },
       "race": "Windshaper Skyborne",
       "raids": {},
@@ -55483,22 +55575,27 @@
       "reputations": {
         "Booty Bay": {
           "name": "Neutral",
-          "raw": 757,
+          "raw": 815,
           "tier": 3
         },
         "Darkspear Trolls": {
           "name": "Neutral",
-          "raw": 2875,
+          "raw": 2900,
+          "tier": 3
+        },
+        "Earthen Ring": {
+          "name": "Neutral",
+          "raw": 600,
           "tier": 3
         },
         "Everlook": {
           "name": "Neutral",
-          "raw": 757,
+          "raw": 815,
           "tier": 3
         },
         "Gadgetzan": {
           "name": "Neutral",
-          "raw": 757,
+          "raw": 815,
           "tier": 3
         },
         "Nightclaw Druids": {
@@ -55508,27 +55605,27 @@
         },
         "Orgrimmar": {
           "name": "Friendly",
-          "raw": 3400,
+          "raw": 3425,
           "tier": 4
         },
         "Powderfuse": {
           "name": "Neutral",
-          "raw": 757,
+          "raw": 815,
           "tier": 3
         },
         "Ratchet": {
           "name": "Neutral",
-          "raw": 1415,
+          "raw": 1530,
           "tier": 3
         },
         "Thunder Bluff": {
           "name": "Friendly",
-          "raw": 3500,
+          "raw": 3600,
           "tier": 4
         },
         "Undercity": {
           "name": "Neutral",
-          "raw": 825,
+          "raw": 850,
           "tier": 3
         },
         "Windshapers": {
@@ -55539,17 +55636,18 @@
       },
       "spec": "Marksmanship",
       "stats": {
+        "critters": 1,
         "deaths": 15,
         "drinks": 8,
         "flights": 3,
         "food": 21,
         "health_potions": 3,
-        "hearths": 6,
-        "killing_blows": 684,
-        "mobs": 737,
-        "quests": 121
+        "hearths": 7,
+        "killing_blows": 786,
+        "mobs": 834,
+        "quests": 123
       },
-      "xp": 14519
+      "xp": 4836
     },
     "eu:zar-crass": {
       "achievements": {
@@ -60612,6 +60710,20 @@
           "level": 43
         }
       },
+      "eu:f%C3%A9aral-seelentod": {
+        "c": {
+          "name": "Féaral",
+          "region": "eu",
+          "surname": "Seelentod"
+        },
+        "lines": [
+          "🛠️ **Schmiedekunst** auf 75"
+        ],
+        "snap": {
+          "class": "Warrior",
+          "level": 18
+        }
+      },
       "eu:ignatius-glattsteyn": {
         "c": {
           "name": "Ignatius",
@@ -60875,6 +60987,7 @@
     "Battered Leather Pants": "Ramponierte Lederhose",
     "Battered Viking Shield": "Ramponierter Wikingerschild",
     "Battering Hammer of the Owl": "Beulenhammer der Eule",
+    "Battle Chain Bracers": "Kampfkettenarmschienen",
     "Battle Knife of Nature Protection": "Kampfmesser des Naturschutzes",
     "Battle Knife of the Whale": "Kampfmesser des Wals",
     "Battle Spaulders": "Kampfschiftung",
@@ -61191,6 +61304,7 @@
     "Chanting Blade": "Singende Klinge",
     "Character": "Charakter",
     "Charged Gear of the Channeler": "Aufgeladenes Zahnrad des Kanalisierers",
+    "Charger's Boots": "Stürmerstiefel",
     "Charlga Razorflank": "Charlga Razorflank",
     "Charlga Razorflank kills (Razorfen Kraul)": "Siege über Charlga Razorflank (Kral von Razorfen)",
     "Charred Wand": "Verkohlter Zauberstab",
@@ -61513,6 +61627,7 @@
     "Earthen Silk Gloves": "Irdene Seidenhandschuhe",
     "Earthen Silk Hood": "Irdene Seidenkapuze",
     "Earthen Silk Slippers": "Irdene Seidenpantoffeln",
+    "Earthslag Shoulders": "Schultern der verbrannten Erde",
     "Ebon Vise": "Ebenholzvisor",
     "Eclipse": "Finsternis",
     "Edward's Knife": "Edwards Messer",
@@ -61960,6 +62075,7 @@
     "Grunt's Belt of Strength": "Grunzergürtel der Stärke",
     "Grunt's Belt of the Boar": "Grunzergürtel des Ebers",
     "Grunt's Bracers of the Gorilla": "Grunzerarmschienen des Gorillas",
+    "Grunt's Cape of the Bear": "Grunzercape des Bären",
     "Grunt's Handwraps of the Boar": "Grunzerhandlappen des Ebers",
     "Grunt's Legguards of Stamina": "Grunzerbeinschützer der Ausdauer",
     "Grunt's Legguards of the Owl": "Grunzerbeinschützer der Eule",
@@ -62274,6 +62390,7 @@
     "Jade Serpentblade": "Jadeschlangenklinge",
     "Jagged Arrow": "Gezackter Pfeil",
     "Jagged Dagger": "Gezackter Dolch",
+    "Jagged Knives of Shadow Protection": "Gezackte Messer des Schattenschutzes",
     "Jangdor's Handcrafted Boots": "Jangdors handgefertigte Stiefel",
     "Jangdor's Handcrafted Gloves": "Jangdors handgefertigte Handschuhe",
     "Jarkal's Enhancing Necklace": "Jarkals intensivierende Halskette",
@@ -62332,6 +62449,7 @@
     "Lard's Lunch Slicer": "Lards Brotzeitschneider",
     "Large Timber Wolf": "Großer Waldwolf",
     "Last Stand": "Letztes Gefecht",
+    "Lavacrest Leggings": "Lavakranzgamaschen",
     "Lavender Kodo": "Fliederfarbener Kodo",
     "Lavishly Jeweled Ring": "Reich mit Juwelen besetzter Ring",
     "Lead Band of the Boar": "Bleiband des Ebers",
@@ -62464,6 +62582,7 @@
     "Master's Cloak of the Prophet": "Meisterumhang des Propheten",
     "Materials produced from disenchanting": "Durch Entzaubern produzierte Materialien",
     "Maw of Min'loth": "Schlund von Min'loth",
+    "Meadow Ring of Power": "Wiesenring der Macht",
     "Meathook Slicer": "Fleischhakenschlitzer",
     "Medicine Staff of Magic": "Medizinstab der Magie",
     "Medium Armor Kit": "Mittleres Rüstungsset",
@@ -63785,6 +63904,7 @@
     "Woven Ivy Necklace": "Gewobene Efeuhalskette",
     "Wrack": "Zermürben",
     "Wrangler's Belt of the Monkey": "Zänkergürtel des Affen",
+    "Wrangler's Cloak of the Bear": "Zänkerumhang des Bären",
     "Wrangler's Cloak of the Tiger": "Zänkerumhang des Tigers",
     "Wrangler's Gloves of the Gorilla": "Zänkerhandschuhe des Gorillas",
     "Wrangler's Gloves of the Sorcerer": "Zänkerhandschuhe des Zauberers",
@@ -65813,7 +65933,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1797373909,
+  "saved_at": 1797374639,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
