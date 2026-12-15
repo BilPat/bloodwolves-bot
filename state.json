@@ -30982,18 +30982,19 @@
       },
       "ilvl": null,
       "last_explored": "Thousand Needles",
-      "last_login": 1797181321000,
-      "level": 51,
+      "last_login": 1797367791000,
+      "level": 52,
       "level_at": {
         "50": 1796768074,
-        "51": 1797043509
+        "51": 1797043509,
+        "52": 1797368204
       },
       "professions": {
         "Blacksmithing": 206,
         "Cooking": 5,
         "First Aid": 15,
         "Fishing": 1,
-        "Mining": 219
+        "Mining": 227
       },
       "race": "Orc",
       "raids": {},
@@ -31283,7 +31284,7 @@
         },
         "Booty Bay": {
           "name": "Friendly",
-          "raw": 4378,
+          "raw": 4613,
           "tier": 4
         },
         "Cenarion Circle": {
@@ -31293,7 +31294,7 @@
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 13781,
+          "raw": 14168,
           "tier": 5
         },
         "Durotar Supply and Logistics": {
@@ -31308,12 +31309,12 @@
         },
         "Everlook": {
           "name": "Friendly",
-          "raw": 4240,
+          "raw": 4475,
           "tier": 4
         },
         "Gadgetzan": {
           "name": "Friendly",
-          "raw": 5423,
+          "raw": 5793,
           "tier": 4
         },
         "Gelkis Clan Centaur": {
@@ -31328,17 +31329,17 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 15587,
+          "raw": 16537,
           "tier": 5
         },
         "Powderfuse": {
           "name": "Friendly",
-          "raw": 5315,
+          "raw": 5550,
           "tier": 4
         },
         "Ratchet": {
           "name": "Friendly",
-          "raw": 5536,
+          "raw": 5771,
           "tier": 4
         },
         "Thorium Brotherhood": {
@@ -31348,12 +31349,12 @@
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 10857,
+          "raw": 11095,
           "tier": 5
         },
         "Undercity": {
           "name": "Honored",
-          "raw": 9511,
+          "raw": 9748,
           "tier": 5
         }
       },
@@ -31362,17 +31363,17 @@
         "critters": 169,
         "deaths": 65,
         "drinks": 2,
-        "flights": 149,
-        "food": 143,
-        "health_potions": 87,
-        "hearths": 45,
+        "flights": 153,
+        "food": 146,
+        "health_potions": 89,
+        "hearths": 47,
         "honorable_kills": 1,
-        "killing_blows": 3311,
+        "killing_blows": 3396,
         "mana_potions": 3,
-        "mobs": 8330,
-        "quests": 524
+        "mobs": 8416,
+        "quests": 541
       },
-      "xp": 119299
+      "xp": 51641
     },
     "eu:krakmor-ci%C3%B3rdan": {
       "achievements": {
@@ -39268,7 +39269,7 @@
       },
       "ilvl": null,
       "last_explored": "Moonglade",
-      "last_login": 1797355973000,
+      "last_login": 1797367386000,
       "level": 54,
       "level_at": {
         "50": 1796768074,
@@ -39278,10 +39279,10 @@
         "54": 1797285447
       },
       "professions": {
-        "Blacksmithing": 185,
+        "Blacksmithing": 208,
         "Cooking": 5,
         "First Aid": 75,
-        "Mining": 264
+        "Mining": 265
       },
       "race": "Orc",
       "raids": {},
@@ -39326,6 +39327,10 @@
           {
             "id": 5306,
             "name": "Barbaric Iron Shoulders"
+          },
+          {
+            "id": 5316,
+            "name": "Heavy Mithril Gauntlet"
           },
           {
             "id": 1798,
@@ -39390,6 +39395,10 @@
           {
             "id": 1868,
             "name": "Heavy Grinding Stone"
+          },
+          {
+            "id": 5319,
+            "name": "Steel Plate Helm"
           },
           {
             "id": 6636,
@@ -39512,6 +39521,10 @@
             "name": "Barbaric Iron Breastplate"
           },
           {
+            "id": 5309,
+            "name": "Barbaric Iron Boots"
+          },
+          {
             "id": 5311,
             "name": "Steel Breastplate"
           },
@@ -39528,6 +39541,14 @@
             "name": "Solid Grinding Stone"
           },
           {
+            "id": 5315,
+            "name": "Heavy Mithril Shoulder"
+          },
+          {
+            "id": 5317,
+            "name": "Mithril Plate Pants"
+          },
+          {
             "id": 5338,
             "name": "Copper Claymore"
           },
@@ -39542,6 +39563,10 @@
           {
             "id": 5341,
             "name": "Bronze Battle Axe"
+          },
+          {
+            "id": 5342,
+            "name": "Heavy Mithril Axe"
           },
           {
             "id": 4206,
@@ -39582,6 +39607,10 @@
           {
             "id": 54750,
             "name": "Hard Gold Gauntlet"
+          },
+          {
+            "id": 54753,
+            "name": "Shining Mithril Pauldrons"
           },
           {
             "id": 54768,
@@ -39676,6 +39705,10 @@
           {
             "id": 5487,
             "name": "Mining"
+          },
+          {
+            "id": 8796,
+            "name": "Smelt Thorium"
           },
           {
             "id": 1599,
@@ -39779,9 +39812,9 @@
           "tier": 5
         },
         "Timbermaw Hold": {
-          "name": "Hostile",
-          "raw": -3195,
-          "tier": 1
+          "name": "Unfriendly",
+          "raw": -2870,
+          "tier": 2
         },
         "Undercity": {
           "name": "Honored",
@@ -39794,16 +39827,16 @@
         "critters": 147,
         "deaths": 56,
         "drinks": 1,
-        "flights": 216,
-        "food": 511,
-        "health_potions": 52,
+        "flights": 217,
+        "food": 515,
+        "health_potions": 53,
         "hearths": 52,
         "honorable_kills": 1,
-        "killing_blows": 5605,
-        "mobs": 9845,
-        "quests": 613
+        "killing_blows": 5627,
+        "mobs": 9867,
+        "quests": 617
       },
-      "xp": 13715
+      "xp": 42387
     },
     "eu:muh-schu": {
       "achievements": {
@@ -55786,8 +55819,8 @@
       },
       "ilvl": 27,
       "last_explored": "Thousand Needles",
-      "last_login": 1797247616000,
-      "level": 36,
+      "last_login": 1797367521000,
+      "level": 37,
       "level_at": {
         "21": 1794866470,
         "22": 1794918057,
@@ -55804,7 +55837,8 @@
         "33": 1795973155,
         "34": 1796126259,
         "35": 1796640095,
-        "36": 1797238681
+        "36": 1797238681,
+        "37": 1797368204
       },
       "professions": {
         "Alchemy": 70,
@@ -55891,7 +55925,7 @@
         },
         "Darkspear Trolls": {
           "name": "Friendly",
-          "raw": 6011,
+          "raw": 6161,
           "tier": 4
         },
         "Durotar Supply and Logistics": {
@@ -55926,7 +55960,7 @@
         },
         "Orgrimmar": {
           "name": "Friendly",
-          "raw": 6511,
+          "raw": 6736,
           "tier": 4
         },
         "Powderfuse": {
@@ -55941,12 +55975,12 @@
         },
         "Thunder Bluff": {
           "name": "Friendly",
-          "raw": 5536,
+          "raw": 5611,
           "tier": 4
         },
         "Undercity": {
           "name": "Honored",
-          "raw": 15373,
+          "raw": 15448,
           "tier": 5
         }
       },
@@ -55954,17 +55988,17 @@
       "stats": {
         "critters": 83,
         "deaths": 20,
-        "drinks": 1688,
+        "drinks": 1729,
         "flights": 37,
-        "food": 552,
-        "health_potions": 19,
-        "hearths": 41,
-        "killing_blows": 2458,
+        "food": 585,
+        "health_potions": 20,
+        "hearths": 42,
+        "killing_blows": 2531,
         "mana_potions": 26,
-        "mobs": 3987,
-        "quests": 260
+        "mobs": 4059,
+        "quests": 266
       },
-      "xp": 37264
+      "xp": 558
     },
     "us:aeri-moonglow": {
       "achievements": {
@@ -59981,7 +60015,22 @@
     ]
   },
   "daily_digest": {
-    "items": {},
+    "items": {
+      "eu:korgrim-h%C3%B6llenzorn": {
+        "c": {
+          "name": "Korgrim",
+          "region": "eu",
+          "surname": "Höllenzorn"
+        },
+        "lines": [
+          "🛠️ **Bergbau** auf 225"
+        ],
+        "snap": {
+          "class": "Warrior",
+          "level": 52
+        }
+      }
+    },
     "last": "2026-12-15"
   },
   "de_names": {
@@ -65094,7 +65143,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1797367475,
+  "saved_at": 1797368206,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
