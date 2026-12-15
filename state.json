@@ -32355,6 +32355,10 @@
           "name": "Worgpelt Leggings",
           "quality": "RARE"
         },
+        "274084": {
+          "name": "Quilboar Blaster",
+          "quality": "RARE"
+        },
         "277210": {
           "name": "Pyrewood Signet Ring",
           "quality": "RARE"
@@ -32394,7 +32398,7 @@
       },
       "ilvl": 14,
       "last_explored": "The Barrens",
-      "last_login": 1797336880000,
+      "last_login": 1797337857000,
       "level": 32,
       "level_at": {
         "23": 1794866470,
@@ -32631,12 +32635,12 @@
         },
         "Booty Bay": {
           "name": "Neutral",
-          "raw": 1768,
+          "raw": 1843,
           "tier": 3
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 10966,
+          "raw": 11041,
           "tier": 5
         },
         "Earthen Ring": {
@@ -32646,27 +32650,27 @@
         },
         "Everlook": {
           "name": "Neutral",
-          "raw": 1768,
+          "raw": 1843,
           "tier": 3
         },
         "Gadgetzan": {
           "name": "Neutral",
-          "raw": 1768,
+          "raw": 1843,
           "tier": 3
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 12603,
+          "raw": 12753,
           "tier": 5
         },
         "Powderfuse": {
           "name": "Neutral",
-          "raw": 1768,
+          "raw": 1843,
           "tier": 3
         },
         "Ratchet": {
           "name": "Friendly",
-          "raw": 3436,
+          "raw": 3586,
           "tier": 4
         },
         "Ravenholdt": {
@@ -32676,12 +32680,12 @@
         },
         "Thunder Bluff": {
           "name": "Friendly",
-          "raw": 6166,
+          "raw": 6391,
           "tier": 4
         },
         "Undercity": {
           "name": "Friendly",
-          "raw": 5465,
+          "raw": 5540,
           "tier": 4
         }
       },
@@ -32689,15 +32693,15 @@
       "stats": {
         "critters": 90,
         "deaths": 15,
-        "flights": 95,
+        "flights": 97,
         "food": 8,
         "health_potions": 17,
         "hearths": 32,
         "killing_blows": 2470,
         "mobs": 4738,
-        "quests": 208
+        "quests": 211
       },
-      "xp": 34697
+      "xp": 49947
     },
     "eu:kulia-kohmen": {
       "achievements": {
@@ -37597,6 +37601,7 @@
         "61502": "Novice Druid",
         "62000": "Novice Priest",
         "62006": "Novice Shaman",
+        "62012": "Journeyman Alchemist",
         "62018": "Journeyman Enchanter",
         "728": "Explore Durotar",
         "847": "Explore Stonetalon Mountains",
@@ -37604,31 +37609,37 @@
       },
       "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6855/64/14583104-avatar.jpg",
       "best_item": {
-        "id": 15488,
+        "id": 286977,
         "ilvl": null,
-        "name": "Bloodspattered Surcoat of Frost Protection",
-        "quality": "UNCOMMON",
-        "slot": "Chest"
+        "name": "Sword of the Fallen",
+        "quality": "RARE",
+        "slot": "Main Hand"
       },
       "boss_kills": {},
       "class": "Paladin",
       "dungeons": {},
       "first_seen": 1794866470,
-      "gear": {},
+      "gear": {
+        "286977": {
+          "name": "Sword of the Fallen",
+          "quality": "RARE"
+        }
+      },
       "ilvl": 6,
       "last_explored": "Moonglade",
-      "last_login": 1797212684000,
-      "level": 17,
+      "last_login": 1797338046000,
+      "level": 18,
       "level_at": {
         "15": 1794866470,
-        "17": 1795380922
+        "17": 1795380922,
+        "18": 1797339005
       },
       "professions": {
         "Cooking": 90,
-        "Engineering": 51,
-        "First Aid": 77,
+        "Engineering": 60,
+        "First Aid": 80,
         "Fishing": 102,
-        "Mining": 36
+        "Mining": 52
       },
       "race": "Undead",
       "raids": {},
@@ -37731,6 +37742,10 @@
         ],
         "First Aid": [
           {
+            "id": 4417,
+            "name": "Anti-Venom"
+          },
+          {
             "id": 1838,
             "name": "Linen Bandage"
           },
@@ -37805,16 +37820,17 @@
       },
       "spec": "Protection",
       "stats": {
+        "deaths": 1,
         "drinks": 1,
         "flights": 5,
-        "food": 6,
-        "health_potions": 11,
-        "hearths": 5,
-        "killing_blows": 589,
-        "mobs": 680,
+        "food": 7,
+        "health_potions": 19,
+        "hearths": 6,
+        "killing_blows": 651,
+        "mobs": 744,
         "quests": 111
       },
-      "xp": 3411
+      "xp": 1218
     },
     "eu:milly-silverwood": {
       "achievements": {
@@ -41524,7 +41540,7 @@
       },
       "ilvl": 15,
       "last_explored": "Stonetalon Mountains",
-      "last_login": 1797336395000,
+      "last_login": 1797337568000,
       "level": 45,
       "level_at": {
         "15": 1794866470,
@@ -44800,18 +44816,19 @@
       },
       "ilvl": null,
       "last_explored": "Silverpine Forest",
-      "last_login": 1797324897000,
-      "level": 38,
+      "last_login": 1797337779000,
+      "level": 39,
       "level_at": {
         "34": 1796649522,
         "35": 1796672319,
         "36": 1796752580,
         "37": 1797033345,
-        "38": 1797100600
+        "38": 1797100600,
+        "39": 1797339005
       },
       "professions": {
         "Blacksmithing": 167,
-        "Cooking": 98,
+        "Cooking": 114,
         "First Aid": 150,
         "Fishing": 28,
         "Mining": 214
@@ -45288,7 +45305,7 @@
         },
         "Darkspear Trolls": {
           "name": "Friendly",
-          "raw": 7767,
+          "raw": 7942,
           "tier": 4
         },
         "Durotar Supply and Logistics": {
@@ -45313,7 +45330,7 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 10583,
+          "raw": 10808,
           "tier": 5
         },
         "Powderfuse": {
@@ -45328,29 +45345,29 @@
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 15861,
+          "raw": 16111,
           "tier": 5
         },
         "Undercity": {
           "name": "Friendly",
-          "raw": 5673,
+          "raw": 5773,
           "tier": 4
         }
       },
       "spec": "Protection",
       "stats": {
         "critters": 50,
-        "deaths": 38,
+        "deaths": 39,
         "drinks": 1,
-        "flights": 86,
+        "flights": 88,
         "food": 100,
         "health_potions": 61,
-        "hearths": 38,
-        "killing_blows": 3910,
-        "mobs": 5594,
-        "quests": 338
+        "hearths": 39,
+        "killing_blows": 4010,
+        "mobs": 5692,
+        "quests": 346
       },
-      "xp": 56561
+      "xp": 1018
     },
     "eu:rausmit-deviechers": {
       "achievements": {
@@ -59751,6 +59768,22 @@
           "level": 60
         }
       },
+      "eu:mia-graufuss": {
+        "c": {
+          "name": "Mia",
+          "rank_name": "Gildenmitglied",
+          "region": "eu",
+          "surname": "Graufuss"
+        },
+        "lines": [
+          "🎖️ [Journeyman Alchemist](https://www.wowhead.com/forever/de/achievement=62012)",
+          "🔵 Erstes blaues Item: **[Schwert der Gefallenen](https://www.wowhead.com/forever/de/item=286977)** (Main Hand)"
+        ],
+        "snap": {
+          "class": "Paladin",
+          "level": 18
+        }
+      },
       "eu:mosho-mosho": {
         "c": {
           "name": "Mosho",
@@ -64853,7 +64886,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1797337597,
+  "saved_at": 1797339007,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
