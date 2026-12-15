@@ -6627,6 +6627,11 @@
           "count": 2,
           "instance": "City of Dalaran"
         },
+        "63575": {
+          "boss": "Blazeroar",
+          "count": 1,
+          "instance": "Alcaz Prison"
+        },
         "63589": {
           "boss": "Lyn the Ignored",
           "count": 2,
@@ -6741,7 +6746,7 @@
       },
       "ilvl": null,
       "last_explored": "Durotar",
-      "last_login": 1797343165000,
+      "last_login": 1797351275000,
       "level": 49,
       "level_at": {
         "21": 1795806742,
@@ -6776,7 +6781,7 @@
         "Cooking": 278,
         "Enchanting": 225,
         "First Aid": 230,
-        "Herbalism": 283
+        "Herbalism": 286
       },
       "race": "Orc",
       "raids": {},
@@ -7208,7 +7213,7 @@
         },
         "Booty Bay": {
           "name": "Friendly",
-          "raw": 5198,
+          "raw": 5523,
           "tier": 4
         },
         "Cenarion Circle": {
@@ -7228,7 +7233,7 @@
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 12512,
+          "raw": 12562,
           "tier": 5
         },
         "Earthen Ring": {
@@ -7238,27 +7243,27 @@
         },
         "Everlook": {
           "name": "Friendly",
-          "raw": 4518,
+          "raw": 4843,
           "tier": 4
         },
         "Gadgetzan": {
           "name": "Friendly",
-          "raw": 5808,
+          "raw": 6233,
           "tier": 4
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 16596,
+          "raw": 16646,
           "tier": 5
         },
         "Powderfuse": {
           "name": "Friendly",
-          "raw": 5458,
+          "raw": 5783,
           "tier": 4
         },
         "Ratchet": {
           "name": "Friendly",
-          "raw": 5726,
+          "raw": 6051,
           "tier": 4
         },
         "The Defilers": {
@@ -7268,12 +7273,12 @@
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 9992,
+          "raw": 10192,
           "tier": 5
         },
         "Undercity": {
           "name": "Friendly",
-          "raw": 7367,
+          "raw": 7417,
           "tier": 4
         },
         "Warsong Outriders": {
@@ -7285,19 +7290,19 @@
       "spec": "Beast Mastery",
       "stats": {
         "critters": 101,
-        "deaths": 74,
-        "drinks": 636,
-        "flights": 80,
-        "food": 365,
+        "deaths": 75,
+        "drinks": 647,
+        "flights": 84,
+        "food": 372,
         "health_potions": 38,
-        "hearths": 32,
+        "hearths": 34,
         "honorable_kills": 546,
-        "killing_blows": 5409,
+        "killing_blows": 5448,
         "mana_potions": 26,
-        "mobs": 8626,
-        "quests": 446
+        "mobs": 8735,
+        "quests": 454
       },
-      "xp": 51713
+      "xp": 102008
     },
     "eu:blck-jck": {
       "achievements": {
@@ -51101,7 +51106,7 @@
       },
       "ilvl": null,
       "last_explored": "Swamp of Sorrows",
-      "last_login": 1797341077000,
+      "last_login": 1797351464000,
       "level": 55,
       "level_at": {
         "50": 1796663720,
@@ -51611,7 +51616,7 @@
       "reputations": {
         "Argent Dawn": {
           "name": "Neutral",
-          "raw": 1235,
+          "raw": 1260,
           "tier": 3
         },
         "Bloodsail Buccaneers": {
@@ -51634,6 +51639,11 @@
           "raw": 150,
           "tier": 3
         },
+        "Darkspear Raiders": {
+          "name": "Neutral",
+          "raw": 0,
+          "tier": 3
+        },
         "Darkspear Trolls": {
           "name": "Honored",
           "raw": 16018,
@@ -51653,6 +51663,11 @@
           "name": "Friendly",
           "raw": 7509,
           "tier": 4
+        },
+        "Frostwolf Clan": {
+          "name": "Neutral",
+          "raw": 0,
+          "tier": 3
         },
         "Gadgetzan": {
           "name": "Friendly",
@@ -51684,6 +51699,11 @@
           "raw": 9828,
           "tier": 5
         },
+        "The Defilers": {
+          "name": "Neutral",
+          "raw": 0,
+          "tier": 3
+        },
         "Thunder Bluff": {
           "name": "Honored",
           "raw": 12485,
@@ -51698,23 +51718,29 @@
           "name": "Friendly",
           "raw": 7793,
           "tier": 4
+        },
+        "Warsong Outriders": {
+          "name": "Neutral",
+          "raw": 255,
+          "tier": 3
         }
       },
       "spec": "Beast Mastery",
       "stats": {
         "critters": 26,
-        "deaths": 89,
+        "deaths": 98,
         "drinks": 400,
-        "flights": 340,
-        "food": 349,
+        "flights": 341,
+        "food": 350,
         "health_potions": 65,
         "hearths": 44,
-        "killing_blows": 8468,
+        "honorable_kills": 64,
+        "killing_blows": 8490,
         "mana_potions": 17,
-        "mobs": 9660,
-        "quests": 659
+        "mobs": 9677,
+        "quests": 660
       },
-      "xp": 25385
+      "xp": 38357
     },
     "eu:viego-heigari": {
       "achievements": {
@@ -59691,6 +59717,20 @@
           "level": 36
         }
       },
+      "eu:beast-eye": {
+        "c": {
+          "name": "Beast",
+          "region": "eu",
+          "surname": "Eye"
+        },
+        "lines": [
+          "⚔️ Erster Kill: **[Blazeroar](https://www.wowhead.com/forever/de/search?q=Blazeroar)** (Alcaz Prison)"
+        ],
+        "snap": {
+          "class": "Hunter",
+          "level": 49
+        }
+      },
       "eu:doc-samedi": {
         "c": {
           "name": "Doc",
@@ -64971,7 +65011,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1797350180,
+  "saved_at": 1797351738,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
