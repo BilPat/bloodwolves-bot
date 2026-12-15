@@ -12015,6 +12015,7 @@
         "62006": "Novice Shaman",
         "62021": "Journeyman Engineer",
         "62024": "Journeyman Leatherworker",
+        "62028": "Journeyman Tailor",
         "62031": "Novice Spelunker",
         "728": "Explore Durotar",
         "750": "Explore The Barrens",
@@ -12179,7 +12180,7 @@
       },
       "ilvl": null,
       "last_explored": "Thousand Needles",
-      "last_login": 1797353940000,
+      "last_login": 1797377443000,
       "level": 35,
       "level_at": {
         "23": 1796381696,
@@ -12200,8 +12201,8 @@
         "Cooking": 183,
         "First Aid": 127,
         "Fishing": 175,
-        "Leatherworking": 147,
-        "Skinning": 226
+        "Leatherworking": 149,
+        "Skinning": 227
       },
       "race": "Troll",
       "raids": {},
@@ -12660,7 +12661,7 @@
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 12962,
+          "raw": 13062,
           "tier": 5
         },
         "Durotar Supply and Logistics": {
@@ -12685,7 +12686,7 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 15282,
+          "raw": 15382,
           "tier": 5
         },
         "Powderfuse": {
@@ -12700,12 +12701,12 @@
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 11265,
+          "raw": 11552,
           "tier": 5
         },
         "Undercity": {
           "name": "Honored",
-          "raw": 9816,
+          "raw": 10028,
           "tier": 5
         }
       },
@@ -12714,15 +12715,15 @@
         "critters": 67,
         "deaths": 17,
         "drinks": 8,
-        "flights": 127,
-        "food": 48,
+        "flights": 132,
+        "food": 50,
         "health_potions": 1,
         "hearths": 29,
-        "killing_blows": 2610,
-        "mobs": 4539,
-        "quests": 346
+        "killing_blows": 2645,
+        "mobs": 4720,
+        "quests": 351
       },
-      "xp": 5090
+      "xp": 41945
     },
     "eu:dokhan-eisenfaust": {
       "achievements": {
@@ -60765,6 +60766,20 @@
           "level": 50
         }
       },
+      "eu:doc-samedi": {
+        "c": {
+          "name": "Doc",
+          "region": "eu",
+          "surname": "Samedi"
+        },
+        "lines": [
+          "🎖️ [Journeyman Tailor](https://www.wowhead.com/forever/de/achievement=62028)"
+        ],
+        "snap": {
+          "class": "Shaman",
+          "level": 35
+        }
+      },
       "eu:f%C3%A9aral-seelentod": {
         "c": {
           "name": "Féaral",
@@ -66009,7 +66024,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1797377439,
+  "saved_at": 1797378166,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
