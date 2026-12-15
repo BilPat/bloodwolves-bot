@@ -11949,6 +11949,7 @@
         "780": "Explore Redridge Mountains",
         "802": "Explore Westfall",
         "841": "Explore Wetlands",
+        "846": "Explore Thousand Needles",
         "855": "Explore Moonglade"
       },
       "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6841/117/139542133-avatar.jpg",
@@ -12088,9 +12089,9 @@
         }
       },
       "ilvl": null,
-      "last_explored": "The Barrens",
-      "last_login": 1797068074000,
-      "level": 33,
+      "last_explored": "Thousand Needles",
+      "last_login": 1797322391000,
+      "level": 34,
       "level_at": {
         "23": 1796381696,
         "24": 1796420463,
@@ -12102,14 +12103,15 @@
         "30": 1796801736,
         "31": 1796841215,
         "32": 1796859773,
-        "33": 1796924703
+        "33": 1796924703,
+        "34": 1797323110
       },
       "professions": {
         "Cooking": 183,
         "First Aid": 127,
         "Fishing": 175,
         "Leatherworking": 147,
-        "Skinning": 222
+        "Skinning": 225
       },
       "race": "Troll",
       "raids": {},
@@ -12563,7 +12565,7 @@
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 12650,
+          "raw": 12787,
           "tier": 5
         },
         "Durotar Supply and Logistics": {
@@ -12588,7 +12590,7 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 14970,
+          "raw": 15107,
           "tier": 5
         },
         "Powderfuse": {
@@ -12603,29 +12605,29 @@
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 10277,
+          "raw": 10827,
           "tier": 5
         },
         "Undercity": {
           "name": "Honored",
-          "raw": 9241,
+          "raw": 9378,
           "tier": 5
         }
       },
       "spec": "Enhancement",
       "stats": {
         "critters": 67,
-        "deaths": 16,
+        "deaths": 17,
         "drinks": 6,
-        "flights": 119,
+        "flights": 121,
         "food": 45,
         "health_potions": 1,
         "hearths": 28,
-        "killing_blows": 2494,
-        "mobs": 4270,
-        "quests": 324
+        "killing_blows": 2519,
+        "mobs": 4325,
+        "quests": 333
       },
-      "xp": 36827
+      "xp": 1632
     },
     "eu:dokhan-eisenfaust": {
       "achievements": {
@@ -13997,7 +13999,8 @@
         "62030": "Artisan Tailor",
         "728": "Explore Durotar",
         "768": "Explore Tirisfal Glades",
-        "772": "Explore Hillsbrad Foothills"
+        "772": "Explore Hillsbrad Foothills",
+        "773": "Explore The Hinterlands"
       },
       "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6947/228/14176740-avatar.jpg",
       "best_item": {
@@ -14109,8 +14112,8 @@
         }
       },
       "ilvl": 25,
-      "last_explored": "Durotar",
-      "last_login": 1797316903000,
+      "last_explored": "The Hinterlands",
+      "last_login": 1797321724000,
       "level": 40,
       "level_at": {
         "22": 1794866470,
@@ -15101,7 +15104,7 @@
         },
         "Booty Bay": {
           "name": "Friendly",
-          "raw": 3190,
+          "raw": 3240,
           "tier": 4
         },
         "Darkspear Trolls": {
@@ -15111,7 +15114,7 @@
         },
         "Durotar Supply and Logistics": {
           "name": "Honored",
-          "raw": 9925,
+          "raw": 10150,
           "tier": 5
         },
         "Earthen Ring": {
@@ -15121,12 +15124,12 @@
         },
         "Everlook": {
           "name": "Neutral",
-          "raw": 2745,
+          "raw": 2795,
           "tier": 3
         },
         "Gadgetzan": {
           "name": "Neutral",
-          "raw": 2745,
+          "raw": 2795,
           "tier": 3
         },
         "Orgrimmar": {
@@ -15136,12 +15139,12 @@
         },
         "Powderfuse": {
           "name": "Friendly",
-          "raw": 3397,
+          "raw": 3497,
           "tier": 4
         },
         "Ratchet": {
           "name": "Friendly",
-          "raw": 4292,
+          "raw": 4342,
           "tier": 4
         },
         "Thunder Bluff": {
@@ -15158,18 +15161,18 @@
       "spec": "Holy",
       "stats": {
         "critters": 39,
-        "deaths": 192,
-        "drinks": 282,
-        "flights": 262,
-        "food": 351,
+        "deaths": 202,
+        "drinks": 283,
+        "flights": 263,
+        "food": 352,
         "health_potions": 16,
-        "hearths": 166,
-        "killing_blows": 2480,
+        "hearths": 167,
+        "killing_blows": 2486,
         "mana_potions": 74,
-        "mobs": 5350,
-        "quests": 391
+        "mobs": 5351,
+        "quests": 394
       },
-      "xp": 29369
+      "xp": 42628
     },
     "eu:efrye-frostmage": {
       "achievements": {
@@ -59557,6 +59560,21 @@
   },
   "daily_digest": {
     "items": {
+      "eu:doc-samedi": {
+        "c": {
+          "name": "Doc",
+          "region": "eu",
+          "surname": "Samedi"
+        },
+        "lines": [
+          "🛠️ **Kürschnerei** auf 225",
+          "🎖️ [Erkundet Tausend Nadeln](https://www.wowhead.com/forever/de/achievement=846)"
+        ],
+        "snap": {
+          "class": "Shaman",
+          "level": 34
+        }
+      },
       "eu:efrye-frostheal": {
         "c": {
           "name": "Efrye",
@@ -59565,7 +59583,8 @@
           "surname": "Frostheal"
         },
         "lines": [
-          "Neues Reittier: **[Blaues Skelettpferd](https://www.wowhead.com/forever/de/search?q=Blaues%20Skelettpferd)**"
+          "Neues Reittier: **[Blaues Skelettpferd](https://www.wowhead.com/forever/de/search?q=Blaues%20Skelettpferd)**",
+          "🎖️ [Erkundet Hinterland](https://www.wowhead.com/forever/de/achievement=773)"
         ],
         "snap": {
           "class": "Priest",
@@ -62858,16 +62877,7 @@
       },
       "raid": {}
     },
-    "firsts_pending": {
-      "boss|Onyxia (Onyxia's Lair)": {
-        "keys": [
-          "eu:kulia-kohmen"
-        ],
-        "kind": "boss",
-        "since": 1797284572,
-        "what": "Onyxia (Onyxia's Lair)"
-      }
-    },
+    "firsts_pending": {},
     "firsts_reposted": [],
     "milestone_order": {
       "20": [
@@ -64767,7 +64777,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1797321364,
+  "saved_at": 1797323112,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
