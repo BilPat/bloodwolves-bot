@@ -1213,6 +1213,7 @@
         "61502": "Novice Druid",
         "62000": "Novice Priest",
         "62006": "Novice Shaman",
+        "62012": "Journeyman Alchemist",
         "62018": "Journeyman Enchanter",
         "728": "Explore Durotar",
         "847": "Explore Stonetalon Mountains",
@@ -1252,7 +1253,7 @@
       },
       "ilvl": 20,
       "last_explored": "Moonglade",
-      "last_login": 1797212616000,
+      "last_login": 1797342664000,
       "level": 29,
       "level_at": {
         "24": 1795289063,
@@ -1831,13 +1832,13 @@
         "flights": 43,
         "food": 1,
         "health_potions": 24,
-        "hearths": 16,
-        "killing_blows": 1660,
+        "hearths": 17,
+        "killing_blows": 1661,
         "mana_potions": 6,
-        "mobs": 2945,
-        "quests": 261
+        "mobs": 2946,
+        "quests": 262
       },
-      "xp": 24418
+      "xp": 27276
     },
     "eu:archibald-white": {
       "achievements": {
@@ -6716,7 +6717,7 @@
       },
       "ilvl": null,
       "last_explored": "Durotar",
-      "last_login": 1797282063000,
+      "last_login": 1797343165000,
       "level": 49,
       "level_at": {
         "21": 1795806742,
@@ -6816,6 +6817,14 @@
           {
             "id": 3927,
             "name": "Scorpid Surprise"
+          },
+          {
+            "id": 11976,
+            "name": "Egg Nog"
+          },
+          {
+            "id": 11977,
+            "name": "Gingerbread Cookie"
           },
           {
             "id": 11997,
@@ -7257,7 +7266,7 @@
         "flights": 80,
         "food": 365,
         "health_potions": 38,
-        "hearths": 31,
+        "hearths": 32,
         "honorable_kills": 546,
         "killing_blows": 5409,
         "mana_potions": 26,
@@ -29280,7 +29289,7 @@
       },
       "ilvl": 35,
       "last_explored": "Durotar",
-      "last_login": 1797245524000,
+      "last_login": 1797343269000,
       "level": 42,
       "level_at": {
         "25": 1794866470,
@@ -42235,7 +42244,7 @@
       },
       "ilvl": 9,
       "last_explored": null,
-      "last_login": 1797184792000,
+      "last_login": 1797343567000,
       "level": 23,
       "level_at": {
         "18": 1794866470,
@@ -42250,7 +42259,7 @@
         "First Aid": 50,
         "Fishing": 53,
         "Herbalism": 21,
-        "Skinning": 149
+        "Skinning": 158
       },
       "race": "Windshaper Skyborne",
       "raids": {},
@@ -42331,7 +42340,7 @@
         },
         "Darkspear Trolls": {
           "name": "Friendly",
-          "raw": 3426,
+          "raw": 3488,
           "tier": 4
         },
         "Earthen Ring": {
@@ -42356,7 +42365,7 @@
         },
         "Orgrimmar": {
           "name": "Friendly",
-          "raw": 5076,
+          "raw": 5138,
           "tier": 4
         },
         "Powderfuse": {
@@ -42371,12 +42380,12 @@
         },
         "Thunder Bluff": {
           "name": "Friendly",
-          "raw": 5336,
+          "raw": 5586,
           "tier": 4
         },
         "Undercity": {
           "name": "Neutral",
-          "raw": 2020,
+          "raw": 2082,
           "tier": 3
         },
         "Windshapers": {
@@ -42394,11 +42403,11 @@
         "food": 19,
         "health_potions": 12,
         "hearths": 24,
-        "killing_blows": 1264,
-        "mobs": 1311,
-        "quests": 169
+        "killing_blows": 1328,
+        "mobs": 1417,
+        "quests": 171
       },
-      "xp": 10573
+      "xp": 24213
     },
     "eu:pantherra-wolf": {
       "achievements": {
@@ -59623,6 +59632,21 @@
   },
   "daily_digest": {
     "items": {
+      "eu:anna-graufuss": {
+        "c": {
+          "name": "Anna",
+          "rank_name": "Gildenmitglied",
+          "region": "eu",
+          "surname": "Graufuss"
+        },
+        "lines": [
+          "🎖️ [Journeyman Alchemist](https://www.wowhead.com/forever/de/achievement=62012)"
+        ],
+        "snap": {
+          "class": "Priest",
+          "level": 29
+        }
+      },
       "eu:at-ze": {
         "c": {
           "name": "At",
@@ -59832,6 +59856,20 @@
         "snap": {
           "class": "Hunter",
           "level": 60
+        }
+      },
+      "eu:pandora-snow": {
+        "c": {
+          "name": "Pandora",
+          "region": "eu",
+          "surname": "Snow"
+        },
+        "lines": [
+          "🛠️ **Kürschnerei** auf 150"
+        ],
+        "snap": {
+          "class": "Hunter",
+          "level": 23
         }
       },
       "eu:zar-crass": {
@@ -60050,6 +60088,7 @@
     "Battered Leather Pants": "Ramponierte Lederhose",
     "Battered Viking Shield": "Ramponierter Wikingerschild",
     "Battering Hammer of the Owl": "Beulenhammer der Eule",
+    "Battle Knife of Nature Protection": "Kampfmesser des Naturschutzes",
     "Battle Knife of the Whale": "Kampfmesser des Wals",
     "Battle Spaulders": "Kampfschiftung",
     "Battleforge Boots of the Falcon": "Schlachtschmiedestiefel des Falken",
@@ -63967,7 +64006,7 @@
       {
         "class": null,
         "guild": true,
-        "level": 54,
+        "level": 55,
         "name": "Upsi",
         "rank": 5,
         "region": "eu",
@@ -64084,7 +64123,7 @@
       {
         "class": null,
         "guild": true,
-        "level": 58,
+        "level": 59,
         "name": "Vlad",
         "rank": 5,
         "region": "eu",
@@ -64300,7 +64339,7 @@
       {
         "class": null,
         "guild": true,
-        "level": 58,
+        "level": 59,
         "name": "Muh",
         "rank": 6,
         "region": "eu",
@@ -64318,7 +64357,7 @@
       {
         "class": null,
         "guild": true,
-        "level": 17,
+        "level": 18,
         "name": "Mia",
         "rank": 2,
         "region": "eu",
@@ -64444,7 +64483,7 @@
       {
         "class": null,
         "guild": true,
-        "level": 39,
+        "level": 40,
         "name": "Christopher",
         "rank": 5,
         "region": "eu",
@@ -64471,7 +64510,7 @@
       {
         "class": null,
         "guild": true,
-        "level": 31,
+        "level": 32,
         "name": "Kreuzaua",
         "rank": 5,
         "region": "eu",
@@ -64498,7 +64537,7 @@
       {
         "class": null,
         "guild": true,
-        "level": 38,
+        "level": 39,
         "name": "Rammsie",
         "rank": 5,
         "region": "eu",
@@ -64896,7 +64935,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1797342376,
+  "saved_at": 1797344373,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
