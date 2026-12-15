@@ -53359,7 +53359,7 @@
         },
         "15030": {
           "boss": "Darkmaster Gandling",
-          "count": 1,
+          "count": 2,
           "instance": "Scholomance"
         },
         "15031": {
@@ -53446,6 +53446,10 @@
           "name": "Voone's Vice Grips",
           "quality": "RARE"
         },
+        "16673": {
+          "name": "Cord of Elements",
+          "quality": "RARE"
+        },
         "17744": {
           "name": "Heart of Noxxion",
           "quality": "RARE"
@@ -53458,8 +53462,16 @@
           "name": "Skyfury Helm",
           "quality": "EPIC"
         },
+        "227017": {
+          "name": "Bands of The Five Thunders",
+          "quality": "RARE"
+        },
         "252459": {
           "name": "Prowler's Leather Belt",
+          "quality": "RARE"
+        },
+        "272432": {
+          "name": "Totem of the Maelstrom",
           "quality": "RARE"
         },
         "276403": {
@@ -53473,7 +53485,7 @@
       },
       "ilvl": null,
       "last_explored": "Mount Hyjal",
-      "last_login": 1797237491000,
+      "last_login": 1797365696000,
       "level": 60,
       "level_at": {
         "60": 1797161288
@@ -53886,7 +53898,7 @@
       "reputations": {
         "Argent Dawn": {
           "name": "Friendly",
-          "raw": 6098,
+          "raw": 7368,
           "tier": 4
         },
         "Barkskin Burrow": {
@@ -53982,17 +53994,17 @@
       },
       "spec": "Enhancement",
       "stats": {
-        "critters": 149,
+        "critters": 162,
         "deaths": 31,
-        "drinks": 614,
-        "flights": 235,
-        "food": 329,
+        "drinks": 620,
+        "flights": 242,
+        "food": 331,
         "health_potions": 57,
         "hearths": 34,
-        "killing_blows": 7579,
+        "killing_blows": 7661,
         "mana_potions": 13,
-        "mobs": 12601,
-        "quests": 858
+        "mobs": 12826,
+        "quests": 863
       },
       "xp": 0
     },
@@ -59965,312 +59977,8 @@
     ]
   },
   "daily_digest": {
-    "items": {
-      "eu:anna-graufuss": {
-        "c": {
-          "name": "Anna",
-          "rank_name": "Gildenmitglied",
-          "region": "eu",
-          "surname": "Graufuss"
-        },
-        "lines": [
-          "🎖️ [Journeyman Alchemist](https://www.wowhead.com/forever/de/achievement=62012)"
-        ],
-        "snap": {
-          "class": "Priest",
-          "level": 29
-        }
-      },
-      "eu:at-ze": {
-        "c": {
-          "name": "At",
-          "region": "eu",
-          "surname": "Ze"
-        },
-        "lines": [
-          "🛠️ **Angeln** auf 75"
-        ],
-        "snap": {
-          "class": "Mage",
-          "level": 36
-        }
-      },
-      "eu:beast-eye": {
-        "c": {
-          "name": "Beast",
-          "region": "eu",
-          "surname": "Eye"
-        },
-        "lines": [
-          "⚔️ Erster Kill: **[Blazeroar](https://www.wowhead.com/forever/de/search?q=Blazeroar)** (Alcaz Prison)"
-        ],
-        "snap": {
-          "class": "Hunter",
-          "level": 49
-        }
-      },
-      "eu:christopher-kuhlumbus": {
-        "c": {
-          "name": "Christopher",
-          "region": "eu",
-          "surname": "Kuhlumbus"
-        },
-        "lines": [
-          "🛠️ **Erste Hilfe** auf 225"
-        ],
-        "snap": {
-          "class": "Shaman",
-          "level": 41
-        }
-      },
-      "eu:doc-samedi": {
-        "c": {
-          "name": "Doc",
-          "region": "eu",
-          "surname": "Samedi"
-        },
-        "lines": [
-          "🛠️ **Kürschnerei** auf 225",
-          "🎖️ [Erkundet Tausend Nadeln](https://www.wowhead.com/forever/de/achievement=846)",
-          "⚔️ Erster Kill: **[Lyn der Ignorierte](https://www.wowhead.com/forever/de/search?q=Lyn%20der%20Ignorierte)** (City of Dalaran)",
-          "⚔️ Erster Kill: **[den Schemen des Erzmagiers](https://www.wowhead.com/forever/de/search?q=den%20Schemen%20des%20Erzmagiers)** (City of Dalaran)"
-        ],
-        "snap": {
-          "class": "Shaman",
-          "level": 35
-        }
-      },
-      "eu:efrye-frostheal": {
-        "c": {
-          "name": "Efrye",
-          "rank_name": "Gildenmitglied",
-          "region": "eu",
-          "surname": "Frostheal"
-        },
-        "lines": [
-          "Neues Reittier: **[Blaues Skelettpferd](https://www.wowhead.com/forever/de/search?q=Blaues%20Skelettpferd)**",
-          "🎖️ [Erkundet Hinterland](https://www.wowhead.com/forever/de/achievement=773)"
-        ],
-        "snap": {
-          "class": "Priest",
-          "level": 40
-        }
-      },
-      "eu:efrye-frostmage": {
-        "c": {
-          "name": "Efrye",
-          "rank_name": "Gildenmitglied",
-          "region": "eu",
-          "surname": "Frostmage"
-        },
-        "lines": [
-          "🎖️ [Journeyman Engineer](https://www.wowhead.com/forever/de/achievement=62021)",
-          "Neues Reittier: **[Blaues Skelettpferd](https://www.wowhead.com/forever/de/search?q=Blaues%20Skelettpferd)**"
-        ],
-        "snap": {
-          "class": "Mage",
-          "level": 16
-        }
-      },
-      "eu:f%C3%A9aral-seelentod": {
-        "c": {
-          "name": "Féaral",
-          "region": "eu",
-          "surname": "Seelentod"
-        },
-        "lines": [
-          "🛠️ **Erste Hilfe** auf 75",
-          "🤝 **Wohlwollend** bei Unterstadt",
-          "🔵 Erstes blaues Item: **[Edelsteinbesetzte Kupferstiefel](https://www.wowhead.com/forever/de/item=250620)** (Feet)"
-        ],
-        "snap": {
-          "class": "Warrior",
-          "level": 15
-        }
-      },
-      "eu:gertruda-heckmeck": {
-        "c": {
-          "name": "Gertruda",
-          "region": "eu",
-          "surname": "Heckmeck"
-        },
-        "lines": [
-          "🗝️ **[Maraudon](https://www.wowhead.com/forever/de/search?q=Maraudon)** zum ersten Mal abgeschlossen"
-        ],
-        "snap": {
-          "class": "Mage",
-          "level": 51
-        }
-      },
-      "eu:gnom-brecher": {
-        "c": {
-          "name": "Gnom",
-          "region": "eu",
-          "surname": "Brecher"
-        },
-        "lines": [
-          "⚔️ Erster Kill: **[den Schemen des Erzmagiers](https://www.wowhead.com/forever/de/search?q=den%20Schemen%20des%20Erzmagiers)** (City of Dalaran)"
-        ],
-        "snap": {
-          "class": "Paladin",
-          "level": 35
-        }
-      },
-      "eu:kellki-h%C3%B6llenhorst": {
-        "c": {
-          "name": "Kellki",
-          "region": "eu",
-          "surname": "Höllenhorst"
-        },
-        "lines": [
-          "🎖️ [Erkundet Mount Hyjal](https://www.wowhead.com/forever/de/achievement=62356)"
-        ],
-        "snap": {
-          "class": "Warlock",
-          "level": 59
-        }
-      },
-      "eu:kreuzaua-scoops": {
-        "c": {
-          "name": "Kreuzaua",
-          "region": "eu",
-          "surname": "Scoops"
-        },
-        "lines": [
-          "🛠️ **Kochkunst** auf 150",
-          "⚔️ Erster Kill: **[Lyn der Ignorierte](https://www.wowhead.com/forever/de/search?q=Lyn%20der%20Ignorierte)** (City of Dalaran)",
-          "⚔️ Erster Kill: **[den Schemen des Erzmagiers](https://www.wowhead.com/forever/de/search?q=den%20Schemen%20des%20Erzmagiers)** (City of Dalaran)",
-          "🗝️ **[Gnomeregan](https://www.wowhead.com/forever/de/search?q=Gnomeregan)** zum ersten Mal abgeschlossen",
-          "🗝️ **[Kral von Razorfen](https://www.wowhead.com/forever/de/search?q=Kral%20von%20Razorfen)** zum ersten Mal abgeschlossen",
-          "🎖️ [Erkundet Brachland](https://www.wowhead.com/forever/de/achievement=750)"
-        ],
-        "snap": {
-          "class": "Rogue",
-          "level": 32
-        }
-      },
-      "eu:kulia-kohmen": {
-        "c": {
-          "name": "Kulia",
-          "region": "eu",
-          "surname": "Kohmen"
-        },
-        "lines": [
-          "🎖️ [Conqueror of the Lair](https://www.wowhead.com/forever/de/achievement=684)"
-        ],
-        "snap": {
-          "class": "Druid",
-          "level": 60
-        }
-      },
-      "eu:mia-graufuss": {
-        "c": {
-          "name": "Mia",
-          "rank_name": "Gildenmitglied",
-          "region": "eu",
-          "surname": "Graufuss"
-        },
-        "lines": [
-          "🎖️ [Journeyman Alchemist](https://www.wowhead.com/forever/de/achievement=62012)",
-          "🔵 Erstes blaues Item: **[Schwert der Gefallenen](https://www.wowhead.com/forever/de/item=286977)** (Main Hand)"
-        ],
-        "snap": {
-          "class": "Paladin",
-          "level": 18
-        }
-      },
-      "eu:mosho-mosho": {
-        "c": {
-          "name": "Mosho",
-          "region": "eu",
-          "surname": "Mosho"
-        },
-        "lines": [
-          "🗝️ **[Maraudon](https://www.wowhead.com/forever/de/search?q=Maraudon)** zum ersten Mal abgeschlossen",
-          "🎖️ [Erkundet Mondlichtung](https://www.wowhead.com/forever/de/achievement=855)"
-        ],
-        "snap": {
-          "class": "Warrior",
-          "level": 54
-        }
-      },
-      "eu:muh-schu": {
-        "c": {
-          "name": "Muh",
-          "region": "eu",
-          "surname": "Schu"
-        },
-        "lines": [
-          "🛠️ **Erste Hilfe** auf 300",
-          "🤝 **Respektvoll** bei Donnerfels"
-        ],
-        "snap": {
-          "class": "Druid",
-          "level": 58
-        }
-      },
-      "eu:ny-vo": {
-        "c": {
-          "name": "Ny",
-          "region": "eu",
-          "surname": "Vo"
-        },
-        "lines": [
-          "🟣 Neu angelegt: **[Stulpen der Tierherrschaft](https://www.wowhead.com/forever/de/item=226883)** (Hands)"
-        ],
-        "snap": {
-          "class": "Hunter",
-          "level": 60
-        }
-      },
-      "eu:pandora-snow": {
-        "c": {
-          "name": "Pandora",
-          "region": "eu",
-          "surname": "Snow"
-        },
-        "lines": [
-          "🛠️ **Kürschnerei** auf 150"
-        ],
-        "snap": {
-          "class": "Hunter",
-          "level": 23
-        }
-      },
-      "eu:rausmit-deviechers": {
-        "c": {
-          "name": "Rausmit",
-          "region": "eu",
-          "surname": "Deviechers"
-        },
-        "lines": [
-          "🎖️ [Erkundet Alteracgebirge](https://www.wowhead.com/forever/de/achievement=760)",
-          "🎖️ [Erkundet Arathihochland](https://www.wowhead.com/forever/de/achievement=761)",
-          "🎖️ [Erkundet Tausend Nadeln](https://www.wowhead.com/forever/de/achievement=846)",
-          "🎖️ [Journeyman Tailor](https://www.wowhead.com/forever/de/achievement=62028)",
-          "Neues Reittier: **[Blaues Skelettpferd](https://www.wowhead.com/forever/de/search?q=Blaues%20Skelettpferd)**"
-        ],
-        "snap": {
-          "class": "Hunter",
-          "level": 26
-        }
-      },
-      "eu:zar-crass": {
-        "c": {
-          "name": "Zar",
-          "region": "eu",
-          "surname": "Crass"
-        },
-        "lines": [
-          "🗝️ **[Hügel von Razorfen](https://www.wowhead.com/forever/de/search?q=H%C3%BCgel%20von%20Razorfen)** zum ersten Mal abgeschlossen"
-        ],
-        "snap": {
-          "class": "Warrior",
-          "level": 42
-        }
-      }
-    },
-    "last": "2026-12-14"
+    "items": {},
+    "last": "2026-12-15"
   },
   "de_names": {
     "Abomination Bones": "Monstrositätenknochen",
@@ -60444,6 +60152,7 @@
     "Bandit Pants of Stamina": "Banditen-Hose der Ausdauer",
     "Bandit Pants of the Monkey": "Banditen-Hose des Affen",
     "Bands of Serra'kis": "Bänder von Serra'kis",
+    "Bands of The Five Thunders": "Bänder der fünf Donner",
     "Bandsaw Wristbands": "Bandsägen-Gelenkbänder",
     "Bane": "Dunkle Macht",
     "Barbaric Bracers": "Barbarische Armschienen",
@@ -60542,6 +60251,7 @@
     "Bigger Rock on Bigger Stick": "Größerer Stein auf größerem Stock",
     "Bigger Rock to the Face": "Größerer Stein ins Gesicht",
     "Binding Girdle": "Bindegurt",
+    "Bindings of Elements": "Bindungen der Elemente",
     "Binds when equipped": "Wird beim Anlegen gebunden",
     "Binds when picked up": "Wird beim Aufheben gebunden",
     "Birchwood Maul of Magic": "Birkenholzschlägel der Magie",
@@ -60642,7 +60352,9 @@
     "Bonus Armor": "Bonusrüstung",
     "Booming Voice": "Donnernde Stimme",
     "Boots of Avoidance": "Stiefel der Vermeidung",
+    "Boots of Elements": "Stiefel der Elemente",
     "Boots of Heroism": "Stiefel des Heldentums",
+    "Boots of The Five Thunders": "Stiefel der fünf Donner",
     "Boots of Valor": "Stiefel der Ehre",
     "Boots of the Enchanter": "Stiefel des Verzauberers",
     "Boss Kills": "Boss-Kills",
@@ -60792,6 +60504,7 @@
     "Chelonian Cuffs": "Chelonische Manschetten",
     "Chest": "Brust",
     "Chest of Heroism": "Brust des Heldentums",
+    "Chest of The Five Thunders": "Brust der fünf Donner",
     "Chief Brigadier Boots": "Oberbrigadierstiefel",
     "Chief Brigadier Coif": "Oberbrigadierhelmkappe",
     "Chief Brigadier Leggings": "Oberbrigadiergamaschen",
@@ -60826,6 +60539,7 @@
     "Cobalt Legguards": "Kobaltblaue Beinschützer",
     "Cobalt Ring of the Monkey": "Kobaltring des Affen",
     "Cobrahn's Grasp": "Kobrahns Griff",
+    "Coif of Elements": "Helmkappe der Elemente",
     "Cold Basilisk Eye": "Kaltes Basiliskenauge",
     "Cold Blood": "Kaltblütigkeit",
     "Cold Eye": "Kaltauge",
@@ -60864,6 +60578,7 @@
     "Copper Chain Pants": "Kupferne Kettenhose",
     "Copper Mace": "Kupferstreitkolben",
     "Coral Band of the Boar": "Korallenband des Ebers",
+    "Cord of Elements": "Kordel der Elemente",
     "Corpsefeeder's Shedding": "Abgestoßene Haut des Leichenfressers",
     "Corpsemaker": "Leichenmacher",
     "Corruption": "Verderbnis",
@@ -61430,6 +61145,7 @@
     "Gargoyle Leggings": "Gargoylegamaschen",
     "Garrison Cuffs": "Garnisons-Manschetten",
     "Gauntlets of Divinity": "Stulpen der Offenbarung",
+    "Gauntlets of Elements": "Stulpen der Elemente",
     "Gauntlets of Valor": "Stulpen der Ehre",
     "Gaze Dreamer Pants": "Gazeträumer-Hose",
     "Gear": "Ausrüstung",
@@ -61457,6 +61173,7 @@
     "Glorious Bindings of the Gorilla": "Glorreiche Bindungen des Gorillas",
     "Gloves of Brawn": "Handschuhe der Muskelkraft",
     "Gloves of Heroism": "Handschuhe des Heldentums",
+    "Gloves of The Five Thunders": "Handschuhe der fünf Donner",
     "Gloves of the Atal'ai Prophet": "Prophetenhandschuhe der Atal'ai",
     "Gloves of the Fang": "Handschuhe des Giftzahns",
     "Gloves of the Moon": "Handschuhe des Mondes",
@@ -61641,6 +61358,7 @@
     "Held In Off-hand": "In Schildhand geführt",
     "Hellslayer Battle Axe": "Streitaxt des Höllenschlächters",
     "Helm of Heroism": "Helm des Heldentums",
+    "Helm of The Five Thunders": "Helm der fünf Donner",
     "Helm of Valor": "Helm der Ehre",
     "Helm of the Mountain": "Helm des Berges",
     "Hematite Link of Strength": "Hämatitverbindung der Stärke",
@@ -61880,6 +61598,7 @@
     "Khan's Belt": "Khans Gürtel",
     "Killing Blows": "Todesstöße",
     "Kills": "Siege",
+    "Kilt of Elements": "Kilt der Elemente",
     "King Gordok": "König Gordok",
     "King Gordok kills (Dire Maul)": "Siege über König Gordok (Düsterbruch)",
     "Knife-Polishing Rag": "Messerpoliertuch",
@@ -61930,6 +61649,7 @@
     "Legplates of Valor": "Beinplatten der Ehre",
     "Legs": "Beine",
     "Legs of Heroism": "Beine des Heldentums",
+    "Legs of The Five Thunders": "Beine der fünf Donner",
     "Lesser Magic Wand": "Geringer Magiezauberstab",
     "Lesser Mystic Wand": "Geringer Mystikerzauberstab",
     "Lesser Spellfire Robes": "Roben des geringen Zauberfeuers",
@@ -61948,6 +61668,7 @@
     "Light Shot": "Leichtes Geschoss",
     "Lightheel Boots": "Leichtfußstiefel",
     "Lightning Bolt": "Blitzschlag",
+    "Lightning Bolt Can Activate Maelstrom Weapon": "'Blitzschlag' kann 'Waffe des Mahlstroms' aktivieren",
     "Lightning Mastery": "Blitzbeherrschung",
     "Lightning Overload": "Blitzschlag-Überladung",
     "Lightning Reflexes": "Blitzartige Reflexe",
@@ -62243,6 +61964,7 @@
     "Pathfinder Cloak of Healing": "Pfadfinderumhang der Heilung",
     "Pathfinding": "Orientierung",
     "Patterned Bronze Bracers": "Gemusterte bronzene Armschienen",
+    "Pauldrons of Elements": "Schulterstücke der Elemente",
     "Peacekeeper Wand": "Stab des Friedensbewahrers",
     "Peacekeeper's Legguards": "Beinschützer des Friedensbewahrers",
     "Peacekeeper's Mail": "Panzer des Friedensbewahrers",
@@ -62737,6 +62459,7 @@
     "Shoulderplates of Scaleslaying": "Schulterplatten des Geschupptenschlachtens",
     "Shoulders": "Schultern",
     "Shoulders of Heroism": "Schultern des Heldentums",
+    "Shoulders of The Five Thunders": "Schultern der fünf Donner",
     "Shredder Operating Gloves": "Schredderbedienungshandschuhe",
     "Shredding Attacks": "Schreddernde Angriffe",
     "Signet of the Zhevra": "Siegel der Zhevras",
@@ -62983,7 +62706,9 @@
     "The Chief's Enforcer": "Der Vollstrecker des Häuptlings",
     "The Defilers": "Die Entweihten",
     "The Desert Rose": "Die Wüstenrose",
+    "The Elements": "Die Elemente",
     "The Emperor's New Cape": "Des Kaisers neuer Umhang",
+    "The Five Thunders": "Die fünf Donner",
     "The Hammer of Grace": "Der Hammer der Anmut",
     "The League of Arathor": "Der Bund von Arathor",
     "The Rockpounder": "Der Felstrommler",
@@ -63054,6 +62779,7 @@
     "Total times LOL'd": "Anzahl /LOLs",
     "Total waves": "Anzahl /winken",
     "Totem of Charged Flames": "Totem der Geladenen Flammen",
+    "Totem of the Maelstrom": "Totem des Mahlstroms",
     "Totemic Clan Ring": "Totemikerklanring",
     "Totemic Focus": "Totemfokus",
     "Totemic Leather Armor": "Totemikerlederrüstung",
@@ -63157,6 +62883,7 @@
     "Venomstrike": "Giftschlag",
     "Verdant Keeper's Aim": "Ziel des tiefgrünen Bewahrers",
     "Verek's Loyal Wraps": "Vereks treue Wickel",
+    "Vest of Elements": "Weste der Elemente",
     "Vestments of the Devout": "Gewänder des Gläubigen",
     "Veteran Adventurer's Belt": "Gürtel des erfahrenen Abenteurers",
     "Veteran Adventurer's Boots": "Stiefel des erfahrenen Abenteurers",
@@ -63211,6 +62938,7 @@
     "Wailing Caverns": "Höhlen des Wehklagens",
     "Waist": "Taille",
     "Waist of Heroism": "Hüfte des Heldentums",
+    "Waist of The Five Thunders": "Hüfte der fünf Donner",
     "Wand": "Zauberstab",
     "Wand Specialization": "Zauberstab-Spezialisierung",
     "Wand of Decay": "Zauberstab des Verfalls",
@@ -65361,7 +65089,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1797364539,
+  "saved_at": 1797365883,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
