@@ -2298,6 +2298,7 @@
         "61997": "Novice Paladin",
         "62000": "Novice Priest",
         "62015": "Journeyman Blacksmith",
+        "62354": "Explore Riverglades",
         "761": "Explore Arathi Highlands",
         "769": "Explore Silverpine Forest",
         "776": "Explore Elwynn Forest",
@@ -2402,9 +2403,9 @@
         }
       },
       "ilvl": 22,
-      "last_explored": "Arathi Highlands",
-      "last_login": 1797354031000,
-      "level": 42,
+      "last_explored": "Riverglades",
+      "last_login": 1797370811000,
+      "level": 43,
       "level_at": {
         "23": 1795383606,
         "25": 1795394361,
@@ -2421,14 +2422,15 @@
         "39": 1796752580,
         "40": 1796864849,
         "41": 1797093099,
-        "42": 1797210670
+        "42": 1797210670,
+        "43": 1797370943
       },
       "professions": {
         "Blacksmithing": 200,
         "Cooking": 5,
         "First Aid": 120,
         "Fishing": 1,
-        "Mining": 219
+        "Mining": 225
       },
       "race": "Undead",
       "raids": {},
@@ -2809,6 +2811,10 @@
             "name": "Roasted Boar Meat"
           },
           {
+            "id": 11977,
+            "name": "Gingerbread Cookie"
+          },
+          {
             "id": 4353,
             "name": "Brilliant Smallfish"
           },
@@ -2925,12 +2931,12 @@
         },
         "Bolder'ok Clan": {
           "name": "Neutral",
-          "raw": 1841,
+          "raw": 2211,
           "tier": 3
         },
         "Booty Bay": {
           "name": "Friendly",
-          "raw": 3079,
+          "raw": 3479,
           "tier": 4
         },
         "Darkspear Trolls": {
@@ -2950,12 +2956,12 @@
         },
         "Everlook": {
           "name": "Neutral",
-          "raw": 2292,
+          "raw": 2692,
           "tier": 3
         },
         "Gadgetzan": {
           "name": "Neutral",
-          "raw": 2292,
+          "raw": 2692,
           "tier": 3
         },
         "Orgrimmar": {
@@ -2964,14 +2970,14 @@
           "tier": 5
         },
         "Powderfuse": {
-          "name": "Neutral",
-          "raw": 2777,
-          "tier": 3
+          "name": "Friendly",
+          "raw": 3577,
+          "tier": 4
         },
         "Ratchet": {
-          "name": "Neutral",
-          "raw": 2811,
-          "tier": 3
+          "name": "Friendly",
+          "raw": 3211,
+          "tier": 4
         },
         "Thunder Bluff": {
           "name": "Friendly",
@@ -2987,18 +2993,18 @@
       "spec": "Retribution",
       "stats": {
         "critters": 30,
-        "deaths": 26,
-        "drinks": 109,
-        "flights": 97,
-        "food": 37,
-        "health_potions": 73,
-        "hearths": 48,
-        "killing_blows": 4091,
-        "mana_potions": 17,
-        "mobs": 4714,
-        "quests": 429
+        "deaths": 27,
+        "drinks": 118,
+        "flights": 98,
+        "food": 43,
+        "health_potions": 77,
+        "hearths": 49,
+        "killing_blows": 4168,
+        "mana_potions": 18,
+        "mobs": 4791,
+        "quests": 448
       },
-      "xp": 23417
+      "xp": 1913
     },
     "eu:aru-tai": {
       "achievements": {
@@ -60055,6 +60061,21 @@
   },
   "daily_digest": {
     "items": {
+      "eu:aristides-soulreaper": {
+        "c": {
+          "name": "Aristides",
+          "region": "eu",
+          "surname": "Soulreaper"
+        },
+        "lines": [
+          "🛠️ **Bergbau** auf 225",
+          "🎖️ [Erkundet Riverglades](https://www.wowhead.com/forever/de/achievement=62354)"
+        ],
+        "snap": {
+          "class": "Paladin",
+          "level": 43
+        }
+      },
       "eu:korgrim-h%C3%B6llenzorn": {
         "c": {
           "name": "Korgrim",
@@ -65199,7 +65220,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1797370233,
+  "saved_at": 1797370945,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
