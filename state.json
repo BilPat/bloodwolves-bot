@@ -23895,6 +23895,10 @@
           "name": "Raptorclaw Greaves",
           "quality": "RARE"
         },
+        "274227": {
+          "name": "Premier Scaled Gauntlets",
+          "quality": "RARE"
+        },
         "274231": {
           "name": "Premier Scaled Headguard",
           "quality": "RARE"
@@ -23922,7 +23926,7 @@
       },
       "ilvl": null,
       "last_explored": "Tirisfal Glades",
-      "last_login": 1797279640000,
+      "last_login": 1797370030000,
       "level": 58,
       "level_at": {
         "52": 1796577188,
@@ -23938,7 +23942,7 @@
         "Cooking": 221,
         "First Aid": 300,
         "Fishing": 202,
-        "Mining": 291
+        "Mining": 295
       },
       "race": "Undead",
       "raids": {},
@@ -24331,6 +24335,10 @@
           {
             "id": 52643,
             "name": "Lodestone"
+          },
+          {
+            "id": 59104,
+            "name": "Smelt Azerothium"
           }
         ]
       },
@@ -24352,7 +24360,7 @@
         },
         "Booty Bay": {
           "name": "Friendly",
-          "raw": 7101,
+          "raw": 7226,
           "tier": 4
         },
         "Cenarion Circle": {
@@ -24372,7 +24380,7 @@
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 12021,
+          "raw": 12046,
           "tier": 5
         },
         "Durotar Supply and Logistics": {
@@ -24387,7 +24395,7 @@
         },
         "Everlook": {
           "name": "Friendly",
-          "raw": 5873,
+          "raw": 6073,
           "tier": 4
         },
         "Frostwolf Clan": {
@@ -24397,22 +24405,22 @@
         },
         "Gadgetzan": {
           "name": "Friendly",
-          "raw": 6600,
+          "raw": 6725,
           "tier": 4
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 17231,
+          "raw": 17256,
           "tier": 5
         },
         "Powderfuse": {
           "name": "Friendly",
-          "raw": 6645,
+          "raw": 6770,
           "tier": 4
         },
         "Ratchet": {
           "name": "Friendly",
-          "raw": 6317,
+          "raw": 6492,
           "tier": 4
         },
         "The Defilers": {
@@ -24427,41 +24435,41 @@
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 11290,
+          "raw": 11390,
           "tier": 5
         },
         "Timbermaw Hold": {
           "name": "Hostile",
-          "raw": -3120,
+          "raw": -3085,
           "tier": 1
         },
         "Undercity": {
           "name": "Revered",
-          "raw": 26188,
+          "raw": 26213,
           "tier": 6
         },
         "Warsong Outriders": {
           "name": "Neutral",
-          "raw": 1215,
+          "raw": 1425,
           "tier": 3
         }
       },
       "spec": "Retribution",
       "stats": {
         "critters": 58,
-        "deaths": 173,
-        "drinks": 251,
-        "flights": 217,
+        "deaths": 185,
+        "drinks": 252,
+        "flights": 226,
         "food": 163,
-        "health_potions": 78,
-        "hearths": 53,
-        "honorable_kills": 1072,
-        "killing_blows": 6869,
+        "health_potions": 79,
+        "hearths": 54,
+        "honorable_kills": 1205,
+        "killing_blows": 6918,
         "mana_potions": 37,
-        "mobs": 11999,
-        "quests": 782
+        "mobs": 12042,
+        "quests": 795
       },
-      "xp": 17601
+      "xp": 76845
     },
     "eu:howard-wolowitzard": {
       "achievements": {
@@ -37911,20 +37919,21 @@
       },
       "ilvl": 6,
       "last_explored": "Moonglade",
-      "last_login": 1797355540000,
-      "level": 20,
+      "last_login": 1797369581000,
+      "level": 21,
       "level_at": {
         "15": 1794866470,
         "17": 1795380922,
         "18": 1797339005,
-        "20": 1797355077
+        "20": 1797355077,
+        "21": 1797370231
       },
       "professions": {
         "Cooking": 90,
         "Engineering": 60,
         "First Aid": 123,
         "Fishing": 102,
-        "Mining": 53
+        "Mining": 57
       },
       "race": "Undead",
       "raids": {},
@@ -38102,24 +38111,49 @@
           "raw": 1050,
           "tier": 3
         },
-        "Darkspear Trolls": {
+        "Booty Bay": {
           "name": "Neutral",
-          "raw": 2985,
+          "raw": 600,
+          "tier": 3
+        },
+        "Darkspear Trolls": {
+          "name": "Friendly",
+          "raw": 3503,
+          "tier": 4
+        },
+        "Everlook": {
+          "name": "Neutral",
+          "raw": 600,
+          "tier": 3
+        },
+        "Gadgetzan": {
+          "name": "Neutral",
+          "raw": 600,
           "tier": 3
         },
         "Orgrimmar": {
+          "name": "Friendly",
+          "raw": 4085,
+          "tier": 4
+        },
+        "Powderfuse": {
           "name": "Neutral",
-          "raw": 2985,
+          "raw": 600,
+          "tier": 3
+        },
+        "Ratchet": {
+          "name": "Neutral",
+          "raw": 700,
           "tier": 3
         },
         "Thunder Bluff": {
           "name": "Neutral",
-          "raw": 1485,
+          "raw": 1910,
           "tier": 3
         },
         "Undercity": {
           "name": "Honored",
-          "raw": 12875,
+          "raw": 13712,
           "tier": 5
         }
       },
@@ -38127,15 +38161,15 @@
       "stats": {
         "deaths": 3,
         "drinks": 6,
-        "flights": 11,
+        "flights": 14,
         "food": 14,
         "health_potions": 29,
-        "hearths": 7,
-        "killing_blows": 833,
-        "mobs": 1028,
-        "quests": 128
+        "hearths": 8,
+        "killing_blows": 1015,
+        "mobs": 1222,
+        "quests": 146
       },
-      "xp": 1059
+      "xp": 3077
     },
     "eu:milly-silverwood": {
       "achievements": {
@@ -62232,6 +62266,7 @@
     "Renegotiated Ring": "Nachverhandelter Ring",
     "Repairman's Cape": "Schlossercape",
     "Repentance": "Buße",
+    "Repentance Duration Increase": "Erhöhte Dauer von Buße",
     "Replenish Mana II": "Mana auffüllen II",
     "Replica Crescent Necklace": "Nachbildung einer Mondsichelhalskette",
     "Reputation": "Ruf",
@@ -65164,7 +65199,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1797369440,
+  "saved_at": 1797370233,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
