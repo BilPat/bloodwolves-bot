@@ -29829,11 +29829,6 @@
           "count": 1,
           "instance": "Scarlet Monastery"
         },
-        "15027": {
-          "boss": "Bazzalan",
-          "count": 1,
-          "instance": "Ragefire Chasm"
-        },
         "15028": {
           "boss": "Mutanus the Devourer",
           "count": 2,
@@ -29885,6 +29880,10 @@
           "name": "Band of Crimson Light",
           "quality": "RARE"
         },
+        "275043": {
+          "name": "Bloodmaster's Ring",
+          "quality": "RARE"
+        },
         "279843": {
           "name": "Enchanted Sandals",
           "quality": "RARE"
@@ -29924,7 +29923,7 @@
       },
       "ilvl": 28,
       "last_explored": "The Barrens",
-      "last_login": 1796853716000,
+      "last_login": 1797293868000,
       "level": 42,
       "level_at": {
         "27": 1794866470,
@@ -30210,13 +30209,13 @@
           "tier": 0
         },
         "Bolder'ok Clan": {
-          "name": "Neutral",
-          "raw": 1241,
-          "tier": 3
+          "name": "Friendly",
+          "raw": 3261,
+          "tier": 4
         },
         "Booty Bay": {
           "name": "Friendly",
-          "raw": 3192,
+          "raw": 3222,
           "tier": 4
         },
         "Darkspear Trolls": {
@@ -30236,12 +30235,12 @@
         },
         "Everlook": {
           "name": "Neutral",
-          "raw": 2785,
+          "raw": 2815,
           "tier": 3
         },
         "Gadgetzan": {
           "name": "Neutral",
-          "raw": 2797,
+          "raw": 2827,
           "tier": 3
         },
         "Gelkis Clan Centaur": {
@@ -30260,13 +30259,13 @@
           "tier": 5
         },
         "Powderfuse": {
-          "name": "Neutral",
-          "raw": 2940,
-          "tier": 3
+          "name": "Friendly",
+          "raw": 3000,
+          "tier": 4
         },
         "Ratchet": {
           "name": "Friendly",
-          "raw": 4895,
+          "raw": 4925,
           "tier": 4
         },
         "Thunder Bluff": {
@@ -30283,18 +30282,18 @@
       "spec": "Arcane",
       "stats": {
         "critters": 37,
-        "deaths": 26,
-        "drinks": 1202,
+        "deaths": 28,
+        "drinks": 1240,
         "flights": 98,
-        "food": 587,
+        "food": 619,
         "health_potions": 14,
-        "hearths": 47,
-        "killing_blows": 3269,
+        "hearths": 49,
+        "killing_blows": 3323,
         "mana_potions": 11,
-        "mobs": 6100,
-        "quests": 356
+        "mobs": 6196,
+        "quests": 368
       },
-      "xp": 252
+      "xp": 62470
     },
     "eu:klebrige-finger": {
       "achievements": {
@@ -54486,6 +54485,11 @@
           "count": 2,
           "instance": "Razorfen Kraul"
         },
+        "6141": {
+          "boss": "Amnennar the Coldbringer",
+          "count": 1,
+          "instance": "Razorfen Downs"
+        },
         "63571": {
           "boss": "Rath'mael",
           "count": 1,
@@ -54527,10 +54531,11 @@
       },
       "ilvl": null,
       "last_explored": "Thousand Needles",
-      "last_login": 1797274666000,
-      "level": 41,
+      "last_login": 1797293046000,
+      "level": 42,
       "level_at": {
-        "41": 1797286633
+        "41": 1797286633,
+        "42": 1797295359
       },
       "professions": {
         "Blacksmithing": 132,
@@ -54884,12 +54889,12 @@
         },
         "Booty Bay": {
           "name": "Friendly",
-          "raw": 3994,
+          "raw": 4034,
           "tier": 4
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 11465,
+          "raw": 11502,
           "tier": 5
         },
         "Durotar Supply and Logistics": {
@@ -54904,12 +54909,12 @@
         },
         "Everlook": {
           "name": "Friendly",
-          "raw": 3321,
+          "raw": 3361,
           "tier": 4
         },
         "Gadgetzan": {
           "name": "Friendly",
-          "raw": 3334,
+          "raw": 3374,
           "tier": 4
         },
         "Gelkis Clan Centaur": {
@@ -54924,17 +54929,17 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 15048,
+          "raw": 15086,
           "tier": 5
         },
         "Powderfuse": {
           "name": "Friendly",
-          "raw": 3634,
+          "raw": 3714,
           "tier": 4
         },
         "Ratchet": {
           "name": "Friendly",
-          "raw": 5245,
+          "raw": 5285,
           "tier": 4
         },
         "The Defilers": {
@@ -54944,12 +54949,12 @@
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 9253,
+          "raw": 9291,
           "tier": 5
         },
         "Undercity": {
           "name": "Friendly",
-          "raw": 6457,
+          "raw": 6607,
           "tier": 4
         },
         "Warsong Outriders": {
@@ -54960,18 +54965,18 @@
       },
       "spec": "Arms",
       "stats": {
-        "critters": 56,
+        "critters": 81,
         "deaths": 123,
-        "flights": 107,
-        "food": 295,
+        "flights": 108,
+        "food": 307,
         "health_potions": 39,
-        "hearths": 65,
+        "hearths": 66,
         "honorable_kills": 273,
-        "killing_blows": 4492,
-        "mobs": 6009,
-        "quests": 376
+        "killing_blows": 4654,
+        "mobs": 6377,
+        "quests": 379
       },
-      "xp": 83753
+      "xp": 34806
     },
     "eu:zugzug-graufuss": {
       "achievements": {
@@ -59519,6 +59524,20 @@
         "snap": {
           "class": "Hunter",
           "level": 60
+        }
+      },
+      "eu:zar-crass": {
+        "c": {
+          "name": "Zar",
+          "region": "eu",
+          "surname": "Crass"
+        },
+        "lines": [
+          "🗝️ **[Hügel von Razorfen](https://www.wowhead.com/forever/de/search?q=H%C3%BCgel%20von%20Razorfen)** zum ersten Mal abgeschlossen"
+        ],
+        "snap": {
+          "class": "Warrior",
+          "level": 42
         }
       }
     },
@@ -64559,7 +64578,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1797292574,
+  "saved_at": 1797295361,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
