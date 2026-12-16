@@ -40519,11 +40519,14 @@
       "achievements": {
         "61502": "Novice Druid",
         "61503": "Experienced Druid",
+        "61504": "Master Druid",
         "61989": "Novice Hunter",
         "62024": "Journeyman Leatherworker",
         "62025": "Expert Leatherworker",
+        "62026": "Artisan Leatherworker",
         "62028": "Journeyman Tailor",
         "62354": "Explore Riverglades",
+        "62356": "Explore Mount Hyjal",
         "736": "Explore Mulgore",
         "760": "Explore Alterac Mountains",
         "761": "Explore Arathi Highlands",
@@ -40611,8 +40614,16 @@
           "name": "Panic Hands",
           "quality": "RARE"
         },
+        "260216": {
+          "name": "Ouroboros Ring",
+          "quality": "RARE"
+        },
         "274642": {
           "name": "Blood Ritual Ring",
+          "quality": "RARE"
+        },
+        "280065": {
+          "name": "Behemoth Bones",
           "quality": "RARE"
         },
         "280074": {
@@ -40629,20 +40640,21 @@
         }
       },
       "ilvl": null,
-      "last_explored": "Deadwind Pass",
-      "last_login": 1797330551000,
-      "level": 58,
+      "last_explored": "Mount Hyjal",
+      "last_login": 1797382041000,
+      "level": 60,
       "level_at": {
         "55": 1797204455,
         "56": 1797218738,
         "57": 1797287471,
-        "58": 1797305026
+        "58": 1797305026,
+        "60": 1797382380
       },
       "professions": {
         "Cooking": 300,
         "First Aid": 300,
         "Fishing": 20,
-        "Leatherworking": 296,
+        "Leatherworking": 300,
         "Skinning": 300
       },
       "race": "Tauren",
@@ -40820,6 +40832,10 @@
             "name": "Healing Potion"
           },
           {
+            "id": 54196,
+            "name": "Major Healing Potion"
+          },
+          {
             "id": 55743,
             "name": "Woolen Tourniquet"
           },
@@ -40946,6 +40962,10 @@
           {
             "id": 10775,
             "name": "Warbear Harness"
+          },
+          {
+            "id": 10787,
+            "name": "Chimeric Vest"
           },
           {
             "id": 2162,
@@ -41374,12 +41394,12 @@
       "reputations": {
         "Argent Dawn": {
           "name": "Neutral",
-          "raw": 665,
+          "raw": 742,
           "tier": 3
         },
         "Barkskin Burrow": {
           "name": "Unfriendly",
-          "raw": -2707,
+          "raw": -1238,
           "tier": 2
         },
         "Bloodsail Buccaneers": {
@@ -41394,7 +41414,7 @@
         },
         "Booty Bay": {
           "name": "Friendly",
-          "raw": 6459,
+          "raw": 6535,
           "tier": 4
         },
         "Cenarion Circle": {
@@ -41409,7 +41429,7 @@
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 12717,
+          "raw": 12806,
           "tier": 5
         },
         "Durotar Supply and Logistics": {
@@ -41419,12 +41439,12 @@
         },
         "Earthen Ring": {
           "name": "Neutral",
-          "raw": 1600,
+          "raw": 1906,
           "tier": 3
         },
         "Everlook": {
           "name": "Friendly",
-          "raw": 6585,
+          "raw": 6662,
           "tier": 4
         },
         "Frostwolf Clan": {
@@ -41434,22 +41454,27 @@
         },
         "Gadgetzan": {
           "name": "Friendly",
-          "raw": 7921,
+          "raw": 7998,
           "tier": 4
+        },
+        "Guardians of Hyjal": {
+          "name": "Neutral",
+          "raw": 0,
+          "tier": 3
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 17127,
+          "raw": 17216,
           "tier": 5
         },
         "Powderfuse": {
           "name": "Friendly",
-          "raw": 7096,
+          "raw": 7173,
           "tier": 4
         },
         "Ratchet": {
           "name": "Friendly",
-          "raw": 8091,
+          "raw": 8168,
           "tier": 4
         },
         "The Defilers": {
@@ -41459,17 +41484,17 @@
         },
         "Thunder Bluff": {
           "name": "Revered",
-          "raw": 21122,
+          "raw": 22499,
           "tier": 6
         },
         "Timbermaw Hold": {
           "name": "Friendly",
-          "raw": 3896,
+          "raw": 5993,
           "tier": 4
         },
         "Undercity": {
           "name": "Honored",
-          "raw": 12411,
+          "raw": 12500,
           "tier": 5
         },
         "Warsong Outriders": {
@@ -41481,19 +41506,19 @@
       "spec": "Feral Combat",
       "stats": {
         "critters": 24,
-        "deaths": 165,
+        "deaths": 174,
         "drinks": 151,
-        "flights": 295,
-        "food": 98,
-        "health_potions": 37,
-        "hearths": 78,
+        "flights": 308,
+        "food": 109,
+        "health_potions": 40,
+        "hearths": 84,
         "honorable_kills": 75,
-        "killing_blows": 7057,
-        "mana_potions": 23,
-        "mobs": 10462,
-        "quests": 777
+        "killing_blows": 7418,
+        "mana_potions": 28,
+        "mobs": 11079,
+        "quests": 839
       },
-      "xp": 198856
+      "xp": 0
     },
     "eu:nekrion-grabw%C3%A4chter": {
       "achievements": {},
@@ -60861,6 +60886,23 @@
           "level": 52
         }
       },
+      "eu:muh-schu": {
+        "c": {
+          "name": "Muh",
+          "region": "eu",
+          "surname": "Schu"
+        },
+        "lines": [
+          "🛠️ **Lederverarbeitung** auf 300",
+          "🎖️ [Master Druid](https://www.wowhead.com/forever/de/achievement=61504)",
+          "🎖️ [Artisan Leatherworker](https://www.wowhead.com/forever/de/achievement=62026)",
+          "🎖️ [Erkundet Mount Hyjal](https://www.wowhead.com/forever/de/achievement=62356)"
+        ],
+        "snap": {
+          "class": "Druid",
+          "level": 60
+        }
+      },
       "eu:senor-nefando": {
         "c": {
           "name": "Senor",
@@ -62851,6 +62893,7 @@
     "Orcish War Leggings": "Orc-Kriegsgamaschen",
     "Ornate Blunderbuss": "Verschnörkelte Donnerbüchse",
     "Ornate Circlet of the Wolf": "Verschnörkelter Reif des Wolfs",
+    "Ouroboros Ring": "Ouroborosring",
     "Outlaw Sabre": "Gesetzlosensäbel",
     "Outrider Leggings": "Vorhut-Gamaschen",
     "Outrider's Gloves": "Handschuhe der Vorhut",
@@ -64202,7 +64245,8 @@
         "eu:sloth-pride",
         "eu:h%C3%A4uptling-blutmacht",
         "eu:kellki-h%C3%B6llenhorst",
-        "eu:vlad-impalar"
+        "eu:vlad-impalar",
+        "eu:muh-schu"
       ]
     }
   },
@@ -66048,7 +66092,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1797381306,
+  "saved_at": 1797382381,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
