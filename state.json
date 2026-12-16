@@ -12044,6 +12044,7 @@
         "728": "Explore Durotar",
         "750": "Explore The Barrens",
         "769": "Explore Silverpine Forest",
+        "772": "Explore Hillsbrad Foothills",
         "776": "Explore Elwynn Forest",
         "778": "Explore Duskwood",
         "780": "Explore Redridge Mountains",
@@ -12207,8 +12208,8 @@
         }
       },
       "ilvl": null,
-      "last_explored": "Thousand Needles",
-      "last_login": 1797436099000,
+      "last_explored": "Hillsbrad Foothills",
+      "last_login": 1797445025000,
       "level": 36,
       "level_at": {
         "23": 1796381696,
@@ -12227,11 +12228,11 @@
         "36": 1797423654
       },
       "professions": {
-        "Cooking": 183,
-        "First Aid": 127,
+        "Cooking": 203,
+        "First Aid": 138,
         "Fishing": 177,
         "Leatherworking": 155,
-        "Skinning": 235
+        "Skinning": 243
       },
       "race": "Troll",
       "raids": {},
@@ -12240,6 +12241,10 @@
           {
             "id": 8616,
             "name": "Crispy Bat Wing"
+          },
+          {
+            "id": 1875,
+            "name": "Curiously Tasty Omelet"
           },
           {
             "id": 1901,
@@ -12252,6 +12257,10 @@
           {
             "id": 1904,
             "name": "Soothing Turtle Bisque"
+          },
+          {
+            "id": 11873,
+            "name": "Mithril Headed Trout"
           },
           {
             "id": 13344,
@@ -12328,6 +12337,10 @@
           {
             "id": 4391,
             "name": "Rainbow Fin Albacore"
+          },
+          {
+            "id": 4392,
+            "name": "Rockscale Cod"
           },
           {
             "id": 3963,
@@ -12712,7 +12725,7 @@
         },
         "Booty Bay": {
           "name": "Neutral",
-          "raw": 2693,
+          "raw": 2756,
           "tier": 3
         },
         "Darkmoon Faire": {
@@ -12722,7 +12735,7 @@
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 13156,
+          "raw": 13362,
           "tier": 5
         },
         "Durotar Supply and Logistics": {
@@ -12737,54 +12750,54 @@
         },
         "Everlook": {
           "name": "Neutral",
-          "raw": 2618,
+          "raw": 2681,
           "tier": 3
         },
         "Gadgetzan": {
           "name": "Neutral",
-          "raw": 2618,
+          "raw": 2681,
           "tier": 3
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 15588,
+          "raw": 15832,
           "tier": 5
         },
         "Powderfuse": {
           "name": "Neutral",
-          "raw": 2618,
+          "raw": 2681,
           "tier": 3
         },
         "Ratchet": {
           "name": "Friendly",
-          "raw": 5062,
+          "raw": 5187,
           "tier": 4
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 11777,
+          "raw": 11908,
           "tier": 5
         },
         "Undercity": {
           "name": "Honored",
-          "raw": 10178,
+          "raw": 10516,
           "tier": 5
         }
       },
       "spec": "Enhancement",
       "stats": {
         "critters": 67,
-        "deaths": 17,
+        "deaths": 19,
         "drinks": 8,
-        "flights": 141,
-        "food": 53,
+        "flights": 146,
+        "food": 55,
         "health_potions": 1,
         "hearths": 29,
-        "killing_blows": 2698,
-        "mobs": 4833,
-        "quests": 363
+        "killing_blows": 2828,
+        "mobs": 4963,
+        "quests": 375
       },
-      "xp": 13230
+      "xp": 58081
     },
     "eu:dokhan-eisenfaust": {
       "achievements": {
@@ -33142,11 +33155,11 @@
       },
       "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6937/94/19603806-avatar.jpg",
       "best_item": {
-        "id": 271212,
+        "id": 252512,
         "ilvl": null,
-        "name": "Bloodied Chestwraps",
+        "name": "Brawler's Leather Helm",
         "quality": "RARE",
-        "slot": "Chest"
+        "slot": "Head"
       },
       "boss_kills": {
         "1092": {
@@ -33200,6 +33213,14 @@
         },
         "16977": {
           "name": "Warsong Boots",
+          "quality": "RARE"
+        },
+        "252512": {
+          "name": "Brawler's Leather Helm",
+          "quality": "RARE"
+        },
+        "252520": {
+          "name": "Skulker's Leather Belt",
           "quality": "RARE"
         },
         "270032": {
@@ -33269,7 +33290,7 @@
       },
       "ilvl": 14,
       "last_explored": "The Barrens",
-      "last_login": 1797443550000,
+      "last_login": 1797445027000,
       "level": 34,
       "level_at": {
         "23": 1794866470,
@@ -33287,7 +33308,7 @@
         "Cooking": 150,
         "First Aid": 80,
         "Fishing": 4,
-        "Leatherworking": 150,
+        "Leatherworking": 152,
         "Skinning": 225
       },
       "race": "Troll",
@@ -54702,7 +54723,7 @@
         },
         "1096": {
           "boss": "General Drakkisath",
-          "count": 2,
+          "count": 3,
           "instance": "Upper Blackrock Spire"
         },
         "15028": {
@@ -54858,7 +54879,7 @@
       },
       "ilvl": null,
       "last_explored": "Mount Hyjal",
-      "last_login": 1797438910000,
+      "last_login": 1797444999000,
       "level": 60,
       "level_at": {
         "60": 1797161288
@@ -55349,11 +55370,6 @@
           "raw": 9010,
           "tier": 5
         },
-        "Thorium Brotherhood": {
-          "name": "Neutral",
-          "raw": 0,
-          "tier": 3
-        },
         "Thunder Bluff": {
           "name": "Honored",
           "raw": 16140,
@@ -55372,16 +55388,16 @@
       },
       "spec": "Enhancement",
       "stats": {
-        "critters": 173,
-        "deaths": 34,
-        "drinks": 644,
+        "critters": 184,
+        "deaths": 35,
+        "drinks": 658,
         "flights": 255,
-        "food": 337,
+        "food": 340,
         "health_potions": 59,
         "hearths": 35,
-        "killing_blows": 7778,
+        "killing_blows": 7794,
         "mana_potions": 13,
-        "mobs": 13342,
+        "mobs": 13533,
         "quests": 871
       },
       "xp": 0
@@ -61507,7 +61523,8 @@
         },
         "lines": [
           "🎖️ [Journeyman Tailor](https://www.wowhead.com/forever/de/achievement=62028)",
-          "🛠️ **Lederverarbeitung** auf 150"
+          "🛠️ **Lederverarbeitung** auf 150",
+          "🎖️ [Erkundet Vorgebirge des Hügellands](https://www.wowhead.com/forever/de/achievement=772)"
         ],
         "snap": {
           "class": "Shaman",
@@ -66989,7 +67006,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1797445020,
+  "saved_at": 1797445606,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
