@@ -3416,7 +3416,7 @@
       },
       "ilvl": null,
       "last_explored": "Thousand Needles",
-      "last_login": 1797380246000,
+      "last_login": 1797464719000,
       "level": 36,
       "level_at": {
         "30": 1796252188,
@@ -3431,7 +3431,7 @@
         "Alchemy": 79,
         "Cooking": 4,
         "First Aid": 121,
-        "Fishing": 79,
+        "Fishing": 87,
         "Herbalism": 111
       },
       "race": "Troll",
@@ -3652,7 +3652,7 @@
         "mobs": 4618,
         "quests": 314
       },
-      "xp": 50863
+      "xp": 51178
     },
     "eu:aya-nazume": {
       "achievements": {
@@ -12071,9 +12071,9 @@
       },
       "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6841/117/139542133-avatar.jpg",
       "best_item": {
-        "id": 252447,
+        "id": 252515,
         "ilvl": null,
-        "name": "Defender's Leather Hood",
+        "name": "Wisdom's Leather Helm",
         "quality": "RARE",
         "slot": "Head"
       },
@@ -12082,6 +12082,11 @@
           "boss": "Archmage Arugal",
           "count": 1,
           "instance": "Shadowfang Keep"
+        },
+        "1093": {
+          "boss": "Scarlet Commander Mograine",
+          "count": 1,
+          "instance": "Scarlet Monastery"
         },
         "15028": {
           "boss": "Mutanus the Devourer",
@@ -12112,12 +12117,21 @@
           "boss": "Lyn the Ignored",
           "count": 1,
           "instance": "City of Dalaran"
+        },
+        "6786": {
+          "boss": "High Inquisitor Whitemane",
+          "count": 1,
+          "instance": "Scarlet Monastery"
         }
       },
       "class": "Shaman",
       "dungeons": {},
       "first_seen": 1796381696,
       "gear": {
+        "10711": {
+          "name": "Dragon's Blood Necklace",
+          "quality": "RARE"
+        },
         "13017": {
           "name": "Hellslayer Battle Axe",
           "quality": "RARE"
@@ -12152,6 +12166,10 @@
         },
         "252501": {
           "name": "Trapper's Leather Pants",
+          "quality": "RARE"
+        },
+        "252515": {
+          "name": "Wisdom's Leather Helm",
           "quality": "RARE"
         },
         "270018": {
@@ -12221,12 +12239,16 @@
         "6725": {
           "name": "Marbled Buckler",
           "quality": "RARE"
+        },
+        "7756": {
+          "name": "Dog Training Gloves",
+          "quality": "RARE"
         }
       },
       "ilvl": null,
       "last_explored": "Hillsbrad Foothills",
-      "last_login": 1797445025000,
-      "level": 36,
+      "last_login": 1797465128000,
+      "level": 37,
       "level_at": {
         "23": 1796381696,
         "24": 1796420463,
@@ -12241,14 +12263,15 @@
         "33": 1796924703,
         "34": 1797323110,
         "35": 1797355077,
-        "36": 1797423654
+        "36": 1797423654,
+        "37": 1797465318
       },
       "professions": {
         "Cooking": 203,
         "First Aid": 138,
         "Fishing": 177,
         "Leatherworking": 155,
-        "Skinning": 243
+        "Skinning": 244
       },
       "race": "Troll",
       "raids": {},
@@ -12597,6 +12620,10 @@
             "name": "Green Leather Belt"
           },
           {
+            "id": 2184,
+            "name": "Guardian Belt"
+          },
+          {
             "id": 2195,
             "name": "Cured Light Hide"
           },
@@ -12663,6 +12690,10 @@
           {
             "id": 55142,
             "name": "Prowler's Leather Belt"
+          },
+          {
+            "id": 55149,
+            "name": "Wisdom's Leather Helm"
           },
           {
             "id": 55168,
@@ -12751,7 +12782,7 @@
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 13362,
+          "raw": 13412,
           "tier": 5
         },
         "Durotar Supply and Logistics": {
@@ -12776,7 +12807,7 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 15832,
+          "raw": 15882,
           "tier": 5
         },
         "Powderfuse": {
@@ -12791,29 +12822,29 @@
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 11908,
+          "raw": 11958,
           "tier": 5
         },
         "Undercity": {
           "name": "Honored",
-          "raw": 10516,
+          "raw": 10716,
           "tier": 5
         }
       },
       "spec": "Enhancement",
       "stats": {
-        "critters": 67,
+        "critters": 70,
         "deaths": 19,
         "drinks": 8,
         "flights": 146,
-        "food": 55,
+        "food": 59,
         "health_potions": 1,
         "hearths": 29,
-        "killing_blows": 2828,
-        "mobs": 4963,
-        "quests": 375
+        "killing_blows": 2910,
+        "mobs": 5242,
+        "quests": 377
       },
-      "xp": 58081
+      "xp": 24977
     },
     "eu:dokhan-eisenfaust": {
       "achievements": {
@@ -14204,17 +14235,22 @@
       },
       "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6947/228/14176740-avatar.jpg",
       "best_item": {
-        "id": 7054,
+        "id": 7720,
         "ilvl": null,
-        "name": "Robe of Power",
+        "name": "Whitemane's Chapeau",
         "quality": "RARE",
-        "slot": "Chest"
+        "slot": "Head"
       },
       "boss_kills": {
         "1092": {
           "boss": "Archmage Arugal",
           "count": 1,
           "instance": "Shadowfang Keep"
+        },
+        "1093": {
+          "boss": "Scarlet Commander Mograine",
+          "count": 1,
+          "instance": "Scarlet Monastery"
         },
         "15028": {
           "boss": "Mutanus the Devourer",
@@ -14240,6 +14276,11 @@
           "boss": "Lyn the Ignored",
           "count": 1,
           "instance": "City of Dalaran"
+        },
+        "6786": {
+          "boss": "High Inquisitor Whitemane",
+          "count": 1,
+          "instance": "Scarlet Monastery"
         }
       },
       "class": "Priest",
@@ -14256,6 +14297,10 @@
         },
         "16975": {
           "name": "Warsong Sash",
+          "quality": "RARE"
+        },
+        "19507": {
+          "name": "Inquisitor's Shawl",
           "quality": "RARE"
         },
         "251534": {
@@ -14309,12 +14354,16 @@
         "7054": {
           "name": "Robe of Power",
           "quality": "RARE"
+        },
+        "7720": {
+          "name": "Whitemane's Chapeau",
+          "quality": "RARE"
         }
       },
       "ilvl": 25,
       "last_explored": "The Hinterlands",
-      "last_login": 1797449654000,
-      "level": 40,
+      "last_login": 1797463858000,
+      "level": 41,
       "level_at": {
         "22": 1794866470,
         "23": 1794945303,
@@ -14331,7 +14380,8 @@
         "37": 1797210670,
         "38": 1797263711,
         "39": 1797283753,
-        "40": 1797305026
+        "40": 1797305026,
+        "41": 1797465318
       },
       "professions": {
         "Cooking": 300,
@@ -15368,19 +15418,19 @@
       },
       "spec": "Holy",
       "stats": {
-        "critters": 41,
+        "critters": 44,
         "deaths": 208,
-        "drinks": 300,
+        "drinks": 315,
         "flights": 265,
-        "food": 367,
+        "food": 372,
         "health_potions": 16,
         "hearths": 169,
-        "killing_blows": 2523,
-        "mana_potions": 76,
-        "mobs": 5559,
+        "killing_blows": 2530,
+        "mana_potions": 79,
+        "mobs": 5838,
         "quests": 401
       },
-      "xp": 72042
+      "xp": 7096
     },
     "eu:efrye-frostmage": {
       "achievements": {
@@ -15418,7 +15468,7 @@
       },
       "ilvl": 3,
       "last_explored": "The Hinterlands",
-      "last_login": 1797455592000,
+      "last_login": 1797464509000,
       "level": 17,
       "level_at": {
         "10": 1795051505,
@@ -43862,13 +43912,7 @@
         "736": "Explore Mulgore"
       },
       "avatar": "https://render.worldofwarcraft.com/forever-eu/character/220/2795996-avatar.jpg",
-      "best_item": {
-        "id": 4243,
-        "ilvl": 17,
-        "name": "Fine Leather Tunic",
-        "quality": "UNCOMMON",
-        "slot": "Chest"
-      },
+      "best_item": null,
       "boss_kills": {},
       "class": "Hunter",
       "dungeons": {},
@@ -61755,6 +61799,35 @@
           "level": 29
         }
       },
+      "eu:doc-samedi": {
+        "c": {
+          "name": "Doc",
+          "region": "eu",
+          "surname": "Samedi"
+        },
+        "lines": [
+          "🗝️ **[Scarlet Monastery: Cathedral](https://www.wowhead.com/forever/de/search?q=Scarlet%20Monastery%3A%20Cathedral)** zum ersten Mal abgeschlossen"
+        ],
+        "snap": {
+          "class": "Shaman",
+          "level": 37
+        }
+      },
+      "eu:efrye-frostheal": {
+        "c": {
+          "name": "Efrye",
+          "rank_name": "Gildenmitglied",
+          "region": "eu",
+          "surname": "Frostheal"
+        },
+        "lines": [
+          "🗝️ **[Scarlet Monastery: Cathedral](https://www.wowhead.com/forever/de/search?q=Scarlet%20Monastery%3A%20Cathedral)** zum ersten Mal abgeschlossen"
+        ],
+        "snap": {
+          "class": "Priest",
+          "level": 41
+        }
+      },
       "eu:efrye-frostmage": {
         "c": {
           "name": "Efrye",
@@ -62741,6 +62814,7 @@
     "Embersilk Mitts of the Sorcerer": "Glutseidenfäustlinge des Zauberers",
     "Emblazoned Chestpiece": "Geschmückter Brustharnisch",
     "Emblazoned Hat": "Geschmückter Hut",
+    "Emblazoned Shoulders": "Geschmückte Schultern",
     "Emblem of Slamming": "Emblem des Schmetterns",
     "Embossed Leather Boots": "Geprägte Lederstiefel",
     "Embossed Leather Cloak": "Geprägter Lederumhang",
@@ -64971,6 +65045,7 @@
     "Wine-stained Cloak": "Weinbefleckter Umhang",
     "Wingblade": "Flügelklinge",
     "Winter's Chill": "Winterkälte",
+    "Wisdom's Leather Helm": "Lederhelm der Weisheit",
     "Wisdom's Leather Pants": "Lederhose der Weisheit",
     "Witch's Finger": "Hexenfinger",
     "Witchdoctor's Dress": "Kleid des Hexendoktors",
@@ -67057,7 +67132,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1797463507,
+  "saved_at": 1797465320,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
