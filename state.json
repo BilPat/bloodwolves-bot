@@ -14276,7 +14276,7 @@
       },
       "ilvl": 25,
       "last_explored": "The Hinterlands",
-      "last_login": 1797409782000,
+      "last_login": 1797426480000,
       "level": 40,
       "level_at": {
         "22": 1794866470,
@@ -33255,7 +33255,7 @@
       },
       "ilvl": 14,
       "last_explored": "The Barrens",
-      "last_login": 1797417237000,
+      "last_login": 1797425988000,
       "level": 33,
       "level_at": {
         "23": 1794866470,
@@ -33273,7 +33273,7 @@
         "First Aid": 80,
         "Fishing": 4,
         "Leatherworking": 116,
-        "Skinning": 221
+        "Skinning": 224
       },
       "race": "Troll",
       "raids": {},
@@ -33498,7 +33498,7 @@
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 11066,
+          "raw": 11178,
           "tier": 5
         },
         "Earthen Ring": {
@@ -33518,7 +33518,7 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 12903,
+          "raw": 13016,
           "tier": 5
         },
         "Powderfuse": {
@@ -33533,33 +33533,38 @@
         },
         "Ravenholdt": {
           "name": "Neutral",
-          "raw": 1400,
+          "raw": 1900,
           "tier": 3
+        },
+        "Syndicate": {
+          "name": "Hated",
+          "raw": -10000,
+          "tier": 0
         },
         "Thunder Bluff": {
           "name": "Friendly",
-          "raw": 6416,
+          "raw": 6641,
           "tier": 4
         },
         "Undercity": {
           "name": "Friendly",
-          "raw": 5565,
+          "raw": 5902,
           "tier": 4
         }
       },
       "spec": "Assassination",
       "stats": {
-        "critters": 90,
+        "critters": 95,
         "deaths": 15,
-        "flights": 98,
-        "food": 9,
-        "health_potions": 17,
-        "hearths": 33,
-        "killing_blows": 2551,
-        "mobs": 4819,
-        "quests": 214
+        "flights": 99,
+        "food": 13,
+        "health_potions": 18,
+        "hearths": 34,
+        "killing_blows": 2618,
+        "mobs": 4917,
+        "quests": 223
       },
-      "xp": 14867
+      "xp": 57530
     },
     "eu:kulia-kohmen": {
       "achievements": {
@@ -54999,6 +55004,10 @@
           "name": "Seed of Renewal",
           "quality": "RARE"
         },
+        "252548": {
+          "name": "Skulker's Leather Gauntlets",
+          "quality": "RARE"
+        },
         "270032": {
           "name": "Cultist's Armguards",
           "quality": "RARE"
@@ -55022,16 +55031,17 @@
       },
       "ilvl": null,
       "last_explored": "Un'Goro Crater",
-      "last_login": 1797362467000,
-      "level": 52,
+      "last_login": 1797426813000,
+      "level": 53,
       "level_at": {
         "51": 1797175784,
-        "52": 1797276497
+        "52": 1797276497,
+        "53": 1797426981
       },
       "professions": {
-        "Cooking": 276,
+        "Cooking": 289,
         "First Aid": 147,
-        "Leatherworking": 250,
+        "Leatherworking": 253,
         "Skinning": 300
       },
       "race": "Windshaper Skyborne",
@@ -55151,8 +55161,16 @@
             "name": "Deviate Scale Belt"
           },
           {
+            "id": 10756,
+            "name": "Cured Rugged Hide"
+          },
+          {
             "id": 10762,
             "name": "Wicked Leather Bracers"
+          },
+          {
+            "id": 12196,
+            "name": "Rugged Leather"
           },
           {
             "id": 1353,
@@ -55207,6 +55225,10 @@
             "name": "Light Leather"
           },
           {
+            "id": 10757,
+            "name": "Rugged Armor Kit"
+          },
+          {
             "id": 5694,
             "name": "Tough Scorpid Shoulders"
           },
@@ -55231,6 +55253,10 @@
             "name": "Fine Leather Tunic"
           },
           {
+            "id": 5671,
+            "name": "Turtle Scale Gloves"
+          },
+          {
             "id": 5672,
             "name": "Turtle Scale Breastplate"
           },
@@ -55249,6 +55275,22 @@
           {
             "id": 5681,
             "name": "Wild Leather Vest"
+          },
+          {
+            "id": 5685,
+            "name": "Nightscape Pants"
+          },
+          {
+            "id": 5687,
+            "name": "Turtle Scale Helm"
+          },
+          {
+            "id": 5690,
+            "name": "Turtle Scale Leggings"
+          },
+          {
+            "id": 5691,
+            "name": "Nightscape Boots"
           },
           {
             "id": 5692,
@@ -55301,6 +55343,10 @@
           {
             "id": 5053,
             "name": "Dusky Bracers"
+          },
+          {
+            "id": 5054,
+            "name": "Green Whelp Bracers"
           },
           {
             "id": 5055,
@@ -55427,6 +55473,10 @@
             "name": "Camp Tent"
           },
           {
+            "id": 55026,
+            "name": "Forceful Rugged Armor Kit"
+          },
+          {
             "id": 55071,
             "name": "Skycaller's Mail Boots"
           },
@@ -55473,6 +55523,22 @@
           {
             "id": 55142,
             "name": "Prowler's Leather Belt"
+          },
+          {
+            "id": 55156,
+            "name": "Forceful Heavy Armor Kit"
+          },
+          {
+            "id": 55157,
+            "name": "Mystic Heavy Armor Kit"
+          },
+          {
+            "id": 55184,
+            "name": "Forceful Medium Armor Kit"
+          },
+          {
+            "id": 55185,
+            "name": "Mystic Medium Armor Kit"
           },
           {
             "id": 55204,
@@ -55535,7 +55601,7 @@
         },
         "Darkspear Trolls": {
           "name": "Friendly",
-          "raw": 8838,
+          "raw": 8888,
           "tier": 4
         },
         "Durotar Supply and Logistics": {
@@ -55552,6 +55618,11 @@
           "name": "Friendly",
           "raw": 6790,
           "tier": 4
+        },
+        "Frostwolf Clan": {
+          "name": "Neutral",
+          "raw": 0,
+          "tier": 3
         },
         "Gadgetzan": {
           "name": "Friendly",
@@ -55575,7 +55646,7 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 12107,
+          "raw": 12232,
           "tier": 5
         },
         "Powderfuse": {
@@ -55590,17 +55661,17 @@
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 11865,
+          "raw": 11915,
           "tier": 5
         },
         "Timbermaw Hold": {
           "name": "Hostile",
-          "raw": -3490,
+          "raw": -3190,
           "tier": 1
         },
         "Undercity": {
           "name": "Friendly",
-          "raw": 8291,
+          "raw": 8416,
           "tier": 4
         },
         "Windshapers": {
@@ -55613,18 +55684,18 @@
       "stats": {
         "critters": 54,
         "deaths": 26,
-        "drinks": 26,
-        "flights": 122,
-        "food": 331,
-        "health_potions": 59,
-        "hearths": 67,
+        "drinks": 27,
+        "flights": 129,
+        "food": 342,
+        "health_potions": 60,
+        "hearths": 71,
         "honorable_kills": 1,
-        "killing_blows": 4489,
+        "killing_blows": 4607,
         "mana_potions": 6,
-        "mobs": 7927,
-        "quests": 561
+        "mobs": 8047,
+        "quests": 572
       },
-      "xp": 121997
+      "xp": 57824
     },
     "eu:yun-ary": {
       "achievements": {
@@ -63153,6 +63224,7 @@
     "Pads of the Dread Wolf": "Polster des Schreckenwolfs",
     "Pagan Belt of the Sorcerer": "Heiden-Gürtel des Zauberers",
     "Pagan Vest of Shadow Wrath": "Heiden-Weste des Schattenzorns",
+    "Painbringer of the Beast": "Peinbringer der Bestie",
     "Painwalker Buckler": "Rundschild des Schmerzschreiters",
     "Painweaver Band": "Schmerzenswirkerband",
     "Pale Moon Cloak": "Fahler Mondumhang",
@@ -63703,6 +63775,7 @@
     "Skinning Knife": "Kürschnermesser",
     "Skinning Skill": "Kürschnerfertigkeit",
     "Skulker's Leather Belt": "Ledergürtel des Schleichers",
+    "Skulker's Leather Gauntlets": "Lederstulpen des Schleichers",
     "Skulker's Leather Shoes": "Lederschuhe des Schleichers",
     "Skull Ring": "Schädelring",
     "Skullance Shield": "Schild der leeren Augen",
@@ -63896,6 +63969,7 @@
     "Sword of Omen": "Schwert des Omens",
     "Sword of Serenity": "Schwert der Beschaulichkeit",
     "Sword of the Fallen": "Schwert der Gefallenen",
+    "Syndicate": "Syndikat",
     "Tabard": "Wappenrock",
     "Tabard of the Scarlet Crusade": "Wams des Scharlachroten Kreuzzugs",
     "Tabitha's Cuffs": "Tabithas Manschetten",
@@ -66335,7 +66409,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1797425783,
+  "saved_at": 1797426984,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
