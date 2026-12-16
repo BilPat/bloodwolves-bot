@@ -47201,8 +47201,8 @@
       },
       "ilvl": 23,
       "last_explored": "The Barrens",
-      "last_login": 1797358945000,
-      "level": 43,
+      "last_login": 1797447739000,
+      "level": 44,
       "level_at": {
         "25": 1794866470,
         "26": 1794994743,
@@ -47222,13 +47222,14 @@
         "40": 1796845310,
         "41": 1797011751,
         "42": 1797162957,
-        "43": 1797275837
+        "43": 1797275837,
+        "44": 1797448282
       },
       "professions": {
         "Alchemy": 235,
         "Cooking": 236,
         "Fishing": 75,
-        "Herbalism": 243
+        "Herbalism": 248
       },
       "race": "Tauren",
       "raids": {},
@@ -47616,14 +47617,19 @@
           "raw": 450,
           "tier": 3
         },
+        "Bloodsail Buccaneers": {
+          "name": "Hated",
+          "raw": -6875,
+          "tier": 0
+        },
         "Bolder'ok Clan": {
           "name": "Neutral",
-          "raw": 911,
+          "raw": 1221,
           "tier": 3
         },
         "Booty Bay": {
           "name": "Friendly",
-          "raw": 3016,
+          "raw": 3241,
           "tier": 4
         },
         "Cenarion Circle": {
@@ -47647,13 +47653,13 @@
           "tier": 3
         },
         "Everlook": {
-          "name": "Neutral",
-          "raw": 2991,
-          "tier": 3
+          "name": "Friendly",
+          "raw": 3178,
+          "tier": 4
         },
         "Gadgetzan": {
           "name": "Friendly",
-          "raw": 3003,
+          "raw": 3191,
           "tier": 4
         },
         "Gelkis Clan Centaur": {
@@ -47673,12 +47679,12 @@
         },
         "Powderfuse": {
           "name": "Friendly",
-          "raw": 3351,
+          "raw": 3688,
           "tier": 4
         },
         "Ratchet": {
           "name": "Friendly",
-          "raw": 4934,
+          "raw": 5122,
           "tier": 4
         },
         "Thunder Bluff": {
@@ -47699,14 +47705,14 @@
         "drinks": 20,
         "flights": 103,
         "food": 78,
-        "health_potions": 21,
-        "hearths": 54,
-        "killing_blows": 2825,
+        "health_potions": 22,
+        "hearths": 55,
+        "killing_blows": 2910,
         "mana_potions": 1,
-        "mobs": 5436,
-        "quests": 400
+        "mobs": 5522,
+        "quests": 412
       },
-      "xp": 52516
+      "xp": 2384
     },
     "eu:sainex-stampfhuf": {
       "achievements": {
@@ -51563,6 +51569,11 @@
           "count": 3,
           "instance": "Uldaman"
         },
+        "6144": {
+          "boss": "Shade of Eranikus",
+          "count": 1,
+          "instance": "Sunken Temple"
+        },
         "63570": {
           "boss": "Edwin VanCleef",
           "count": 1,
@@ -51612,6 +51623,10 @@
         },
         "270043": {
           "name": "Dreamer's Chestguard",
+          "quality": "RARE"
+        },
+        "270115": {
+          "name": "Leggings of Freedom and Sorrow",
           "quality": "RARE"
         },
         "273032": {
@@ -51701,7 +51716,7 @@
       },
       "ilvl": 36,
       "last_explored": "Un'Goro Crater",
-      "last_login": 1797438992000,
+      "last_login": 1797447366000,
       "level": 55,
       "level_at": {
         "38": 1795221303,
@@ -52372,7 +52387,7 @@
         },
         "Booty Bay": {
           "name": "Honored",
-          "raw": 10392,
+          "raw": 10417,
           "tier": 5
         },
         "Cenarion Circle": {
@@ -52382,7 +52397,7 @@
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 12020,
+          "raw": 12120,
           "tier": 5
         },
         "Durotar Supply and Logistics": {
@@ -52397,12 +52412,12 @@
         },
         "Everlook": {
           "name": "Friendly",
-          "raw": 8145,
+          "raw": 8170,
           "tier": 4
         },
         "Gadgetzan": {
           "name": "Honored",
-          "raw": 9812,
+          "raw": 9837,
           "tier": 5
         },
         "Nightclaw Druids": {
@@ -52412,22 +52427,22 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 14915,
+          "raw": 15015,
           "tier": 5
         },
         "Powderfuse": {
           "name": "Honored",
-          "raw": 9192,
+          "raw": 9217,
           "tier": 5
         },
         "Ratchet": {
           "name": "Honored",
-          "raw": 10002,
+          "raw": 10027,
           "tier": 5
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 15221,
+          "raw": 15321,
           "tier": 5
         },
         "Timbermaw Hold": {
@@ -52437,7 +52452,7 @@
         },
         "Undercity": {
           "name": "Honored",
-          "raw": 11088,
+          "raw": 11488,
           "tier": 5
         },
         "Windshapers": {
@@ -52448,19 +52463,19 @@
       },
       "spec": "Feral Combat",
       "stats": {
-        "critters": 73,
+        "critters": 75,
         "deaths": 25,
         "drinks": 68,
-        "flights": 289,
-        "food": 194,
+        "flights": 293,
+        "food": 196,
         "health_potions": 25,
         "hearths": 72,
-        "killing_blows": 6045,
+        "killing_blows": 6046,
         "mana_potions": 5,
-        "mobs": 11162,
-        "quests": 803
+        "mobs": 11525,
+        "quests": 811
       },
-      "xp": 57270
+      "xp": 157429
     },
     "eu:thorandir-unberogen": {
       "achievements": {
@@ -61763,7 +61778,8 @@
           "surname": "Mondrabe"
         },
         "lines": [
-          "🤝 **Wohlwollend** bei Powderfuse"
+          "🤝 **Wohlwollend** bei Powderfuse",
+          "🗝️ **[Versunkener Tempel](https://www.wowhead.com/forever/de/search?q=Versunkener%20Tempel)** zum ersten Mal abgeschlossen"
         ],
         "snap": {
           "class": "Druid",
@@ -67006,7 +67022,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1797447369,
+  "saved_at": 1797448284,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
