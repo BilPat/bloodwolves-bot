@@ -6793,7 +6793,7 @@
       },
       "ilvl": null,
       "last_explored": "Searing Gorge",
-      "last_login": 1797376476000,
+      "last_login": 1797448963000,
       "level": 50,
       "level_at": {
         "21": 1795806742,
@@ -6829,7 +6829,7 @@
         "Cooking": 278,
         "Enchanting": 225,
         "First Aid": 230,
-        "Herbalism": 289
+        "Herbalism": 299
       },
       "race": "Orc",
       "raids": {},
@@ -7261,7 +7261,7 @@
         },
         "Booty Bay": {
           "name": "Friendly",
-          "raw": 5573,
+          "raw": 5673,
           "tier": 4
         },
         "Cenarion Circle": {
@@ -7281,7 +7281,7 @@
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 12587,
+          "raw": 12612,
           "tier": 5
         },
         "Earthen Ring": {
@@ -7291,27 +7291,27 @@
         },
         "Everlook": {
           "name": "Friendly",
-          "raw": 4893,
+          "raw": 4993,
           "tier": 4
         },
         "Gadgetzan": {
           "name": "Friendly",
-          "raw": 6283,
+          "raw": 6383,
           "tier": 4
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 16671,
+          "raw": 16696,
           "tier": 5
         },
         "Powderfuse": {
           "name": "Friendly",
-          "raw": 5833,
+          "raw": 5933,
           "tier": 4
         },
         "Ratchet": {
           "name": "Friendly",
-          "raw": 6101,
+          "raw": 6201,
           "tier": 4
         },
         "The Defilers": {
@@ -7321,17 +7321,17 @@
         },
         "Thorium Brotherhood": {
           "name": "Neutral",
-          "raw": 300,
+          "raw": 600,
           "tier": 3
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 10217,
+          "raw": 10317,
           "tier": 5
         },
         "Undercity": {
           "name": "Friendly",
-          "raw": 7517,
+          "raw": 7542,
           "tier": 4
         },
         "Warsong Outriders": {
@@ -7344,18 +7344,18 @@
       "stats": {
         "critters": 101,
         "deaths": 75,
-        "drinks": 652,
-        "flights": 86,
-        "food": 380,
+        "drinks": 667,
+        "flights": 88,
+        "food": 389,
         "health_potions": 38,
-        "hearths": 34,
+        "hearths": 36,
         "honorable_kills": 546,
-        "killing_blows": 5565,
-        "mana_potions": 26,
-        "mobs": 8853,
-        "quests": 462
+        "killing_blows": 5700,
+        "mana_potions": 27,
+        "mobs": 8988,
+        "quests": 479
       },
-      "xp": 22732
+      "xp": 133365
     },
     "eu:blck-jck": {
       "achievements": {
@@ -19650,9 +19650,9 @@
       },
       "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6947/164/13645220-avatar.jpg",
       "best_item": {
-        "id": 275006,
+        "id": 20521,
         "ilvl": null,
-        "name": "Krol'dok Warplate Helmet",
+        "name": "Fury Visor",
         "quality": "RARE",
         "slot": "Head"
       },
@@ -19692,6 +19692,16 @@
           "count": 1,
           "instance": "Razorfen Downs"
         },
+        "6143": {
+          "boss": "Princess Theradras",
+          "count": 1,
+          "instance": "Maraudon"
+        },
+        "6144": {
+          "boss": "Shade of Eranikus",
+          "count": 1,
+          "instance": "Sunken Temple"
+        },
         "63571": {
           "boss": "Rath'mael",
           "count": 1,
@@ -19716,8 +19726,20 @@
           "name": "Boar Champion's Belt",
           "quality": "RARE"
         },
+        "10835": {
+          "name": "Crest of Supremacy",
+          "quality": "RARE"
+        },
         "16735": {
           "name": "Bracers of Valor",
+          "quality": "RARE"
+        },
+        "16736": {
+          "name": "Belt of Valor",
+          "quality": "RARE"
+        },
+        "17705": {
+          "name": "Thrash Blade",
           "quality": "RARE"
         },
         "19159": {
@@ -19726,6 +19748,14 @@
         },
         "19509": {
           "name": "Dusty Mail Boots",
+          "quality": "RARE"
+        },
+        "20517": {
+          "name": "Razorsteel Shoulders",
+          "quality": "RARE"
+        },
+        "20521": {
+          "name": "Fury Visor",
           "quality": "RARE"
         },
         "274643": {
@@ -19767,12 +19797,13 @@
       },
       "ilvl": null,
       "last_explored": "Thousand Needles",
-      "last_login": 1797359446000,
-      "level": 52,
+      "last_login": 1797448488000,
+      "level": 53,
       "level_at": {
         "50": 1797161288,
         "51": 1797196575,
-        "52": 1797360420
+        "52": 1797360420,
+        "53": 1797449137
       },
       "professions": {
         "Alchemy": 300,
@@ -19971,7 +20002,7 @@
         },
         "Bloodsail Buccaneers": {
           "name": "Hated",
-          "raw": -18600,
+          "raw": -20850,
           "tier": 0
         },
         "Bolder'ok Clan": {
@@ -19981,12 +20012,17 @@
         },
         "Booty Bay": {
           "name": "Friendly",
-          "raw": 7230,
+          "raw": 7880,
           "tier": 4
+        },
+        "Cenarion Circle": {
+          "name": "Neutral",
+          "raw": 150,
+          "tier": 3
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 15847,
+          "raw": 16190,
           "tier": 5
         },
         "Durotar Supply and Logistics": {
@@ -20001,54 +20037,54 @@
         },
         "Everlook": {
           "name": "Friendly",
-          "raw": 5943,
+          "raw": 6368,
           "tier": 4
         },
         "Gadgetzan": {
           "name": "Friendly",
-          "raw": 7165,
+          "raw": 7590,
           "tier": 4
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 19668,
+          "raw": 20386,
           "tier": 5
         },
         "Powderfuse": {
           "name": "Friendly",
-          "raw": 6720,
+          "raw": 7145,
           "tier": 4
         },
         "Ratchet": {
           "name": "Friendly",
-          "raw": 8173,
+          "raw": 8598,
           "tier": 4
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 13451,
+          "raw": 13718,
           "tier": 5
         },
         "Undercity": {
           "name": "Honored",
-          "raw": 10477,
+          "raw": 11022,
           "tier": 5
         }
       },
       "spec": "Protection",
       "stats": {
-        "critters": 88,
+        "critters": 98,
         "deaths": 50,
-        "flights": 124,
+        "flights": 134,
         "food": 51,
         "health_potions": 42,
-        "hearths": 49,
+        "hearths": 53,
         "honorable_kills": 1,
-        "killing_blows": 4683,
-        "mobs": 8052,
-        "quests": 593
+        "killing_blows": 4817,
+        "mobs": 8590,
+        "quests": 619
       },
-      "xp": 29585
+      "xp": 75264
     },
     "eu:freya-graufuss": {
       "achievements": {
@@ -33808,7 +33844,7 @@
       },
       "ilvl": null,
       "last_explored": "Deadwind Pass",
-      "last_login": 1797443658000,
+      "last_login": 1797448785000,
       "level": 60,
       "level_at": {
         "60": 1797204455
@@ -34479,6 +34515,10 @@
             "name": "Forceful Rugged Armor Kit"
           },
           {
+            "id": 55027,
+            "name": "Mystic Rugged Armor Kit"
+          },
+          {
             "id": 55035,
             "name": "Supple Scorpid Vest"
           },
@@ -34539,8 +34579,16 @@
             "name": "Mystic Heavy Armor Kit"
           },
           {
+            "id": 55158,
+            "name": "Wisdom's Leather Tunic"
+          },
+          {
             "id": 55159,
             "name": "Stormrider's Leather Tunic"
+          },
+          {
+            "id": 55160,
+            "name": "Totemic Leather Tunic"
           },
           {
             "id": 55161,
@@ -34784,7 +34832,7 @@
         },
         "Durotar Supply and Logistics": {
           "name": "Honored",
-          "raw": 10500,
+          "raw": 10900,
           "tier": 5
         },
         "Earthen Ring": {
@@ -34888,15 +34936,15 @@
         "critters": 365,
         "deaths": 341,
         "drinks": 863,
-        "flights": 450,
+        "flights": 453,
         "food": 414,
         "health_potions": 52,
-        "hearths": 180,
+        "hearths": 182,
         "honorable_kills": 1514,
-        "killing_blows": 8917,
+        "killing_blows": 8921,
         "mana_potions": 37,
-        "mobs": 20916,
-        "quests": 928
+        "mobs": 20920,
+        "quests": 929
       },
       "xp": 0
     },
@@ -40843,7 +40891,7 @@
       },
       "ilvl": null,
       "last_explored": "Mount Hyjal",
-      "last_login": 1797413400000,
+      "last_login": 1797448614000,
       "level": 60,
       "level_at": {
         "55": 1797204455,
@@ -41674,6 +41722,11 @@
           "raw": 8168,
           "tier": 4
         },
+        "Ravasaur Trainers": {
+          "name": "Neutral",
+          "raw": 0,
+          "tier": 3
+        },
         "The Defilers": {
           "name": "Neutral",
           "raw": 50,
@@ -41706,13 +41759,13 @@
         "deaths": 175,
         "drinks": 151,
         "flights": 311,
-        "food": 111,
+        "food": 112,
         "health_potions": 40,
         "hearths": 85,
         "honorable_kills": 75,
-        "killing_blows": 7465,
+        "killing_blows": 7495,
         "mana_potions": 28,
-        "mobs": 11126,
+        "mobs": 11156,
         "quests": 841
       },
       "xp": 0
@@ -61590,6 +61643,21 @@
           "level": 18
         }
       },
+      "eu:fred-haudrauf": {
+        "c": {
+          "name": "Fred",
+          "region": "eu",
+          "surname": "Haudrauf"
+        },
+        "lines": [
+          "🗝️ **[Maraudon](https://www.wowhead.com/forever/de/search?q=Maraudon)** zum ersten Mal abgeschlossen",
+          "🗝️ **[Versunkener Tempel](https://www.wowhead.com/forever/de/search?q=Versunkener%20Tempel)** zum ersten Mal abgeschlossen"
+        ],
+        "snap": {
+          "class": "Warrior",
+          "level": 53
+        }
+      },
       "eu:gnom-brecher": {
         "c": {
           "name": "Gnom",
@@ -61942,6 +62010,7 @@
     "Archaedic Stone of the Boar": "Archaedischer Stein des Ebers",
     "Archaedic Stone of the Falcon": "Archaedischer Stein des Falken",
     "Archaedic Stone of the Sorcerer": "Archaedischer Stein des Zauberers",
+    "Archaeologist's Quarry Boots": "Steinbruchstiefel des Archäologen",
     "Archer's Boots of the Monkey": "Bogenschützen-Stiefel des Affen",
     "Archer's Bracers of the Falcon": "Bogenschützen-Armschienen des Falken",
     "Archer's Gloves of the Bear": "Bogenschützen-Handschuhe des Bären",
@@ -62456,6 +62525,7 @@
     "Creatures": "Kreaturen",
     "Creatures killed": "Kreaturen getötet",
     "Crescent Staff": "Mondsichelstab",
+    "Crest of Supremacy": "Wappen der Vorherrschaft",
     "Criminal's Pauldrons": "Schulterstücke des Verbrechers",
     "Crimson Silk Pantaloons": "Purpurrote Seidenpantalons",
     "Cripple": "Verkrüppeln",
@@ -67022,7 +67092,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1797448284,
+  "saved_at": 1797449139,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
