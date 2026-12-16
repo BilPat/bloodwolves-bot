@@ -31088,6 +31088,7 @@
         "61997": "Novice Paladin",
         "62009": "Novice Warlock",
         "62012": "Journeyman Alchemist",
+        "62015": "Journeyman Blacksmith",
         "62018": "Journeyman Enchanter",
         "62021": "Journeyman Engineer",
         "62024": "Journeyman Leatherworker",
@@ -31107,13 +31108,7 @@
         "quality": "RARE",
         "slot": "Feet"
       },
-      "boss_kills": {
-        "15027": {
-          "boss": "Bazzalan",
-          "count": 2,
-          "instance": "Ragefire Chasm"
-        }
-      },
+      "boss_kills": {},
       "class": "Rogue",
       "dungeons": {},
       "first_seen": 1795821218,
@@ -31141,17 +31136,18 @@
       },
       "ilvl": null,
       "last_explored": "Thousand Needles",
-      "last_login": 1796808711000,
-      "level": 19,
+      "last_login": 1797408212000,
+      "level": 20,
       "level_at": {
-        "19": 1795821218
+        "19": 1795821218,
+        "20": 1797409337
       },
       "professions": {
         "Cooking": 1,
         "Engineering": 150,
         "First Aid": 68,
         "Fishing": 2,
-        "Mining": 109
+        "Mining": 112
       },
       "race": "Orc",
       "raids": {},
@@ -31395,7 +31391,7 @@
         },
         "Darkspear Trolls": {
           "name": "Friendly",
-          "raw": 8163,
+          "raw": 8291,
           "tier": 4
         },
         "Durotar Supply and Logistics": {
@@ -31415,7 +31411,7 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 10782,
+          "raw": 11217,
           "tier": 5
         },
         "Powderfuse": {
@@ -31430,12 +31426,12 @@
         },
         "Thunder Bluff": {
           "name": "Friendly",
-          "raw": 4137,
+          "raw": 4340,
           "tier": 4
         },
         "Undercity": {
           "name": "Neutral",
-          "raw": 1462,
+          "raw": 1590,
           "tier": 3
         },
         "Warsong Outriders": {
@@ -31452,11 +31448,11 @@
         "health_potions": 7,
         "hearths": 13,
         "honorable_kills": 81,
-        "killing_blows": 766,
-        "mobs": 997,
-        "quests": 111
+        "killing_blows": 820,
+        "mobs": 1053,
+        "quests": 117
       },
-      "xp": 11681
+      "xp": 4140
     },
     "eu:korgrim-h%C3%B6llenzorn": {
       "achievements": {
@@ -35969,7 +35965,7 @@
       },
       "ilvl": null,
       "last_explored": "Thousand Needles",
-      "last_login": 1797374693000,
+      "last_login": 1797408452000,
       "level": 44,
       "level_at": {
         "39": 1796080490,
@@ -36368,7 +36364,7 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 10447,
+          "raw": 10547,
           "tier": 5
         },
         "Powderfuse": {
@@ -36402,11 +36398,11 @@
         "health_potions": 42,
         "hearths": 28,
         "honorable_kills": 1,
-        "killing_blows": 3261,
-        "mobs": 5053,
-        "quests": 468
+        "killing_blows": 3271,
+        "mobs": 5063,
+        "quests": 469
       },
-      "xp": 42441
+      "xp": 51371
     },
     "eu:liquider-nasenb%C3%A4r": {
       "achievements": {
@@ -60910,6 +60906,20 @@
           "level": 60
         }
       },
+      "eu:klebrige-finger": {
+        "c": {
+          "name": "Klebrige",
+          "region": "eu",
+          "surname": "Finger"
+        },
+        "lines": [
+          "🎖️ [Journeyman Blacksmith](https://www.wowhead.com/forever/de/achievement=62015)"
+        ],
+        "snap": {
+          "class": "Rogue",
+          "level": 20
+        }
+      },
       "eu:korgrim-h%C3%B6llenzorn": {
         "c": {
           "name": "Korgrim",
@@ -64222,7 +64232,8 @@
         "eu:dokhan-eisenfaust",
         "eu:mendias-blutwurst",
         "eu:aya-nazume",
-        "eu:mia-graufuss"
+        "eu:mia-graufuss",
+        "eu:klebrige-finger"
       ],
       "30": [
         "eu:fred-feuersturm",
@@ -66145,7 +66156,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1797407771,
+  "saved_at": 1797409339,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
