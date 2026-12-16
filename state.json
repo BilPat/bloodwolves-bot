@@ -46147,7 +46147,7 @@
       },
       "ilvl": null,
       "last_explored": "Silverpine Forest",
-      "last_login": 1797423689000,
+      "last_login": 1797452478000,
       "level": 39,
       "level_at": {
         "34": 1796649522,
@@ -46701,8 +46701,8 @@
         "flights": 92,
         "food": 100,
         "health_potions": 61,
-        "hearths": 42,
-        "killing_blows": 4127,
+        "hearths": 43,
+        "killing_blows": 4128,
         "mobs": 5939,
         "quests": 353
       },
@@ -51178,6 +51178,11 @@
           "boss": "Rath'mael",
           "count": 2,
           "instance": "Ruins of Lordaeron"
+        },
+        "63572": {
+          "boss": "Shade of the Archmage",
+          "count": 1,
+          "instance": "City of Dalaran"
         }
       },
       "class": "Paladin",
@@ -51220,6 +51225,10 @@
           "name": "Raptorclaw Greaves",
           "quality": "RARE"
         },
+        "279842": {
+          "name": "Battle Spaulders",
+          "quality": "RARE"
+        },
         "286981": {
           "name": "Death Bindings",
           "quality": "RARE"
@@ -51239,8 +51248,8 @@
       },
       "ilvl": 24,
       "last_explored": null,
-      "last_login": 1797363096000,
-      "level": 32,
+      "last_login": 1797452623000,
+      "level": 33,
       "level_at": {
         "23": 1794866470,
         "24": 1794928566,
@@ -51249,7 +51258,8 @@
         "28": 1795270445,
         "29": 1795353217,
         "30": 1795380041,
-        "32": 1795963208
+        "32": 1795963208,
+        "33": 1797452889
       },
       "professions": {
         "Blacksmithing": 151,
@@ -51563,16 +51573,16 @@
         "critters": 40,
         "deaths": 11,
         "drinks": 14,
-        "flights": 49,
+        "flights": 50,
         "food": 7,
         "health_potions": 11,
-        "hearths": 26,
-        "killing_blows": 1714,
+        "hearths": 27,
+        "killing_blows": 1744,
         "mana_potions": 4,
-        "mobs": 3422,
-        "quests": 214
+        "mobs": 3571,
+        "quests": 219
       },
-      "xp": 21216
+      "xp": 16726
     },
     "eu:thalia-mondrabe": {
       "achievements": {
@@ -61582,7 +61592,22 @@
     ]
   },
   "daily_digest": {
-    "items": {},
+    "items": {
+      "eu:thalgrim-tirisfal": {
+        "c": {
+          "name": "Thalgrim",
+          "region": "eu",
+          "surname": "Tirisfal"
+        },
+        "lines": [
+          "⚔️ Erster Kill: **[den Schemen des Erzmagiers](https://www.wowhead.com/forever/de/search?q=den%20Schemen%20des%20Erzmagiers)** (City of Dalaran)"
+        ],
+        "snap": {
+          "class": "Paladin",
+          "level": 33
+        }
+      }
+    },
     "last": "2026-12-16"
   },
   "de_names": {
@@ -66775,7 +66800,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1797452209,
+  "saved_at": 1797452891,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
