@@ -17375,12 +17375,13 @@
       },
       "ilvl": null,
       "last_explored": "Moonglade",
-      "last_login": 1797374455000,
-      "level": 18,
+      "last_login": 1797430864000,
+      "level": 19,
       "level_at": {
         "12": 1797218738,
         "15": 1797290220,
-        "18": 1797374638
+        "18": 1797374638,
+        "19": 1797431277
       },
       "professions": {
         "Blacksmithing": 80,
@@ -17635,36 +17636,36 @@
         },
         "Darkspear Trolls": {
           "name": "Neutral",
-          "raw": 2193,
+          "raw": 2242,
           "tier": 3
         },
         "Orgrimmar": {
           "name": "Neutral",
-          "raw": 2193,
+          "raw": 2242,
           "tier": 3
         },
         "Thunder Bluff": {
           "name": "Neutral",
-          "raw": 881,
+          "raw": 930,
           "tier": 3
         },
         "Undercity": {
           "name": "Honored",
-          "raw": 9372,
+          "raw": 9792,
           "tier": 5
         }
       },
-      "spec": "Fury",
+      "spec": "Arms",
       "stats": {
         "critters": 1,
         "food": 1,
         "health_potions": 6,
         "hearths": 5,
-        "killing_blows": 552,
-        "mobs": 1160,
-        "quests": 82
+        "killing_blows": 556,
+        "mobs": 1164,
+        "quests": 90
       },
-      "xp": 12184
+      "xp": 3386
     },
     "eu:finn-graufuss": {
       "achievements": {
@@ -35990,6 +35991,7 @@
         "61989": "Novice Hunter",
         "61994": "Novice Mage",
         "62009": "Novice Warlock",
+        "62010": "Experienced Warlock",
         "62018": "Journeyman Enchanter",
         "62021": "Journeyman Engineer",
         "62024": "Journeyman Leatherworker",
@@ -36114,22 +36116,23 @@
       },
       "ilvl": null,
       "last_explored": "Thousand Needles",
-      "last_login": 1797410820000,
-      "level": 44,
+      "last_login": 1797430814000,
+      "level": 45,
       "level_at": {
         "39": 1796080490,
         "40": 1796134828,
         "41": 1796140604,
         "42": 1796203379,
         "43": 1796987899,
-        "44": 1797116179
+        "44": 1797116179,
+        "45": 1797431277
       },
       "professions": {
         "Cooking": 50,
         "Engineering": 198,
-        "First Aid": 213,
+        "First Aid": 225,
         "Fishing": 64,
-        "Mining": 191
+        "Mining": 196
       },
       "race": "Undead",
       "raids": {},
@@ -36404,6 +36407,10 @@
             "name": "Healing Potion"
           },
           {
+            "id": 54195,
+            "name": "Superior Healing Potion"
+          },
+          {
             "id": 55743,
             "name": "Woolen Tourniquet"
           },
@@ -36473,7 +36480,7 @@
         },
         "Bloodsail Buccaneers": {
           "name": "Hated",
-          "raw": -9875,
+          "raw": -10375,
           "tier": 0
         },
         "Bolder'ok Clan": {
@@ -36483,12 +36490,12 @@
         },
         "Booty Bay": {
           "name": "Friendly",
-          "raw": 3249,
+          "raw": 3349,
           "tier": 4
         },
         "Darkspear Trolls": {
           "name": "Friendly",
-          "raw": 7427,
+          "raw": 7840,
           "tier": 4
         },
         "Durotar Supply and Logistics": {
@@ -36503,37 +36510,37 @@
         },
         "Everlook": {
           "name": "Neutral",
-          "raw": 2869,
+          "raw": 2919,
           "tier": 3
         },
         "Gadgetzan": {
           "name": "Neutral",
-          "raw": 2869,
+          "raw": 2919,
           "tier": 3
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 10566,
+          "raw": 11191,
           "tier": 5
         },
         "Powderfuse": {
           "name": "Friendly",
-          "raw": 3694,
+          "raw": 3744,
           "tier": 4
         },
         "Ratchet": {
           "name": "Friendly",
-          "raw": 4034,
+          "raw": 4084,
           "tier": 4
         },
         "Thunder Bluff": {
           "name": "Friendly",
-          "raw": 8370,
+          "raw": 8932,
           "tier": 4
         },
         "Undercity": {
           "name": "Honored",
-          "raw": 17776,
+          "raw": 18151,
           "tier": 5
         }
       },
@@ -36541,17 +36548,17 @@
       "stats": {
         "critters": 40,
         "deaths": 37,
-        "drinks": 117,
-        "flights": 99,
+        "drinks": 120,
+        "flights": 100,
         "food": 65,
-        "health_potions": 42,
-        "hearths": 29,
+        "health_potions": 43,
+        "hearths": 30,
         "honorable_kills": 1,
-        "killing_blows": 3312,
-        "mobs": 5104,
-        "quests": 470
+        "killing_blows": 3430,
+        "mobs": 5223,
+        "quests": 480
       },
-      "xp": 73319
+      "xp": 62922
     },
     "eu:liquider-nasenb%C3%A4r": {
       "achievements": {
@@ -61209,6 +61216,21 @@
           "level": 33
         }
       },
+      "eu:lethian-helvegen": {
+        "c": {
+          "name": "Lethian",
+          "region": "eu",
+          "surname": "Helvegen"
+        },
+        "lines": [
+          "🛠️ **Erste Hilfe** auf 225",
+          "🎖️ [Experienced Warlock](https://www.wowhead.com/forever/de/achievement=62010)"
+        ],
+        "snap": {
+          "class": "Warlock",
+          "level": 45
+        }
+      },
       "eu:mia-graufuss": {
         "c": {
           "name": "Mia",
@@ -66472,7 +66494,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1797430516,
+  "saved_at": 1797431279,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
