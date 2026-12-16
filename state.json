@@ -17397,7 +17397,7 @@
         },
         "63571": {
           "boss": "Rath'mael",
-          "count": 3,
+          "count": 4,
           "instance": "Ruins of Lordaeron"
         }
       },
@@ -17428,11 +17428,15 @@
         "271211": {
           "name": "Vilewalkers",
           "quality": "RARE"
+        },
+        "286981": {
+          "name": "Death Bindings",
+          "quality": "RARE"
         }
       },
       "ilvl": null,
       "last_explored": "Moonglade",
-      "last_login": 1797430864000,
+      "last_login": 1797461676000,
       "level": 19,
       "level_at": {
         "12": 1797218738,
@@ -17715,14 +17719,16 @@
       "spec": "Arms",
       "stats": {
         "critters": 1,
+        "flights": 1,
         "food": 1,
         "health_potions": 6,
         "hearths": 5,
-        "killing_blows": 556,
-        "mobs": 1164,
+        "honorable_kills": 1,
+        "killing_blows": 598,
+        "mobs": 1310,
         "quests": 90
       },
-      "xp": 3386
+      "xp": 12407
     },
     "eu:finn-graufuss": {
       "achievements": {
@@ -41972,6 +41978,7 @@
         "62024": "Journeyman Leatherworker",
         "62025": "Expert Leatherworker",
         "62356": "Explore Mount Hyjal",
+        "684": "Conqueror of the Lair",
         "728": "Explore Durotar",
         "750": "Explore The Barrens",
         "765": "Explore Badlands",
@@ -42015,6 +42022,11 @@
           "count": 8,
           "instance": "Upper Blackrock Spire"
         },
+        "1098": {
+          "boss": "Onyxia",
+          "count": 1,
+          "instance": "Onyxia's Lair"
+        },
         "15028": {
           "boss": "Mutanus the Devourer",
           "count": 2,
@@ -42042,7 +42054,7 @@
         },
         "6144": {
           "boss": "Shade of Eranikus",
-          "count": 3,
+          "count": 4,
           "instance": "Sunken Temple"
         },
         "6145": {
@@ -42057,7 +42069,7 @@
         },
         "63574": {
           "boss": "Nanaya",
-          "count": 2,
+          "count": 3,
           "instance": "Shaper's Terrace"
         },
         "63575": {
@@ -42143,6 +42155,10 @@
           "name": "Beastslayer's Trident",
           "quality": "RARE"
         },
+        "280019": {
+          "name": "Dinofrill Casque",
+          "quality": "RARE"
+        },
         "280084": {
           "name": "Furbolg Rib Protector",
           "quality": "RARE"
@@ -42150,7 +42166,7 @@
       },
       "ilvl": null,
       "last_explored": "Silithus",
-      "last_login": 1797288976000,
+      "last_login": 1797460807000,
       "level": 60,
       "level_at": {
         "60": 1796768074
@@ -42159,7 +42175,7 @@
         "Cooking": 6,
         "First Aid": 300,
         "Fishing": 4,
-        "Leatherworking": 279,
+        "Leatherworking": 286,
         "Skinning": 300
       },
       "race": "Troll",
@@ -42823,6 +42839,11 @@
           "raw": 7841,
           "tier": 4
         },
+        "Frostwolf Clan": {
+          "name": "Neutral",
+          "raw": 0,
+          "tier": 3
+        },
         "Gadgetzan": {
           "name": "Honored",
           "raw": 9168,
@@ -42854,9 +42875,9 @@
           "tier": 5
         },
         "Timbermaw Hold": {
-          "name": "Neutral",
-          "raw": 1480,
-          "tier": 3
+          "name": "Friendly",
+          "raw": 3047,
+          "tier": 4
         },
         "Undercity": {
           "name": "Honored",
@@ -42866,17 +42887,17 @@
       },
       "spec": "Beast Mastery",
       "stats": {
-        "critters": 318,
-        "deaths": 78,
-        "drinks": 522,
-        "flights": 240,
-        "food": 39,
-        "health_potions": 65,
-        "hearths": 57,
-        "killing_blows": 9167,
+        "critters": 325,
+        "deaths": 82,
+        "drinks": 537,
+        "flights": 247,
+        "food": 41,
+        "health_potions": 66,
+        "hearths": 59,
+        "killing_blows": 9422,
         "mana_potions": 15,
-        "mobs": 18212,
-        "quests": 781
+        "mobs": 18795,
+        "quests": 782
       },
       "xp": 0
     },
@@ -61751,6 +61772,21 @@
           "level": 45
         }
       },
+      "eu:ny-vo": {
+        "c": {
+          "name": "Ny",
+          "region": "eu",
+          "surname": "Vo"
+        },
+        "lines": [
+          "⚔️ Erster Kill: **[Onyxia](https://www.wowhead.com/forever/de/search?q=Onyxia)** (Onyxia's Lair)",
+          "🎖️ [Conqueror of the Lair](https://www.wowhead.com/forever/de/achievement=684)"
+        ],
+        "snap": {
+          "class": "Hunter",
+          "level": 60
+        }
+      },
       "eu:thalgrim-tirisfal": {
         "c": {
           "name": "Thalgrim",
@@ -62540,6 +62576,7 @@
     "Devout Skirt": "Rock des Gläubigen",
     "Diamond Flask": "Diamantenfläschchen",
     "Different creature types killed": "Unterschiedliche Arten von Kreaturen getötet",
+    "Dinofrill Casque": "Dinokragenhelm",
     "Dire Maul": "Düsterbruch",
     "Dire Nail of the Prophet": "Terrornagel des Propheten",
     "Dire Wolf": "Terrorwolf",
@@ -66961,7 +66998,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1797460881,
+  "saved_at": 1797461723,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
