@@ -14276,7 +14276,7 @@
       },
       "ilvl": 25,
       "last_explored": "The Hinterlands",
-      "last_login": 1797426480000,
+      "last_login": 1797428873000,
       "level": 40,
       "level_at": {
         "22": 1794866470,
@@ -33121,6 +33121,7 @@
         "62003": "Novice Rogue",
         "62012": "Journeyman Alchemist",
         "62013": "Expert Alchemist",
+        "62024": "Journeyman Leatherworker",
         "728": "Explore Durotar",
         "736": "Explore Mulgore",
         "750": "Explore The Barrens",
@@ -33255,7 +33256,7 @@
       },
       "ilvl": 14,
       "last_explored": "The Barrens",
-      "last_login": 1797425988000,
+      "last_login": 1797428961000,
       "level": 33,
       "level_at": {
         "23": 1794866470,
@@ -33272,7 +33273,7 @@
         "Cooking": 150,
         "First Aid": 80,
         "Fishing": 4,
-        "Leatherworking": 116,
+        "Leatherworking": 150,
         "Skinning": 224
       },
       "race": "Troll",
@@ -33450,6 +33451,10 @@
             "name": "Toughened Leather Gloves"
           },
           {
+            "id": 2180,
+            "name": "Barbaric Gloves"
+          },
+          {
             "id": 2195,
             "name": "Cured Light Hide"
           },
@@ -33458,16 +33463,48 @@
             "name": "Cured Medium Hide"
           },
           {
+            "id": 2197,
+            "name": "Cured Heavy Hide"
+          },
+          {
+            "id": 2199,
+            "name": "Heavy Armor Kit"
+          },
+          {
             "id": 11756,
             "name": "Medium Leather"
+          },
+          {
+            "id": 11757,
+            "name": "Heavy Leather"
           },
           {
             "id": 4156,
             "name": "Handstitched Leather Vest"
           },
           {
+            "id": 4163,
+            "name": "Barbaric Shoulders"
+          },
+          {
             "id": 52647,
             "name": "Camp Tent"
+          },
+          {
+            "id": 55141,
+            "name": "Skulker's Leather Belt"
+          },
+          {
+            "id": 55142,
+            "name": "Prowler's Leather Belt"
+          },
+          {
+            "id": 55150,
+            "name": "Stormrider's Leather Helm"
+          },
+          {
+            "id": 55151,
+            "name": "Totemic Leather Helm"
           },
           {
             "id": 55175,
@@ -33536,11 +33573,6 @@
           "raw": 1900,
           "tier": 3
         },
-        "Syndicate": {
-          "name": "Hated",
-          "raw": -10000,
-          "tier": 0
-        },
         "Thunder Bluff": {
           "name": "Friendly",
           "raw": 6641,
@@ -33556,7 +33588,7 @@
       "stats": {
         "critters": 95,
         "deaths": 15,
-        "flights": 99,
+        "flights": 100,
         "food": 13,
         "health_potions": 18,
         "hearths": 34,
@@ -61160,6 +61192,21 @@
           "level": 52
         }
       },
+      "eu:kreuzaua-scoops": {
+        "c": {
+          "name": "Kreuzaua",
+          "region": "eu",
+          "surname": "Scoops"
+        },
+        "lines": [
+          "🛠️ **Lederverarbeitung** auf 150",
+          "🎖️ [Journeyman Leatherworker](https://www.wowhead.com/forever/de/achievement=62024)"
+        ],
+        "snap": {
+          "class": "Rogue",
+          "level": 33
+        }
+      },
       "eu:mia-graufuss": {
         "c": {
           "name": "Mia",
@@ -66409,7 +66456,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1797428426,
+  "saved_at": 1797429375,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
