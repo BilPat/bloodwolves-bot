@@ -23066,7 +23066,7 @@
       },
       "ilvl": null,
       "last_explored": "Moonglade",
-      "last_login": 1797371128000,
+      "last_login": 1797457651000,
       "level": 52,
       "level_at": {
         "50": 1797190045,
@@ -23459,7 +23459,7 @@
         },
         "Durotar Supply and Logistics": {
           "name": "Honored",
-          "raw": 9800,
+          "raw": 10025,
           "tier": 5
         },
         "Earthen Ring": {
@@ -23471,11 +23471,6 @@
           "name": "Friendly",
           "raw": 6201,
           "tier": 4
-        },
-        "Frostwolf Clan": {
-          "name": "Neutral",
-          "raw": 0,
-          "tier": 3
         },
         "Gadgetzan": {
           "name": "Friendly",
@@ -23507,6 +23502,11 @@
           "raw": 8806,
           "tier": 4
         },
+        "Thorium Brotherhood": {
+          "name": "Neutral",
+          "raw": 300,
+          "tier": 3
+        },
         "Thunder Bluff": {
           "name": "Honored",
           "raw": 15722,
@@ -23530,19 +23530,19 @@
       },
       "spec": "Fire",
       "stats": {
-        "critters": 73,
-        "deaths": 80,
-        "drinks": 1895,
-        "flights": 191,
-        "food": 263,
+        "critters": 74,
+        "deaths": 81,
+        "drinks": 1913,
+        "flights": 192,
+        "food": 266,
         "health_potions": 67,
-        "hearths": 86,
-        "killing_blows": 5430,
+        "hearths": 87,
+        "killing_blows": 5491,
         "mana_potions": 63,
-        "mobs": 9018,
-        "quests": 683
+        "mobs": 9123,
+        "quests": 690
       },
-      "xp": 65875
+      "xp": 106177
     },
     "eu:gnom-brecher": {
       "achievements": {
@@ -37589,23 +37589,30 @@
         "quality": "UNCOMMON",
         "slot": "Chest"
       },
-      "boss_kills": {},
+      "boss_kills": {
+        "15027": {
+          "boss": "Bazzalan",
+          "count": 1,
+          "instance": "Ragefire Chasm"
+        }
+      },
       "class": "Mage",
       "dungeons": {},
       "first_seen": 1797358979,
       "gear": {},
       "ilvl": null,
       "last_explored": "Deadwind Pass",
-      "last_login": 1797454034000,
-      "level": 12,
+      "last_login": 1797457897000,
+      "level": 13,
       "level_at": {
         "11": 1797358979,
-        "12": 1797452207
+        "12": 1797452207,
+        "13": 1797458212
       },
       "professions": {
         "Alchemy": 15,
         "Cooking": 22,
-        "First Aid": 53,
+        "First Aid": 66,
         "Fishing": 1,
         "Herbalism": 39
       },
@@ -37676,6 +37683,10 @@
           {
             "id": 54191,
             "name": "Minor Healing Potion"
+          },
+          {
+            "id": 54192,
+            "name": "Lesser Healing Potion"
           }
         ],
         "Fishing": [
@@ -37722,7 +37733,7 @@
         },
         "Undercity": {
           "name": "Friendly",
-          "raw": 7735,
+          "raw": 8235,
           "tier": 4
         }
       },
@@ -37730,15 +37741,15 @@
       "stats": {
         "critters": 3,
         "deaths": 6,
-        "drinks": 79,
-        "food": 36,
-        "health_potions": 1,
+        "drinks": 87,
+        "food": 41,
+        "health_potions": 2,
         "hearths": 4,
-        "killing_blows": 460,
-        "mobs": 462,
-        "quests": 53
+        "killing_blows": 474,
+        "mobs": 551,
+        "quests": 61
       },
-      "xp": 8032
+      "xp": 8335
     },
     "eu:mamulo-sham%C3%A4sich": {
       "achievements": {
@@ -66861,7 +66872,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1797457220,
+  "saved_at": 1797458213,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
