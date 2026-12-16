@@ -1262,8 +1262,8 @@
       },
       "ilvl": 20,
       "last_explored": "Moonglade",
-      "last_login": 1797443837000,
-      "level": 30,
+      "last_login": 1797455319000,
+      "level": 31,
       "level_at": {
         "24": 1795289063,
         "25": 1795292020,
@@ -1271,7 +1271,8 @@
         "27": 1795967699,
         "28": 1795973987,
         "29": 1796043278,
-        "30": 1797424371
+        "30": 1797424371,
+        "31": 1797456488
       },
       "professions": {
         "Cooking": 32,
@@ -1799,7 +1800,7 @@
         },
         "Darkspear Trolls": {
           "name": "Friendly",
-          "raw": 5937,
+          "raw": 5981,
           "tier": 4
         },
         "Everlook": {
@@ -1814,7 +1815,7 @@
         },
         "Orgrimmar": {
           "name": "Friendly",
-          "raw": 8570,
+          "raw": 8745,
           "tier": 4
         },
         "Powderfuse": {
@@ -1829,30 +1830,30 @@
         },
         "Thunder Bluff": {
           "name": "Friendly",
-          "raw": 6403,
+          "raw": 6447,
           "tier": 4
         },
         "Undercity": {
           "name": "Honored",
-          "raw": 16731,
+          "raw": 16775,
           "tier": 5
         }
       },
       "spec": "Discipline",
       "stats": {
         "critters": 15,
-        "deaths": 8,
+        "deaths": 9,
         "drinks": 85,
-        "flights": 56,
+        "flights": 58,
         "food": 1,
         "health_potions": 24,
-        "hearths": 20,
+        "hearths": 21,
         "killing_blows": 1756,
         "mana_potions": 6,
         "mobs": 3088,
-        "quests": 276
+        "quests": 281
       },
-      "xp": 36505
+      "xp": 1153
     },
     "eu:archibald-white": {
       "achievements": {
@@ -15383,6 +15384,7 @@
         "62015": "Journeyman Blacksmith",
         "62018": "Journeyman Enchanter",
         "62021": "Journeyman Engineer",
+        "62024": "Journeyman Leatherworker",
         "62028": "Journeyman Tailor",
         "62029": "Expert Tailor",
         "62030": "Artisan Tailor",
@@ -15411,15 +15413,16 @@
       },
       "ilvl": 3,
       "last_explored": "The Hinterlands",
-      "last_login": 1797409690000,
-      "level": 16,
+      "last_login": 1797455592000,
+      "level": 17,
       "level_at": {
         "10": 1795051505,
         "11": 1796788628,
         "13": 1796797841,
         "14": 1796853387,
         "15": 1796944736,
-        "16": 1796949654
+        "16": 1796949654,
+        "17": 1797456488
       },
       "professions": {
         "Alchemy": 150,
@@ -15652,45 +15655,65 @@
           "raw": 1050,
           "tier": 3
         },
+        "Booty Bay": {
+          "name": "Neutral",
+          "raw": 600,
+          "tier": 3
+        },
         "Darkspear Trolls": {
           "name": "Friendly",
-          "raw": 3256,
+          "raw": 3368,
           "tier": 4
+        },
+        "Everlook": {
+          "name": "Neutral",
+          "raw": 600,
+          "tier": 3
+        },
+        "Gadgetzan": {
+          "name": "Neutral",
+          "raw": 600,
+          "tier": 3
         },
         "Orgrimmar": {
           "name": "Friendly",
-          "raw": 3706,
+          "raw": 3968,
           "tier": 4
+        },
+        "Powderfuse": {
+          "name": "Neutral",
+          "raw": 600,
+          "tier": 3
         },
         "Ratchet": {
           "name": "Neutral",
-          "raw": 900,
+          "raw": 1100,
           "tier": 3
         },
         "Thunder Bluff": {
           "name": "Neutral",
-          "raw": 987,
+          "raw": 1175,
           "tier": 3
         },
         "Undercity": {
           "name": "Honored",
-          "raw": 9118,
+          "raw": 9343,
           "tier": 5
         }
       },
       "spec": "Frost",
       "stats": {
         "critters": 3,
-        "deaths": 5,
-        "drinks": 61,
+        "deaths": 7,
+        "drinks": 73,
         "flights": 3,
-        "food": 41,
-        "hearths": 7,
-        "killing_blows": 493,
-        "mobs": 662,
-        "quests": 93
+        "food": 53,
+        "hearths": 8,
+        "killing_blows": 526,
+        "mobs": 695,
+        "quests": 104
       },
-      "xp": 2571
+      "xp": 3525
     },
     "eu:ellena-lederriemen": {
       "achievements": {
@@ -18854,7 +18877,7 @@
       },
       "ilvl": 32,
       "last_explored": "Moonglade",
-      "last_login": 1797421164000,
+      "last_login": 1797454884000,
       "level": 51,
       "level_at": {
         "28": 1794866470,
@@ -19562,7 +19585,7 @@
         },
         "Booty Bay": {
           "name": "Friendly",
-          "raw": 4792,
+          "raw": 4952,
           "tier": 4
         },
         "Cenarion Circle": {
@@ -19592,12 +19615,12 @@
         },
         "Everlook": {
           "name": "Friendly",
-          "raw": 3622,
+          "raw": 3782,
           "tier": 4
         },
         "Gadgetzan": {
           "name": "Friendly",
-          "raw": 4720,
+          "raw": 5040,
           "tier": 4
         },
         "Orgrimmar": {
@@ -19607,12 +19630,12 @@
         },
         "Powderfuse": {
           "name": "Friendly",
-          "raw": 3952,
+          "raw": 4112,
           "tier": 4
         },
         "Ratchet": {
           "name": "Friendly",
-          "raw": 3847,
+          "raw": 4007,
           "tier": 4
         },
         "Thorium Brotherhood": {
@@ -19634,19 +19657,19 @@
       "spec": "Fire",
       "stats": {
         "critters": 111,
-        "deaths": 38,
-        "drinks": 1220,
-        "flights": 102,
-        "food": 456,
-        "health_potions": 56,
+        "deaths": 39,
+        "drinks": 1242,
+        "flights": 104,
+        "food": 470,
+        "health_potions": 57,
         "hearths": 37,
         "honorable_kills": 6,
-        "killing_blows": 4229,
-        "mana_potions": 28,
-        "mobs": 9584,
-        "quests": 473
+        "killing_blows": 4317,
+        "mana_potions": 29,
+        "mobs": 9672,
+        "quests": 489
       },
-      "xp": 9152
+      "xp": 98360
     },
     "eu:fred-haudrauf": {
       "achievements": {
@@ -61614,6 +61637,21 @@
   },
   "daily_digest": {
     "items": {
+      "eu:efrye-frostmage": {
+        "c": {
+          "name": "Efrye",
+          "rank_name": "Gildenmitglied",
+          "region": "eu",
+          "surname": "Frostmage"
+        },
+        "lines": [
+          "🎖️ [Journeyman Leatherworker](https://www.wowhead.com/forever/de/achievement=62024)"
+        ],
+        "snap": {
+          "class": "Mage",
+          "level": 17
+        }
+      },
       "eu:thalgrim-tirisfal": {
         "c": {
           "name": "Thalgrim",
@@ -63843,6 +63881,7 @@
     "Renegade Bracers of the Tiger": "Renegaten-Armschienen des Tigers",
     "Renegade Leggings of the Eagle": "Renegaten-Gamaschen des Adlers",
     "Renegotiated Ring": "Nachverhandelter Ring",
+    "Renewed Hope": "Erneuerte Hoffnung",
     "Repairman's Cape": "Schlossercape",
     "Repentance": "Buße",
     "Repentance Duration Increase": "Erhöhte Dauer von Buße",
@@ -66822,7 +66861,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1797454522,
+  "saved_at": 1797456490,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
