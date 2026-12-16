@@ -1262,15 +1262,16 @@
       },
       "ilvl": 20,
       "last_explored": "Moonglade",
-      "last_login": 1797412857000,
-      "level": 29,
+      "last_login": 1797423792000,
+      "level": 30,
       "level_at": {
         "24": 1795289063,
         "25": 1795292020,
         "26": 1795307877,
         "27": 1795967699,
         "28": 1795973987,
-        "29": 1796043278
+        "29": 1796043278,
+        "30": 1797424371
       },
       "professions": {
         "Cooking": 32,
@@ -1789,7 +1790,7 @@
         },
         "Booty Bay": {
           "name": "Neutral",
-          "raw": 2265,
+          "raw": 2315,
           "tier": 3
         },
         "Darkspear Trolls": {
@@ -1799,12 +1800,12 @@
         },
         "Everlook": {
           "name": "Neutral",
-          "raw": 2265,
+          "raw": 2315,
           "tier": 3
         },
         "Gadgetzan": {
           "name": "Neutral",
-          "raw": 2265,
+          "raw": 2315,
           "tier": 3
         },
         "Orgrimmar": {
@@ -1814,12 +1815,12 @@
         },
         "Powderfuse": {
           "name": "Neutral",
-          "raw": 2265,
+          "raw": 2315,
           "tier": 3
         },
         "Ratchet": {
           "name": "Friendly",
-          "raw": 4030,
+          "raw": 4130,
           "tier": 4
         },
         "Thunder Bluff": {
@@ -1837,17 +1838,17 @@
       "stats": {
         "critters": 14,
         "deaths": 8,
-        "drinks": 80,
-        "flights": 44,
+        "drinks": 85,
+        "flights": 46,
         "food": 1,
         "health_potions": 24,
         "hearths": 18,
-        "killing_blows": 1693,
+        "killing_blows": 1728,
         "mana_potions": 6,
-        "mobs": 2978,
-        "quests": 263
+        "mobs": 3016,
+        "quests": 264
       },
-      "xp": 36627
+      "xp": 4729
     },
     "eu:archibald-white": {
       "achievements": {
@@ -23452,8 +23453,10 @@
       "achievements": {
         "61994": "Novice Mage",
         "61997": "Novice Paladin",
+        "62015": "Journeyman Blacksmith",
         "62028": "Journeyman Tailor",
         "769": "Explore Silverpine Forest",
+        "846": "Explore Thousand Needles",
         "847": "Explore Stonetalon Mountains"
       },
       "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6937/149/143941525-avatar.jpg",
@@ -23585,8 +23588,8 @@
         }
       },
       "ilvl": null,
-      "last_explored": "Stonetalon Mountains",
-      "last_login": 1797374767000,
+      "last_explored": "Thousand Needles",
+      "last_login": 1797423884000,
       "level": 36,
       "level_at": {
         "14": 1795904001,
@@ -23613,16 +23616,20 @@
         "36": 1797375398
       },
       "professions": {
-        "Blacksmithing": 132,
-        "Cooking": 22,
+        "Blacksmithing": 160,
+        "Cooking": 27,
         "First Aid": 93,
         "Fishing": 31,
-        "Mining": 161
+        "Mining": 169
       },
       "race": "Undead",
       "raids": {},
       "recipes": {
         "Blacksmithing": [
+          {
+            "id": 1993,
+            "name": "Green Iron Bracers"
+          },
           {
             "id": 7836,
             "name": "Golden Rod"
@@ -23696,6 +23703,14 @@
             "name": "Silvered Bronze Breastplate"
           },
           {
+            "id": 5340,
+            "name": "Bronze Greatsword"
+          },
+          {
+            "id": 4206,
+            "name": "Golden Scale Bracers"
+          },
+          {
             "id": 54704,
             "name": "Crusader's Chain Shirt"
           },
@@ -23716,6 +23731,10 @@
           {
             "id": 1537,
             "name": "Roasted Boar Meat"
+          },
+          {
+            "id": 11977,
+            "name": "Gingerbread Cookie"
           },
           {
             "id": 4353,
@@ -23756,6 +23775,10 @@
         ],
         "Mining": [
           {
+            "id": 1846,
+            "name": "Smelt Gold"
+          },
+          {
             "id": 1847,
             "name": "Smelt Iron"
           },
@@ -23780,6 +23803,10 @@
             "name": "Mining"
           },
           {
+            "id": 2037,
+            "name": "Smelt Steel"
+          },
+          {
             "id": 3324,
             "name": "Smelt Copper"
           },
@@ -23795,9 +23822,14 @@
           "raw": 1250,
           "tier": 3
         },
+        "Bloodsail Buccaneers": {
+          "name": "Hated",
+          "raw": -7000,
+          "tier": 0
+        },
         "Booty Bay": {
           "name": "Neutral",
-          "raw": 2560,
+          "raw": 2685,
           "tier": 3
         },
         "Darkmoon Faire": {
@@ -23807,13 +23839,13 @@
         },
         "Darkspear Trolls": {
           "name": "Friendly",
-          "raw": 7608,
+          "raw": 7958,
           "tier": 4
         },
         "Durotar Supply and Logistics": {
-          "name": "Friendly",
-          "raw": 5250,
-          "tier": 4
+          "name": "Honored",
+          "raw": 9600,
+          "tier": 5
         },
         "Earthen Ring": {
           "name": "Neutral",
@@ -23822,12 +23854,12 @@
         },
         "Everlook": {
           "name": "Neutral",
-          "raw": 2560,
+          "raw": 2635,
           "tier": 3
         },
         "Gadgetzan": {
           "name": "Neutral",
-          "raw": 2560,
+          "raw": 2635,
           "tier": 3
         },
         "Gelkis Clan Centaur": {
@@ -23842,27 +23874,27 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 10046,
+          "raw": 10321,
           "tier": 5
         },
         "Powderfuse": {
           "name": "Neutral",
-          "raw": 2560,
+          "raw": 2635,
           "tier": 3
         },
         "Ratchet": {
           "name": "Friendly",
-          "raw": 4620,
+          "raw": 4695,
           "tier": 4
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 9493,
+          "raw": 10068,
           "tier": 5
         },
         "Undercity": {
           "name": "Honored",
-          "raw": 20711,
+          "raw": 20911,
           "tier": 5
         }
       },
@@ -23871,17 +23903,17 @@
         "critters": 37,
         "deaths": 24,
         "drinks": 36,
-        "flights": 76,
-        "food": 43,
-        "health_potions": 19,
-        "hearths": 21,
+        "flights": 80,
+        "food": 45,
+        "health_potions": 20,
+        "hearths": 23,
         "honorable_kills": 1,
-        "killing_blows": 2804,
+        "killing_blows": 2892,
         "mana_potions": 6,
-        "mobs": 4765,
-        "quests": 373
+        "mobs": 4900,
+        "quests": 393
       },
-      "xp": 2853
+      "xp": 51107
     },
     "eu:h%C3%A4uptling-blutmacht": {
       "achievements": {
@@ -45944,7 +45976,7 @@
       },
       "ilvl": null,
       "last_explored": "Silverpine Forest",
-      "last_login": 1797378801000,
+      "last_login": 1797423689000,
       "level": 39,
       "level_at": {
         "34": 1796649522,
@@ -46441,7 +46473,7 @@
         },
         "Darkspear Trolls": {
           "name": "Friendly",
-          "raw": 7980,
+          "raw": 7985,
           "tier": 4
         },
         "Durotar Supply and Logistics": {
@@ -46466,7 +46498,7 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 10846,
+          "raw": 10851,
           "tier": 5
         },
         "Powderfuse": {
@@ -46481,12 +46513,12 @@
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 16298,
+          "raw": 16303,
           "tier": 5
         },
         "Undercity": {
           "name": "Friendly",
-          "raw": 5923,
+          "raw": 5943,
           "tier": 4
         }
       },
@@ -46495,15 +46527,15 @@
         "critters": 50,
         "deaths": 40,
         "drinks": 1,
-        "flights": 91,
+        "flights": 92,
         "food": 100,
         "health_potions": 61,
-        "hearths": 41,
+        "hearths": 42,
         "killing_blows": 4127,
         "mobs": 5939,
-        "quests": 350
+        "quests": 353
       },
-      "xp": 37470
+      "xp": 39700
     },
     "eu:rausmit-deviechers": {
       "achievements": {
@@ -60979,6 +61011,23 @@
           "level": 18
         }
       },
+      "eu:gnom-brecher": {
+        "c": {
+          "name": "Gnom",
+          "region": "eu",
+          "surname": "Brecher"
+        },
+        "lines": [
+          "🛠️ **Schmiedekunst** auf 150",
+          "🤝 **Wohlwollend** bei Versorgung und Logistik Durotar",
+          "🎖️ [Erkundet Tausend Nadeln](https://www.wowhead.com/forever/de/achievement=846)",
+          "🎖️ [Journeyman Blacksmith](https://www.wowhead.com/forever/de/achievement=62015)"
+        ],
+        "snap": {
+          "class": "Paladin",
+          "level": 36
+        }
+      },
       "eu:ignatius-glattsteyn": {
         "c": {
           "name": "Ignatius",
@@ -63127,6 +63176,7 @@
     "Peacekeeper Wand": "Stab des Friedensbewahrers",
     "Peacekeeper's Legguards": "Beinschützer des Friedensbewahrers",
     "Peacekeeper's Mail": "Panzer des Friedensbewahrers",
+    "Penance": "Sühne",
     "Pendant of Myzrael": "Anhänger von Myzrael",
     "Permafrost": "Dauerfrost",
     "Personal Spellbook": "Persönliches Zauberbuch",
@@ -64387,7 +64437,8 @@
         "eu:kaya-dawnspirit",
         "eu:gnom-brecher",
         "eu:doc-samedi",
-        "eu:kreuzaua-scoops"
+        "eu:kreuzaua-scoops",
+        "eu:anna-graufuss"
       ],
       "40": [
         "eu:baumora-axiom",
@@ -66279,7 +66330,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1797423655,
+  "saved_at": 1797424374,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
