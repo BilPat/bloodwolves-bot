@@ -31107,17 +31107,31 @@
       },
       "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/127/70285695-avatar.jpg",
       "best_item": {
-        "id": 1121,
+        "id": 5404,
         "ilvl": null,
-        "name": "Feet of the Lynx",
+        "name": "Serpent's Shoulders",
         "quality": "RARE",
-        "slot": "Feet"
+        "slot": "Shoulders"
       },
-      "boss_kills": {},
+      "boss_kills": {
+        "15028": {
+          "boss": "Mutanus the Devourer",
+          "count": 2,
+          "instance": "Wailing Caverns"
+        }
+      },
       "class": "Rogue",
       "dungeons": {},
       "first_seen": 1795821218,
       "gear": {
+        "10410": {
+          "name": "Leggings of the Fang",
+          "quality": "RARE"
+        },
+        "10413": {
+          "name": "Gloves of the Fang",
+          "quality": "RARE"
+        },
         "1121": {
           "name": "Feet of the Lynx",
           "quality": "RARE"
@@ -31137,22 +31151,31 @@
         "272999": {
           "name": "Barbaric Crossbow",
           "quality": "RARE"
+        },
+        "5404": {
+          "name": "Serpent's Shoulders",
+          "quality": "RARE"
+        },
+        "6472": {
+          "name": "Stinging Viper",
+          "quality": "RARE"
         }
       },
       "ilvl": null,
       "last_explored": "Thousand Needles",
-      "last_login": 1797408212000,
-      "level": 20,
+      "last_login": 1797419926000,
+      "level": 22,
       "level_at": {
         "19": 1795821218,
-        "20": 1797409337
+        "20": 1797409337,
+        "22": 1797420415
       },
       "professions": {
         "Cooking": 1,
         "Engineering": 150,
         "First Aid": 68,
         "Fishing": 2,
-        "Mining": 112
+        "Mining": 118
       },
       "race": "Orc",
       "raids": {},
@@ -31391,12 +31414,12 @@
       "reputations": {
         "Booty Bay": {
           "name": "Neutral",
-          "raw": 1486,
+          "raw": 1611,
           "tier": 3
         },
         "Darkspear Trolls": {
           "name": "Friendly",
-          "raw": 8291,
+          "raw": 8500,
           "tier": 4
         },
         "Durotar Supply and Logistics": {
@@ -31406,37 +31429,37 @@
         },
         "Everlook": {
           "name": "Neutral",
-          "raw": 1486,
+          "raw": 1611,
           "tier": 3
         },
         "Gadgetzan": {
           "name": "Neutral",
-          "raw": 1486,
+          "raw": 1611,
           "tier": 3
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 11217,
+          "raw": 11838,
           "tier": 5
         },
         "Powderfuse": {
           "name": "Neutral",
-          "raw": 1486,
+          "raw": 1611,
           "tier": 3
         },
         "Ratchet": {
-          "name": "Neutral",
-          "raw": 2872,
-          "tier": 3
+          "name": "Friendly",
+          "raw": 3122,
+          "tier": 4
         },
         "Thunder Bluff": {
           "name": "Friendly",
-          "raw": 4340,
+          "raw": 4650,
           "tier": 4
         },
         "Undercity": {
           "name": "Neutral",
-          "raw": 1590,
+          "raw": 1911,
           "tier": 3
         },
         "Warsong Outriders": {
@@ -31445,19 +31468,20 @@
           "tier": 3
         }
       },
-      "spec": "Subtlety",
+      "spec": "Assassination",
       "stats": {
-        "deaths": 21,
-        "flights": 18,
+        "critters": 25,
+        "deaths": 22,
+        "flights": 23,
         "food": 3,
         "health_potions": 7,
-        "hearths": 13,
+        "hearths": 16,
         "honorable_kills": 81,
-        "killing_blows": 820,
-        "mobs": 1053,
-        "quests": 117
+        "killing_blows": 990,
+        "mobs": 1571,
+        "quests": 132
       },
-      "xp": 4140
+      "xp": 21269
     },
     "eu:korgrim-h%C3%B6llenzorn": {
       "achievements": {
@@ -64028,6 +64052,7 @@
     "Waist": "Taille",
     "Waist of Heroism": "Hüfte des Heldentums",
     "Waist of The Five Thunders": "Hüfte der fünf Donner",
+    "Walton's Second-Favorite Gun": "Waltons zweitliebstes Gewehr",
     "Wand": "Zauberstab",
     "Wand Specialization": "Zauberstab-Spezialisierung",
     "Wand of Decay": "Zauberstab des Verfalls",
@@ -66203,7 +66228,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1797419672,
+  "saved_at": 1797420417,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
