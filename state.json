@@ -23684,7 +23684,7 @@
       },
       "ilvl": null,
       "last_explored": "Thousand Needles",
-      "last_login": 1797423884000,
+      "last_login": 1797459431000,
       "level": 36,
       "level_at": {
         "14": 1795904001,
@@ -23712,15 +23712,19 @@
       },
       "professions": {
         "Blacksmithing": 160,
-        "Cooking": 27,
+        "Cooking": 150,
         "First Aid": 93,
-        "Fishing": 31,
+        "Fishing": 75,
         "Mining": 169
       },
       "race": "Undead",
       "raids": {},
       "recipes": {
         "Blacksmithing": [
+          {
+            "id": 1986,
+            "name": "Jade Serpentblade"
+          },
           {
             "id": 1993,
             "name": "Green Iron Bracers"
@@ -23798,6 +23802,10 @@
             "name": "Silvered Bronze Breastplate"
           },
           {
+            "id": 5307,
+            "name": "Barbaric Iron Breastplate"
+          },
+          {
             "id": 5340,
             "name": "Bronze Greatsword"
           },
@@ -23820,6 +23828,14 @@
         ],
         "Cooking": [
           {
+            "id": 1901,
+            "name": "Big Bear Steak"
+          },
+          {
+            "id": 1902,
+            "name": "Hot Lion Chops"
+          },
+          {
             "id": 1535,
             "name": "Charred Wolf Meat"
           },
@@ -23828,12 +23844,28 @@
             "name": "Roasted Boar Meat"
           },
           {
+            "id": 1543,
+            "name": "Crab Cake"
+          },
+          {
             "id": 11977,
             "name": "Gingerbread Cookie"
           },
           {
             "id": 4353,
             "name": "Brilliant Smallfish"
+          },
+          {
+            "id": 4355,
+            "name": "Longjaw Mud Snapper"
+          },
+          {
+            "id": 3963,
+            "name": "Goblin Deviled Clams"
+          },
+          {
+            "id": 3964,
+            "name": "Boiled Clams"
           },
           {
             "id": 4786,
@@ -23860,7 +23892,7 @@
         ],
         "Fishing": [
           {
-            "id": 4344,
+            "id": 4345,
             "name": "Fishing"
           },
           {
@@ -23934,7 +23966,7 @@
         },
         "Darkspear Trolls": {
           "name": "Friendly",
-          "raw": 7958,
+          "raw": 7965,
           "tier": 4
         },
         "Durotar Supply and Logistics": {
@@ -23969,7 +24001,7 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 10321,
+          "raw": 10346,
           "tier": 5
         },
         "Powderfuse": {
@@ -23984,12 +24016,12 @@
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 10068,
+          "raw": 10075,
           "tier": 5
         },
         "Undercity": {
           "name": "Honored",
-          "raw": 20911,
+          "raw": 20917,
           "tier": 5
         }
       },
@@ -23998,17 +24030,17 @@
         "critters": 37,
         "deaths": 24,
         "drinks": 36,
-        "flights": 80,
+        "flights": 81,
         "food": 45,
         "health_potions": 20,
-        "hearths": 23,
+        "hearths": 24,
         "honorable_kills": 1,
-        "killing_blows": 2892,
+        "killing_blows": 2893,
         "mana_potions": 6,
-        "mobs": 4900,
-        "quests": 393
+        "mobs": 4901,
+        "quests": 396
       },
-      "xp": 51107
+      "xp": 51913
     },
     "eu:h%C3%A4uptling-blutmacht": {
       "achievements": {
@@ -52861,21 +52893,22 @@
       },
       "ilvl": null,
       "last_explored": "Swamp of Sorrows",
-      "last_login": 1797446400000,
-      "level": 55,
+      "last_login": 1797460131000,
+      "level": 56,
       "level_at": {
         "50": 1796663720,
         "51": 1796727297,
         "52": 1796834203,
         "53": 1797021685,
         "54": 1797166063,
-        "55": 1797341626
+        "55": 1797341626,
+        "56": 1797460878
       },
       "professions": {
         "Cooking": 24,
         "First Aid": 60,
         "Fishing": 300,
-        "Leatherworking": 280,
+        "Leatherworking": 289,
         "Skinning": 300
       },
       "race": "Troll",
@@ -53253,6 +53286,10 @@
             "name": "Camp Tent"
           },
           {
+            "id": 55040,
+            "name": "Heavy Scorpid Boots"
+          },
+          {
             "id": 55050,
             "name": "Stalker's Mail Gauntlets"
           },
@@ -53267,6 +53304,10 @@
           {
             "id": 55078,
             "name": "Blue Suede Hat"
+          },
+          {
+            "id": 55086,
+            "name": "Tooled Leather Crown"
           },
           {
             "id": 55088,
@@ -53488,18 +53529,18 @@
       "stats": {
         "critters": 32,
         "deaths": 128,
-        "drinks": 421,
-        "flights": 354,
-        "food": 366,
+        "drinks": 429,
+        "flights": 355,
+        "food": 368,
         "health_potions": 70,
         "hearths": 46,
         "honorable_kills": 517,
-        "killing_blows": 8720,
+        "killing_blows": 8798,
         "mana_potions": 19,
-        "mobs": 10075,
+        "mobs": 10153,
         "quests": 667
       },
-      "xp": 157936
+      "xp": 3342
     },
     "eu:viego-heigari": {
       "achievements": {
@@ -56352,18 +56393,19 @@
       "gear": {},
       "ilvl": null,
       "last_explored": "Durotar",
-      "last_login": 1797374330000,
-      "level": 17,
+      "last_login": 1797460319000,
+      "level": 18,
       "level_at": {
         "15": 1796521367,
         "16": 1797031784,
-        "17": 1797374638
+        "17": 1797374638,
+        "18": 1797460878
       },
       "professions": {
         "Cooking": 1,
         "Fishing": 1,
         "Leatherworking": 40,
-        "Skinning": 124
+        "Skinning": 135
       },
       "race": "Windshaper Skyborne",
       "raids": {},
@@ -56488,13 +56530,13 @@
       "reputations": {
         "Booty Bay": {
           "name": "Neutral",
-          "raw": 815,
+          "raw": 1129,
           "tier": 3
         },
         "Darkspear Trolls": {
-          "name": "Neutral",
-          "raw": 2900,
-          "tier": 3
+          "name": "Friendly",
+          "raw": 3087,
+          "tier": 4
         },
         "Earthen Ring": {
           "name": "Neutral",
@@ -56503,12 +56545,12 @@
         },
         "Everlook": {
           "name": "Neutral",
-          "raw": 815,
+          "raw": 1129,
           "tier": 3
         },
         "Gadgetzan": {
           "name": "Neutral",
-          "raw": 815,
+          "raw": 1129,
           "tier": 3
         },
         "Nightclaw Druids": {
@@ -56518,27 +56560,27 @@
         },
         "Orgrimmar": {
           "name": "Friendly",
-          "raw": 3425,
+          "raw": 3968,
           "tier": 4
         },
         "Powderfuse": {
           "name": "Neutral",
-          "raw": 815,
+          "raw": 1129,
           "tier": 3
         },
         "Ratchet": {
           "name": "Neutral",
-          "raw": 1530,
+          "raw": 2159,
           "tier": 3
         },
         "Thunder Bluff": {
           "name": "Friendly",
-          "raw": 3600,
+          "raw": 3918,
           "tier": 4
         },
         "Undercity": {
           "name": "Neutral",
-          "raw": 850,
+          "raw": 1037,
           "tier": 3
         },
         "Windshapers": {
@@ -56549,18 +56591,18 @@
       },
       "spec": "Marksmanship",
       "stats": {
-        "critters": 1,
-        "deaths": 15,
+        "critters": 3,
+        "deaths": 16,
         "drinks": 8,
-        "flights": 3,
-        "food": 21,
-        "health_potions": 3,
+        "flights": 4,
+        "food": 22,
+        "health_potions": 4,
         "hearths": 7,
-        "killing_blows": 786,
-        "mobs": 834,
-        "quests": 123
+        "killing_blows": 921,
+        "mobs": 980,
+        "quests": 137
       },
-      "xp": 4836
+      "xp": 13424
     },
     "eu:zar-crass": {
       "achievements": {
@@ -61662,6 +61704,21 @@
         "snap": {
           "class": "Mage",
           "level": 17
+        }
+      },
+      "eu:gnom-brecher": {
+        "c": {
+          "name": "Gnom",
+          "region": "eu",
+          "surname": "Brecher"
+        },
+        "lines": [
+          "🛠️ **Kochkunst** auf 150",
+          "🛠️ **Angeln** auf 75"
+        ],
+        "snap": {
+          "class": "Paladin",
+          "level": 36
         }
       },
       "eu:kellki-h%C3%B6llenhorst": {
@@ -66904,7 +66961,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1797459196,
+  "saved_at": 1797460881,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
