@@ -33442,7 +33442,7 @@
         },
         "63571": {
           "boss": "Rath'mael",
-          "count": 3,
+          "count": 4,
           "instance": "Ruins of Lordaeron"
         },
         "63572": {
@@ -33551,7 +33551,7 @@
       },
       "ilvl": 14,
       "last_explored": "The Barrens",
-      "last_login": 1797520306000,
+      "last_login": 1797522073000,
       "level": 35,
       "level_at": {
         "23": 1794866470,
@@ -33896,13 +33896,13 @@
       "spec": "Assassination",
       "stats": {
         "critters": 95,
-        "deaths": 16,
+        "deaths": 17,
         "flights": 116,
         "food": 13,
         "health_potions": 19,
         "hearths": 39,
-        "killing_blows": 2903,
-        "mobs": 5453,
+        "killing_blows": 2912,
+        "mobs": 5462,
         "quests": 245
       },
       "xp": 59755
@@ -48103,6 +48103,7 @@
         "736": "Explore Mulgore",
         "750": "Explore The Barrens",
         "842": "Explore Teldrassil",
+        "846": "Explore Thousand Needles",
         "847": "Explore Stonetalon Mountains",
         "855": "Explore Moonglade"
       },
@@ -48187,8 +48188,8 @@
         }
       },
       "ilvl": null,
-      "last_explored": "The Barrens",
-      "last_login": 1797511203000,
+      "last_explored": "Thousand Needles",
+      "last_login": 1797522623000,
       "level": 32,
       "level_at": {
         "28": 1797442789,
@@ -48200,7 +48201,7 @@
         "First Aid": 135,
         "Fishing": 164,
         "Leatherworking": 140,
-        "Skinning": 206
+        "Skinning": 212
       },
       "race": "Tauren",
       "raids": {},
@@ -48438,7 +48439,7 @@
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 11395,
+          "raw": 11645,
           "tier": 5
         },
         "Durotar Supply and Logistics": {
@@ -48463,7 +48464,7 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 14496,
+          "raw": 14896,
           "tier": 5
         },
         "Powderfuse": {
@@ -48478,12 +48479,12 @@
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 15900,
+          "raw": 16750,
           "tier": 5
         },
         "Undercity": {
           "name": "Friendly",
-          "raw": 5506,
+          "raw": 5756,
           "tier": 4
         }
       },
@@ -48492,16 +48493,16 @@
         "critters": 34,
         "deaths": 3,
         "drinks": 14,
-        "flights": 43,
+        "flights": 46,
         "food": 7,
         "health_potions": 8,
         "hearths": 29,
-        "killing_blows": 2121,
+        "killing_blows": 2184,
         "mana_potions": 1,
-        "mobs": 3040,
-        "quests": 335
+        "mobs": 3125,
+        "quests": 346
       },
-      "xp": 2898
+      "xp": 36690
     },
     "eu:satarion-zed": {
       "achievements": {
@@ -54503,7 +54504,7 @@
       },
       "ilvl": 37,
       "last_explored": "Searing Gorge",
-      "last_login": 1797508776000,
+      "last_login": 1797522567000,
       "level": 60,
       "level_at": {
         "35": 1794866470,
@@ -54531,7 +54532,7 @@
         "60": 1797377437
       },
       "professions": {
-        "Blacksmithing": 220,
+        "Blacksmithing": 222,
         "Cooking": 300,
         "First Aid": 62,
         "Fishing": 163,
@@ -55022,7 +55023,7 @@
       "reputations": {
         "Argent Dawn": {
           "name": "Neutral",
-          "raw": 2165,
+          "raw": 2455,
           "tier": 3
         },
         "Barkskin Burrow": {
@@ -55057,7 +55058,7 @@
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 10760,
+          "raw": 10960,
           "tier": 5
         },
         "Durotar Supply and Logistics": {
@@ -55090,6 +55091,11 @@
           "raw": 2020,
           "tier": 3
         },
+        "Guardians of Hyjal": {
+          "name": "Neutral",
+          "raw": 0,
+          "tier": 3
+        },
         "Magram Clan Centaur": {
           "name": "Neutral",
           "raw": 1900,
@@ -55097,7 +55103,7 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 12200,
+          "raw": 12400,
           "tier": 5
         },
         "Powderfuse": {
@@ -55117,7 +55123,7 @@
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 10150,
+          "raw": 10350,
           "tier": 5
         },
         "Timbermaw Hold": {
@@ -55127,23 +55133,23 @@
         },
         "Undercity": {
           "name": "Revered",
-          "raw": 24180,
+          "raw": 24530,
           "tier": 6
         }
       },
       "spec": "Protection",
       "stats": {
         "critters": 162,
-        "deaths": 91,
-        "drinks": 77,
-        "flights": 205,
+        "deaths": 95,
+        "drinks": 78,
+        "flights": 207,
         "food": 131,
         "health_potions": 72,
-        "hearths": 73,
-        "killing_blows": 5834,
-        "mana_potions": 9,
-        "mobs": 13197,
-        "quests": 833
+        "hearths": 74,
+        "killing_blows": 5857,
+        "mana_potions": 10,
+        "mobs": 13230,
+        "quests": 838
       },
       "xp": 0
     },
@@ -62278,7 +62284,8 @@
         "lines": [
           "🗝️ **[Blackfathom-Tiefe](https://www.wowhead.com/forever/de/search?q=Blackfathom-Tiefe)** zum ersten Mal abgeschlossen",
           "🎖️ [Novice Spelunker](https://www.wowhead.com/forever/de/achievement=62031)",
-          "🎖️ [Erkundet Brachland](https://www.wowhead.com/forever/de/achievement=750)"
+          "🎖️ [Erkundet Brachland](https://www.wowhead.com/forever/de/achievement=750)",
+          "🎖️ [Erkundet Tausend Nadeln](https://www.wowhead.com/forever/de/achievement=846)"
         ],
         "snap": {
           "class": "Druid",
@@ -66349,6 +66356,10 @@
   "roster": {
     "left_log": [
       {
+        "name": "Duero Knusper",
+        "ts": 1797522776
+      },
+      {
         "name": "Gamweis Samdschie",
         "ts": 1797508400
       },
@@ -66425,7 +66436,6 @@
       "devastator-vane": "Devastator Vane",
       "doc-samedi": "Doc Samedi",
       "dokhan-eisenfaust": "Dokhan Eisenfaust",
-      "duero-knusper": "Duero Knusper",
       "dumdidirm-derbins": "Dumdidirm Derbins",
       "efrye-frostheal": "Efrye Frostheal",
       "efrye-frostmage": "Efrye Frostmage",
@@ -67159,15 +67169,6 @@
       {
         "class": null,
         "guild": true,
-        "level": 38,
-        "name": "Duero",
-        "rank": 6,
-        "region": "eu",
-        "surname": "Knusper"
-      },
-      {
-        "class": null,
-        "guild": true,
         "level": 42,
         "name": "Keta",
         "rank": 5,
@@ -67375,7 +67376,7 @@
       {
         "class": null,
         "guild": true,
-        "level": 45,
+        "level": 46,
         "name": "Lethian",
         "rank": 6,
         "region": "eu",
@@ -67393,7 +67394,7 @@
       {
         "class": null,
         "guild": true,
-        "level": 50,
+        "level": 51,
         "name": "Beast",
         "rank": 5,
         "region": "eu",
@@ -67510,7 +67511,7 @@
       {
         "class": null,
         "guild": true,
-        "level": 31,
+        "level": 32,
         "name": "Sainex",
         "rank": 6,
         "region": "eu",
@@ -67539,7 +67540,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1797522056,
+  "saved_at": 1797522904,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
