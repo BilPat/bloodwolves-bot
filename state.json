@@ -14440,7 +14440,7 @@
       },
       "ilvl": 25,
       "last_explored": "The Hinterlands",
-      "last_login": 1797545763000,
+      "last_login": 1797547673000,
       "level": 42,
       "level_at": {
         "22": 1794866470,
@@ -50401,6 +50401,7 @@
         "62012": "Journeyman Alchemist",
         "62013": "Expert Alchemist",
         "62014": "Artisan Alchemist",
+        "62015": "Journeyman Blacksmith",
         "62018": "Journeyman Enchanter",
         "62024": "Journeyman Leatherworker",
         "62028": "Journeyman Tailor",
@@ -50534,7 +50535,7 @@
       },
       "ilvl": null,
       "last_explored": "Eastern Plaguelands",
-      "last_login": 1797399028000,
+      "last_login": 1797548001000,
       "level": 60,
       "level_at": {
         "57": 1795968947,
@@ -50554,212 +50555,56 @@
       "recipes": {
         "Alchemy": [
           {
-            "id": 2907,
-            "name": "Minor Discolored Healing Potion"
+            "id": 5998,
+            "name": "Elixir of Defense"
           },
           {
             "id": 12322,
             "name": "Draught of Greater Water Breathing"
           },
           {
-            "id": 4570,
-            "name": "Elixir of Giant Growth"
+            "id": 1931,
+            "name": "Lesser Invisibility Potion"
           },
           {
             "id": 1814,
             "name": "Elixir of Wisdom"
           },
           {
-            "id": 1816,
-            "name": "Lesser Mana Potion"
-          },
-          {
-            "id": 1819,
-            "name": "Lesser Troll's Blood Elixir"
-          },
-          {
-            "id": 1820,
-            "name": "Elixir of Lesser Defense"
-          },
-          {
-            "id": 1832,
-            "name": "Minor Troll's Blood Elixir"
-          },
-          {
-            "id": 1931,
-            "name": "Lesser Invisibility Potion"
-          },
-          {
-            "id": 1933,
-            "name": "Elixir of Lesser Fortitude"
-          },
-          {
-            "id": 1935,
-            "name": "Mana Potion"
-          },
-          {
-            "id": 1378,
-            "name": "Elixir of Minor Strength"
-          },
-          {
-            "id": 1379,
-            "name": "Minor Mana Potion"
-          },
-          {
-            "id": 1380,
-            "name": "Minor Rejuvenation Potion"
-          },
-          {
-            "id": 1382,
-            "name": "Elixir of Minor Fortitude"
-          },
-          {
-            "id": 5997,
-            "name": "Elixir of Agility"
-          },
-          {
-            "id": 5998,
-            "name": "Elixir of Defense"
-          },
-          {
-            "id": 5999,
-            "name": "Oil of Immolation"
-          },
-          {
-            "id": 6000,
-            "name": "Greater Mana Potion"
-          },
-          {
             "id": 6006,
             "name": "Wildvine Potion"
-          },
-          {
-            "id": 6007,
-            "name": "Philosopher's Stone"
-          },
-          {
-            "id": 6008,
-            "name": "Draught of Detect Undead"
-          },
-          {
-            "id": 6009,
-            "name": "Arcane Elixir"
-          },
-          {
-            "id": 6011,
-            "name": "Elixir of Greater Intellect"
-          },
-          {
-            "id": 6013,
-            "name": "Elixir of Greater Agility"
-          },
-          {
-            "id": 6016,
-            "name": "Ghost Dye"
-          },
-          {
-            "id": 6017,
-            "name": "Elixir of Shadow Power"
-          },
-          {
-            "id": 6019,
-            "name": "Draught of Detect Demon"
-          },
-          {
-            "id": 6020,
-            "name": "Transmute: Iron to Gold"
-          },
-          {
-            "id": 6021,
-            "name": "Transmute: Mithril to Truesilver"
-          },
-          {
-            "id": 8596,
-            "name": "Dreamless Sleep Potion"
-          },
-          {
-            "id": 9936,
-            "name": "Stonescale Oil"
-          },
-          {
-            "id": 9952,
-            "name": "Elixir of the Mongoose"
-          },
-          {
-            "id": 6848,
-            "name": "Catseye Draught"
-          },
-          {
-            "id": 11316,
-            "name": "Limited Invulnerability Potion"
-          },
-          {
-            "id": 4393,
-            "name": "Blackmouth Oil"
-          },
-          {
-            "id": 4394,
-            "name": "Fire Oil"
-          },
-          {
-            "id": 4395,
-            "name": "Swim Speed Potion"
-          },
-          {
-            "id": 4396,
-            "name": "Elixir of Fire Power"
-          },
-          {
-            "id": 9938,
-            "name": "Superior Mana Potion"
-          },
-          {
-            "id": 9840,
-            "name": "Transmute: Arcanite"
-          },
-          {
-            "id": 4176,
-            "name": "Draught of Water Breathing"
-          },
-          {
-            "id": 4178,
-            "name": "Elixir of Minor Defense"
-          },
-          {
-            "id": 4210,
-            "name": "Frost Protection Potion"
-          },
-          {
-            "id": 4212,
-            "name": "Nature Protection Potion"
           },
           {
             "id": 52646,
             "name": "Mana Well"
           },
           {
-            "id": 54453,
-            "name": "Cerulean Dye"
+            "id": 4212,
+            "name": "Nature Protection Potion"
+          },
+          {
+            "id": 4176,
+            "name": "Draught of Water Breathing"
+          },
+          {
+            "id": 1380,
+            "name": "Minor Rejuvenation Potion"
           },
           {
             "id": 54454,
             "name": "Magenta Dye"
           },
           {
-            "id": 54455,
-            "name": "Viridian Dye"
+            "id": 9952,
+            "name": "Elixir of the Mongoose"
           },
           {
-            "id": 54456,
-            "name": "Sulfuric Acid"
+            "id": 6021,
+            "name": "Transmute: Mithril to Truesilver"
           },
           {
-            "id": 54665,
-            "name": "Superior Frenzy Potion"
-          },
-          {
-            "id": 54678,
-            "name": "Potion of Beast Slaying"
+            "id": 6019,
+            "name": "Draught of Detect Demon"
           },
           {
             "id": 54197,
@@ -50770,172 +50615,328 @@
             "name": "Minor Arcane Elixir"
           },
           {
+            "id": 6020,
+            "name": "Transmute: Iron to Gold"
+          },
+          {
+            "id": 4570,
+            "name": "Elixir of Giant Growth"
+          },
+          {
+            "id": 6009,
+            "name": "Arcane Elixir"
+          },
+          {
+            "id": 54665,
+            "name": "Superior Frenzy Potion"
+          },
+          {
+            "id": 11316,
+            "name": "Limited Invulnerability Potion"
+          },
+          {
+            "id": 6016,
+            "name": "Ghost Dye"
+          },
+          {
+            "id": 1933,
+            "name": "Elixir of Lesser Fortitude"
+          },
+          {
+            "id": 6017,
+            "name": "Elixir of Shadow Power"
+          },
+          {
+            "id": 4178,
+            "name": "Elixir of Minor Defense"
+          },
+          {
+            "id": 1820,
+            "name": "Elixir of Lesser Defense"
+          },
+          {
+            "id": 2907,
+            "name": "Minor Discolored Healing Potion"
+          },
+          {
+            "id": 6000,
+            "name": "Greater Mana Potion"
+          },
+          {
+            "id": 9936,
+            "name": "Stonescale Oil"
+          },
+          {
+            "id": 1378,
+            "name": "Elixir of Minor Strength"
+          },
+          {
+            "id": 9938,
+            "name": "Superior Mana Potion"
+          },
+          {
+            "id": 9840,
+            "name": "Transmute: Arcanite"
+          },
+          {
+            "id": 54678,
+            "name": "Potion of Beast Slaying"
+          },
+          {
+            "id": 6008,
+            "name": "Draught of Detect Undead"
+          },
+          {
+            "id": 54455,
+            "name": "Viridian Dye"
+          },
+          {
+            "id": 4395,
+            "name": "Swim Speed Potion"
+          },
+          {
+            "id": 5999,
+            "name": "Oil of Immolation"
+          },
+          {
             "id": 54211,
             "name": "Elixir of Minor Force"
+          },
+          {
+            "id": 1379,
+            "name": "Minor Mana Potion"
+          },
+          {
+            "id": 1816,
+            "name": "Lesser Mana Potion"
+          },
+          {
+            "id": 54453,
+            "name": "Cerulean Dye"
+          },
+          {
+            "id": 6011,
+            "name": "Elixir of Greater Intellect"
+          },
+          {
+            "id": 6007,
+            "name": "Philosopher's Stone"
+          },
+          {
+            "id": 4393,
+            "name": "Blackmouth Oil"
+          },
+          {
+            "id": 5997,
+            "name": "Elixir of Agility"
+          },
+          {
+            "id": 1935,
+            "name": "Mana Potion"
+          },
+          {
+            "id": 1819,
+            "name": "Lesser Troll's Blood Elixir"
+          },
+          {
+            "id": 4396,
+            "name": "Elixir of Fire Power"
+          },
+          {
+            "id": 1832,
+            "name": "Minor Troll's Blood Elixir"
+          },
+          {
+            "id": 6848,
+            "name": "Catseye Draught"
+          },
+          {
+            "id": 4394,
+            "name": "Fire Oil"
+          },
+          {
+            "id": 1382,
+            "name": "Elixir of Minor Fortitude"
+          },
+          {
+            "id": 6013,
+            "name": "Elixir of Greater Agility"
+          },
+          {
+            "id": 54456,
+            "name": "Sulfuric Acid"
+          },
+          {
+            "id": 8596,
+            "name": "Dreamless Sleep Potion"
+          },
+          {
+            "id": 4210,
+            "name": "Frost Protection Potion"
           }
         ],
         "Cooking": [
           {
-            "id": 2499,
-            "name": "Barbecued Buzzard Wing"
+            "id": 58469,
+            "name": "Plain Ol' Paletusk"
           },
           {
             "id": 12236,
             "name": "Tender Wolf Steak"
           },
           {
-            "id": 1901,
-            "name": "Big Bear Steak"
-          },
-          {
-            "id": 1902,
-            "name": "Hot Lion Chops"
-          },
-          {
-            "id": 1904,
-            "name": "Soothing Turtle Bisque"
-          },
-          {
-            "id": 1535,
-            "name": "Charred Wolf Meat"
-          },
-          {
-            "id": 1536,
-            "name": "Spiced Wolf Meat"
-          },
-          {
-            "id": 1537,
-            "name": "Roasted Boar Meat"
-          },
-          {
-            "id": 1538,
-            "name": "Coyote Steak"
-          },
-          {
-            "id": 1543,
-            "name": "Crab Cake"
-          },
-          {
             "id": 1545,
             "name": "Dry Pork Ribs"
+          },
+          {
+            "id": 1901,
+            "name": "Big Bear Steak"
           },
           {
             "id": 11997,
             "name": "Spider Sausage"
           },
           {
-            "id": 3931,
-            "name": "Dig Rat Stew"
-          },
-          {
-            "id": 4355,
-            "name": "Longjaw Mud Snapper"
-          },
-          {
-            "id": 3963,
-            "name": "Goblin Deviled Clams"
-          },
-          {
-            "id": 3964,
-            "name": "Boiled Clams"
+            "id": 1904,
+            "name": "Soothing Turtle Bisque"
           },
           {
             "id": 4786,
             "name": "Herb Baked Egg"
           },
           {
+            "id": 3931,
+            "name": "Dig Rat Stew"
+          },
+          {
             "id": 52640,
             "name": "Basic Campfire"
           },
           {
-            "id": 54477,
-            "name": "Sunny Tea"
+            "id": 2499,
+            "name": "Barbecued Buzzard Wing"
+          },
+          {
+            "id": 1536,
+            "name": "Spiced Wolf Meat"
+          },
+          {
+            "id": 3964,
+            "name": "Boiled Clams"
+          },
+          {
+            "id": 1535,
+            "name": "Charred Wolf Meat"
+          },
+          {
+            "id": 1543,
+            "name": "Crab Cake"
+          },
+          {
+            "id": 1902,
+            "name": "Hot Lion Chops"
           },
           {
             "id": 58468,
             "name": "Briny Seafood Stew"
           },
           {
-            "id": 58469,
-            "name": "Plain Ol' Paletusk"
+            "id": 54477,
+            "name": "Sunny Tea"
+          },
+          {
+            "id": 1538,
+            "name": "Coyote Steak"
+          },
+          {
+            "id": 3963,
+            "name": "Goblin Deviled Clams"
+          },
+          {
+            "id": 4355,
+            "name": "Longjaw Mud Snapper"
+          },
+          {
+            "id": 1537,
+            "name": "Roasted Boar Meat"
           }
         ],
         "First Aid": [
-          {
-            "id": 4414,
-            "name": "Silk Bandage"
-          },
-          {
-            "id": 4415,
-            "name": "Heavy Silk Bandage"
-          },
-          {
-            "id": 4417,
-            "name": "Anti-Venom"
-          },
-          {
-            "id": 1838,
-            "name": "Linen Bandage"
-          },
-          {
-            "id": 1839,
-            "name": "Heavy Linen Bandage"
-          },
-          {
-            "id": 1840,
-            "name": "Wool Bandage"
-          },
-          {
-            "id": 1841,
-            "name": "Heavy Wool Bandage"
-          },
           {
             "id": 10488,
             "name": "Runecloth Bandage"
           },
           {
-            "id": 10489,
-            "name": "Heavy Runecloth Bandage"
-          },
-          {
-            "id": 5767,
-            "name": "Mageweave Bandage"
-          },
-          {
-            "id": 5768,
-            "name": "Heavy Mageweave Bandage"
-          },
-          {
-            "id": 52641,
-            "name": "First Aid Kit"
-          },
-          {
-            "id": 54191,
-            "name": "Minor Healing Potion"
-          },
-          {
-            "id": 54192,
-            "name": "Lesser Healing Potion"
-          },
-          {
-            "id": 54193,
-            "name": "Healing Potion"
-          },
-          {
-            "id": 54194,
-            "name": "Greater Healing Potion"
-          },
-          {
-            "id": 54195,
-            "name": "Superior Healing Potion"
+            "id": 4414,
+            "name": "Silk Bandage"
           },
           {
             "id": 54196,
             "name": "Major Healing Potion"
           },
           {
+            "id": 54192,
+            "name": "Lesser Healing Potion"
+          },
+          {
+            "id": 1841,
+            "name": "Heavy Wool Bandage"
+          },
+          {
+            "id": 10489,
+            "name": "Heavy Runecloth Bandage"
+          },
+          {
+            "id": 1839,
+            "name": "Heavy Linen Bandage"
+          },
+          {
+            "id": 54194,
+            "name": "Greater Healing Potion"
+          },
+          {
+            "id": 5767,
+            "name": "Mageweave Bandage"
+          },
+          {
+            "id": 54195,
+            "name": "Superior Healing Potion"
+          },
+          {
+            "id": 54193,
+            "name": "Healing Potion"
+          },
+          {
+            "id": 4417,
+            "name": "Anti-Venom"
+          },
+          {
             "id": 55743,
             "name": "Woolen Tourniquet"
+          },
+          {
+            "id": 1840,
+            "name": "Wool Bandage"
+          },
+          {
+            "id": 52641,
+            "name": "First Aid Kit"
+          },
+          {
+            "id": 1838,
+            "name": "Linen Bandage"
+          },
+          {
+            "id": 54191,
+            "name": "Minor Healing Potion"
+          },
+          {
+            "id": 4415,
+            "name": "Heavy Silk Bandage"
+          },
+          {
+            "id": 5768,
+            "name": "Heavy Mageweave Bandage"
           },
           {
             "id": 55747,
@@ -50950,6 +50951,10 @@
         ],
         "Herbalism": [
           {
+            "id": 52642,
+            "name": "Incense Candle"
+          },
+          {
             "id": 6216,
             "name": "Herbalism"
           },
@@ -50960,10 +50965,6 @@
           {
             "id": 54117,
             "name": "Herbalism"
-          },
-          {
-            "id": 52642,
-            "name": "Incense Candle"
           }
         ]
       },
@@ -51081,7 +51082,7 @@
         "killing_blows": 8036,
         "mana_potions": 81,
         "mobs": 10697,
-        "quests": 1072
+        "quests": 1071
       },
       "xp": 0
     },
@@ -62531,6 +62532,21 @@
           "level": 34
         }
       },
+      "eu:sloth-pride": {
+        "c": {
+          "name": "Sloth",
+          "region": "eu",
+          "surname": "Pride"
+        },
+        "lines": [
+          "🎖️ [Journeyman Blacksmith](https://www.wowhead.com/forever/de/achievement=62015)",
+          "Neues Reittier: **[Großer Waldwolf](https://www.wowhead.com/forever/de/search?q=Gro%C3%9Fer%20Waldwolf)**"
+        ],
+        "snap": {
+          "class": "Paladin",
+          "level": 60
+        }
+      },
       "eu:windl%C3%A4ufer-%C3%ADuno": {
         "c": {
           "name": "Windläufer",
@@ -66484,6 +66500,7 @@
     },
     "eu:sloth-pride": {
       "mounts": {
+        "14": "Large Timber Wolf",
         "2923": "Summon Warhorse"
       }
     },
@@ -67800,7 +67817,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1797547293,
+  "saved_at": 1797548129,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
