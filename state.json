@@ -3668,6 +3668,7 @@
         "62009": "Novice Warlock",
         "62012": "Journeyman Alchemist",
         "728": "Explore Durotar",
+        "750": "Explore The Barrens",
         "846": "Explore Thousand Needles",
         "847": "Explore Stonetalon Mountains"
       },
@@ -3747,8 +3748,8 @@
         }
       },
       "ilvl": null,
-      "last_explored": "Thousand Needles",
-      "last_login": 1797545319000,
+      "last_explored": "The Barrens",
+      "last_login": 1797549837000,
       "level": 30,
       "level_at": {
         "10": 1796318366,
@@ -3775,7 +3776,7 @@
         "Cooking": 2,
         "First Aid": 77,
         "Fishing": 1,
-        "Herbalism": 169
+        "Herbalism": 172
       },
       "race": "Troll",
       "raids": {},
@@ -3993,7 +3994,7 @@
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 11816,
+          "raw": 11828,
           "tier": 5
         },
         "Earthen Ring": {
@@ -4013,7 +4014,7 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 13585,
+          "raw": 13597,
           "tier": 5
         },
         "Powderfuse": {
@@ -4028,30 +4029,30 @@
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 9452,
+          "raw": 9502,
           "tier": 5
         },
         "Undercity": {
           "name": "Friendly",
-          "raw": 5205,
+          "raw": 5217,
           "tier": 4
         }
       },
       "spec": "Affliction",
       "stats": {
         "critters": 33,
-        "deaths": 58,
+        "deaths": 59,
         "drinks": 6,
-        "flights": 49,
+        "flights": 51,
         "food": 45,
         "health_potions": 18,
         "hearths": 41,
-        "killing_blows": 2387,
+        "killing_blows": 2402,
         "mana_potions": 27,
-        "mobs": 4210,
-        "quests": 267
+        "mobs": 4226,
+        "quests": 270
       },
-      "xp": 28200
+      "xp": 33411
     },
     "eu:ayahuas-ca": {
       "achievements": {
@@ -17625,7 +17626,7 @@
       },
       "ilvl": null,
       "last_explored": "Moonglade",
-      "last_login": 1797548275000,
+      "last_login": 1797550036000,
       "level": 21,
       "level_at": {
         "12": 1797218738,
@@ -17636,7 +17637,7 @@
       },
       "professions": {
         "Blacksmithing": 80,
-        "Cooking": 115,
+        "Cooking": 150,
         "First Aid": 95,
         "Fishing": 1,
         "Mining": 72
@@ -17836,6 +17837,10 @@
             "name": "Coyote Steak"
           },
           {
+            "id": 3963,
+            "name": "Goblin Deviled Clams"
+          },
+          {
             "id": 1537,
             "name": "Roasted Boar Meat"
           }
@@ -17930,16 +17935,16 @@
       "stats": {
         "critters": 7,
         "deaths": 1,
-        "flights": 3,
+        "flights": 4,
         "food": 1,
         "health_potions": 7,
-        "hearths": 5,
+        "hearths": 6,
         "honorable_kills": 1,
-        "killing_blows": 661,
-        "mobs": 1596,
-        "quests": 93
+        "killing_blows": 662,
+        "mobs": 1597,
+        "quests": 94
       },
-      "xp": 5584
+      "xp": 5744
     },
     "eu:finn-graufuss": {
       "achievements": {
@@ -36014,7 +36019,7 @@
       },
       "ilvl": 32,
       "last_explored": "Thousand Needles",
-      "last_login": 1797545923000,
+      "last_login": 1797549883000,
       "level": 44,
       "level_at": {
         "24": 1794866470,
@@ -43816,7 +43821,7 @@
       },
       "ilvl": 15,
       "last_explored": "Stonetalon Mountains",
-      "last_login": 1797535159000,
+      "last_login": 1797549948000,
       "level": 45,
       "level_at": {
         "15": 1794866470,
@@ -43853,7 +43858,7 @@
         "Cooking": 300,
         "First Aid": 46,
         "Fishing": 169,
-        "Mining": 142,
+        "Mining": 144,
         "Skinning": 289
       },
       "race": "Orc",
@@ -43999,12 +44004,20 @@
         ],
         "Mining": [
           {
+            "id": 2036,
+            "name": "Mining"
+          },
+          {
             "id": 1599,
             "name": "Smelt Silver"
           },
           {
             "id": 3324,
             "name": "Smelt Copper"
+          },
+          {
+            "id": 1847,
+            "name": "Smelt Iron"
           },
           {
             "id": 1570,
@@ -44052,7 +44065,7 @@
         },
         "Booty Bay": {
           "name": "Friendly",
-          "raw": 6020,
+          "raw": 6540,
           "tier": 4
         },
         "Darkmoon Faire": {
@@ -44062,7 +44075,7 @@
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 13386,
+          "raw": 13436,
           "tier": 5
         },
         "Durotar Supply and Logistics": {
@@ -44077,12 +44090,12 @@
         },
         "Everlook": {
           "name": "Friendly",
-          "raw": 5079,
+          "raw": 5599,
           "tier": 4
         },
         "Gadgetzan": {
           "name": "Friendly",
-          "raw": 5401,
+          "raw": 6441,
           "tier": 4
         },
         "Gelkis Clan Centaur": {
@@ -44097,27 +44110,27 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 18908,
+          "raw": 18958,
           "tier": 5
         },
         "Powderfuse": {
           "name": "Friendly",
-          "raw": 6214,
+          "raw": 6734,
           "tier": 4
         },
         "Ratchet": {
           "name": "Friendly",
-          "raw": 7659,
+          "raw": 8179,
           "tier": 4
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 11912,
+          "raw": 12112,
           "tier": 5
         },
         "Undercity": {
           "name": "Friendly",
-          "raw": 7860,
+          "raw": 7910,
           "tier": 4
         }
       },
@@ -44125,17 +44138,17 @@
       "stats": {
         "critters": 64,
         "deaths": 61,
-        "drinks": 287,
-        "flights": 120,
+        "drinks": 293,
+        "flights": 122,
         "food": 85,
-        "health_potions": 52,
+        "health_potions": 54,
         "hearths": 21,
-        "killing_blows": 6038,
+        "killing_blows": 6150,
         "mana_potions": 13,
-        "mobs": 6943,
-        "quests": 512
+        "mobs": 7095,
+        "quests": 521
       },
-      "xp": 45098
+      "xp": 106184
     },
     "eu:palacetamol-sechshundert": {
       "achievements": {
@@ -62523,6 +62536,20 @@
   },
   "daily_digest": {
     "items": {
+      "eu:aya-nazume": {
+        "c": {
+          "name": "Aya",
+          "region": "eu",
+          "surname": "Nazume"
+        },
+        "lines": [
+          "🎖️ [Erkundet Brachland](https://www.wowhead.com/forever/de/achievement=750)"
+        ],
+        "snap": {
+          "class": "Warlock",
+          "level": 30
+        }
+      },
       "eu:ayahuas-ca": {
         "c": {
           "name": "Ayahuas",
@@ -62545,7 +62572,8 @@
           "surname": "Seelentod"
         },
         "lines": [
-          "🛠️ **Kochkunst** auf 75"
+          "🛠️ **Kochkunst** auf 75",
+          "🛠️ **Kochkunst** auf 150"
         ],
         "snap": {
           "class": "Warrior",
@@ -62763,6 +62791,7 @@
     "Ancient Heirloom": "Uraltes Erbstück",
     "Ancient Legguards of the Falcon": "Uralte Beinschützer des Falken",
     "Ancient Legguards of the Monkey": "Uralte Beinschützer des Affen",
+    "Ancient Pauldrons of the Bear": "Uralte Schulterstücke des Bären",
     "Ancient Vambraces of the Monkey": "Uralte Unterarmschienen des Affen",
     "Ancient Voodoo Pouch": "Uralter Voodoobeutel",
     "Anger Management": "Aggressionskontrolle",
@@ -67940,7 +67969,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1797549167,
+  "saved_at": 1797550057,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
