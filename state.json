@@ -10636,7 +10636,7 @@
       },
       "ilvl": 19,
       "last_explored": "Thousand Needles",
-      "last_login": 1797537660000,
+      "last_login": 1797540476000,
       "level": 43,
       "level_at": {
         "21": 1794866470,
@@ -11175,7 +11175,7 @@
       "reputations": {
         "Bloodsail Buccaneers": {
           "name": "Hated",
-          "raw": -11850,
+          "raw": -12350,
           "tier": 0
         },
         "Bolder'ok Clan": {
@@ -11185,7 +11185,7 @@
         },
         "Booty Bay": {
           "name": "Friendly",
-          "raw": 5152,
+          "raw": 5577,
           "tier": 4
         },
         "Darkmoon Faire": {
@@ -11195,7 +11195,7 @@
         },
         "Darkspear Trolls": {
           "name": "Friendly",
-          "raw": 8680,
+          "raw": 8705,
           "tier": 4
         },
         "Durotar Supply and Logistics": {
@@ -11210,55 +11210,55 @@
         },
         "Everlook": {
           "name": "Friendly",
-          "raw": 4527,
+          "raw": 4764,
           "tier": 4
         },
         "Gadgetzan": {
           "name": "Friendly",
-          "raw": 4539,
+          "raw": 4777,
           "tier": 4
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 11976,
+          "raw": 12076,
           "tier": 5
         },
         "Powderfuse": {
           "name": "Friendly",
-          "raw": 5652,
+          "raw": 5939,
           "tier": 4
         },
         "Ratchet": {
           "name": "Friendly",
-          "raw": 6791,
+          "raw": 7029,
           "tier": 4
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 17543,
+          "raw": 17568,
           "tier": 5
         },
         "Undercity": {
           "name": "Friendly",
-          "raw": 5555,
+          "raw": 5580,
           "tier": 4
         }
       },
       "spec": "Enhancement",
       "stats": {
         "critters": 34,
-        "deaths": 44,
-        "drinks": 294,
+        "deaths": 45,
+        "drinks": 301,
         "flights": 106,
-        "food": 245,
+        "food": 249,
         "health_potions": 69,
         "hearths": 54,
-        "killing_blows": 3300,
-        "mana_potions": 38,
-        "mobs": 4324,
-        "quests": 471
+        "killing_blows": 3338,
+        "mana_potions": 39,
+        "mobs": 4380,
+        "quests": 474
       },
-      "xp": 41728
+      "xp": 60078
     },
     "eu:damien-thoorn": {
       "achievements": {
@@ -18378,6 +18378,7 @@
         "61998": "Experienced Paladin",
         "62012": "Journeyman Alchemist",
         "62013": "Expert Alchemist",
+        "62014": "Artisan Alchemist",
         "62031": "Novice Spelunker",
         "62032": "Experienced Spelunker",
         "769": "Explore Silverpine Forest",
@@ -18550,7 +18551,7 @@
       },
       "ilvl": null,
       "last_explored": "Moonglade",
-      "last_login": 1797536480000,
+      "last_login": 1797540164000,
       "level": 53,
       "level_at": {
         "50": 1797161288,
@@ -18558,7 +18559,7 @@
         "53": 1797462741
       },
       "professions": {
-        "Alchemy": 225,
+        "Alchemy": 300,
         "Cooking": 56,
         "First Aid": 89,
         "Fishing": 115,
@@ -18605,6 +18606,10 @@
             "name": "Magenta Dye"
           },
           {
+            "id": 6019,
+            "name": "Draught of Detect Demon"
+          },
+          {
             "id": 54197,
             "name": "Lesser Discolored Healing Potion"
           },
@@ -18613,8 +18618,16 @@
             "name": "Minor Arcane Elixir"
           },
           {
+            "id": 6009,
+            "name": "Arcane Elixir"
+          },
+          {
             "id": 1933,
             "name": "Elixir of Lesser Fortitude"
+          },
+          {
+            "id": 4004,
+            "name": "Free Action Potion"
           },
           {
             "id": 4178,
@@ -18633,8 +18646,16 @@
             "name": "Greater Mana Potion"
           },
           {
+            "id": 9936,
+            "name": "Stonescale Oil"
+          },
+          {
             "id": 1378,
             "name": "Elixir of Minor Strength"
+          },
+          {
+            "id": 6008,
+            "name": "Draught of Detect Undead"
           },
           {
             "id": 54455,
@@ -18663,6 +18684,10 @@
           {
             "id": 54453,
             "name": "Cerulean Dye"
+          },
+          {
+            "id": 6011,
+            "name": "Elixir of Greater Intellect"
           },
           {
             "id": 4393,
@@ -18701,12 +18726,24 @@
             "name": "Elixir of Minor Fortitude"
           },
           {
+            "id": 6013,
+            "name": "Elixir of Greater Agility"
+          },
+          {
             "id": 54456,
             "name": "Sulfuric Acid"
           },
           {
+            "id": 8596,
+            "name": "Dreamless Sleep Potion"
+          },
+          {
             "id": 4210,
             "name": "Frost Protection Potion"
+          },
+          {
+            "id": 9939,
+            "name": "Elixir of Greater Defense"
           }
         ],
         "Cooking": [
@@ -18904,19 +18941,19 @@
       "spec": "Protection",
       "stats": {
         "critters": 111,
-        "deaths": 126,
+        "deaths": 127,
         "drinks": 74,
         "flights": 163,
         "food": 107,
         "health_potions": 96,
-        "hearths": 67,
+        "hearths": 68,
         "honorable_kills": 6,
         "killing_blows": 4201,
         "mana_potions": 22,
         "mobs": 9606,
-        "quests": 620
+        "quests": 621
       },
-      "xp": 41090
+      "xp": 41740
     },
     "eu:fred-feuersturm": {
       "achievements": {
@@ -24943,6 +24980,11 @@
           "count": 2,
           "instance": "Zul'Farrak"
         },
+        "1095": {
+          "boss": "Emperor Dagran Thaurissan",
+          "count": 1,
+          "instance": "Blackrock Depths"
+        },
         "15028": {
           "boss": "Mutanus the Devourer",
           "count": 1,
@@ -24990,6 +25032,10 @@
       "gear": {
         "10329": {
           "name": "Scarlet Belt",
+          "quality": "RARE"
+        },
+        "11632": {
+          "name": "Earthslag Shoulders",
           "quality": "RARE"
         },
         "17713": {
@@ -25047,8 +25093,8 @@
       },
       "ilvl": null,
       "last_explored": "Tirisfal Glades",
-      "last_login": 1797370030000,
-      "level": 58,
+      "last_login": 1797540577000,
+      "level": 59,
       "level_at": {
         "52": 1796577188,
         "53": 1796591709,
@@ -25056,191 +25102,20 @@
         "55": 1797118087,
         "56": 1797166609,
         "57": 1797186999,
-        "58": 1797196575
+        "58": 1797196575,
+        "59": 1797540999
       },
       "professions": {
         "Blacksmithing": 210,
         "Cooking": 221,
         "First Aid": 300,
         "Fishing": 202,
-        "Mining": 295
+        "Mining": 296
       },
       "race": "Undead",
       "raids": {},
       "recipes": {
         "Blacksmithing": [
-          {
-            "id": 1990,
-            "name": "Frost Tiger Blade"
-          },
-          {
-            "id": 1993,
-            "name": "Green Iron Bracers"
-          },
-          {
-            "id": 1994,
-            "name": "Green Iron Helm"
-          },
-          {
-            "id": 7836,
-            "name": "Golden Rod"
-          },
-          {
-            "id": 5316,
-            "name": "Heavy Mithril Gauntlet"
-          },
-          {
-            "id": 1798,
-            "name": "Rough Weightstone"
-          },
-          {
-            "id": 1800,
-            "name": "Coarse Weightstone"
-          },
-          {
-            "id": 1850,
-            "name": "Copper Battle Axe"
-          },
-          {
-            "id": 1855,
-            "name": "Copper Chain Boots"
-          },
-          {
-            "id": 1856,
-            "name": "Rough Grinding Stone"
-          },
-          {
-            "id": 1858,
-            "name": "Runed Copper Gauntlets"
-          },
-          {
-            "id": 1861,
-            "name": "Coarse Grinding Stone"
-          },
-          {
-            "id": 1864,
-            "name": "Silvered Bronze Boots"
-          },
-          {
-            "id": 1868,
-            "name": "Heavy Grinding Stone"
-          },
-          {
-            "id": 5319,
-            "name": "Steel Plate Helm"
-          },
-          {
-            "id": 6636,
-            "name": "Rough Copper Vest"
-          },
-          {
-            "id": 1631,
-            "name": "Rough Sharpening Stone"
-          },
-          {
-            "id": 1632,
-            "name": "Copper Chain Belt"
-          },
-          {
-            "id": 1633,
-            "name": "Copper Chain Pants"
-          },
-          {
-            "id": 1634,
-            "name": "Copper Bracers"
-          },
-          {
-            "id": 1636,
-            "name": "Coarse Sharpening Stone"
-          },
-          {
-            "id": 1637,
-            "name": "Runed Copper Belt"
-          },
-          {
-            "id": 1639,
-            "name": "Rough Bronze Leggings"
-          },
-          {
-            "id": 1642,
-            "name": "Patterned Bronze Bracers"
-          },
-          {
-            "id": 1644,
-            "name": "Heavy Sharpening Stone"
-          },
-          {
-            "id": 1646,
-            "name": "Copper Mace"
-          },
-          {
-            "id": 1651,
-            "name": "Copper Axe"
-          },
-          {
-            "id": 1652,
-            "name": "Copper Shortsword"
-          },
-          {
-            "id": 4847,
-            "name": "Iron Buckle"
-          },
-          {
-            "id": 4389,
-            "name": "Rough Bronze Boots"
-          },
-          {
-            "id": 4390,
-            "name": "Silver Rod"
-          },
-          {
-            "id": 11183,
-            "name": "Silver Skeleton Key"
-          },
-          {
-            "id": 11184,
-            "name": "Golden Skeleton Key"
-          },
-          {
-            "id": 3975,
-            "name": "Silvered Bronze Breastplate"
-          },
-          {
-            "id": 4910,
-            "name": "Copper Dagger"
-          },
-          {
-            "id": 5312,
-            "name": "Solid Sharpening Stone"
-          },
-          {
-            "id": 5313,
-            "name": "Solid Weightstone"
-          },
-          {
-            "id": 5314,
-            "name": "Solid Grinding Stone"
-          },
-          {
-            "id": 5317,
-            "name": "Mithril Plate Pants"
-          },
-          {
-            "id": 5338,
-            "name": "Copper Claymore"
-          },
-          {
-            "id": 5344,
-            "name": "Wicked Mithril Blade"
-          },
-          {
-            "id": 4206,
-            "name": "Golden Scale Bracers"
-          },
-          {
-            "id": 52645,
-            "name": "Sharpening Wheel"
-          },
           {
             "id": 54760,
             "name": "Warder's Boots"
@@ -25248,64 +25123,200 @@
           {
             "id": 54212,
             "name": "Copper Rod"
+          },
+          {
+            "id": 1994,
+            "name": "Green Iron Helm"
+          },
+          {
+            "id": 5338,
+            "name": "Copper Claymore"
+          },
+          {
+            "id": 1990,
+            "name": "Frost Tiger Blade"
+          },
+          {
+            "id": 5344,
+            "name": "Wicked Mithril Blade"
+          },
+          {
+            "id": 4390,
+            "name": "Silver Rod"
+          },
+          {
+            "id": 5312,
+            "name": "Solid Sharpening Stone"
+          },
+          {
+            "id": 1855,
+            "name": "Copper Chain Boots"
+          },
+          {
+            "id": 11183,
+            "name": "Silver Skeleton Key"
+          },
+          {
+            "id": 4389,
+            "name": "Rough Bronze Boots"
+          },
+          {
+            "id": 1798,
+            "name": "Rough Weightstone"
+          },
+          {
+            "id": 1864,
+            "name": "Silvered Bronze Boots"
+          },
+          {
+            "id": 1652,
+            "name": "Copper Shortsword"
+          },
+          {
+            "id": 5314,
+            "name": "Solid Grinding Stone"
+          },
+          {
+            "id": 1642,
+            "name": "Patterned Bronze Bracers"
+          },
+          {
+            "id": 1651,
+            "name": "Copper Axe"
+          },
+          {
+            "id": 1636,
+            "name": "Coarse Sharpening Stone"
+          },
+          {
+            "id": 4206,
+            "name": "Golden Scale Bracers"
+          },
+          {
+            "id": 11184,
+            "name": "Golden Skeleton Key"
+          },
+          {
+            "id": 5313,
+            "name": "Solid Weightstone"
+          },
+          {
+            "id": 1637,
+            "name": "Runed Copper Belt"
+          },
+          {
+            "id": 6636,
+            "name": "Rough Copper Vest"
+          },
+          {
+            "id": 1634,
+            "name": "Copper Bracers"
+          },
+          {
+            "id": 5319,
+            "name": "Steel Plate Helm"
+          },
+          {
+            "id": 5316,
+            "name": "Heavy Mithril Gauntlet"
+          },
+          {
+            "id": 7836,
+            "name": "Golden Rod"
+          },
+          {
+            "id": 5317,
+            "name": "Mithril Plate Pants"
+          },
+          {
+            "id": 3975,
+            "name": "Silvered Bronze Breastplate"
+          },
+          {
+            "id": 1644,
+            "name": "Heavy Sharpening Stone"
+          },
+          {
+            "id": 1800,
+            "name": "Coarse Weightstone"
+          },
+          {
+            "id": 1856,
+            "name": "Rough Grinding Stone"
+          },
+          {
+            "id": 1639,
+            "name": "Rough Bronze Leggings"
+          },
+          {
+            "id": 1858,
+            "name": "Runed Copper Gauntlets"
+          },
+          {
+            "id": 52645,
+            "name": "Sharpening Wheel"
+          },
+          {
+            "id": 1632,
+            "name": "Copper Chain Belt"
+          },
+          {
+            "id": 1646,
+            "name": "Copper Mace"
+          },
+          {
+            "id": 1631,
+            "name": "Rough Sharpening Stone"
+          },
+          {
+            "id": 1868,
+            "name": "Heavy Grinding Stone"
+          },
+          {
+            "id": 4847,
+            "name": "Iron Buckle"
+          },
+          {
+            "id": 1861,
+            "name": "Coarse Grinding Stone"
+          },
+          {
+            "id": 4910,
+            "name": "Copper Dagger"
+          },
+          {
+            "id": 1993,
+            "name": "Green Iron Bracers"
+          },
+          {
+            "id": 1850,
+            "name": "Copper Battle Axe"
+          },
+          {
+            "id": 1633,
+            "name": "Copper Chain Pants"
           }
         ],
         "Cooking": [
           {
-            "id": 2499,
-            "name": "Barbecued Buzzard Wing"
-          },
-          {
-            "id": 8616,
-            "name": "Crispy Bat Wing"
-          },
-          {
-            "id": 1901,
-            "name": "Big Bear Steak"
-          },
-          {
-            "id": 1902,
-            "name": "Hot Lion Chops"
-          },
-          {
-            "id": 1904,
-            "name": "Soothing Turtle Bisque"
-          },
-          {
-            "id": 1535,
-            "name": "Charred Wolf Meat"
-          },
-          {
-            "id": 1536,
-            "name": "Spiced Wolf Meat"
-          },
-          {
-            "id": 1537,
-            "name": "Roasted Boar Meat"
-          },
-          {
-            "id": 1538,
-            "name": "Coyote Steak"
-          },
-          {
-            "id": 1545,
-            "name": "Dry Pork Ribs"
-          },
-          {
-            "id": 4353,
-            "name": "Brilliant Smallfish"
+            "id": 58469,
+            "name": "Plain Ol' Paletusk"
           },
           {
             "id": 4391,
             "name": "Rainbow Fin Albacore"
           },
           {
-            "id": 3963,
-            "name": "Goblin Deviled Clams"
+            "id": 1545,
+            "name": "Dry Pork Ribs"
           },
           {
-            "id": 3964,
-            "name": "Boiled Clams"
+            "id": 1901,
+            "name": "Big Bear Steak"
+          },
+          {
+            "id": 1904,
+            "name": "Soothing Turtle Bisque"
           },
           {
             "id": 4786,
@@ -25316,150 +25327,186 @@
             "name": "Basic Campfire"
           },
           {
-            "id": 54502,
-            "name": "Twice-Spiced Raptor Slice"
+            "id": 2499,
+            "name": "Barbecued Buzzard Wing"
+          },
+          {
+            "id": 1536,
+            "name": "Spiced Wolf Meat"
+          },
+          {
+            "id": 4353,
+            "name": "Brilliant Smallfish"
+          },
+          {
+            "id": 3964,
+            "name": "Boiled Clams"
+          },
+          {
+            "id": 8616,
+            "name": "Crispy Bat Wing"
+          },
+          {
+            "id": 1535,
+            "name": "Charred Wolf Meat"
+          },
+          {
+            "id": 1902,
+            "name": "Hot Lion Chops"
           },
           {
             "id": 58468,
             "name": "Briny Seafood Stew"
           },
           {
-            "id": 58469,
-            "name": "Plain Ol' Paletusk"
+            "id": 1538,
+            "name": "Coyote Steak"
+          },
+          {
+            "id": 3963,
+            "name": "Goblin Deviled Clams"
+          },
+          {
+            "id": 54502,
+            "name": "Twice-Spiced Raptor Slice"
+          },
+          {
+            "id": 1537,
+            "name": "Roasted Boar Meat"
           }
         ],
         "First Aid": [
-          {
-            "id": 4414,
-            "name": "Silk Bandage"
-          },
-          {
-            "id": 4415,
-            "name": "Heavy Silk Bandage"
-          },
-          {
-            "id": 4417,
-            "name": "Anti-Venom"
-          },
-          {
-            "id": 1838,
-            "name": "Linen Bandage"
-          },
-          {
-            "id": 1839,
-            "name": "Heavy Linen Bandage"
-          },
-          {
-            "id": 1840,
-            "name": "Wool Bandage"
-          },
-          {
-            "id": 1841,
-            "name": "Heavy Wool Bandage"
-          },
           {
             "id": 10488,
             "name": "Runecloth Bandage"
           },
           {
-            "id": 10489,
-            "name": "Heavy Runecloth Bandage"
-          },
-          {
-            "id": 5767,
-            "name": "Mageweave Bandage"
-          },
-          {
-            "id": 5768,
-            "name": "Heavy Mageweave Bandage"
-          },
-          {
-            "id": 52641,
-            "name": "First Aid Kit"
-          },
-          {
-            "id": 54191,
-            "name": "Minor Healing Potion"
+            "id": 4414,
+            "name": "Silk Bandage"
           },
           {
             "id": 54192,
             "name": "Lesser Healing Potion"
           },
           {
+            "id": 1841,
+            "name": "Heavy Wool Bandage"
+          },
+          {
+            "id": 10489,
+            "name": "Heavy Runecloth Bandage"
+          },
+          {
+            "id": 1839,
+            "name": "Heavy Linen Bandage"
+          },
+          {
             "id": 54194,
             "name": "Greater Healing Potion"
           },
           {
+            "id": 5767,
+            "name": "Mageweave Bandage"
+          },
+          {
+            "id": 4417,
+            "name": "Anti-Venom"
+          },
+          {
             "id": 55743,
             "name": "Woolen Tourniquet"
+          },
+          {
+            "id": 1840,
+            "name": "Wool Bandage"
+          },
+          {
+            "id": 52641,
+            "name": "First Aid Kit"
+          },
+          {
+            "id": 1838,
+            "name": "Linen Bandage"
+          },
+          {
+            "id": 54191,
+            "name": "Minor Healing Potion"
+          },
+          {
+            "id": 4415,
+            "name": "Heavy Silk Bandage"
+          },
+          {
+            "id": 5768,
+            "name": "Heavy Mageweave Bandage"
           }
         ],
         "Fishing": [
           {
-            "id": 4346,
-            "name": "Fishing"
-          },
-          {
             "id": 52639,
             "name": "Fish Bowl"
+          },
+          {
+            "id": 4346,
+            "name": "Fishing"
           }
         ],
         "Mining": [
           {
-            "id": 1846,
-            "name": "Smelt Gold"
-          },
-          {
-            "id": 1847,
-            "name": "Smelt Iron"
-          },
-          {
-            "id": 1848,
-            "name": "Smelt Tin"
-          },
-          {
-            "id": 1570,
-            "name": "Mining"
-          },
-          {
-            "id": 5487,
-            "name": "Mining"
-          },
-          {
-            "id": 8796,
-            "name": "Smelt Thorium"
-          },
-          {
             "id": 1599,
             "name": "Smelt Silver"
-          },
-          {
-            "id": 1600,
-            "name": "Smelt Bronze"
-          },
-          {
-            "id": 2037,
-            "name": "Smelt Steel"
           },
           {
             "id": 3324,
             "name": "Smelt Copper"
           },
           {
+            "id": 1846,
+            "name": "Smelt Gold"
+          },
+          {
+            "id": 8796,
+            "name": "Smelt Thorium"
+          },
+          {
+            "id": 5487,
+            "name": "Mining"
+          },
+          {
+            "id": 1847,
+            "name": "Smelt Iron"
+          },
+          {
+            "id": 1570,
+            "name": "Mining"
+          },
+          {
             "id": 5386,
             "name": "Smelt Truesilver"
           },
           {
-            "id": 5387,
-            "name": "Smelt Mithril"
+            "id": 1600,
+            "name": "Smelt Bronze"
+          },
+          {
+            "id": 1848,
+            "name": "Smelt Tin"
+          },
+          {
+            "id": 59104,
+            "name": "Smelt Azerothium"
+          },
+          {
+            "id": 2037,
+            "name": "Smelt Steel"
           },
           {
             "id": 52643,
             "name": "Lodestone"
           },
           {
-            "id": 59104,
-            "name": "Smelt Azerothium"
+            "id": 5387,
+            "name": "Smelt Mithril"
           }
         ]
       },
@@ -25481,7 +25528,7 @@
         },
         "Booty Bay": {
           "name": "Friendly",
-          "raw": 7226,
+          "raw": 7276,
           "tier": 4
         },
         "Cenarion Circle": {
@@ -25501,7 +25548,7 @@
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 12046,
+          "raw": 12096,
           "tier": 5
         },
         "Durotar Supply and Logistics": {
@@ -25516,7 +25563,7 @@
         },
         "Everlook": {
           "name": "Friendly",
-          "raw": 6073,
+          "raw": 6123,
           "tier": 4
         },
         "Frostwolf Clan": {
@@ -25526,22 +25573,22 @@
         },
         "Gadgetzan": {
           "name": "Friendly",
-          "raw": 6725,
+          "raw": 6775,
           "tier": 4
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 17256,
+          "raw": 17381,
           "tier": 5
         },
         "Powderfuse": {
           "name": "Friendly",
-          "raw": 6770,
+          "raw": 6820,
           "tier": 4
         },
         "Ratchet": {
           "name": "Friendly",
-          "raw": 6492,
+          "raw": 6542,
           "tier": 4
         },
         "The Defilers": {
@@ -25556,7 +25603,7 @@
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 11390,
+          "raw": 11515,
           "tier": 5
         },
         "Timbermaw Hold": {
@@ -25566,7 +25613,7 @@
         },
         "Undercity": {
           "name": "Revered",
-          "raw": 26213,
+          "raw": 26263,
           "tier": 6
         },
         "Warsong Outriders": {
@@ -25578,19 +25625,19 @@
       "spec": "Retribution",
       "stats": {
         "critters": 58,
-        "deaths": 185,
-        "drinks": 252,
-        "flights": 226,
-        "food": 163,
-        "health_potions": 79,
-        "hearths": 54,
+        "deaths": 190,
+        "drinks": 256,
+        "flights": 232,
+        "food": 165,
+        "health_potions": 81,
+        "hearths": 55,
         "honorable_kills": 1205,
-        "killing_blows": 6918,
-        "mana_potions": 37,
-        "mobs": 12042,
-        "quests": 795
+        "killing_blows": 7112,
+        "mana_potions": 38,
+        "mobs": 12747,
+        "quests": 803
       },
-      "xp": 76845
+      "xp": 3762
     },
     "eu:howard-wolowitzard": {
       "achievements": {
@@ -33701,7 +33748,7 @@
       },
       "ilvl": 14,
       "last_explored": "The Barrens",
-      "last_login": 1797532335000,
+      "last_login": 1797540792000,
       "level": 36,
       "level_at": {
         "23": 1794866470,
@@ -34046,17 +34093,17 @@
       },
       "spec": "Assassination",
       "stats": {
-        "critters": 95,
+        "critters": 126,
         "deaths": 17,
         "flights": 120,
         "food": 14,
-        "health_potions": 23,
+        "health_potions": 24,
         "hearths": 39,
-        "killing_blows": 2977,
-        "mobs": 5527,
+        "killing_blows": 3044,
+        "mobs": 5775,
         "quests": 250
       },
-      "xp": 24908
+      "xp": 44806
     },
     "eu:kulia-kohmen": {
       "achievements": {
@@ -62283,6 +62330,35 @@
           "level": 54
         }
       },
+      "eu:fludrig-klinischtot": {
+        "c": {
+          "name": "Fludrig",
+          "region": "eu",
+          "surname": "Klinischtot"
+        },
+        "lines": [
+          "🛠️ **Alchemie** auf 300",
+          "🎖️ [Artisan Alchemist](https://www.wowhead.com/forever/de/achievement=62014)"
+        ],
+        "snap": {
+          "class": "Paladin",
+          "level": 53
+        }
+      },
+      "eu:haxor-andersguat": {
+        "c": {
+          "name": "Haxor",
+          "region": "eu",
+          "surname": "Andersguat"
+        },
+        "lines": [
+          "🗝️ **[Schwarzfelstiefen](https://www.wowhead.com/forever/de/search?q=Schwarzfelstiefen)** zum ersten Mal abgeschlossen"
+        ],
+        "snap": {
+          "class": "Paladin",
+          "level": 59
+        }
+      },
       "eu:zar-crass": {
         "c": {
           "name": "Zar",
@@ -63781,6 +63857,7 @@
     "Hulking Gauntlets": "Titanische Stulpen",
     "Hulking Leggings": "Titanische Gamaschen",
     "Hulking Shield": "Titanischer Schild",
+    "Hulkstone Pauldrons": "Schulterstücke des Steinkolosses",
     "Human": "Mensch",
     "Humbert's Helm": "Humberts Helm",
     "Hunter": "Jäger",
@@ -63945,6 +64022,7 @@
     "Jazeraint Gauntlets of the Beast": "Jazeraintstulpen der Bestie",
     "Jazeraint Shield of the Elder": "Jazeraintschild des Ältesten",
     "Jereman's Bauble": "Jeremans Schmuck",
+    "Jet Chain of Stamina": "Jettkette der Ausdauer",
     "Jet Chain of the Monkey": "Jettkette des Affen",
     "Jewel of the Guard Captain": "Juwel des Wachbefehlshabers",
     "Jinxed Hoodoo Kilt": "Verwunschener Hoodookilt",
@@ -67529,7 +67607,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1797540056,
+  "saved_at": 1797541001,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
