@@ -35945,7 +35945,7 @@
       },
       "ilvl": 32,
       "last_explored": "Thousand Needles",
-      "last_login": 1797539010000,
+      "last_login": 1797541993000,
       "level": 44,
       "level_at": {
         "24": 1794866470,
@@ -37993,65 +37993,100 @@
       },
       "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6937/75/195786571-avatar.jpg",
       "best_item": {
-        "id": 6512,
+        "id": 286979,
         "ilvl": null,
-        "name": "Disciple's Robe of Power",
-        "quality": "UNCOMMON",
-        "slot": "Chest"
+        "name": "Rotmender's Gloves",
+        "quality": "RARE",
+        "slot": "Hands"
       },
       "boss_kills": {
         "15027": {
           "boss": "Bazzalan",
           "count": 1,
           "instance": "Ragefire Chasm"
+        },
+        "63571": {
+          "boss": "Rath'mael",
+          "count": 2,
+          "instance": "Ruins of Lordaeron"
         }
       },
       "class": "Mage",
       "dungeons": {},
       "first_seen": 1797358979,
-      "gear": {},
+      "gear": {
+        "251534": {
+          "name": "Gnarled Necromancer's Staff",
+          "quality": "RARE"
+        },
+        "286979": {
+          "name": "Rotmender's Gloves",
+          "quality": "RARE"
+        }
+      },
       "ilvl": null,
       "last_explored": "Deadwind Pass",
-      "last_login": 1797457897000,
-      "level": 13,
+      "last_login": 1797541469000,
+      "level": 17,
       "level_at": {
         "11": 1797358979,
         "12": 1797452207,
-        "13": 1797458212
+        "13": 1797458212,
+        "17": 1797542101
       },
       "professions": {
-        "Alchemy": 15,
-        "Cooking": 22,
+        "Alchemy": 29,
+        "Cooking": 39,
         "First Aid": 66,
-        "Fishing": 1,
-        "Herbalism": 39
+        "Fishing": 20,
+        "Herbalism": 58
       },
       "race": "Undead",
       "raids": {},
       "recipes": {
         "Alchemy": [
           {
-            "id": 1832,
-            "name": "Minor Troll's Blood Elixir"
-          },
-          {
-            "id": 1378,
-            "name": "Elixir of Minor Strength"
-          },
-          {
-            "id": 4178,
-            "name": "Elixir of Minor Defense"
+            "id": 52646,
+            "name": "Mana Well"
           },
           {
             "id": 54210,
             "name": "Minor Arcane Elixir"
           },
           {
+            "id": 4178,
+            "name": "Elixir of Minor Defense"
+          },
+          {
+            "id": 1378,
+            "name": "Elixir of Minor Strength"
+          },
+          {
             "id": 54211,
             "name": "Elixir of Minor Force"
+          },
+          {
+            "id": 1379,
+            "name": "Minor Mana Potion"
+          },
+          {
+            "id": 1832,
+            "name": "Minor Troll's Blood Elixir"
           }
         ],
         "Cooking": [
+          {
+            "id": 4786,
+            "name": "Herb Baked Egg"
+          },
+          {
+            "id": 52640,
+            "name": "Basic Campfire"
+          },
+          {
+            "id": 1536,
+            "name": "Spiced Wolf Meat"
+          },
           {
             "id": 8616,
             "name": "Crispy Bat Wing"
@@ -38061,26 +38096,18 @@
             "name": "Charred Wolf Meat"
           },
           {
-            "id": 1536,
-            "name": "Spiced Wolf Meat"
+            "id": 11976,
+            "name": "Egg Nog"
           },
           {
             "id": 1537,
             "name": "Roasted Boar Meat"
-          },
-          {
-            "id": 4786,
-            "name": "Herb Baked Egg"
-          },
-          {
-            "id": 52640,
-            "name": "Basic Campfire"
           }
         ],
         "First Aid": [
           {
-            "id": 1838,
-            "name": "Linen Bandage"
+            "id": 54192,
+            "name": "Lesser Healing Potion"
           },
           {
             "id": 1839,
@@ -38091,23 +38118,27 @@
             "name": "First Aid Kit"
           },
           {
-            "id": 54191,
-            "name": "Minor Healing Potion"
+            "id": 1838,
+            "name": "Linen Bandage"
           },
           {
-            "id": 54192,
-            "name": "Lesser Healing Potion"
+            "id": 54191,
+            "name": "Minor Healing Potion"
           }
         ],
         "Fishing": [
           {
             "id": 4344,
             "name": "Fishing"
+          },
+          {
+            "id": 52639,
+            "name": "Fish Bowl"
           }
         ],
         "Herbalism": [
           {
-            "id": 54114,
+            "id": 56960,
             "name": "Herbalism"
           },
           {
@@ -38115,7 +38146,7 @@
             "name": "Incense Candle"
           },
           {
-            "id": 56960,
+            "id": 54114,
             "name": "Herbalism"
           }
         ]
@@ -38123,43 +38154,44 @@
       "reputations": {
         "Argent Dawn": {
           "name": "Neutral",
-          "raw": 650,
+          "raw": 800,
           "tier": 3
         },
         "Darkspear Trolls": {
           "name": "Neutral",
-          "raw": 2093,
+          "raw": 2230,
           "tier": 3
         },
         "Orgrimmar": {
           "name": "Neutral",
-          "raw": 2093,
+          "raw": 2230,
           "tier": 3
         },
         "Thunder Bluff": {
           "name": "Neutral",
-          "raw": 593,
+          "raw": 730,
           "tier": 3
         },
         "Undercity": {
-          "name": "Friendly",
-          "raw": 8235,
-          "tier": 4
+          "name": "Honored",
+          "raw": 9505,
+          "tier": 5
         }
       },
       "spec": "Frost",
       "stats": {
         "critters": 3,
-        "deaths": 6,
-        "drinks": 87,
-        "food": 41,
-        "health_potions": 2,
-        "hearths": 4,
-        "killing_blows": 474,
-        "mobs": 551,
-        "quests": 61
+        "deaths": 8,
+        "drinks": 107,
+        "flights": 1,
+        "food": 49,
+        "health_potions": 4,
+        "hearths": 5,
+        "killing_blows": 627,
+        "mobs": 884,
+        "quests": 89
       },
-      "xp": 8335
+      "xp": 15565
     },
     "eu:mamulo-sham%C3%A4sich": {
       "achievements": {
@@ -62359,6 +62391,21 @@
           "level": 59
         }
       },
+      "eu:magy-spell": {
+        "c": {
+          "name": "Magy",
+          "region": "eu",
+          "surname": "Spell"
+        },
+        "lines": [
+          "🤝 **Wohlwollend** bei Unterstadt",
+          "🔵 Erstes blaues Item: **[Handschuhe des Fäulnisheilers](https://www.wowhead.com/forever/de/item=286979)** (Hands)"
+        ],
+        "snap": {
+          "class": "Mage",
+          "level": 17
+        }
+      },
       "eu:zar-crass": {
         "c": {
           "name": "Zar",
@@ -64660,6 +64707,7 @@
     "Riphook": "Zerfetzhaken",
     "Ripsaw": "Fetzsäge",
     "Riptear's Cleaver": "Reißers Hackbeil",
+    "Riptear's Spare Arm": "Reißers Ersatzarm",
     "Riptide": "Springflut",
     "Risen Sentry's Links": "Kettenglieder des auferstandenen Wachpostens",
     "Ritual Belt of Stamina": "Ritueller Gürtel der Ausdauer",
@@ -67607,7 +67655,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1797541001,
+  "saved_at": 1797542103,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
