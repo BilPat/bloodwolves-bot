@@ -3425,7 +3425,7 @@
       },
       "ilvl": null,
       "last_explored": "Thousand Needles",
-      "last_login": 1797546219000,
+      "last_login": 1797551427000,
       "level": 36,
       "level_at": {
         "30": 1796252188,
@@ -3649,19 +3649,19 @@
       "spec": "Frost",
       "stats": {
         "critters": 11,
-        "deaths": 125,
+        "deaths": 127,
         "drinks": 389,
-        "flights": 156,
-        "food": 269,
+        "flights": 157,
+        "food": 270,
         "health_potions": 18,
         "hearths": 59,
         "honorable_kills": 1,
-        "killing_blows": 2406,
+        "killing_blows": 2415,
         "mana_potions": 6,
-        "mobs": 4621,
+        "mobs": 4630,
         "quests": 314
       },
-      "xp": 52428
+      "xp": 55124
     },
     "eu:aya-nazume": {
       "achievements": {
@@ -23940,6 +23940,7 @@
         "61997": "Novice Paladin",
         "62015": "Journeyman Blacksmith",
         "62028": "Journeyman Tailor",
+        "62031": "Novice Spelunker",
         "769": "Explore Silverpine Forest",
         "846": "Explore Thousand Needles",
         "847": "Explore Stonetalon Mountains"
@@ -24031,6 +24032,10 @@
           "name": "Wolfsbane",
           "quality": "RARE"
         },
+        "271719": {
+          "name": "Furs of the Earthen Ring",
+          "quality": "RARE"
+        },
         "273088": {
           "name": "Snake Eye Kaleidoscope",
           "quality": "RARE"
@@ -24078,7 +24083,7 @@
       },
       "ilvl": null,
       "last_explored": "Thousand Needles",
-      "last_login": 1797513507000,
+      "last_login": 1797551510000,
       "level": 37,
       "level_at": {
         "14": 1795904001,
@@ -24110,7 +24115,7 @@
         "Cooking": 172,
         "First Aid": 93,
         "Fishing": 103,
-        "Mining": 182
+        "Mining": 183
       },
       "race": "Undead",
       "raids": {},
@@ -24263,6 +24268,10 @@
             "name": "Goblin Deviled Clams"
           },
           {
+            "id": 54502,
+            "name": "Twice-Spiced Raptor Slice"
+          },
+          {
             "id": 4355,
             "name": "Longjaw Mud Snapper"
           },
@@ -24361,12 +24370,12 @@
         },
         "Darkspear Trolls": {
           "name": "Friendly",
-          "raw": 8171,
+          "raw": 8202,
           "tier": 4
         },
         "Durotar Supply and Logistics": {
           "name": "Honored",
-          "raw": 9600,
+          "raw": 9775,
           "tier": 5
         },
         "Earthen Ring": {
@@ -24396,7 +24405,7 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 10702,
+          "raw": 10733,
           "tier": 5
         },
         "Powderfuse": {
@@ -24409,33 +24418,43 @@
           "raw": 4770,
           "tier": 4
         },
+        "The Defilers": {
+          "name": "Neutral",
+          "raw": 0,
+          "tier": 3
+        },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 10337,
+          "raw": 10350,
           "tier": 5
         },
         "Undercity": {
           "name": "Revered",
-          "raw": 21536,
+          "raw": 21548,
           "tier": 6
+        },
+        "Windshapers": {
+          "name": "Neutral",
+          "raw": 0,
+          "tier": 3
         }
       },
       "spec": "Retribution",
       "stats": {
-        "critters": 37,
+        "critters": 38,
         "deaths": 25,
         "drinks": 37,
-        "flights": 85,
-        "food": 55,
-        "health_potions": 20,
-        "hearths": 24,
+        "flights": 87,
+        "food": 57,
+        "health_potions": 21,
+        "hearths": 25,
         "honorable_kills": 1,
-        "killing_blows": 3007,
+        "killing_blows": 3067,
         "mana_potions": 8,
-        "mobs": 5028,
-        "quests": 420
+        "mobs": 5145,
+        "quests": 429
       },
-      "xp": 42638
+      "xp": 74157
     },
     "eu:h%C3%A4uptling-blutmacht": {
       "achievements": {
@@ -36717,7 +36736,7 @@
       },
       "ilvl": null,
       "last_explored": "Thousand Needles",
-      "last_login": 1797545379000,
+      "last_login": 1797551395000,
       "level": 47,
       "level_at": {
         "39": 1796080490,
@@ -36735,7 +36754,7 @@
         "Engineering": 207,
         "First Aid": 225,
         "Fishing": 64,
-        "Mining": 206
+        "Mining": 209
       },
       "race": "Undead",
       "raids": {},
@@ -37110,12 +37129,12 @@
         },
         "Darkspear Trolls": {
           "name": "Friendly",
-          "raw": 8546,
+          "raw": 8571,
           "tier": 4
         },
         "Durotar Supply and Logistics": {
           "name": "Neutral",
-          "raw": 2000,
+          "raw": 2175,
           "tier": 3
         },
         "Earthen Ring": {
@@ -37135,7 +37154,7 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 11766,
+          "raw": 11772,
           "tier": 5
         },
         "Powderfuse": {
@@ -37150,12 +37169,12 @@
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 9188,
+          "raw": 9195,
           "tier": 5
         },
         "Undercity": {
           "name": "Honored",
-          "raw": 18407,
+          "raw": 18413,
           "tier": 5
         }
       },
@@ -37164,16 +37183,16 @@
         "critters": 40,
         "deaths": 42,
         "drinks": 145,
-        "flights": 105,
+        "flights": 108,
         "food": 90,
         "health_potions": 46,
-        "hearths": 30,
+        "hearths": 31,
         "honorable_kills": 1,
-        "killing_blows": 3796,
-        "mobs": 5592,
-        "quests": 525
+        "killing_blows": 3802,
+        "mobs": 5601,
+        "quests": 527
       },
-      "xp": 51152
+      "xp": 56969
     },
     "eu:liquider-nasenb%C3%A4r": {
       "achievements": {
@@ -41408,11 +41427,11 @@
       },
       "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6949/137/14224009-avatar.jpg",
       "best_item": {
-        "id": 19159,
+        "id": 270117,
         "ilvl": null,
-        "name": "Woven Ivy Necklace",
+        "name": "Shapeshifter's Helm",
         "quality": "RARE",
-        "slot": "Neck"
+        "slot": "Head"
       },
       "boss_kills": {
         "1092": {
@@ -41439,6 +41458,11 @@
           "boss": "Amnennar the Coldbringer",
           "count": 1,
           "instance": "Razorfen Downs"
+        },
+        "6144": {
+          "boss": "Shade of Eranikus",
+          "count": 1,
+          "instance": "Sunken Temple"
         }
       },
       "class": "Druid",
@@ -41489,6 +41513,10 @@
           "name": "Ouroboros Ring",
           "quality": "RARE"
         },
+        "270117": {
+          "name": "Shapeshifter's Helm",
+          "quality": "RARE"
+        },
         "274642": {
           "name": "Blood Ritual Ring",
           "quality": "RARE"
@@ -41512,7 +41540,7 @@
       },
       "ilvl": null,
       "last_explored": "Mount Hyjal",
-      "last_login": 1797495680000,
+      "last_login": 1797551326000,
       "level": 60,
       "level_at": {
         "55": 1797204455,
@@ -41893,6 +41921,10 @@
           {
             "id": 55113,
             "name": "Warden's Leather Bracers"
+          },
+          {
+            "id": 10798,
+            "name": "Devilsaur Leggings"
           },
           {
             "id": 5689,
@@ -42289,7 +42321,7 @@
         },
         "Booty Bay": {
           "name": "Friendly",
-          "raw": 6535,
+          "raw": 6739,
           "tier": 4
         },
         "Cenarion Circle": {
@@ -42319,7 +42351,7 @@
         },
         "Everlook": {
           "name": "Friendly",
-          "raw": 6662,
+          "raw": 6866,
           "tier": 4
         },
         "Frostwolf Clan": {
@@ -42329,7 +42361,7 @@
         },
         "Gadgetzan": {
           "name": "Friendly",
-          "raw": 7998,
+          "raw": 8202,
           "tier": 4
         },
         "Orgrimmar": {
@@ -42339,13 +42371,18 @@
         },
         "Powderfuse": {
           "name": "Friendly",
-          "raw": 7173,
+          "raw": 7377,
           "tier": 4
         },
         "Ratchet": {
           "name": "Friendly",
-          "raw": 8168,
+          "raw": 8372,
           "tier": 4
+        },
+        "Ravasaur Trainers": {
+          "name": "Neutral",
+          "raw": 51,
+          "tier": 3
         },
         "The Defilers": {
           "name": "Neutral",
@@ -42375,18 +42412,18 @@
       },
       "spec": "Feral Combat",
       "stats": {
-        "critters": 24,
-        "deaths": 175,
+        "critters": 33,
+        "deaths": 185,
         "drinks": 151,
-        "flights": 312,
-        "food": 114,
+        "flights": 316,
+        "food": 120,
         "health_potions": 40,
-        "hearths": 86,
-        "honorable_kills": 75,
-        "killing_blows": 7544,
-        "mana_potions": 29,
-        "mobs": 11204,
-        "quests": 840
+        "hearths": 89,
+        "honorable_kills": 78,
+        "killing_blows": 7692,
+        "mana_potions": 30,
+        "mobs": 11608,
+        "quests": 848
       },
       "xp": 0
     },
@@ -62628,6 +62665,20 @@
           "level": 53
         }
       },
+      "eu:gnom-brecher": {
+        "c": {
+          "name": "Gnom",
+          "region": "eu",
+          "surname": "Brecher"
+        },
+        "lines": [
+          "🎖️ [Novice Spelunker](https://www.wowhead.com/forever/de/achievement=62031)"
+        ],
+        "snap": {
+          "class": "Paladin",
+          "level": 37
+        }
+      },
       "eu:haxor-andersguat": {
         "c": {
           "name": "Haxor",
@@ -62669,6 +62720,20 @@
         "snap": {
           "class": "Warrior",
           "level": 55
+        }
+      },
+      "eu:muh-schu": {
+        "c": {
+          "name": "Muh",
+          "region": "eu",
+          "surname": "Schu"
+        },
+        "lines": [
+          "🗝️ **[Versunkener Tempel](https://www.wowhead.com/forever/de/search?q=Versunkener%20Tempel)** zum ersten Mal abgeschlossen"
+        ],
+        "snap": {
+          "class": "Druid",
+          "level": 60
         }
       },
       "eu:radiesschen-z%C3%A4hler": {
@@ -67057,7 +67122,7 @@
       {
         "class": null,
         "guild": true,
-        "level": 56,
+        "level": 57,
         "name": "Upsi",
         "rank": 5,
         "region": "eu",
@@ -67246,7 +67311,7 @@
       {
         "class": null,
         "guild": true,
-        "level": 54,
+        "level": 55,
         "name": "Mosho",
         "rank": 5,
         "region": "eu",
@@ -67300,7 +67365,7 @@
       {
         "class": null,
         "guild": true,
-        "level": 52,
+        "level": 53,
         "name": "Gertruda",
         "rank": 6,
         "region": "eu",
@@ -67318,7 +67383,7 @@
       {
         "class": null,
         "guild": true,
-        "level": 58,
+        "level": 59,
         "name": "Haxor",
         "rank": 5,
         "region": "eu",
@@ -67507,7 +67572,7 @@
       {
         "class": null,
         "guild": true,
-        "level": 16,
+        "level": 18,
         "name": "Satarion",
         "rank": 6,
         "region": "eu",
@@ -67552,7 +67617,7 @@
       {
         "class": null,
         "guild": true,
-        "level": 16,
+        "level": 18,
         "name": "Radiesschen",
         "rank": 6,
         "region": "eu",
@@ -67570,7 +67635,7 @@
       {
         "class": null,
         "guild": true,
-        "level": 36,
+        "level": 37,
         "name": "Kreuzaua",
         "rank": 5,
         "region": "eu",
@@ -67831,7 +67896,7 @@
       {
         "class": null,
         "guild": true,
-        "level": 46,
+        "level": 47,
         "name": "Lethian",
         "rank": 6,
         "region": "eu",
@@ -67930,7 +67995,7 @@
       {
         "class": null,
         "guild": true,
-        "level": 29,
+        "level": 30,
         "name": "Aya",
         "rank": 5,
         "region": "eu",
@@ -67966,7 +68031,7 @@
       {
         "class": null,
         "guild": true,
-        "level": 33,
+        "level": 34,
         "name": "Sainex",
         "rank": 6,
         "region": "eu",
@@ -67975,7 +68040,7 @@
       {
         "class": null,
         "guild": true,
-        "level": 15,
+        "level": 17,
         "name": "Magy",
         "rank": 6,
         "region": "eu",
@@ -67984,7 +68049,7 @@
       {
         "class": null,
         "guild": true,
-        "level": 19,
+        "level": 21,
         "name": "Féaral",
         "rank": 6,
         "region": "eu",
@@ -68004,7 +68069,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1797550877,
+  "saved_at": 1797551778,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
