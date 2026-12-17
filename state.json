@@ -18336,11 +18336,11 @@
       },
       "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6841/192/11117760-avatar.jpg",
       "best_item": {
-        "id": 7888,
+        "id": 10749,
         "ilvl": null,
-        "name": "Jarkal's Enhancing Necklace",
+        "name": "Avenguard Helm",
         "quality": "RARE",
-        "slot": "Neck"
+        "slot": "Head"
       },
       "boss_kills": {
         "1092": {
@@ -18433,6 +18433,18 @@
       "dungeons": {},
       "first_seen": 1797161288,
       "gear": {
+        "10749": {
+          "name": "Avenguard Helm",
+          "quality": "RARE"
+        },
+        "10795": {
+          "name": "Drakeclaw Band of the Bandit",
+          "quality": "RARE"
+        },
+        "10837": {
+          "name": "Tooth of Eranikus",
+          "quality": "RARE"
+        },
         "11118": {
           "name": "Archaedic Stone of Stamina",
           "quality": "RARE"
@@ -18488,7 +18500,7 @@
       },
       "ilvl": null,
       "last_explored": "Moonglade",
-      "last_login": 1797462465000,
+      "last_login": 1797527177000,
       "level": 53,
       "level_at": {
         "50": 1797161288,
@@ -18496,7 +18508,7 @@
         "53": 1797462741
       },
       "professions": {
-        "Alchemy": 105,
+        "Alchemy": 136,
         "Cooking": 56,
         "First Aid": 89,
         "Fishing": 115,
@@ -18507,60 +18519,24 @@
       "recipes": {
         "Alchemy": [
           {
-            "id": 2907,
-            "name": "Minor Discolored Healing Potion"
-          },
-          {
             "id": 1814,
             "name": "Elixir of Wisdom"
-          },
-          {
-            "id": 1832,
-            "name": "Minor Troll's Blood Elixir"
-          },
-          {
-            "id": 1378,
-            "name": "Elixir of Minor Strength"
-          },
-          {
-            "id": 1379,
-            "name": "Minor Mana Potion"
-          },
-          {
-            "id": 1380,
-            "name": "Minor Rejuvenation Potion"
-          },
-          {
-            "id": 1382,
-            "name": "Elixir of Minor Fortitude"
-          },
-          {
-            "id": 4393,
-            "name": "Blackmouth Oil"
-          },
-          {
-            "id": 4395,
-            "name": "Swim Speed Potion"
-          },
-          {
-            "id": 4176,
-            "name": "Draught of Water Breathing"
-          },
-          {
-            "id": 4178,
-            "name": "Elixir of Minor Defense"
           },
           {
             "id": 52646,
             "name": "Mana Well"
           },
           {
-            "id": 54453,
-            "name": "Cerulean Dye"
+            "id": 4176,
+            "name": "Draught of Water Breathing"
           },
           {
-            "id": 54456,
-            "name": "Sulfuric Acid"
+            "id": 1380,
+            "name": "Minor Rejuvenation Potion"
+          },
+          {
+            "id": 54454,
+            "name": "Magenta Dye"
           },
           {
             "id": 54197,
@@ -18571,11 +18547,91 @@
             "name": "Minor Arcane Elixir"
           },
           {
+            "id": 4178,
+            "name": "Elixir of Minor Defense"
+          },
+          {
+            "id": 1820,
+            "name": "Elixir of Lesser Defense"
+          },
+          {
+            "id": 2907,
+            "name": "Minor Discolored Healing Potion"
+          },
+          {
+            "id": 1378,
+            "name": "Elixir of Minor Strength"
+          },
+          {
+            "id": 4395,
+            "name": "Swim Speed Potion"
+          },
+          {
             "id": 54211,
             "name": "Elixir of Minor Force"
+          },
+          {
+            "id": 1379,
+            "name": "Minor Mana Potion"
+          },
+          {
+            "id": 1816,
+            "name": "Lesser Mana Potion"
+          },
+          {
+            "id": 54453,
+            "name": "Cerulean Dye"
+          },
+          {
+            "id": 4393,
+            "name": "Blackmouth Oil"
+          },
+          {
+            "id": 1819,
+            "name": "Lesser Troll's Blood Elixir"
+          },
+          {
+            "id": 1832,
+            "name": "Minor Troll's Blood Elixir"
+          },
+          {
+            "id": 4394,
+            "name": "Fire Oil"
+          },
+          {
+            "id": 1382,
+            "name": "Elixir of Minor Fortitude"
+          },
+          {
+            "id": 54456,
+            "name": "Sulfuric Acid"
           }
         ],
         "Cooking": [
+          {
+            "id": 4354,
+            "name": "Slitherskin Mackerel"
+          },
+          {
+            "id": 4786,
+            "name": "Herb Baked Egg"
+          },
+          {
+            "id": 52640,
+            "name": "Basic Campfire"
+          },
+          {
+            "id": 1536,
+            "name": "Spiced Wolf Meat"
+          },
+          {
+            "id": 4353,
+            "name": "Brilliant Smallfish"
+          },
+          {
+            "id": 3964,
+            "name": "Boiled Clams"
+          },
           {
             "id": 8616,
             "name": "Crispy Bat Wing"
@@ -18585,42 +18641,18 @@
             "name": "Charred Wolf Meat"
           },
           {
-            "id": 1536,
-            "name": "Spiced Wolf Meat"
-          },
-          {
-            "id": 1537,
-            "name": "Roasted Boar Meat"
-          },
-          {
             "id": 1538,
             "name": "Coyote Steak"
           },
           {
-            "id": 4353,
-            "name": "Brilliant Smallfish"
-          },
-          {
-            "id": 4354,
-            "name": "Slitherskin Mackerel"
-          },
-          {
-            "id": 3964,
-            "name": "Boiled Clams"
-          },
-          {
-            "id": 4786,
-            "name": "Herb Baked Egg"
-          },
-          {
-            "id": 52640,
-            "name": "Basic Campfire"
+            "id": 1537,
+            "name": "Roasted Boar Meat"
           }
         ],
         "First Aid": [
           {
-            "id": 1838,
-            "name": "Linen Bandage"
+            "id": 54192,
+            "name": "Lesser Healing Potion"
           },
           {
             "id": 1839,
@@ -18631,25 +18663,29 @@
             "name": "First Aid Kit"
           },
           {
-            "id": 54191,
-            "name": "Minor Healing Potion"
+            "id": 1838,
+            "name": "Linen Bandage"
           },
           {
-            "id": 54192,
-            "name": "Lesser Healing Potion"
+            "id": 54191,
+            "name": "Minor Healing Potion"
           }
         ],
         "Fishing": [
           {
-            "id": 4345,
-            "name": "Fishing"
-          },
-          {
             "id": 52639,
             "name": "Fish Bowl"
+          },
+          {
+            "id": 4345,
+            "name": "Fishing"
           }
         ],
         "Herbalism": [
+          {
+            "id": 52642,
+            "name": "Incense Candle"
+          },
           {
             "id": 6216,
             "name": "Herbalism"
@@ -18661,10 +18697,6 @@
           {
             "id": 54117,
             "name": "Herbalism"
-          },
-          {
-            "id": 52642,
-            "name": "Incense Candle"
           },
           {
             "id": 57026,
@@ -18700,7 +18732,7 @@
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 10661,
+          "raw": 10711,
           "tier": 5
         },
         "Durotar Supply and Logistics": {
@@ -18718,6 +18750,11 @@
           "raw": 3493,
           "tier": 4
         },
+        "Frostwolf Clan": {
+          "name": "Neutral",
+          "raw": 0,
+          "tier": 3
+        },
         "Gadgetzan": {
           "name": "Friendly",
           "raw": 3666,
@@ -18725,7 +18762,7 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 11817,
+          "raw": 12017,
           "tier": 5
         },
         "Powderfuse": {
@@ -18740,7 +18777,7 @@
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 10692,
+          "raw": 10742,
           "tier": 5
         },
         "Timbermaw Hold": {
@@ -18750,7 +18787,7 @@
         },
         "Undercity": {
           "name": "Revered",
-          "raw": 23877,
+          "raw": 23927,
           "tier": 6
         },
         "Windshapers": {
@@ -18764,17 +18801,17 @@
         "critters": 111,
         "deaths": 126,
         "drinks": 74,
-        "flights": 157,
+        "flights": 161,
         "food": 107,
         "health_potions": 96,
-        "hearths": 65,
+        "hearths": 66,
         "honorable_kills": 6,
         "killing_blows": 4201,
         "mana_potions": 22,
         "mobs": 9606,
-        "quests": 616
+        "quests": 620
       },
-      "xp": 3626
+      "xp": 41090
     },
     "eu:fred-feuersturm": {
       "achievements": {
@@ -29123,7 +29160,7 @@
       },
       "ilvl": null,
       "last_explored": "Blasted Lands",
-      "last_login": 1797524640000,
+      "last_login": 1797526606000,
       "level": 60,
       "level_at": {
         "50": 1796649522,
@@ -29956,6 +29993,10 @@
             "name": "Crimson Silk Vest"
           },
           {
+            "id": 13812,
+            "name": "Enchanted Runecloth Bag"
+          },
+          {
             "id": 2409,
             "name": "Brown Linen Shirt"
           },
@@ -29966,6 +30007,10 @@
           {
             "id": 4021,
             "name": "Lesser Wizard's Robe"
+          },
+          {
+            "id": 59524,
+            "name": "Green Winter Clothes"
           },
           {
             "id": 4709,
@@ -36440,8 +36485,8 @@
       },
       "ilvl": null,
       "last_explored": "Thousand Needles",
-      "last_login": 1797503622000,
-      "level": 45,
+      "last_login": 1797526895000,
+      "level": 46,
       "level_at": {
         "39": 1796080490,
         "40": 1796134828,
@@ -36449,14 +36494,15 @@
         "42": 1796203379,
         "43": 1796987899,
         "44": 1797116179,
-        "45": 1797431277
+        "45": 1797431277,
+        "46": 1797527566
       },
       "professions": {
         "Cooking": 50,
         "Engineering": 207,
         "First Aid": 225,
         "Fishing": 64,
-        "Mining": 196
+        "Mining": 202
       },
       "race": "Undead",
       "raids": {},
@@ -36816,7 +36862,7 @@
         },
         "Bloodsail Buccaneers": {
           "name": "Hated",
-          "raw": -10375,
+          "raw": -13425,
           "tier": 0
         },
         "Bolder'ok Clan": {
@@ -36826,12 +36872,12 @@
         },
         "Booty Bay": {
           "name": "Friendly",
-          "raw": 3349,
+          "raw": 4062,
           "tier": 4
         },
         "Darkspear Trolls": {
           "name": "Friendly",
-          "raw": 8121,
+          "raw": 8446,
           "tier": 4
         },
         "Durotar Supply and Logistics": {
@@ -36845,56 +36891,56 @@
           "tier": 3
         },
         "Everlook": {
-          "name": "Neutral",
-          "raw": 2919,
-          "tier": 3
+          "name": "Friendly",
+          "raw": 3297,
+          "tier": 4
         },
         "Gadgetzan": {
-          "name": "Neutral",
-          "raw": 2919,
-          "tier": 3
+          "name": "Friendly",
+          "raw": 3297,
+          "tier": 4
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 11566,
+          "raw": 11741,
           "tier": 5
         },
         "Powderfuse": {
           "name": "Friendly",
-          "raw": 3744,
+          "raw": 4164,
           "tier": 4
         },
         "Ratchet": {
           "name": "Friendly",
-          "raw": 4084,
+          "raw": 4461,
           "tier": 4
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 9063,
+          "raw": 9163,
           "tier": 5
         },
         "Undercity": {
           "name": "Honored",
-          "raw": 18282,
+          "raw": 18382,
           "tier": 5
         }
       },
       "spec": "Affliction",
       "stats": {
         "critters": 40,
-        "deaths": 37,
-        "drinks": 120,
-        "flights": 100,
-        "food": 66,
+        "deaths": 39,
+        "drinks": 129,
+        "flights": 103,
+        "food": 75,
         "health_potions": 43,
         "hearths": 30,
         "honorable_kills": 1,
-        "killing_blows": 3460,
-        "mobs": 5249,
-        "quests": 485
+        "killing_blows": 3643,
+        "mobs": 5435,
+        "quests": 503
       },
-      "xp": 87243
+      "xp": 76616
     },
     "eu:liquider-nasenb%C3%A4r": {
       "achievements": {
@@ -48189,7 +48235,7 @@
       },
       "ilvl": null,
       "last_explored": "Thousand Needles",
-      "last_login": 1797522623000,
+      "last_login": 1797526698000,
       "level": 32,
       "level_at": {
         "28": 1797442789,
@@ -48201,7 +48247,7 @@
         "First Aid": 135,
         "Fishing": 164,
         "Leatherworking": 140,
-        "Skinning": 212
+        "Skinning": 225
       },
       "race": "Tauren",
       "raids": {},
@@ -48495,14 +48541,14 @@
         "drinks": 14,
         "flights": 46,
         "food": 7,
-        "health_potions": 8,
-        "hearths": 29,
-        "killing_blows": 2184,
+        "health_potions": 9,
+        "hearths": 30,
+        "killing_blows": 2262,
         "mana_potions": 1,
-        "mobs": 3125,
+        "mobs": 3210,
         "quests": 346
       },
-      "xp": 36690
+      "xp": 54279
     },
     "eu:satarion-zed": {
       "achievements": {
@@ -62285,7 +62331,8 @@
           "🗝️ **[Blackfathom-Tiefe](https://www.wowhead.com/forever/de/search?q=Blackfathom-Tiefe)** zum ersten Mal abgeschlossen",
           "🎖️ [Novice Spelunker](https://www.wowhead.com/forever/de/achievement=62031)",
           "🎖️ [Erkundet Brachland](https://www.wowhead.com/forever/de/achievement=750)",
-          "🎖️ [Erkundet Tausend Nadeln](https://www.wowhead.com/forever/de/achievement=846)"
+          "🎖️ [Erkundet Tausend Nadeln](https://www.wowhead.com/forever/de/achievement=846)",
+          "🛠️ **Kürschnerei** auf 225"
         ],
         "snap": {
           "class": "Druid",
@@ -63147,6 +63194,7 @@
     "Dragon's Eye": "Großdrachenauge",
     "Dragonclaw Ring": "Drachenklauenring",
     "Drain Life": "Blutsauger",
+    "Drakeclaw Band of the Bandit": "Drachenklauenband des Banditen",
     "Drakefang Butcher": "Drachenfang-Schlächter",
     "Drakefire Amulet": "Drachenfeueramulett",
     "Drakefire Headguard": "Drachenfeuerkopfschutz",
@@ -63163,6 +63211,7 @@
     "Dryleaf Pants": "Trockenlaub-Hose",
     "Dual Reinforced Leggings": "Zweifach verstärkte Gamaschen",
     "Dual Wield Specialization": "Beidhändigkeits-Spezialisierung",
+    "Dudd's Second-Favorite Wand": "Dudds zweitliebster Zauberstab",
     "Duels lost": "Duelle verloren",
     "Duels won": "Duelle gewonnen",
     "Dull Sawblade": "Stumpfes Sägeblatt",
@@ -64567,6 +64616,7 @@
     "Replenish Mana II": "Mana auffüllen II",
     "Replica Crescent Necklace": "Nachbildung einer Mondsichelhalskette",
     "Reputation": "Ruf",
+    "Resist Sleep 03": "Schlaf widerstehen 03",
     "Resistance Breaker Spaulder": "Schiftung des Widerstandsbrechers",
     "Resourcefulness": "Einfallsreichtum",
     "Restoration": "Wiederherstellung",
@@ -65173,6 +65223,7 @@
     "Tombstone Breastplate": "Grabsteinbrustplatte",
     "Toofbreak": "Zahnbrecher",
     "Toofbreaker": "Zahnbrecher",
+    "Tooth of Eranikus": "Zahn des Eranikus",
     "Torture": "Folter",
     "Torturing Poker": "Quälerschüreisen",
     "Total 10-player raids entered": "10-Spieler-Schlachtzügen beigetreten",
@@ -65696,8 +65747,8 @@
     }
   },
   "group_board": {
-    "last": "2026-12-16",
-    "message_id": "1582807607431790654"
+    "last": "2026-12-17",
+    "message_id": "1583170111634935950"
   },
   "officer_board": {
     "message_ids": [
@@ -67540,7 +67591,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1797526514,
+  "saved_at": 1797527568,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
