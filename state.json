@@ -33439,6 +33439,10 @@
           "name": "Quilboar Blaster",
           "quality": "RARE"
         },
+        "274292": {
+          "name": "Houndmaster Boomerang",
+          "quality": "RARE"
+        },
         "277210": {
           "name": "Pyrewood Signet Ring",
           "quality": "RARE"
@@ -33471,6 +33475,10 @@
           "name": "Bite of Serra'kis",
           "quality": "RARE"
         },
+        "8006": {
+          "name": "The Ziggler",
+          "quality": "RARE"
+        },
         "9624": {
           "name": "Triprunner Dungarees",
           "quality": "RARE"
@@ -33478,8 +33486,8 @@
       },
       "ilvl": 14,
       "last_explored": "The Barrens",
-      "last_login": 1797445027000,
-      "level": 34,
+      "last_login": 1797470404000,
+      "level": 35,
       "level_at": {
         "23": 1794866470,
         "24": 1795006536,
@@ -33490,100 +33498,101 @@
         "31": 1797296825,
         "32": 1797337595,
         "33": 1797371717,
-        "34": 1797443717
+        "34": 1797443717,
+        "35": 1797470780
       },
       "professions": {
         "Cooking": 150,
         "First Aid": 80,
         "Fishing": 4,
-        "Leatherworking": 152,
-        "Skinning": 225
+        "Leatherworking": 155,
+        "Skinning": 239
       },
       "race": "Troll",
       "raids": {},
       "recipes": {
         "Cooking": [
           {
-            "id": 8616,
-            "name": "Crispy Bat Wing"
-          },
-          {
-            "id": 1901,
-            "name": "Big Bear Steak"
-          },
-          {
-            "id": 1902,
-            "name": "Hot Lion Chops"
-          },
-          {
-            "id": 1535,
-            "name": "Charred Wolf Meat"
-          },
-          {
-            "id": 1536,
-            "name": "Spiced Wolf Meat"
-          },
-          {
-            "id": 1537,
-            "name": "Roasted Boar Meat"
-          },
-          {
-            "id": 1538,
-            "name": "Coyote Steak"
-          },
-          {
-            "id": 4353,
-            "name": "Brilliant Smallfish"
-          },
-          {
-            "id": 4354,
-            "name": "Slitherskin Mackerel"
-          },
-          {
-            "id": 4355,
-            "name": "Longjaw Mud Snapper"
-          },
-          {
             "id": 4391,
             "name": "Rainbow Fin Albacore"
-          },
-          {
-            "id": 3964,
-            "name": "Boiled Clams"
-          },
-          {
-            "id": 4786,
-            "name": "Herb Baked Egg"
           },
           {
             "id": 5149,
             "name": "Thistle Tea"
           },
           {
+            "id": 1901,
+            "name": "Big Bear Steak"
+          },
+          {
+            "id": 4354,
+            "name": "Slitherskin Mackerel"
+          },
+          {
+            "id": 4786,
+            "name": "Herb Baked Egg"
+          },
+          {
             "id": 52640,
             "name": "Basic Campfire"
+          },
+          {
+            "id": 1536,
+            "name": "Spiced Wolf Meat"
+          },
+          {
+            "id": 4353,
+            "name": "Brilliant Smallfish"
+          },
+          {
+            "id": 3964,
+            "name": "Boiled Clams"
+          },
+          {
+            "id": 8616,
+            "name": "Crispy Bat Wing"
+          },
+          {
+            "id": 1535,
+            "name": "Charred Wolf Meat"
+          },
+          {
+            "id": 1902,
+            "name": "Hot Lion Chops"
+          },
+          {
+            "id": 1538,
+            "name": "Coyote Steak"
           },
           {
             "id": 54502,
             "name": "Twice-Spiced Raptor Slice"
           },
           {
+            "id": 4355,
+            "name": "Longjaw Mud Snapper"
+          },
+          {
             "id": 54504,
             "name": "Tasty Raptor Bites"
+          },
+          {
+            "id": 1537,
+            "name": "Roasted Boar Meat"
           }
         ],
         "First Aid": [
           {
-            "id": 4417,
-            "name": "Anti-Venom"
-          },
-          {
-            "id": 1838,
-            "name": "Linen Bandage"
+            "id": 54192,
+            "name": "Lesser Healing Potion"
           },
           {
             "id": 1839,
             "name": "Heavy Linen Bandage"
+          },
+          {
+            "id": 4417,
+            "name": "Anti-Venom"
           },
           {
             "id": 1840,
@@ -33594,12 +33603,12 @@
             "name": "First Aid Kit"
           },
           {
-            "id": 54191,
-            "name": "Minor Healing Potion"
+            "id": 1838,
+            "name": "Linen Bandage"
           },
           {
-            "id": 54192,
-            "name": "Lesser Healing Potion"
+            "id": 54191,
+            "name": "Minor Healing Potion"
           }
         ],
         "Fishing": [
@@ -33610,142 +33619,150 @@
         ],
         "Leatherworking": [
           {
-            "id": 4419,
-            "name": "Deviate Scale Belt"
-          },
-          {
-            "id": 4420,
-            "name": "Deviate Scale Cloak"
-          },
-          {
-            "id": 4421,
-            "name": "Deviate Scale Gloves"
-          },
-          {
-            "id": 1353,
-            "name": "Handstitched Leather Boots"
-          },
-          {
-            "id": 1356,
-            "name": "Light Armor Kit"
-          },
-          {
-            "id": 1367,
-            "name": "Medium Armor Kit"
-          },
-          {
-            "id": 1369,
-            "name": "Gray Leather Boots"
-          },
-          {
-            "id": 1371,
-            "name": "Dark Leather Tunic"
-          },
-          {
-            "id": 1708,
-            "name": "Light Leather"
-          },
-          {
-            "id": 2164,
-            "name": "Embossed Leather Gloves"
-          },
-          {
-            "id": 2170,
-            "name": "Fine Leather Tunic"
-          },
-          {
-            "id": 2171,
-            "name": "Hillman's Leather Vest"
+            "id": 55142,
+            "name": "Prowler's Leather Belt"
           },
           {
             "id": 4987,
             "name": "Handstitched Leather Cloak"
           },
           {
-            "id": 4988,
-            "name": "Handstitched Leather Bracers"
-          },
-          {
-            "id": 2177,
-            "name": "Hillman's Shoulders"
-          },
-          {
-            "id": 2179,
-            "name": "Toughened Leather Gloves"
-          },
-          {
-            "id": 2180,
-            "name": "Barbaric Gloves"
-          },
-          {
-            "id": 2195,
-            "name": "Cured Light Hide"
-          },
-          {
-            "id": 2196,
-            "name": "Cured Medium Hide"
-          },
-          {
-            "id": 2197,
-            "name": "Cured Heavy Hide"
-          },
-          {
-            "id": 2199,
-            "name": "Heavy Armor Kit"
-          },
-          {
-            "id": 11756,
-            "name": "Medium Leather"
-          },
-          {
-            "id": 11757,
-            "name": "Heavy Leather"
-          },
-          {
-            "id": 4156,
-            "name": "Handstitched Leather Vest"
-          },
-          {
-            "id": 4163,
-            "name": "Barbaric Shoulders"
-          },
-          {
-            "id": 52647,
-            "name": "Camp Tent"
-          },
-          {
-            "id": 55141,
-            "name": "Skulker's Leather Belt"
-          },
-          {
-            "id": 55142,
-            "name": "Prowler's Leather Belt"
-          },
-          {
-            "id": 55150,
-            "name": "Stormrider's Leather Helm"
-          },
-          {
-            "id": 55151,
-            "name": "Totemic Leather Helm"
+            "id": 2185,
+            "name": "Green Leather Bracers"
           },
           {
             "id": 55154,
             "name": "Brawler's Leather Helm"
           },
           {
+            "id": 1708,
+            "name": "Light Leather"
+          },
+          {
+            "id": 1371,
+            "name": "Dark Leather Tunic"
+          },
+          {
+            "id": 11756,
+            "name": "Medium Leather"
+          },
+          {
+            "id": 55141,
+            "name": "Skulker's Leather Belt"
+          },
+          {
             "id": 55175,
             "name": "Trapper's Leather Pants"
+          },
+          {
+            "id": 52647,
+            "name": "Camp Tent"
+          },
+          {
+            "id": 55150,
+            "name": "Stormrider's Leather Helm"
+          },
+          {
+            "id": 2164,
+            "name": "Embossed Leather Gloves"
+          },
+          {
+            "id": 4156,
+            "name": "Handstitched Leather Vest"
+          },
+          {
+            "id": 4420,
+            "name": "Deviate Scale Cloak"
+          },
+          {
+            "id": 1356,
+            "name": "Light Armor Kit"
+          },
+          {
+            "id": 2170,
+            "name": "Fine Leather Tunic"
+          },
+          {
+            "id": 2196,
+            "name": "Cured Medium Hide"
+          },
+          {
+            "id": 2179,
+            "name": "Toughened Leather Gloves"
+          },
+          {
+            "id": 4163,
+            "name": "Barbaric Shoulders"
+          },
+          {
+            "id": 11757,
+            "name": "Heavy Leather"
+          },
+          {
+            "id": 2177,
+            "name": "Hillman's Shoulders"
+          },
+          {
+            "id": 1369,
+            "name": "Gray Leather Boots"
+          },
+          {
+            "id": 4988,
+            "name": "Handstitched Leather Bracers"
+          },
+          {
+            "id": 2195,
+            "name": "Cured Light Hide"
+          },
+          {
+            "id": 1367,
+            "name": "Medium Armor Kit"
+          },
+          {
+            "id": 4421,
+            "name": "Deviate Scale Gloves"
+          },
+          {
+            "id": 2199,
+            "name": "Heavy Armor Kit"
+          },
+          {
+            "id": 2197,
+            "name": "Cured Heavy Hide"
+          },
+          {
+            "id": 2180,
+            "name": "Barbaric Gloves"
+          },
+          {
+            "id": 4419,
+            "name": "Deviate Scale Belt"
+          },
+          {
+            "id": 55151,
+            "name": "Totemic Leather Helm"
+          },
+          {
+            "id": 1353,
+            "name": "Handstitched Leather Boots"
+          },
+          {
+            "id": 5050,
+            "name": "Dusky Leather Armor"
+          },
+          {
+            "id": 2171,
+            "name": "Hillman's Leather Vest"
           }
         ],
         "Skinning": [
           {
-            "id": 5746,
-            "name": "Skinning"
-          },
-          {
             "id": 52644,
             "name": "Camp Chair"
+          },
+          {
+            "id": 5746,
+            "name": "Skinning"
           }
         ]
       },
@@ -33762,7 +33779,7 @@
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 11178,
+          "raw": 11872,
           "tier": 5
         },
         "Earthen Ring": {
@@ -33782,7 +33799,7 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 13016,
+          "raw": 13710,
           "tier": 5
         },
         "Powderfuse": {
@@ -33797,17 +33814,17 @@
         },
         "Ravenholdt": {
           "name": "Neutral",
-          "raw": 1900,
+          "raw": 2200,
           "tier": 3
         },
         "Thunder Bluff": {
           "name": "Friendly",
-          "raw": 6641,
+          "raw": 7653,
           "tier": 4
         },
         "Undercity": {
           "name": "Friendly",
-          "raw": 5902,
+          "raw": 7008,
           "tier": 4
         }
       },
@@ -33815,15 +33832,15 @@
       "stats": {
         "critters": 95,
         "deaths": 15,
-        "flights": 103,
+        "flights": 115,
         "food": 13,
-        "health_potions": 18,
-        "hearths": 35,
-        "killing_blows": 2689,
-        "mobs": 5112,
-        "quests": 223
+        "health_potions": 19,
+        "hearths": 38,
+        "killing_blows": 2899,
+        "mobs": 5449,
+        "quests": 245
       },
-      "xp": 6668
+      "xp": 59755
     },
     "eu:kulia-kohmen": {
       "achievements": {
@@ -63605,6 +63622,7 @@
     "Infantry Bracers": "Infanteriearmschienen",
     "Infantry Gauntlets": "Infanteriestulpen",
     "Inferno Robe": "Infernorobe",
+    "Infiltrator Armor of the Monkey": "Spitzelrüstung des Affen",
     "Infiltrator Gloves of the Falcon": "Spitzelhandschuhe des Falken",
     "Inquisitor's Shawl": "Schal des Hochinquisitors",
     "Inscribed Leather Boots": "Gravierte Lederstiefel",
@@ -64807,6 +64825,7 @@
     "The League of Arathor": "Der Bund von Arathor",
     "The Rockpounder": "Der Felstrommler",
     "The Unstoppable Force": "Die unaufhaltbare Macht",
+    "The Ziggler": "Der Ziggler",
     "Theka's Last Breath": "Thekas letzter Atemzug",
     "Thendal Novice's Shirt": "Hemd des Novizen von Thendal",
     "Thendal Survivalist's Shirt": "Hemd des Überlebenskünstlers von Thendal",
@@ -67225,7 +67244,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1797470134,
+  "saved_at": 1797470782,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
