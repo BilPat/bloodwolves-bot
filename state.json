@@ -36019,7 +36019,7 @@
       },
       "ilvl": 32,
       "last_explored": "Thousand Needles",
-      "last_login": 1797549883000,
+      "last_login": 1797550488000,
       "level": 44,
       "level_at": {
         "24": 1794866470,
@@ -46166,102 +46166,112 @@
     "eu:radiesschen-z%C3%A4hler": {
       "achievements": {
         "61499": "Novice Warrior",
+        "62015": "Journeyman Blacksmith",
         "728": "Explore Durotar",
         "736": "Explore Mulgore",
         "750": "Explore The Barrens",
+        "769": "Explore Silverpine Forest",
         "846": "Explore Thousand Needles",
         "847": "Explore Stonetalon Mountains"
       },
       "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6939/242/19276786-avatar.jpg",
       "best_item": {
-        "id": 2582,
+        "id": 15443,
         "ilvl": null,
-        "name": "Green Woolen Vest",
-        "quality": "UNCOMMON",
-        "slot": "Chest"
+        "name": "Kris of Orgrimmar",
+        "quality": "RARE",
+        "slot": "Main Hand"
       },
-      "boss_kills": {},
+      "boss_kills": {
+        "15027": {
+          "boss": "Bazzalan",
+          "count": 1,
+          "instance": "Ragefire Chasm"
+        }
+      },
       "class": "Warlock",
       "dungeons": {},
       "first_seen": 1795904001,
-      "gear": {},
+      "gear": {
+        "15443": {
+          "name": "Kris of Orgrimmar",
+          "quality": "RARE"
+        }
+      },
       "ilvl": null,
-      "last_explored": "Thousand Needles",
-      "last_login": 1796546973000,
-      "level": 16,
+      "last_explored": "Silverpine Forest",
+      "last_login": 1797550157000,
+      "level": 18,
       "level_at": {
         "14": 1795904001,
         "15": 1795906481,
-        "16": 1796547297
+        "16": 1796547297,
+        "18": 1797550876
       },
       "professions": {
-        "Alchemy": 50,
+        "Alchemy": 64,
         "Cooking": 22,
-        "First Aid": 50,
-        "Herbalism": 73
+        "First Aid": 54,
+        "Herbalism": 78
       },
       "race": "Undead",
       "raids": {},
       "recipes": {
         "Alchemy": [
           {
-            "id": 2907,
-            "name": "Minor Discolored Healing Potion"
-          },
-          {
-            "id": 1832,
-            "name": "Minor Troll's Blood Elixir"
-          },
-          {
-            "id": 1378,
-            "name": "Elixir of Minor Strength"
-          },
-          {
-            "id": 1379,
-            "name": "Minor Mana Potion"
+            "id": 52646,
+            "name": "Mana Well"
           },
           {
             "id": 1380,
             "name": "Minor Rejuvenation Potion"
           },
           {
-            "id": 1382,
-            "name": "Elixir of Minor Fortitude"
+            "id": 54210,
+            "name": "Minor Arcane Elixir"
           },
           {
             "id": 4178,
             "name": "Elixir of Minor Defense"
           },
           {
-            "id": 52646,
-            "name": "Mana Well"
+            "id": 2907,
+            "name": "Minor Discolored Healing Potion"
+          },
+          {
+            "id": 1378,
+            "name": "Elixir of Minor Strength"
+          },
+          {
+            "id": 54211,
+            "name": "Elixir of Minor Force"
+          },
+          {
+            "id": 1379,
+            "name": "Minor Mana Potion"
           },
           {
             "id": 54453,
             "name": "Cerulean Dye"
           },
           {
+            "id": 1383,
+            "name": "Swiftness Potion"
+          },
+          {
+            "id": 1832,
+            "name": "Minor Troll's Blood Elixir"
+          },
+          {
+            "id": 1382,
+            "name": "Elixir of Minor Fortitude"
+          },
+          {
             "id": 54456,
             "name": "Sulfuric Acid"
-          },
-          {
-            "id": 54210,
-            "name": "Minor Arcane Elixir"
-          },
-          {
-            "id": 54211,
-            "name": "Elixir of Minor Force"
           }
         ],
         "Cooking": [
-          {
-            "id": 1535,
-            "name": "Charred Wolf Meat"
-          },
-          {
-            "id": 1537,
-            "name": "Roasted Boar Meat"
-          },
           {
             "id": 4786,
             "name": "Herb Baked Egg"
@@ -46269,13 +46279,17 @@
           {
             "id": 52640,
             "name": "Basic Campfire"
+          },
+          {
+            "id": 1535,
+            "name": "Charred Wolf Meat"
+          },
+          {
+            "id": 1537,
+            "name": "Roasted Boar Meat"
           }
         ],
         "First Aid": [
-          {
-            "id": 1838,
-            "name": "Linen Bandage"
-          },
           {
             "id": 1839,
             "name": "Heavy Linen Bandage"
@@ -46285,11 +46299,19 @@
             "name": "First Aid Kit"
           },
           {
+            "id": 1838,
+            "name": "Linen Bandage"
+          },
+          {
             "id": 54191,
             "name": "Minor Healing Potion"
           }
         ],
         "Herbalism": [
+          {
+            "id": 52642,
+            "name": "Incense Candle"
+          },
           {
             "id": 1419,
             "name": "Herbalism"
@@ -46297,10 +46319,6 @@
           {
             "id": 54115,
             "name": "Herbalism"
-          },
-          {
-            "id": 52642,
-            "name": "Incense Candle"
           }
         ]
       },
@@ -46312,22 +46330,22 @@
         },
         "Darkspear Trolls": {
           "name": "Neutral",
-          "raw": 2337,
+          "raw": 2673,
           "tier": 3
         },
         "Orgrimmar": {
           "name": "Neutral",
-          "raw": 2450,
+          "raw": 2973,
           "tier": 3
         },
         "Thunder Bluff": {
           "name": "Neutral",
-          "raw": 837,
+          "raw": 1361,
           "tier": 3
         },
         "Undercity": {
           "name": "Honored",
-          "raw": 10122,
+          "raw": 11092,
           "tier": 5
         }
       },
@@ -46335,15 +46353,15 @@
       "stats": {
         "critters": 2,
         "deaths": 4,
-        "drinks": 2,
-        "flights": 5,
-        "food": 1,
-        "hearths": 5,
-        "killing_blows": 435,
-        "mobs": 864,
-        "quests": 90
+        "drinks": 7,
+        "flights": 10,
+        "food": 2,
+        "hearths": 6,
+        "killing_blows": 471,
+        "mobs": 1026,
+        "quests": 107
       },
-      "xp": 246
+      "xp": 2888
     },
     "eu:ragnar-lodhoof": {
       "achievements": {
@@ -62653,6 +62671,23 @@
           "level": 55
         }
       },
+      "eu:radiesschen-z%C3%A4hler": {
+        "c": {
+          "name": "Radiesschen",
+          "region": "eu",
+          "surname": "Zähler"
+        },
+        "lines": [
+          "🛠️ **Kräuterkunde** auf 75",
+          "🎖️ [Erkundet Silberwald](https://www.wowhead.com/forever/de/achievement=769)",
+          "🎖️ [Journeyman Blacksmith](https://www.wowhead.com/forever/de/achievement=62015)",
+          "🔵 Erstes blaues Item: **[Kris von Orgrimmar](https://www.wowhead.com/forever/de/item=15443)** (Main Hand)"
+        ],
+        "snap": {
+          "class": "Warlock",
+          "level": 18
+        }
+      },
       "eu:sainex-stampfhuf": {
         "c": {
           "name": "Sainex",
@@ -67969,7 +68004,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1797550057,
+  "saved_at": 1797550877,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
