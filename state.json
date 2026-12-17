@@ -20200,6 +20200,7 @@
         "61502": "Novice Druid",
         "62000": "Novice Priest",
         "62006": "Novice Shaman",
+        "62012": "Journeyman Alchemist",
         "62018": "Journeyman Enchanter",
         "728": "Explore Durotar",
         "847": "Explore Stonetalon Mountains",
@@ -20207,11 +20208,11 @@
       },
       "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6855/252/18213884-avatar.jpg",
       "best_item": {
-        "id": 6505,
+        "id": 281265,
         "ilvl": null,
-        "name": "Crescent Staff",
-        "quality": "RARE",
-        "slot": "Main Hand"
+        "name": "Roadwatcher's Confidence",
+        "quality": "UNCOMMON",
+        "slot": "Neck"
       },
       "boss_kills": {
         "15028": {
@@ -20231,7 +20232,7 @@
       },
       "ilvl": 19,
       "last_explored": "Moonglade",
-      "last_login": 1797212640000,
+      "last_login": 1797467111000,
       "level": 30,
       "level_at": {
         "26": 1794866470,
@@ -20243,7 +20244,7 @@
       "professions": {
         "Cooking": 1,
         "First Aid": 106,
-        "Leatherworking": 128,
+        "Leatherworking": 132,
         "Skinning": 210
       },
       "race": "Troll",
@@ -20501,12 +20502,12 @@
       "reputations": {
         "Booty Bay": {
           "name": "Neutral",
-          "raw": 2434,
+          "raw": 2484,
           "tier": 3
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 12330,
+          "raw": 12405,
           "tier": 5
         },
         "Durotar Supply and Logistics": {
@@ -20516,55 +20517,55 @@
         },
         "Everlook": {
           "name": "Neutral",
-          "raw": 2434,
+          "raw": 2484,
           "tier": 3
         },
         "Gadgetzan": {
           "name": "Neutral",
-          "raw": 2434,
+          "raw": 2484,
           "tier": 3
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 14443,
+          "raw": 14687,
           "tier": 5
         },
         "Powderfuse": {
           "name": "Neutral",
-          "raw": 2434,
+          "raw": 2484,
           "tier": 3
         },
         "Ratchet": {
           "name": "Friendly",
-          "raw": 4769,
+          "raw": 4869,
           "tier": 4
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 9225,
+          "raw": 9356,
           "tier": 5
         },
         "Undercity": {
           "name": "Friendly",
-          "raw": 8256,
+          "raw": 8331,
           "tier": 4
         }
       },
-      "spec": "Elemental Combat",
+      "spec": "Enhancement",
       "stats": {
         "critters": 8,
         "deaths": 13,
-        "drinks": 161,
-        "flights": 65,
+        "drinks": 162,
+        "flights": 68,
         "food": 14,
-        "health_potions": 49,
+        "health_potions": 53,
         "hearths": 22,
-        "killing_blows": 1667,
+        "killing_blows": 1819,
         "mana_potions": 14,
-        "mobs": 2767,
-        "quests": 273
+        "mobs": 2930,
+        "quests": 279
       },
-      "xp": 2670
+      "xp": 35545
     },
     "eu:gamweis-samdschie": {
       "achievements": {
@@ -41087,7 +41088,7 @@
       },
       "ilvl": null,
       "last_explored": "Mount Hyjal",
-      "last_login": 1797448614000,
+      "last_login": 1797465824000,
       "level": 60,
       "level_at": {
         "55": 1797204455,
@@ -41918,11 +41919,6 @@
           "raw": 8168,
           "tier": 4
         },
-        "Ravasaur Trainers": {
-          "name": "Neutral",
-          "raw": 0,
-          "tier": 3
-        },
         "The Defilers": {
           "name": "Neutral",
           "raw": 50,
@@ -41955,14 +41951,14 @@
         "deaths": 175,
         "drinks": 151,
         "flights": 311,
-        "food": 112,
+        "food": 113,
         "health_potions": 40,
         "hearths": 85,
         "honorable_kills": 75,
-        "killing_blows": 7495,
-        "mana_potions": 28,
-        "mobs": 11156,
-        "quests": 841
+        "killing_blows": 7496,
+        "mana_potions": 29,
+        "mobs": 11157,
+        "quests": 840
       },
       "xp": 0
     },
@@ -43912,7 +43908,13 @@
         "736": "Explore Mulgore"
       },
       "avatar": "https://render.worldofwarcraft.com/forever-eu/character/220/2795996-avatar.jpg",
-      "best_item": null,
+      "best_item": {
+        "id": 4243,
+        "ilvl": 17,
+        "name": "Fine Leather Tunic",
+        "quality": "UNCOMMON",
+        "slot": "Chest"
+      },
       "boss_kills": {},
       "class": "Hunter",
       "dungeons": {},
@@ -61857,6 +61859,21 @@
           "level": 53
         }
       },
+      "eu:freya-graufuss": {
+        "c": {
+          "name": "Freya",
+          "rank_name": "Gildenmitglied",
+          "region": "eu",
+          "surname": "Graufuss"
+        },
+        "lines": [
+          "🎖️ [Journeyman Alchemist](https://www.wowhead.com/forever/de/achievement=62012)"
+        ],
+        "snap": {
+          "class": "Shaman",
+          "level": 30
+        }
+      },
       "eu:gnom-brecher": {
         "c": {
           "name": "Gnom",
@@ -63372,6 +63389,7 @@
     "Highest Skinning skill": "Höchste Kürschnerfertigkeit",
     "Highest Tailoring skill": "Höchste Schneiderfertigkeit",
     "Highfeather Bangle": "Hochfederarmreif",
+    "Hillborne Axe of the Owl": "Hügelkämpferaxt der Eule",
     "Hillman's Cloak": "Umhang des Hügelwächters",
     "Hillman's Shoulders": "Schultern des Hügelwächters",
     "Hit": "Trefferwert",
@@ -64371,6 +64389,7 @@
     "Sentinel Shoulders of the Tiger": "Schildwachenschultern des Tigers",
     "Sentinel's Belt": "Gürtel der Schildwache",
     "Sentinel's Slasher": "Schlitzer der Schildwache",
+    "Sentry Buckler": "Wachpostenrundschild",
     "Sentry Cloak": "Wachpostenumhang",
     "Sentry's Gloves of the Bear": "Wachpostenhandschuhe des Bären",
     "Sentry's Leggings of the Tiger": "Wachpostengamaschen des Tigers",
@@ -67132,7 +67151,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1797465320,
+  "saved_at": 1797467463,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
