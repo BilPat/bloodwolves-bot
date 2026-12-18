@@ -41569,7 +41569,7 @@
       },
       "ilvl": null,
       "last_explored": "Mount Hyjal",
-      "last_login": 1797551326000,
+      "last_login": 1797583411000,
       "level": 60,
       "level_at": {
         "55": 1797204455,
@@ -42444,15 +42444,15 @@
         "critters": 33,
         "deaths": 185,
         "drinks": 151,
-        "flights": 316,
-        "food": 120,
+        "flights": 320,
+        "food": 121,
         "health_potions": 40,
         "hearths": 89,
         "honorable_kills": 78,
-        "killing_blows": 7692,
+        "killing_blows": 7725,
         "mana_potions": 30,
-        "mobs": 11608,
-        "quests": 848
+        "mobs": 11641,
+        "quests": 847
       },
       "xp": 0
     },
@@ -58382,7 +58382,7 @@
       },
       "ilvl": 27,
       "last_explored": "Thousand Needles",
-      "last_login": 1797510483000,
+      "last_login": 1797584013000,
       "level": 37,
       "level_at": {
         "21": 1794866470,
@@ -58481,14 +58481,19 @@
           "raw": 950,
           "tier": 3
         },
+        "Bloodsail Buccaneers": {
+          "name": "Hated",
+          "raw": -7500,
+          "tier": 0
+        },
         "Booty Bay": {
           "name": "Neutral",
-          "raw": 825,
+          "raw": 1037,
           "tier": 3
         },
         "Darkspear Trolls": {
           "name": "Friendly",
-          "raw": 6161,
+          "raw": 6261,
           "tier": 4
         },
         "Durotar Supply and Logistics": {
@@ -58503,12 +58508,12 @@
         },
         "Everlook": {
           "name": "Neutral",
-          "raw": 825,
+          "raw": 937,
           "tier": 3
         },
         "Gadgetzan": {
           "name": "Neutral",
-          "raw": 825,
+          "raw": 937,
           "tier": 3
         },
         "Gelkis Clan Centaur": {
@@ -58523,27 +58528,27 @@
         },
         "Orgrimmar": {
           "name": "Friendly",
-          "raw": 6736,
+          "raw": 6761,
           "tier": 4
         },
         "Powderfuse": {
           "name": "Neutral",
-          "raw": 825,
+          "raw": 937,
           "tier": 3
         },
         "Ratchet": {
           "name": "Neutral",
-          "raw": 1150,
+          "raw": 1275,
           "tier": 3
         },
         "Thunder Bluff": {
           "name": "Friendly",
-          "raw": 5611,
+          "raw": 5636,
           "tier": 4
         },
         "Undercity": {
           "name": "Honored",
-          "raw": 15448,
+          "raw": 15473,
           "tier": 5
         }
       },
@@ -58551,17 +58556,17 @@
       "stats": {
         "critters": 83,
         "deaths": 23,
-        "drinks": 1797,
-        "flights": 37,
-        "food": 601,
+        "drinks": 1821,
+        "flights": 38,
+        "food": 615,
         "health_potions": 20,
-        "hearths": 43,
-        "killing_blows": 2567,
+        "hearths": 45,
+        "killing_blows": 2616,
         "mana_potions": 26,
-        "mobs": 4247,
-        "quests": 266
+        "mobs": 4358,
+        "quests": 274
       },
-      "xp": 25466
+      "xp": 53545
     },
     "us:aeri-moonglow": {
       "achievements": {
@@ -63554,6 +63559,7 @@
     "Darkmoon Faire": "Dunkelmond-Jahrmarkt",
     "Darkspear Armsplints": "Armsplinte der Darkspear",
     "Darkspear Boots": "Stiefel der Darkspear",
+    "Darkspear Cuffs": "Manschetten der Darkspear",
     "Darkspear Islands Honorable Kills": "Ehrenhafte Siege auf den Darkspear-Inseln",
     "Darkspear Islands Killing Blows": "Todesstöße auf den Darkspear-Inseln",
     "Darkspear Islands bases assaulted": "Basen der Darkspear-Inseln erobert",
@@ -65056,7 +65062,7 @@
     "Raincaster Drape": "Regenzauberertuch",
     "Rainstrider Leggings": "Regenschreitergamaschen",
     "Rambling Boots": "Stromer-Stiefel",
-    "Ranged": "Distanz",
+    "Ranged": "Distanzwaffe",
     "Ranged Weapon Specialization": "Distanzwaffen-Spezialisierung",
     "Ranger Cloak of the Beast": "Waldläuferumhang der Bestie",
     "Ranger Wristguards of the Sorcerer": "Waldläuferhandgelenksschutz des Zauberers",
@@ -67111,7 +67117,7 @@
       {
         "class": null,
         "guild": true,
-        "level": 55,
+        "level": 56,
         "name": "Thalia",
         "rank": 5,
         "region": "eu",
@@ -67687,7 +67693,7 @@
       {
         "class": null,
         "guild": true,
-        "level": 37,
+        "level": 38,
         "name": "Kreuzaua",
         "rank": 5,
         "region": "eu",
@@ -67863,6 +67869,15 @@
         "rank": 5,
         "region": "eu",
         "surname": "Eisenfaust"
+      },
+      {
+        "class": null,
+        "guild": true,
+        "level": 31,
+        "name": "Nero",
+        "rank": 6,
+        "region": "eu",
+        "surname": "Dirt"
       },
       {
         "class": null,
@@ -68106,22 +68121,13 @@
         "rank": 6,
         "region": "eu",
         "surname": "Seelentod"
-      },
-      {
-        "class": null,
-        "guild": true,
-        "level": 31,
-        "name": "Nero",
-        "rank": 6,
-        "region": "eu",
-        "surname": "Dirt"
       }
     ],
     "message_ids": [
       "1572047649069207714"
     ]
   },
-  "saved_at": 1797583298,
+  "saved_at": 1797584126,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
