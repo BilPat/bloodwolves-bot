@@ -33874,7 +33874,7 @@
       },
       "ilvl": 14,
       "last_explored": "The Barrens",
-      "last_login": 1797599232000,
+      "last_login": 1797600969000,
       "level": 38,
       "level_at": {
         "23": 1794866470,
@@ -36780,8 +36780,8 @@
       },
       "ilvl": null,
       "last_explored": "Thousand Needles",
-      "last_login": 1797592390000,
-      "level": 47,
+      "last_login": 1797600625000,
+      "level": 48,
       "level_at": {
         "39": 1796080490,
         "40": 1796134828,
@@ -36791,14 +36791,15 @@
         "44": 1797116179,
         "45": 1797431277,
         "46": 1797527566,
-        "47": 1797545531
+        "47": 1797545531,
+        "48": 1797601221
       },
       "professions": {
         "Cooking": 50,
         "Engineering": 207,
         "First Aid": 225,
         "Fishing": 64,
-        "Mining": 211
+        "Mining": 212
       },
       "race": "Undead",
       "raids": {},
@@ -37168,7 +37169,7 @@
         },
         "Booty Bay": {
           "name": "Friendly",
-          "raw": 5869,
+          "raw": 6422,
           "tier": 4
         },
         "Darkspear Trolls": {
@@ -37188,12 +37189,12 @@
         },
         "Everlook": {
           "name": "Friendly",
-          "raw": 4347,
+          "raw": 4899,
           "tier": 4
         },
         "Gadgetzan": {
           "name": "Friendly",
-          "raw": 4602,
+          "raw": 5707,
           "tier": 4
         },
         "Orgrimmar": {
@@ -37203,12 +37204,12 @@
         },
         "Powderfuse": {
           "name": "Friendly",
-          "raw": 5252,
+          "raw": 5804,
           "tier": 4
         },
         "Ratchet": {
           "name": "Friendly",
-          "raw": 5511,
+          "raw": 6064,
           "tier": 4
         },
         "Thunder Bluff": {
@@ -37226,17 +37227,17 @@
       "stats": {
         "critters": 40,
         "deaths": 43,
-        "drinks": 150,
-        "flights": 108,
-        "food": 94,
+        "drinks": 153,
+        "flights": 109,
+        "food": 97,
         "health_potions": 47,
         "hearths": 31,
         "honorable_kills": 1,
-        "killing_blows": 3899,
-        "mobs": 5698,
-        "quests": 532
+        "killing_blows": 3934,
+        "mobs": 5747,
+        "quests": 544
       },
-      "xp": 109872
+      "xp": 40768
     },
     "eu:liquider-nasenb%C3%A4r": {
       "achievements": {
@@ -55139,6 +55140,7 @@
         "61998": "Experienced Paladin",
         "61999": "Master Paladin",
         "62015": "Journeyman Blacksmith",
+        "62016": "Expert Blacksmith",
         "62031": "Novice Spelunker",
         "62032": "Experienced Spelunker",
         "62356": "Explore Mount Hyjal",
@@ -55425,7 +55427,7 @@
       },
       "ilvl": 37,
       "last_explored": "Searing Gorge",
-      "last_login": 1797553382000,
+      "last_login": 1797601016000,
       "level": 60,
       "level_at": {
         "35": 1794866470,
@@ -55453,7 +55455,7 @@
         "60": 1797377437
       },
       "professions": {
-        "Blacksmithing": 222,
+        "Blacksmithing": 225,
         "Cooking": 300,
         "First Aid": 62,
         "Fishing": 163,
@@ -56074,7 +56076,7 @@
         "killing_blows": 5909,
         "mana_potions": 11,
         "mobs": 13284,
-        "quests": 857
+        "quests": 858
       },
       "xp": 0
     },
@@ -56290,7 +56292,7 @@
       },
       "ilvl": null,
       "last_explored": "Mount Hyjal",
-      "last_login": 1797588834000,
+      "last_login": 1797600549000,
       "level": 60,
       "level_at": {
         "60": 1797161288
@@ -62953,6 +62955,21 @@
           "level": 60
         }
       },
+      "eu:vlad-impalar": {
+        "c": {
+          "name": "Vlad",
+          "region": "eu",
+          "surname": "Impalar"
+        },
+        "lines": [
+          "🛠️ **Schmiedekunst** auf 225",
+          "🎖️ [Expert Blacksmith](https://www.wowhead.com/forever/de/achievement=62016)"
+        ],
+        "snap": {
+          "class": "Paladin",
+          "level": 60
+        }
+      },
       "eu:windl%C3%A4ufer-%C3%ADuno": {
         "c": {
           "name": "Windläufer",
@@ -63731,6 +63748,7 @@
     "Demolition Hammer": "Demolierhammer",
     "Demon Band": "Dämonenband",
     "Demonbane": "Dämonenbann",
+    "Demonic Aegis": "Dämonische Ägide",
     "Demonic Brand": "Dämonisches Brandmal",
     "Demonic Embrace": "Dämonische Umarmung",
     "Demonic Energies": "Dämonische Energien",
@@ -65677,6 +65695,7 @@
     "Spritekin Cloak": "Grimmlingumhang",
     "Staff": "Stab",
     "Staff of Dar'Orahil": "Stab von Dar'Orahil",
+    "Staff of Lore": "Stab der Lehre",
     "Staff of Orgrimmar": "Stab von Orgrimmar",
     "Staff of Soran'ruk": "Stab von Soran'ruk",
     "Staff of Westfall": "Stab von Westfall",
@@ -66142,6 +66161,7 @@
     "Witch's Finger": "Hexenfinger",
     "Witchdoctor's Dress": "Kleid des Hexendoktors",
     "Witherbite Bracers": "Welkbissarmschienen",
+    "Witherseed Gloves": "Witherseed-Handschuhe",
     "Wizlo's Tuning Wrench": "Wizlos Stimmschlüssel",
     "Wolf Bracers": "Wolf-Armschienen",
     "Wolfmane Wristguards": "Handgelenksschutz der Wolfsmähne",
@@ -68233,7 +68253,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1797600384,
+  "saved_at": 1797601222,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
