@@ -3755,8 +3755,8 @@
       },
       "ilvl": null,
       "last_explored": "The Barrens",
-      "last_login": 1797593938000,
-      "level": 30,
+      "last_login": 1797634089000,
+      "level": 31,
       "level_at": {
         "10": 1796318366,
         "13": 1796345759,
@@ -3775,14 +3775,15 @@
         "27": 1797261600,
         "28": 1797275837,
         "29": 1797430514,
-        "30": 1797545531
+        "30": 1797545531,
+        "31": 1797634590
       },
       "professions": {
         "Alchemy": 210,
-        "Cooking": 2,
-        "First Aid": 77,
+        "Cooking": 150,
+        "First Aid": 89,
         "Fishing": 1,
-        "Herbalism": 172
+        "Herbalism": 175
       },
       "race": "Troll",
       "raids": {},
@@ -3919,6 +3920,14 @@
         ],
         "Cooking": [
           {
+            "id": 1545,
+            "name": "Dry Pork Ribs"
+          },
+          {
+            "id": 1901,
+            "name": "Big Bear Steak"
+          },
+          {
             "id": 4786,
             "name": "Herb Baked Egg"
           },
@@ -3927,8 +3936,40 @@
             "name": "Basic Campfire"
           },
           {
+            "id": 1536,
+            "name": "Spiced Wolf Meat"
+          },
+          {
+            "id": 3964,
+            "name": "Boiled Clams"
+          },
+          {
             "id": 1535,
             "name": "Charred Wolf Meat"
+          },
+          {
+            "id": 1543,
+            "name": "Crab Cake"
+          },
+          {
+            "id": 1902,
+            "name": "Hot Lion Chops"
+          },
+          {
+            "id": 1538,
+            "name": "Coyote Steak"
+          },
+          {
+            "id": 4359,
+            "name": "Bristle Whisker Catfish"
+          },
+          {
+            "id": 3963,
+            "name": "Goblin Deviled Clams"
+          },
+          {
+            "id": 54504,
+            "name": "Tasty Raptor Bites"
           },
           {
             "id": 1537,
@@ -4000,7 +4041,7 @@
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 11853,
+          "raw": 11985,
           "tier": 5
         },
         "Earthen Ring": {
@@ -4020,7 +4061,7 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 13622,
+          "raw": 13828,
           "tier": 5
         },
         "Powderfuse": {
@@ -4035,12 +4076,12 @@
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 9602,
+          "raw": 9883,
           "tier": 5
         },
         "Undercity": {
           "name": "Friendly",
-          "raw": 5242,
+          "raw": 5692,
           "tier": 4
         }
       },
@@ -4048,17 +4089,17 @@
       "stats": {
         "critters": 33,
         "deaths": 60,
-        "drinks": 6,
-        "flights": 53,
-        "food": 45,
+        "drinks": 11,
+        "flights": 56,
+        "food": 46,
         "health_potions": 18,
-        "hearths": 42,
-        "killing_blows": 2413,
+        "hearths": 43,
+        "killing_blows": 2466,
         "mana_potions": 27,
-        "mobs": 4304,
-        "quests": 272
+        "mobs": 4359,
+        "quests": 283
       },
-      "xp": 38553
+      "xp": 17574
     },
     "eu:ayahuas-ca": {
       "achievements": {
@@ -62891,6 +62932,20 @@
           "level": 56
         }
       },
+      "eu:aya-nazume": {
+        "c": {
+          "name": "Aya",
+          "region": "eu",
+          "surname": "Nazume"
+        },
+        "lines": [
+          "🛠️ **Kochkunst** auf 150"
+        ],
+        "snap": {
+          "class": "Warlock",
+          "level": 31
+        }
+      },
       "eu:ayahuas-ca": {
         "c": {
           "name": "Ayahuas",
@@ -68211,7 +68266,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1797633633,
+  "saved_at": 1797634592,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
