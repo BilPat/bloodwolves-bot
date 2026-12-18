@@ -6722,6 +6722,11 @@
           "count": 1,
           "instance": "Maraudon"
         },
+        "6144": {
+          "boss": "Shade of Eranikus",
+          "count": 1,
+          "instance": "Sunken Temple"
+        },
         "63571": {
           "boss": "Rath'mael",
           "count": 1,
@@ -6758,6 +6763,10 @@
         },
         "10823": {
           "name": "Vanquisher's Sword",
+          "quality": "RARE"
+        },
+        "10846": {
+          "name": "Bloodshot Greaves",
           "quality": "RARE"
         },
         "13136": {
@@ -6812,6 +6821,10 @@
           "name": "Bloodied Gutslicer",
           "quality": "RARE"
         },
+        "275044": {
+          "name": "Bloodsport Band",
+          "quality": "RARE"
+        },
         "4253": {
           "name": "Toughened Leather Gloves",
           "quality": "RARE"
@@ -6851,8 +6864,8 @@
       },
       "ilvl": null,
       "last_explored": "Un'Goro Crater",
-      "last_login": 1797536672000,
-      "level": 51,
+      "last_login": 1797605556000,
+      "level": 52,
       "level_at": {
         "21": 1795806742,
         "24": 1795818303,
@@ -6882,7 +6895,8 @@
         "48": 1797268635,
         "49": 1797278211,
         "50": 1797376617,
-        "51": 1797508523
+        "51": 1797508523,
+        "52": 1797605783
       },
       "professions": {
         "Cooking": 278,
@@ -7314,9 +7328,9 @@
           "tier": 0
         },
         "Bolder'ok Clan": {
-          "name": "Neutral",
-          "raw": 2361,
-          "tier": 3
+          "name": "Friendly",
+          "raw": 3861,
+          "tier": 4
         },
         "Booty Bay": {
           "name": "Friendly",
@@ -7340,7 +7354,7 @@
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 12612,
+          "raw": 12637,
           "tier": 5
         },
         "Earthen Ring": {
@@ -7353,6 +7367,11 @@
           "raw": 5043,
           "tier": 4
         },
+        "Frostwolf Clan": {
+          "name": "Neutral",
+          "raw": 1483,
+          "tier": 3
+        },
         "Gadgetzan": {
           "name": "Friendly",
           "raw": 6483,
@@ -7360,7 +7379,7 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 16696,
+          "raw": 16796,
           "tier": 5
         },
         "Powderfuse": {
@@ -7372,11 +7391,6 @@
           "name": "Friendly",
           "raw": 6251,
           "tier": 4
-        },
-        "Ravasaur Trainers": {
-          "name": "Neutral",
-          "raw": 0,
-          "tier": 3
         },
         "The Defilers": {
           "name": "Neutral",
@@ -7390,12 +7404,12 @@
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 10317,
+          "raw": 10342,
           "tier": 5
         },
         "Undercity": {
           "name": "Friendly",
-          "raw": 7542,
+          "raw": 7567,
           "tier": 4
         },
         "Warsong Outriders": {
@@ -7406,20 +7420,20 @@
       },
       "spec": "Beast Mastery",
       "stats": {
-        "critters": 101,
-        "deaths": 75,
-        "drinks": 677,
-        "flights": 89,
-        "food": 396,
+        "critters": 111,
+        "deaths": 80,
+        "drinks": 692,
+        "flights": 90,
+        "food": 414,
         "health_potions": 38,
-        "hearths": 37,
-        "honorable_kills": 546,
-        "killing_blows": 5784,
-        "mana_potions": 28,
-        "mobs": 9070,
-        "quests": 495
+        "hearths": 38,
+        "honorable_kills": 679,
+        "killing_blows": 5890,
+        "mana_potions": 29,
+        "mobs": 9655,
+        "quests": 501
       },
-      "xp": 100463
+      "xp": 15065
     },
     "eu:blck-jck": {
       "achievements": {
@@ -17598,7 +17612,7 @@
         },
         "15028": {
           "boss": "Mutanus the Devourer",
-          "count": 1,
+          "count": 2,
           "instance": "Wailing Caverns"
         },
         "63571": {
@@ -17650,21 +17664,22 @@
       },
       "ilvl": null,
       "last_explored": "Moonglade",
-      "last_login": 1797581094000,
-      "level": 21,
+      "last_login": 1797605673000,
+      "level": 22,
       "level_at": {
         "12": 1797218738,
         "15": 1797290220,
         "18": 1797374638,
         "19": 1797431277,
-        "21": 1797549165
+        "21": 1797549165,
+        "22": 1797605783
       },
       "professions": {
         "Blacksmithing": 80,
         "Cooking": 150,
         "First Aid": 95,
-        "Fishing": 1,
-        "Mining": 78
+        "Fishing": 4,
+        "Mining": 82
       },
       "race": "Undead",
       "raids": {},
@@ -17944,11 +17959,6 @@
           "raw": 2342,
           "tier": 3
         },
-        "Ratchet": {
-          "name": "Neutral",
-          "raw": 500,
-          "tier": 3
-        },
         "Thunder Bluff": {
           "name": "Neutral",
           "raw": 1030,
@@ -17960,20 +17970,20 @@
           "tier": 5
         }
       },
-      "spec": "Arms",
+      "spec": "Fury",
       "stats": {
-        "critters": 15,
+        "critters": 27,
         "deaths": 1,
         "flights": 4,
-        "food": 4,
-        "health_potions": 7,
+        "food": 8,
+        "health_potions": 8,
         "hearths": 6,
         "honorable_kills": 1,
-        "killing_blows": 738,
-        "mobs": 1835,
+        "killing_blows": 794,
+        "mobs": 2094,
         "quests": 95
       },
-      "xp": 18505
+      "xp": 4344
     },
     "eu:finn-graufuss": {
       "achievements": {
@@ -62755,6 +62765,20 @@
           "level": 54
         }
       },
+      "eu:beast-eye": {
+        "c": {
+          "name": "Beast",
+          "region": "eu",
+          "surname": "Eye"
+        },
+        "lines": [
+          "🗝️ **[Versunkener Tempel](https://www.wowhead.com/forever/de/search?q=Versunkener%20Tempel)** zum ersten Mal abgeschlossen"
+        ],
+        "snap": {
+          "class": "Hunter",
+          "level": 52
+        }
+      },
       "eu:f%C3%A9aral-seelentod": {
         "c": {
           "name": "Féaral",
@@ -68261,7 +68285,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1797604842,
+  "saved_at": 1797605785,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
