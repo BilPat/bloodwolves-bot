@@ -20087,7 +20087,8 @@
         "62013": "Expert Alchemist",
         "62014": "Artisan Alchemist",
         "728": "Explore Durotar",
-        "846": "Explore Thousand Needles"
+        "846": "Explore Thousand Needles",
+        "854": "Explore Un'Goro Crater"
       },
       "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6947/164/13645220-avatar.jpg",
       "best_item": {
@@ -20179,6 +20180,10 @@
           "name": "Belt of Valor",
           "quality": "RARE"
         },
+        "16737": {
+          "name": "Gauntlets of Valor",
+          "quality": "RARE"
+        },
         "17705": {
           "name": "Thrash Blade",
           "quality": "RARE"
@@ -20237,14 +20242,15 @@
         }
       },
       "ilvl": null,
-      "last_explored": "Thousand Needles",
-      "last_login": 1797538645000,
-      "level": 53,
+      "last_explored": "Un'Goro Crater",
+      "last_login": 1797621799000,
+      "level": 54,
       "level_at": {
         "50": 1797161288,
         "51": 1797196575,
         "52": 1797360420,
-        "53": 1797449137
+        "53": 1797449137,
+        "54": 1797622018
       },
       "professions": {
         "Alchemy": 300,
@@ -20463,7 +20469,7 @@
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 16190,
+          "raw": 16290,
           "tier": 5
         },
         "Durotar Supply and Logistics": {
@@ -20488,7 +20494,7 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 20386,
+          "raw": 20411,
           "tier": 5
         },
         "Powderfuse": {
@@ -20501,14 +20507,19 @@
           "raw": 8598,
           "tier": 4
         },
+        "Ravasaur Trainers": {
+          "name": "Neutral",
+          "raw": 0,
+          "tier": 3
+        },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 13718,
+          "raw": 13743,
           "tier": 5
         },
         "Undercity": {
           "name": "Honored",
-          "raw": 11022,
+          "raw": 11047,
           "tier": 5
         }
       },
@@ -20516,16 +20527,16 @@
       "stats": {
         "critters": 98,
         "deaths": 50,
-        "flights": 135,
+        "flights": 137,
         "food": 51,
         "health_potions": 42,
-        "hearths": 55,
+        "hearths": 56,
         "honorable_kills": 1,
-        "killing_blows": 4885,
-        "mobs": 8658,
-        "quests": 621
+        "killing_blows": 4993,
+        "mobs": 8766,
+        "quests": 643
       },
-      "xp": 113357
+      "xp": 93380
     },
     "eu:freya-graufuss": {
       "achievements": {
@@ -62864,6 +62875,20 @@
           "level": 53
         }
       },
+      "eu:fred-haudrauf": {
+        "c": {
+          "name": "Fred",
+          "region": "eu",
+          "surname": "Haudrauf"
+        },
+        "lines": [
+          "🎖️ [Erkundet Krater von Un'Goro](https://www.wowhead.com/forever/de/achievement=854)"
+        ],
+        "snap": {
+          "class": "Warrior",
+          "level": 54
+        }
+      },
       "eu:gertruda-heckmeck": {
         "c": {
           "name": "Gertruda",
@@ -68434,7 +68459,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1797621253,
+  "saved_at": 1797622019,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
