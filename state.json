@@ -29440,7 +29440,7 @@
       },
       "ilvl": null,
       "last_explored": "Blasted Lands",
-      "last_login": 1797541975000,
+      "last_login": 1797614931000,
       "level": 60,
       "level_at": {
         "50": 1796649522,
@@ -30361,6 +30361,10 @@
             "name": "Bolt of Linen Cloth"
           },
           {
+            "id": 10406,
+            "name": "Frostweave Gloves"
+          },
+          {
             "id": 2361,
             "name": "Brown Linen Vest"
           },
@@ -30504,7 +30508,7 @@
         },
         "Timbermaw Hold": {
           "name": "Unfriendly",
-          "raw": -319,
+          "raw": -59,
           "tier": 2
         },
         "Undercity": {
@@ -30516,17 +30520,17 @@
       "spec": "Affliction",
       "stats": {
         "critters": 35,
-        "deaths": 98,
-        "drinks": 570,
-        "flights": 235,
-        "food": 442,
+        "deaths": 99,
+        "drinks": 575,
+        "flights": 237,
+        "food": 444,
         "health_potions": 112,
-        "hearths": 80,
+        "hearths": 81,
         "honorable_kills": 1,
-        "killing_blows": 8180,
+        "killing_blows": 8270,
         "mana_potions": 63,
-        "mobs": 11134,
-        "quests": 895
+        "mobs": 11239,
+        "quests": 896
       },
       "xp": 0
     },
@@ -42671,16 +42675,17 @@
       },
       "ilvl": null,
       "last_explored": "Moonglade",
-      "last_login": 1797587180000,
-      "level": 31,
+      "last_login": 1797614862000,
+      "level": 32,
       "level_at": {
-        "31": 1797537386
+        "31": 1797537386,
+        "32": 1797615598
       },
       "professions": {
         "Cooking": 40,
         "Engineering": 107,
-        "First Aid": 131,
-        "Mining": 97
+        "First Aid": 132,
+        "Mining": 100
       },
       "race": "Tauren",
       "raids": {},
@@ -42882,52 +42887,52 @@
         },
         "Booty Bay": {
           "name": "Neutral",
-          "raw": 2067,
+          "raw": 2117,
           "tier": 3
         },
         "Darkspear Trolls": {
           "name": "Friendly",
-          "raw": 6543,
+          "raw": 6743,
           "tier": 4
         },
         "Earthen Ring": {
           "name": "Neutral",
-          "raw": 400,
+          "raw": 850,
           "tier": 3
         },
         "Everlook": {
           "name": "Neutral",
-          "raw": 2067,
+          "raw": 2117,
           "tier": 3
         },
         "Gadgetzan": {
           "name": "Neutral",
-          "raw": 2067,
+          "raw": 2117,
           "tier": 3
         },
         "Orgrimmar": {
-          "name": "Friendly",
-          "raw": 8820,
-          "tier": 4
+          "name": "Honored",
+          "raw": 9020,
+          "tier": 5
         },
         "Powderfuse": {
           "name": "Neutral",
-          "raw": 2067,
+          "raw": 2117,
           "tier": 3
         },
         "Ratchet": {
           "name": "Friendly",
-          "raw": 3634,
+          "raw": 3734,
           "tier": 4
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 13881,
+          "raw": 14231,
           "tier": 5
         },
         "Undercity": {
           "name": "Friendly",
-          "raw": 5150,
+          "raw": 5275,
           "tier": 4
         }
       },
@@ -42935,17 +42940,17 @@
       "stats": {
         "critters": 33,
         "deaths": 12,
-        "drinks": 25,
-        "flights": 75,
-        "food": 22,
+        "drinks": 31,
+        "flights": 78,
+        "food": 24,
         "health_potions": 9,
-        "hearths": 21,
-        "killing_blows": 1881,
+        "hearths": 23,
+        "killing_blows": 2026,
         "mana_potions": 2,
-        "mobs": 2536,
-        "quests": 234
+        "mobs": 2677,
+        "quests": 244
       },
-      "xp": 21605
+      "xp": 22397
     },
     "eu:ny-vo": {
       "achievements": {
@@ -62992,6 +62997,20 @@
           "level": 60
         }
       },
+      "eu:nero-dirt": {
+        "c": {
+          "name": "Nero",
+          "region": "eu",
+          "surname": "Dirt"
+        },
+        "lines": [
+          "🤝 **Wohlwollend** bei Orgrimmar"
+        ],
+        "snap": {
+          "class": "Hunter",
+          "level": 32
+        }
+      },
       "eu:ogmar-donnerhammer": {
         "c": {
           "name": "Ogmar",
@@ -63204,6 +63223,7 @@
     "Ambassador's Boots": "Botschafter-Stiefel",
     "Amberglow Talisman": "Bernsteinglut-Talisman",
     "Amethyst Band of Agility": "Amethystband der Beweglichkeit",
+    "Amethyst Band of Intellect": "Amethystband der Intelligenz",
     "Amethyst Band of the Bandit": "Amethystband des Banditen",
     "Ammo": "Munition",
     "Amnennar the Coldbringer": "Amnennar den Kältebringer",
@@ -64961,6 +64981,7 @@
     "Mail": "Schwere Rüstung",
     "Mail Combat Boots": "Gepanzerte Gefechtsstiefel",
     "Main Hand": "Waffenhand",
+    "Major Spellstone": "Erheblicher Zauberstein",
     "Makeshift Belt": "Behelfsmäßiger Gürtel",
     "Makeshift Stormcaller": "Behelfsmäßiger Sturmrufer",
     "Male": "Männlich",
@@ -68415,7 +68436,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1797614807,
+  "saved_at": 1797615600,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
