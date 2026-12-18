@@ -45069,6 +45069,7 @@
         "62013": "Expert Alchemist",
         "728": "Explore Durotar",
         "750": "Explore The Barrens",
+        "765": "Explore Badlands",
         "847": "Explore Stonetalon Mountains",
         "855": "Explore Moonglade"
       },
@@ -45110,8 +45111,8 @@
         }
       },
       "ilvl": null,
-      "last_explored": "The Barrens",
-      "last_login": 1797167534000,
+      "last_explored": "Badlands",
+      "last_login": 1797610001000,
       "level": 25,
       "level_at": {
         "11": 1795721971,
@@ -45134,34 +45135,34 @@
       "recipes": {
         "Cooking": [
           {
-            "id": 1535,
-            "name": "Charred Wolf Meat"
-          },
-          {
-            "id": 1537,
-            "name": "Roasted Boar Meat"
-          },
-          {
             "id": 4786,
             "name": "Herb Baked Egg"
           },
           {
             "id": 52640,
             "name": "Basic Campfire"
+          },
+          {
+            "id": 1535,
+            "name": "Charred Wolf Meat"
+          },
+          {
+            "id": 1537,
+            "name": "Roasted Boar Meat"
           }
         ],
         "First Aid": [
           {
-            "id": 4417,
-            "name": "Anti-Venom"
-          },
-          {
-            "id": 1838,
-            "name": "Linen Bandage"
+            "id": 54192,
+            "name": "Lesser Healing Potion"
           },
           {
             "id": 1839,
             "name": "Heavy Linen Bandage"
+          },
+          {
+            "id": 4417,
+            "name": "Anti-Venom"
           },
           {
             "id": 1840,
@@ -45172,12 +45173,12 @@
             "name": "First Aid Kit"
           },
           {
-            "id": 54191,
-            "name": "Minor Healing Potion"
+            "id": 1838,
+            "name": "Linen Bandage"
           },
           {
-            "id": 54192,
-            "name": "Lesser Healing Potion"
+            "id": 54191,
+            "name": "Minor Healing Potion"
           },
           {
             "id": 55747,
@@ -45186,68 +45187,52 @@
         ],
         "Leatherworking": [
           {
-            "id": 4419,
-            "name": "Deviate Scale Belt"
+            "id": 55185,
+            "name": "Mystic Medium Armor Kit"
           },
           {
-            "id": 4420,
-            "name": "Deviate Scale Cloak"
+            "id": 4987,
+            "name": "Handstitched Leather Cloak"
           },
           {
-            "id": 4421,
-            "name": "Deviate Scale Gloves"
+            "id": 4996,
+            "name": "Nimble Leather Gloves"
           },
           {
-            "id": 1353,
-            "name": "Handstitched Leather Boots"
+            "id": 55207,
+            "name": "Black Whelp Slippers"
           },
           {
-            "id": 1355,
-            "name": "Handstitched Leather Pants"
-          },
-          {
-            "id": 1356,
-            "name": "Light Armor Kit"
-          },
-          {
-            "id": 1360,
-            "name": "Fine Leather Cloak"
-          },
-          {
-            "id": 1362,
-            "name": "Embossed Leather Vest"
-          },
-          {
-            "id": 1363,
-            "name": "Embossed Leather Boots"
-          },
-          {
-            "id": 1364,
-            "name": "Embossed Leather Cloak"
-          },
-          {
-            "id": 1367,
-            "name": "Medium Armor Kit"
-          },
-          {
-            "id": 1368,
-            "name": "Toughened Leather Armor"
-          },
-          {
-            "id": 1369,
-            "name": "Gray Leather Boots"
-          },
-          {
-            "id": 1370,
-            "name": "Dark Leather Cloak"
+            "id": 55205,
+            "name": "Murloc Scale Shoes"
           },
           {
             "id": 1708,
             "name": "Light Leather"
           },
           {
-            "id": 2162,
-            "name": "Handstitched Leather Belt"
+            "id": 1368,
+            "name": "Toughened Leather Armor"
+          },
+          {
+            "id": 4989,
+            "name": "Light Leather Quiver"
+          },
+          {
+            "id": 1370,
+            "name": "Dark Leather Cloak"
+          },
+          {
+            "id": 11756,
+            "name": "Medium Leather"
+          },
+          {
+            "id": 5026,
+            "name": "Fletcher's Gloves"
+          },
+          {
+            "id": 52647,
+            "name": "Camp Tent"
           },
           {
             "id": 2164,
@@ -45258,118 +45243,134 @@
             "name": "Embossed Leather Pants"
           },
           {
-            "id": 2170,
-            "name": "Fine Leather Tunic"
-          },
-          {
-            "id": 4987,
-            "name": "Handstitched Leather Cloak"
-          },
-          {
-            "id": 4988,
-            "name": "Handstitched Leather Bracers"
-          },
-          {
-            "id": 4989,
-            "name": "Light Leather Quiver"
-          },
-          {
-            "id": 4990,
-            "name": "Small Leather Ammo Pouch"
-          },
-          {
-            "id": 4992,
-            "name": "Light Leather Bracers"
-          },
-          {
-            "id": 4993,
-            "name": "Light Leather Pants"
-          },
-          {
-            "id": 4996,
-            "name": "Nimble Leather Gloves"
-          },
-          {
-            "id": 5026,
-            "name": "Fletcher's Gloves"
-          },
-          {
-            "id": 2172,
-            "name": "Fine Leather Belt"
-          },
-          {
-            "id": 2175,
-            "name": "Dark Leather Belt"
-          },
-          {
-            "id": 2177,
-            "name": "Hillman's Shoulders"
-          },
-          {
-            "id": 2195,
-            "name": "Cured Light Hide"
-          },
-          {
-            "id": 2196,
-            "name": "Cured Medium Hide"
-          },
-          {
-            "id": 11756,
-            "name": "Medium Leather"
-          },
-          {
             "id": 4156,
             "name": "Handstitched Leather Vest"
           },
           {
-            "id": 4159,
-            "name": "Dark Leather Pants"
+            "id": 4420,
+            "name": "Deviate Scale Cloak"
           },
           {
-            "id": 52647,
-            "name": "Camp Tent"
+            "id": 58812,
+            "name": "Light Leather Reagent Bag"
           },
           {
             "id": 55176,
             "name": "Brawler's Leather Pants"
           },
           {
-            "id": 55184,
-            "name": "Forceful Medium Armor Kit"
-          },
-          {
-            "id": 55185,
-            "name": "Mystic Medium Armor Kit"
-          },
-          {
-            "id": 55204,
-            "name": "Moonglow Boots"
-          },
-          {
-            "id": 55205,
-            "name": "Murloc Scale Shoes"
+            "id": 1356,
+            "name": "Light Armor Kit"
           },
           {
             "id": 55206,
             "name": "Dark Leather Boots"
           },
           {
-            "id": 55207,
-            "name": "Black Whelp Slippers"
+            "id": 2170,
+            "name": "Fine Leather Tunic"
           },
           {
-            "id": 58812,
-            "name": "Light Leather Reagent Bag"
+            "id": 2162,
+            "name": "Handstitched Leather Belt"
+          },
+          {
+            "id": 1362,
+            "name": "Embossed Leather Vest"
+          },
+          {
+            "id": 2196,
+            "name": "Cured Medium Hide"
+          },
+          {
+            "id": 4993,
+            "name": "Light Leather Pants"
+          },
+          {
+            "id": 2177,
+            "name": "Hillman's Shoulders"
+          },
+          {
+            "id": 2175,
+            "name": "Dark Leather Belt"
+          },
+          {
+            "id": 1369,
+            "name": "Gray Leather Boots"
+          },
+          {
+            "id": 1363,
+            "name": "Embossed Leather Boots"
+          },
+          {
+            "id": 4988,
+            "name": "Handstitched Leather Bracers"
+          },
+          {
+            "id": 2195,
+            "name": "Cured Light Hide"
+          },
+          {
+            "id": 55204,
+            "name": "Moonglow Boots"
+          },
+          {
+            "id": 2172,
+            "name": "Fine Leather Belt"
+          },
+          {
+            "id": 1367,
+            "name": "Medium Armor Kit"
+          },
+          {
+            "id": 4421,
+            "name": "Deviate Scale Gloves"
+          },
+          {
+            "id": 1360,
+            "name": "Fine Leather Cloak"
+          },
+          {
+            "id": 4419,
+            "name": "Deviate Scale Belt"
+          },
+          {
+            "id": 4990,
+            "name": "Small Leather Ammo Pouch"
+          },
+          {
+            "id": 1355,
+            "name": "Handstitched Leather Pants"
+          },
+          {
+            "id": 1353,
+            "name": "Handstitched Leather Boots"
+          },
+          {
+            "id": 4992,
+            "name": "Light Leather Bracers"
+          },
+          {
+            "id": 1364,
+            "name": "Embossed Leather Cloak"
+          },
+          {
+            "id": 4159,
+            "name": "Dark Leather Pants"
+          },
+          {
+            "id": 55184,
+            "name": "Forceful Medium Armor Kit"
           }
         ],
         "Skinning": [
           {
-            "id": 4768,
-            "name": "Skinning"
-          },
-          {
             "id": 52644,
             "name": "Camp Chair"
+          },
+          {
+            "id": 4768,
+            "name": "Skinning"
           }
         ]
       },
@@ -48292,6 +48293,7 @@
         "62013": "Expert Alchemist",
         "728": "Explore Durotar",
         "750": "Explore The Barrens",
+        "765": "Explore Badlands",
         "847": "Explore Stonetalon Mountains",
         "855": "Explore Moonglade"
       },
@@ -48407,8 +48409,8 @@
         }
       },
       "ilvl": 23,
-      "last_explored": "The Barrens",
-      "last_login": 1797534115000,
+      "last_explored": "Badlands",
+      "last_login": 1797609930000,
       "level": 44,
       "level_at": {
         "25": 1794866470,
@@ -48436,7 +48438,7 @@
         "Alchemy": 246,
         "Cooking": 236,
         "Fishing": 75,
-        "Herbalism": 254
+        "Herbalism": 258
       },
       "race": "Tauren",
       "raids": {},
@@ -48847,7 +48849,7 @@
         },
         "Bolder'ok Clan": {
           "name": "Neutral",
-          "raw": 1331,
+          "raw": 1951,
           "tier": 3
         },
         "Booty Bay": {
@@ -48862,7 +48864,7 @@
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 9786,
+          "raw": 9823,
           "tier": 5
         },
         "Durotar Supply and Logistics": {
@@ -48897,7 +48899,7 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 12120,
+          "raw": 12270,
           "tier": 5
         },
         "Powderfuse": {
@@ -48912,13 +48914,13 @@
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 17203,
+          "raw": 17241,
           "tier": 5
         },
         "Undercity": {
-          "name": "Friendly",
-          "raw": 8963,
-          "tier": 4
+          "name": "Honored",
+          "raw": 9001,
+          "tier": 5
         }
       },
       "spec": "Feral Combat",
@@ -48929,13 +48931,13 @@
         "flights": 107,
         "food": 78,
         "health_potions": 22,
-        "hearths": 56,
-        "killing_blows": 2954,
+        "hearths": 57,
+        "killing_blows": 2968,
         "mana_potions": 1,
-        "mobs": 5580,
-        "quests": 422
+        "mobs": 5598,
+        "quests": 431
       },
-      "xp": 44331
+      "xp": 83508
     },
     "eu:sainex-stampfhuf": {
       "achievements": {
@@ -54013,6 +54015,7 @@
         "62021": "Journeyman Engineer",
         "62024": "Journeyman Leatherworker",
         "62025": "Expert Leatherworker",
+        "62026": "Artisan Leatherworker",
         "728": "Explore Durotar",
         "782": "Explore Swamp of Sorrows",
         "846": "Explore Thousand Needles",
@@ -54086,7 +54089,7 @@
       },
       "ilvl": null,
       "last_explored": "Swamp of Sorrows",
-      "last_login": 1797593103000,
+      "last_login": 1797610413000,
       "level": 57,
       "level_at": {
         "50": 1796663720,
@@ -54102,7 +54105,7 @@
         "Cooking": 24,
         "First Aid": 60,
         "Fishing": 300,
-        "Leatherworking": 296,
+        "Leatherworking": 300,
         "Skinning": 300
       },
       "race": "Troll",
@@ -54737,17 +54740,17 @@
         "critters": 32,
         "deaths": 133,
         "drinks": 448,
-        "flights": 367,
+        "flights": 369,
         "food": 382,
         "health_potions": 71,
         "hearths": 46,
         "honorable_kills": 517,
-        "killing_blows": 9230,
+        "killing_blows": 9276,
         "mana_potions": 19,
-        "mobs": 10607,
-        "quests": 698
+        "mobs": 10653,
+        "quests": 703
       },
-      "xp": 63464
+      "xp": 91331
     },
     "eu:viego-heigari": {
       "achievements": {
@@ -62934,6 +62937,21 @@
           "level": 45
         }
       },
+      "eu:pfeil-gail": {
+        "c": {
+          "name": "Pfeil",
+          "rank_name": "Gildenmitglied",
+          "region": "eu",
+          "surname": "Gail"
+        },
+        "lines": [
+          "🎖️ [Erkundet Ödland](https://www.wowhead.com/forever/de/achievement=765)"
+        ],
+        "snap": {
+          "class": "Hunter",
+          "level": 25
+        }
+      },
       "eu:radiesschen-z%C3%A4hler": {
         "c": {
           "name": "Radiesschen",
@@ -62949,6 +62967,22 @@
         "snap": {
           "class": "Warlock",
           "level": 18
+        }
+      },
+      "eu:redbully-badbully": {
+        "c": {
+          "name": "Redbully",
+          "rank_name": "Gildenmitglied",
+          "region": "eu",
+          "surname": "Badbully"
+        },
+        "lines": [
+          "🤝 **Wohlwollend** bei Unterstadt",
+          "🎖️ [Erkundet Ödland](https://www.wowhead.com/forever/de/achievement=765)"
+        ],
+        "snap": {
+          "class": "Druid",
+          "level": 44
         }
       },
       "eu:sainex-stampfhuf": {
@@ -62995,6 +63029,21 @@
         "snap": {
           "class": "Paladin",
           "level": 60
+        }
+      },
+      "eu:upsi-gepullt": {
+        "c": {
+          "name": "Upsi",
+          "region": "eu",
+          "surname": "Gepullt"
+        },
+        "lines": [
+          "🛠️ **Lederverarbeitung** auf 300",
+          "🎖️ [Artisan Leatherworker](https://www.wowhead.com/forever/de/achievement=62026)"
+        ],
+        "snap": {
+          "class": "Hunter",
+          "level": 57
         }
       },
       "eu:vlad-impalar": {
@@ -65228,7 +65277,7 @@
     "Raincaster Drape": "Regenzauberertuch",
     "Rainstrider Leggings": "Regenschreitergamaschen",
     "Rambling Boots": "Stromer-Stiefel",
-    "Ranged": "Distanz",
+    "Ranged": "Distanzwaffe",
     "Ranged Weapon Specialization": "Distanzwaffen-Spezialisierung",
     "Ranger Cloak of the Beast": "Waldläuferumhang der Bestie",
     "Ranger Wristguards of the Sorcerer": "Waldläuferhandgelenksschutz des Zauberers",
@@ -68295,7 +68344,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1797609376,
+  "saved_at": 1797610601,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
