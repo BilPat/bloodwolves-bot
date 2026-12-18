@@ -374,6 +374,7 @@
         "62012": "Journeyman Alchemist",
         "62015": "Journeyman Blacksmith",
         "62031": "Novice Spelunker",
+        "760": "Explore Alterac Mountains",
         "768": "Explore Tirisfal Glades",
         "769": "Explore Silverpine Forest",
         "846": "Explore Thousand Needles",
@@ -678,8 +679,8 @@
         }
       },
       "ilvl": 29,
-      "last_explored": "Tirisfal Glades",
-      "last_login": 1797597149000,
+      "last_explored": "Alterac Mountains",
+      "last_login": 1797627747000,
       "level": 56,
       "level_at": {
         "26": 1794866470,
@@ -715,7 +716,7 @@
       "professions": {
         "Blacksmithing": 200,
         "Cooking": 12,
-        "Mining": 283
+        "Mining": 286
       },
       "race": "Undead",
       "raids": {},
@@ -1145,7 +1146,7 @@
         },
         "Booty Bay": {
           "name": "Friendly",
-          "raw": 7757,
+          "raw": 7857,
           "tier": 4
         },
         "Cenarion Circle": {
@@ -1155,7 +1156,7 @@
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 12157,
+          "raw": 12163,
           "tier": 5
         },
         "Durotar Supply and Logistics": {
@@ -1170,7 +1171,7 @@
         },
         "Everlook": {
           "name": "Friendly",
-          "raw": 5985,
+          "raw": 6085,
           "tier": 4
         },
         "Frostwolf Clan": {
@@ -1180,22 +1181,22 @@
         },
         "Gadgetzan": {
           "name": "Friendly",
-          "raw": 7555,
+          "raw": 7655,
           "tier": 4
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 13861,
+          "raw": 13867,
           "tier": 5
         },
         "Powderfuse": {
           "name": "Friendly",
-          "raw": 7177,
+          "raw": 7277,
           "tier": 4
         },
         "Ratchet": {
           "name": "Friendly",
-          "raw": 6260,
+          "raw": 6360,
           "tier": 4
         },
         "Shen'dralar": {
@@ -1205,12 +1206,12 @@
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 10512,
+          "raw": 10518,
           "tier": 5
         },
         "Undercity": {
           "name": "Revered",
-          "raw": 25316,
+          "raw": 25341,
           "tier": 6
         }
       },
@@ -1219,17 +1220,17 @@
         "critters": 207,
         "deaths": 67,
         "drinks": 255,
-        "flights": 169,
+        "flights": 171,
         "food": 17,
         "health_potions": 30,
         "hearths": 60,
         "honorable_kills": 21,
-        "killing_blows": 6167,
+        "killing_blows": 6169,
         "mana_potions": 16,
-        "mobs": 13623,
-        "quests": 693
+        "mobs": 13625,
+        "quests": 697
       },
-      "xp": 157690
+      "xp": 173499
     },
     "eu:anna-graufuss": {
       "achievements": {
@@ -62828,6 +62829,21 @@
   },
   "daily_digest": {
     "items": {
+      "eu:alto-belli": {
+        "c": {
+          "name": "Alto",
+          "rank_name": "Gildenmitglied",
+          "region": "eu",
+          "surname": "Belli"
+        },
+        "lines": [
+          "🎖️ [Erkundet Alteracgebirge](https://www.wowhead.com/forever/de/achievement=760)"
+        ],
+        "snap": {
+          "class": "Paladin",
+          "level": 56
+        }
+      },
       "eu:efrye-frostheal": {
         "c": {
           "name": "Efrye",
@@ -68103,7 +68119,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1797627350,
+  "saved_at": 1797628425,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
