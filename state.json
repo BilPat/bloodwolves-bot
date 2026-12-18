@@ -54137,6 +54137,7 @@
         "62024": "Journeyman Leatherworker",
         "62025": "Expert Leatherworker",
         "62026": "Artisan Leatherworker",
+        "62356": "Explore Mount Hyjal",
         "728": "Explore Durotar",
         "782": "Explore Swamp of Sorrows",
         "846": "Explore Thousand Needles",
@@ -54209,9 +54210,9 @@
         }
       },
       "ilvl": null,
-      "last_explored": "Swamp of Sorrows",
-      "last_login": 1797618851000,
-      "level": 57,
+      "last_explored": "Mount Hyjal",
+      "last_login": 1797630593000,
+      "level": 58,
       "level_at": {
         "50": 1796663720,
         "51": 1796727297,
@@ -54220,7 +54221,8 @@
         "54": 1797166063,
         "55": 1797341626,
         "56": 1797460878,
-        "57": 1797549165
+        "57": 1797549165,
+        "58": 1797630975
       },
       "professions": {
         "Cooking": 24,
@@ -54742,12 +54744,12 @@
       "reputations": {
         "Argent Dawn": {
           "name": "Neutral",
-          "raw": 1265,
+          "raw": 1340,
           "tier": 3
         },
         "Barkskin Burrow": {
           "name": "Unfriendly",
-          "raw": -1235,
+          "raw": -910,
           "tier": 2
         },
         "Bloodsail Buccaneers": {
@@ -54860,18 +54862,18 @@
       "stats": {
         "critters": 32,
         "deaths": 133,
-        "drinks": 452,
-        "flights": 369,
-        "food": 385,
+        "drinks": 456,
+        "flights": 370,
+        "food": 388,
         "health_potions": 72,
         "hearths": 46,
         "honorable_kills": 517,
-        "killing_blows": 9350,
+        "killing_blows": 9404,
         "mana_potions": 19,
-        "mobs": 10712,
-        "quests": 710
+        "mobs": 10767,
+        "quests": 718
       },
-      "xp": 145063
+      "xp": 8189
     },
     "eu:viego-heigari": {
       "achievements": {
@@ -62927,6 +62929,20 @@
           "class": "Warrior",
           "level": 54
         }
+      },
+      "eu:upsi-gepullt": {
+        "c": {
+          "name": "Upsi",
+          "region": "eu",
+          "surname": "Gepullt"
+        },
+        "lines": [
+          "🎖️ [Erkundet Mount Hyjal](https://www.wowhead.com/forever/de/achievement=62356)"
+        ],
+        "snap": {
+          "class": "Hunter",
+          "level": 58
+        }
       }
     },
     "last": "2026-12-18"
@@ -68188,7 +68204,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1797630096,
+  "saved_at": 1797630977,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
