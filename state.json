@@ -25176,6 +25176,7 @@
       "achievements": {
         "61997": "Novice Paladin",
         "61998": "Experienced Paladin",
+        "61999": "Master Paladin",
         "62015": "Journeyman Blacksmith",
         "62046": "Master of Alterac Valley",
         "760": "Explore Alterac Mountains",
@@ -25232,6 +25233,11 @@
           "count": 2,
           "instance": "Maraudon"
         },
+        "6145": {
+          "boss": "Overlord Wyrmthalak",
+          "count": 1,
+          "instance": "Lower Blackrock Spire"
+        },
         "63571": {
           "boss": "Rath'mael",
           "count": 1,
@@ -25285,6 +25291,10 @@
           "name": "The Unstoppable Force",
           "quality": "EPIC"
         },
+        "22232": {
+          "name": "Marksman's Girdle",
+          "quality": "RARE"
+        },
         "273025": {
           "name": "Raptorclaw Greaves",
           "quality": "RARE"
@@ -25320,8 +25330,8 @@
       },
       "ilvl": null,
       "last_explored": "Tirisfal Glades",
-      "last_login": 1797595048000,
-      "level": 59,
+      "last_login": 1797635385000,
+      "level": 60,
       "level_at": {
         "52": 1796577188,
         "53": 1796591709,
@@ -25330,14 +25340,15 @@
         "56": 1797166609,
         "57": 1797186999,
         "58": 1797196575,
-        "59": 1797540999
+        "59": 1797540999,
+        "60": 1797635501
       },
       "professions": {
         "Blacksmithing": 210,
         "Cooking": 221,
         "First Aid": 300,
         "Fishing": 202,
-        "Mining": 296
+        "Mining": 298
       },
       "race": "Undead",
       "raids": {},
@@ -25740,12 +25751,12 @@
       "reputations": {
         "Argent Dawn": {
           "name": "Neutral",
-          "raw": 2920,
+          "raw": 2945,
           "tier": 3
         },
         "Bloodsail Buccaneers": {
           "name": "Hated",
-          "raw": -20800,
+          "raw": -21300,
           "tier": 0
         },
         "Bolder'ok Clan": {
@@ -25755,7 +25766,7 @@
         },
         "Booty Bay": {
           "name": "Friendly",
-          "raw": 7276,
+          "raw": 7426,
           "tier": 4
         },
         "Cenarion Circle": {
@@ -25775,7 +25786,7 @@
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 12146,
+          "raw": 12261,
           "tier": 5
         },
         "Durotar Supply and Logistics": {
@@ -25790,7 +25801,7 @@
         },
         "Everlook": {
           "name": "Friendly",
-          "raw": 6123,
+          "raw": 6273,
           "tier": 4
         },
         "Frostwolf Clan": {
@@ -25800,22 +25811,22 @@
         },
         "Gadgetzan": {
           "name": "Friendly",
-          "raw": 6775,
+          "raw": 6875,
           "tier": 4
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 17431,
+          "raw": 17883,
           "tier": 5
         },
         "Powderfuse": {
           "name": "Friendly",
-          "raw": 6820,
+          "raw": 6920,
           "tier": 4
         },
         "Ratchet": {
           "name": "Friendly",
-          "raw": 6542,
+          "raw": 6642,
           "tier": 4
         },
         "The Defilers": {
@@ -25830,46 +25841,41 @@
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 11715,
+          "raw": 11830,
           "tier": 5
         },
         "Timbermaw Hold": {
           "name": "Hostile",
-          "raw": -3085,
+          "raw": -3060,
           "tier": 1
         },
         "Undercity": {
           "name": "Revered",
-          "raw": 26313,
+          "raw": 26436,
           "tier": 6
         },
         "Warsong Outriders": {
           "name": "Neutral",
           "raw": 1425,
           "tier": 3
-        },
-        "Windshapers": {
-          "name": "Neutral",
-          "raw": 0,
-          "tier": 3
         }
       },
       "spec": "Retribution",
       "stats": {
-        "critters": 58,
+        "critters": 81,
         "deaths": 190,
-        "drinks": 256,
-        "flights": 233,
-        "food": 165,
+        "drinks": 265,
+        "flights": 239,
+        "food": 170,
         "health_potions": 81,
-        "hearths": 55,
+        "hearths": 57,
         "honorable_kills": 1205,
-        "killing_blows": 7112,
-        "mana_potions": 38,
-        "mobs": 12747,
-        "quests": 807
+        "killing_blows": 7253,
+        "mana_potions": 41,
+        "mobs": 13174,
+        "quests": 822
       },
-      "xp": 39309
+      "xp": 0
     },
     "eu:howard-wolowitzard": {
       "achievements": {
@@ -42740,6 +42746,16 @@
           "boss": "Rath'mael",
           "count": 1,
           "instance": "Ruins of Lordaeron"
+        },
+        "63572": {
+          "boss": "Shade of the Archmage",
+          "count": 1,
+          "instance": "City of Dalaran"
+        },
+        "63589": {
+          "boss": "Lyn the Ignored",
+          "count": 1,
+          "instance": "City of Dalaran"
         }
       },
       "class": "Hunter",
@@ -42770,6 +42786,10 @@
           "name": "Golemsight Long Gun",
           "quality": "RARE"
         },
+        "273038": {
+          "name": "Garb of Fallen Felbark",
+          "quality": "RARE"
+        },
         "273843": {
           "name": "Fallenroot Longbow",
           "quality": "RARE"
@@ -42785,17 +42805,18 @@
       },
       "ilvl": null,
       "last_explored": "Moonglade",
-      "last_login": 1797614862000,
-      "level": 32,
+      "last_login": 1797635175000,
+      "level": 33,
       "level_at": {
         "31": 1797537386,
-        "32": 1797615598
+        "32": 1797615598,
+        "33": 1797635501
       },
       "professions": {
         "Cooking": 40,
         "Engineering": 107,
         "First Aid": 132,
-        "Mining": 100
+        "Mining": 101
       },
       "race": "Tauren",
       "raids": {},
@@ -43050,17 +43071,17 @@
       "stats": {
         "critters": 33,
         "deaths": 12,
-        "drinks": 31,
-        "flights": 78,
+        "drinks": 32,
+        "flights": 82,
         "food": 24,
         "health_potions": 9,
-        "hearths": 23,
-        "killing_blows": 2026,
+        "hearths": 24,
+        "killing_blows": 2099,
         "mana_potions": 2,
-        "mobs": 2677,
-        "quests": 244
+        "mobs": 2815,
+        "quests": 251
       },
-      "xp": 22397
+      "xp": 14814
     },
     "eu:ny-vo": {
       "achievements": {
@@ -62992,6 +63013,36 @@
           "level": 54
         }
       },
+      "eu:haxor-andersguat": {
+        "c": {
+          "name": "Haxor",
+          "region": "eu",
+          "surname": "Andersguat"
+        },
+        "lines": [
+          "🗝️ **[Untere Schwarzfelsspitze](https://www.wowhead.com/forever/de/search?q=Untere%20Schwarzfelsspitze)** zum ersten Mal abgeschlossen",
+          "🎖️ [Master Paladin](https://www.wowhead.com/forever/de/achievement=61999)"
+        ],
+        "snap": {
+          "class": "Paladin",
+          "level": 60
+        }
+      },
+      "eu:nero-dirt": {
+        "c": {
+          "name": "Nero",
+          "region": "eu",
+          "surname": "Dirt"
+        },
+        "lines": [
+          "⚔️ Erster Kill: **[Lyn der Ignorierte](https://www.wowhead.com/forever/de/search?q=Lyn%20der%20Ignorierte)** (City of Dalaran)",
+          "⚔️ Erster Kill: **[den Schemen des Erzmagiers](https://www.wowhead.com/forever/de/search?q=den%20Schemen%20des%20Erzmagiers)** (City of Dalaran)"
+        ],
+        "snap": {
+          "class": "Hunter",
+          "level": 33
+        }
+      },
       "eu:upsi-gepullt": {
         "c": {
           "name": "Upsi",
@@ -64836,6 +64887,7 @@
     "Mark of Resolution": "Mal der Resolution",
     "Mark of the Chosen": "Mal der Auserwählten",
     "Mark of the Pack Leader": "Mal des Rudelführers",
+    "Marksman's Girdle": "Schützengurt",
     "Marksmanship": "Treffsicherheit",
     "Marsh Chain of the Gorilla": "Marschkette des Gorillas",
     "Marshdweller's Pants": "Hose des Sumpfbewohners",
@@ -66403,7 +66455,8 @@
         "eu:h%C3%A4uptling-blutmacht",
         "eu:kellki-h%C3%B6llenhorst",
         "eu:vlad-impalar",
-        "eu:muh-schu"
+        "eu:muh-schu",
+        "eu:haxor-andersguat"
       ]
     }
   },
@@ -68266,7 +68319,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1797634592,
+  "saved_at": 1797635502,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
