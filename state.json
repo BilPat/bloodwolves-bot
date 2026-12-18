@@ -4065,6 +4065,7 @@
         "62006": "Novice Shaman",
         "62007": "Experienced Shaman",
         "62024": "Journeyman Leatherworker",
+        "62025": "Expert Leatherworker",
         "62031": "Novice Spelunker",
         "62032": "Experienced Spelunker",
         "62354": "Explore Riverglades",
@@ -4075,6 +4076,8 @@
         "844": "Explore Darkshore",
         "846": "Explore Thousand Needles",
         "848": "Explore Desolace",
+        "851": "Explore Tanaris",
+        "854": "Explore Un'Goro Crater",
         "855": "Explore Moonglade"
       },
       "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6841/46/12572974-avatar.jpg",
@@ -4262,9 +4265,9 @@
         }
       },
       "ilvl": null,
-      "last_explored": "Swamp of Sorrows",
-      "last_login": 1797538912000,
-      "level": 54,
+      "last_explored": "Un'Goro Crater",
+      "last_login": 1797628703000,
+      "level": 55,
       "level_at": {
         "44": 1796577188,
         "46": 1796586002,
@@ -4275,13 +4278,14 @@
         "51": 1797157018,
         "52": 1797190045,
         "53": 1797356585,
-        "54": 1797539216
+        "54": 1797539216,
+        "55": 1797630094
       },
       "professions": {
         "Cooking": 244,
         "First Aid": 276,
-        "Fishing": 126,
-        "Leatherworking": 210,
+        "Fishing": 128,
+        "Leatherworking": 240,
         "Skinning": 300
       },
       "race": "Orc",
@@ -4501,7 +4505,7 @@
             "name": "Fish Bowl"
           },
           {
-            "id": 4345,
+            "id": 4346,
             "name": "Fishing"
           }
         ],
@@ -4513,6 +4517,10 @@
           {
             "id": 55197,
             "name": "Brawler's Leather Armor"
+          },
+          {
+            "id": 10759,
+            "name": "Wicked Leather Gauntlets"
           },
           {
             "id": 55138,
@@ -4543,6 +4551,10 @@
             "name": "Nimble Leather Gloves"
           },
           {
+            "id": 55054,
+            "name": "Supple Scorpid Leggings"
+          },
+          {
             "id": 2185,
             "name": "Green Leather Bracers"
           },
@@ -4565,6 +4577,10 @@
           {
             "id": 55205,
             "name": "Murloc Scale Shoes"
+          },
+          {
+            "id": 10756,
+            "name": "Cured Rugged Hide"
           },
           {
             "id": 1708,
@@ -4597,6 +4613,14 @@
           {
             "id": 5026,
             "name": "Fletcher's Gloves"
+          },
+          {
+            "id": 5689,
+            "name": "Tough Scorpid Boots"
+          },
+          {
+            "id": 12196,
+            "name": "Rugged Leather"
           },
           {
             "id": 5667,
@@ -4675,6 +4699,14 @@
             "name": "Murloc Scale Breastplate"
           },
           {
+            "id": 10757,
+            "name": "Rugged Armor Kit"
+          },
+          {
+            "id": 5696,
+            "name": "Tough Scorpid Leggings"
+          },
+          {
             "id": 2170,
             "name": "Fine Leather Tunic"
           },
@@ -4717,6 +4749,10 @@
           {
             "id": 11757,
             "name": "Heavy Leather"
+          },
+          {
+            "id": 5697,
+            "name": "Tough Scorpid Helm"
           },
           {
             "id": 4993,
@@ -4869,7 +4905,7 @@
       "reputations": {
         "Argent Dawn": {
           "name": "Neutral",
-          "raw": 435,
+          "raw": 485,
           "tier": 3
         },
         "Bloodsail Buccaneers": {
@@ -4884,12 +4920,12 @@
         },
         "Booty Bay": {
           "name": "Friendly",
-          "raw": 5654,
+          "raw": 5792,
           "tier": 4
         },
         "Cenarion Circle": {
           "name": "Neutral",
-          "raw": 300,
+          "raw": 335,
           "tier": 3
         },
         "Darkmoon Faire": {
@@ -4899,7 +4935,7 @@
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 15477,
+          "raw": 15605,
           "tier": 5
         },
         "Durotar Supply and Logistics": {
@@ -4914,7 +4950,7 @@
         },
         "Everlook": {
           "name": "Friendly",
-          "raw": 5242,
+          "raw": 5404,
           "tier": 4
         },
         "Frostwolf Clan": {
@@ -4924,7 +4960,7 @@
         },
         "Gadgetzan": {
           "name": "Friendly",
-          "raw": 6652,
+          "raw": 6852,
           "tier": 4
         },
         "Gelkis Clan Centaur": {
@@ -4939,22 +4975,22 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 20555,
+          "raw": 20615,
           "tier": 5
         },
         "Powderfuse": {
           "name": "Friendly",
-          "raw": 6284,
+          "raw": 6422,
           "tier": 4
         },
         "Ratchet": {
           "name": "Friendly",
-          "raw": 6844,
+          "raw": 7031,
           "tier": 4
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 13547,
+          "raw": 13600,
           "tier": 5
         },
         "Timbermaw Hold": {
@@ -4964,7 +5000,7 @@
         },
         "Undercity": {
           "name": "Honored",
-          "raw": 9510,
+          "raw": 9637,
           "tier": 5
         },
         "Warsong Outriders": {
@@ -4977,18 +5013,18 @@
       "stats": {
         "critters": 174,
         "deaths": 42,
-        "drinks": 259,
-        "flights": 152,
-        "food": 235,
-        "health_potions": 32,
+        "drinks": 262,
+        "flights": 162,
+        "food": 240,
+        "health_potions": 33,
         "hearths": 18,
         "honorable_kills": 53,
-        "killing_blows": 4803,
+        "killing_blows": 4957,
         "mana_potions": 5,
-        "mobs": 9045,
-        "quests": 682
+        "mobs": 9201,
+        "quests": 714
       },
-      "xp": 22522
+      "xp": 42588
     },
     "eu:barbariana-hunter": {
       "achievements": {
@@ -20094,7 +20130,8 @@
         "62014": "Artisan Alchemist",
         "728": "Explore Durotar",
         "846": "Explore Thousand Needles",
-        "854": "Explore Un'Goro Crater"
+        "854": "Explore Un'Goro Crater",
+        "855": "Explore Moonglade"
       },
       "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6947/164/13645220-avatar.jpg",
       "best_item": {
@@ -20248,8 +20285,8 @@
         }
       },
       "ilvl": null,
-      "last_explored": "Un'Goro Crater",
-      "last_login": 1797621799000,
+      "last_explored": "Moonglade",
+      "last_login": 1797629399000,
       "level": 54,
       "level_at": {
         "50": 1797161288,
@@ -20470,12 +20507,12 @@
         },
         "Cenarion Circle": {
           "name": "Neutral",
-          "raw": 150,
+          "raw": 325,
           "tier": 3
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 16290,
+          "raw": 16420,
           "tier": 5
         },
         "Durotar Supply and Logistics": {
@@ -20500,7 +20537,7 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 20411,
+          "raw": 20541,
           "tier": 5
         },
         "Powderfuse": {
@@ -20513,36 +20550,36 @@
           "raw": 8598,
           "tier": 4
         },
-        "Ravasaur Trainers": {
-          "name": "Neutral",
-          "raw": 0,
-          "tier": 3
-        },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 13743,
+          "raw": 14113,
           "tier": 5
+        },
+        "Timbermaw Hold": {
+          "name": "Hostile",
+          "raw": -3435,
+          "tier": 1
         },
         "Undercity": {
           "name": "Honored",
-          "raw": 11047,
+          "raw": 11327,
           "tier": 5
         }
       },
       "spec": "Protection",
       "stats": {
-        "critters": 98,
+        "critters": 100,
         "deaths": 50,
-        "flights": 137,
+        "flights": 138,
         "food": 51,
-        "health_potions": 42,
-        "hearths": 56,
+        "health_potions": 43,
+        "hearths": 57,
         "honorable_kills": 1,
-        "killing_blows": 4993,
-        "mobs": 8766,
-        "quests": 643
+        "killing_blows": 5108,
+        "mobs": 8879,
+        "quests": 653
       },
-      "xp": 93380
+      "xp": 158151
     },
     "eu:freya-graufuss": {
       "achievements": {
@@ -40330,8 +40367,8 @@
       },
       "ilvl": 17,
       "last_explored": null,
-      "last_login": 1797613753000,
-      "level": 37,
+      "last_login": 1797628436000,
+      "level": 38,
       "level_at": {
         "20": 1794866470,
         "21": 1794938124,
@@ -40348,14 +40385,15 @@
         "34": 1797028853,
         "35": 1797099653,
         "36": 1797118878,
-        "37": 1797608488
+        "37": 1797608488,
+        "38": 1797630094
       },
       "professions": {
         "Blacksmithing": 90,
         "Cooking": 77,
         "First Aid": 210,
         "Fishing": 6,
-        "Mining": 154
+        "Mining": 156
       },
       "race": "Tauren",
       "raids": {},
@@ -40745,17 +40783,17 @@
       },
       "spec": "Protection",
       "stats": {
-        "critters": 76,
-        "deaths": 59,
+        "critters": 79,
+        "deaths": 60,
         "flights": 93,
-        "food": 74,
+        "food": 75,
         "health_potions": 68,
         "hearths": 38,
-        "killing_blows": 2373,
-        "mobs": 4101,
-        "quests": 308
+        "killing_blows": 2426,
+        "mobs": 4152,
+        "quests": 312
       },
-      "xp": 71620
+      "xp": 19938
     },
     "eu:mosho-mosho": {
       "achievements": {
@@ -62844,6 +62882,23 @@
           "level": 56
         }
       },
+      "eu:ayahuas-ca": {
+        "c": {
+          "name": "Ayahuas",
+          "region": "eu",
+          "surname": "Ca"
+        },
+        "lines": [
+          "🛠️ **Lederverarbeitung** auf 225",
+          "🎖️ [Erkundet Tanaris](https://www.wowhead.com/forever/de/achievement=851)",
+          "🎖️ [Erkundet Krater von Un'Goro](https://www.wowhead.com/forever/de/achievement=854)",
+          "🎖️ [Expert Leatherworker](https://www.wowhead.com/forever/de/achievement=62025)"
+        ],
+        "snap": {
+          "class": "Shaman",
+          "level": 55
+        }
+      },
       "eu:efrye-frostheal": {
         "c": {
           "name": "Efrye",
@@ -62857,6 +62912,20 @@
         "snap": {
           "class": "Priest",
           "level": 43
+        }
+      },
+      "eu:fred-haudrauf": {
+        "c": {
+          "name": "Fred",
+          "region": "eu",
+          "surname": "Haudrauf"
+        },
+        "lines": [
+          "🎖️ [Erkundet Mondlichtung](https://www.wowhead.com/forever/de/achievement=855)"
+        ],
+        "snap": {
+          "class": "Warrior",
+          "level": 54
         }
       }
     },
@@ -68119,7 +68188,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1797628425,
+  "saved_at": 1797630096,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
