@@ -14333,6 +14333,7 @@
         "62029": "Expert Tailor",
         "62030": "Artisan Tailor",
         "728": "Explore Durotar",
+        "766": "Explore Blasted Lands",
         "768": "Explore Tirisfal Glades",
         "772": "Explore Hillsbrad Foothills",
         "773": "Explore The Hinterlands"
@@ -14473,9 +14474,9 @@
         }
       },
       "ilvl": 25,
-      "last_explored": "The Hinterlands",
-      "last_login": 1797585899000,
-      "level": 42,
+      "last_explored": "Blasted Lands",
+      "last_login": 1797625245000,
+      "level": 43,
       "level_at": {
         "22": 1794866470,
         "23": 1794945303,
@@ -14494,7 +14495,8 @@
         "39": 1797283753,
         "40": 1797305026,
         "41": 1797465318,
-        "42": 1797509836
+        "42": 1797509836,
+        "43": 1797625531
       },
       "professions": {
         "Cooking": 300,
@@ -14548,6 +14550,10 @@
             "name": "Herb Baked Egg"
           },
           {
+            "id": 10246,
+            "name": "Grilled Squid"
+          },
+          {
             "id": 4392,
             "name": "Rockscale Cod"
           },
@@ -14562,6 +14568,10 @@
           {
             "id": 2499,
             "name": "Barbecued Buzzard Wing"
+          },
+          {
+            "id": 10244,
+            "name": "Spotted Yellowtail"
           },
           {
             "id": 1536,
@@ -15479,7 +15489,7 @@
         },
         "Booty Bay": {
           "name": "Friendly",
-          "raw": 3955,
+          "raw": 4570,
           "tier": 4
         },
         "Darkspear Trolls": {
@@ -15499,12 +15509,12 @@
         },
         "Everlook": {
           "name": "Friendly",
-          "raw": 3485,
+          "raw": 4100,
           "tier": 4
         },
         "Gadgetzan": {
           "name": "Friendly",
-          "raw": 3690,
+          "raw": 4920,
           "tier": 4
         },
         "Orgrimmar": {
@@ -15514,12 +15524,12 @@
         },
         "Powderfuse": {
           "name": "Friendly",
-          "raw": 4497,
+          "raw": 5112,
           "tier": 4
         },
         "Ratchet": {
           "name": "Friendly",
-          "raw": 5032,
+          "raw": 5647,
           "tier": 4
         },
         "Thunder Bluff": {
@@ -15531,28 +15541,23 @@
           "name": "Honored",
           "raw": 14305,
           "tier": 5
-        },
-        "Windshapers": {
-          "name": "Neutral",
-          "raw": 0,
-          "tier": 3
         }
       },
       "spec": "Holy",
       "stats": {
         "critters": 53,
-        "deaths": 216,
-        "drinks": 342,
-        "flights": 272,
-        "food": 394,
+        "deaths": 230,
+        "drinks": 381,
+        "flights": 276,
+        "food": 429,
         "health_potions": 16,
-        "hearths": 171,
-        "killing_blows": 2586,
-        "mana_potions": 86,
-        "mobs": 6122,
-        "quests": 427
+        "hearths": 172,
+        "killing_blows": 2672,
+        "mana_potions": 93,
+        "mobs": 6244,
+        "quests": 436
       },
-      "xp": 45708
+      "xp": 9406
     },
     "eu:efrye-frostmage": {
       "achievements": {
@@ -62822,7 +62827,23 @@
     ]
   },
   "daily_digest": {
-    "items": {},
+    "items": {
+      "eu:efrye-frostheal": {
+        "c": {
+          "name": "Efrye",
+          "rank_name": "Gildenmitglied",
+          "region": "eu",
+          "surname": "Frostheal"
+        },
+        "lines": [
+          "🎖️ [Erkundet Verwüstete Lande](https://www.wowhead.com/forever/de/achievement=766)"
+        ],
+        "snap": {
+          "class": "Priest",
+          "level": 43
+        }
+      }
+    },
     "last": "2026-12-18"
   },
   "de_names": {
@@ -65013,7 +65034,7 @@
     "Raincaster Drape": "Regenzauberertuch",
     "Rainstrider Leggings": "Regenschreitergamaschen",
     "Rambling Boots": "Stromer-Stiefel",
-    "Ranged": "Distanzwaffe",
+    "Ranged": "Distanz",
     "Ranged Weapon Specialization": "Distanzwaffen-Spezialisierung",
     "Ranger Cloak of the Beast": "Waldläuferumhang der Bestie",
     "Ranger Wristguards of the Sorcerer": "Waldläuferhandgelenksschutz des Zauberers",
@@ -65057,6 +65078,7 @@
     "Regal Cloak of the Prophet": "Königlicher Umhang des Propheten",
     "Regal Gloves of the Prophet": "Königliche Handschuhe des Propheten",
     "Regal Leggings of the Elder": "Königliche Gamaschen des Ältesten",
+    "Regal Star of the Physician": "Königlicher Stern des Heilers",
     "Regent's Cloak": "Regentenumhang",
     "Reinforced Bow": "Verstärkter Bogen",
     "Reinforced Linen Cape": "Verstärktes Leinencape",
@@ -65196,6 +65218,7 @@
     "Sacred Band": "Heiliges Band",
     "Sacred Burial Trousers": "Heilige Begräbnis-Beinkleider",
     "Sacred Duty": "Heilige Pflicht",
+    "Sacrificial Kris of Healing": "Opferkris der Heilung",
     "Sacrificial Shackles": "Opferfesseln",
     "Sacrificial Sword": "Opferschwert",
     "Safety Boots": "Sicherheitsstiefel",
@@ -68080,7 +68103,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1797624849,
+  "saved_at": 1797625532,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
