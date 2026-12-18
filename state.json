@@ -33732,7 +33732,7 @@
         },
         "6141": {
           "boss": "Amnennar the Coldbringer",
-          "count": 1,
+          "count": 2,
           "instance": "Razorfen Downs"
         },
         "63571": {
@@ -33755,6 +33755,14 @@
       "dungeons": {},
       "first_seen": 1794866470,
       "gear": {
+        "10761": {
+          "name": "Coldrage Dagger",
+          "quality": "RARE"
+        },
+        "10824": {
+          "name": "Amberglow Talisman",
+          "quality": "RARE"
+        },
         "14151": {
           "name": "Chanting Blade",
           "quality": "RARE"
@@ -33850,8 +33858,8 @@
       },
       "ilvl": 14,
       "last_explored": "The Barrens",
-      "last_login": 1797552159000,
-      "level": 37,
+      "last_login": 1797560459000,
+      "level": 38,
       "level_at": {
         "23": 1794866470,
         "24": 1795006536,
@@ -33865,7 +33873,8 @@
         "34": 1797443717,
         "35": 1797470780,
         "36": 1797532820,
-        "37": 1797553938
+        "37": 1797553938,
+        "38": 1797561081
       },
       "professions": {
         "Cooking": 150,
@@ -34140,42 +34149,42 @@
         },
         "Booty Bay": {
           "name": "Neutral",
-          "raw": 1843,
+          "raw": 2018,
           "tier": 3
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 12728,
+          "raw": 12803,
           "tier": 5
         },
         "Earthen Ring": {
           "name": "Neutral",
-          "raw": 850,
+          "raw": 1150,
           "tier": 3
         },
         "Everlook": {
           "name": "Neutral",
-          "raw": 1843,
+          "raw": 1993,
           "tier": 3
         },
         "Gadgetzan": {
           "name": "Neutral",
-          "raw": 1843,
+          "raw": 1993,
           "tier": 3
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 14322,
+          "raw": 14397,
           "tier": 5
         },
         "Powderfuse": {
           "name": "Neutral",
-          "raw": 1843,
+          "raw": 1968,
           "tier": 3
         },
         "Ratchet": {
           "name": "Friendly",
-          "raw": 3586,
+          "raw": 3736,
           "tier": 4
         },
         "Ravenholdt": {
@@ -34185,28 +34194,28 @@
         },
         "Thunder Bluff": {
           "name": "Friendly",
-          "raw": 7947,
+          "raw": 8135,
           "tier": 4
         },
         "Undercity": {
           "name": "Friendly",
-          "raw": 7302,
+          "raw": 7490,
           "tier": 4
         }
       },
       "spec": "Assassination",
       "stats": {
-        "critters": 143,
-        "deaths": 18,
-        "flights": 123,
-        "food": 14,
+        "critters": 153,
+        "deaths": 20,
+        "flights": 127,
+        "food": 15,
         "health_potions": 24,
-        "hearths": 40,
-        "killing_blows": 3147,
-        "mobs": 6100,
-        "quests": 255
+        "hearths": 41,
+        "killing_blows": 3205,
+        "mobs": 6325,
+        "quests": 261
       },
-      "xp": 30867
+      "xp": 13126
     },
     "eu:kulia-kohmen": {
       "achievements": {
@@ -63339,6 +63348,7 @@
     "Captain's Cloak of the Owl": "Hauptmanns-Umhang der Eule",
     "Carapace of Tuten'kash": "Knochenpanzer von Tuten'kash",
     "Careful Aim": "Sorgfältiges Zielen",
+    "Carnelian Loop of Agility": "Karneolschleife der Beweglichkeit",
     "Carrot on a Stick": "Karotte am Stiel",
     "Cartilage Shapers": "Knorpelformer",
     "Carving Knife of the Tiger": "Schnitzmesser des Tigers",
@@ -63433,6 +63443,7 @@
     "Cold Eye": "Kaltauge",
     "Cold Snap": "Kälteeinbruch",
     "Cold Steel Gauntlets": "Kaltstahlstulpen",
+    "Coldrage Dagger": "Kaltwutdolch",
     "Coldspire Staff": "Frostspitzenstab",
     "Combat": "Kampf",
     "Combat Cloak": "Gefechtsumhang",
@@ -64028,6 +64039,7 @@
     "Frost Resistance": "Frostwiderstand",
     "Frost Warding": "Schutz des Frostes",
     "Frostbite": "Erfrierung",
+    "Frostbolt": "Frostblitz",
     "Frostwolf Clan": "Frostwolfklan",
     "Frostwolf Insignia Rank 2": "Abzeichen der Frostwolf Rang 2",
     "Frostwolf Legionnaire's Cloak": "Legionärsumhang der Frostwolf",
@@ -68098,7 +68110,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1797560395,
+  "saved_at": 1797561083,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
