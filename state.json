@@ -45722,6 +45722,7 @@
     "eu:pfeil-gail": {
       "achievements": {
         "61502": "Novice Druid",
+        "61503": "Experienced Druid",
         "61989": "Novice Hunter",
         "62012": "Journeyman Alchemist",
         "62013": "Expert Alchemist",
@@ -45770,7 +45771,7 @@
       },
       "ilvl": null,
       "last_explored": "Badlands",
-      "last_login": 1797610001000,
+      "last_login": 1797690854000,
       "level": 25,
       "level_at": {
         "11": 1795721971,
@@ -49005,6 +49006,7 @@
     "eu:redbully-badbully": {
       "achievements": {
         "61502": "Novice Druid",
+        "61503": "Experienced Druid",
         "61989": "Novice Hunter",
         "62012": "Journeyman Alchemist",
         "62013": "Expert Alchemist",
@@ -49053,6 +49055,11 @@
           "count": 1,
           "instance": "Razorfen Downs"
         },
+        "6142": {
+          "boss": "Archaedas",
+          "count": 1,
+          "instance": "Uldaman"
+        },
         "63572": {
           "boss": "Shade of the Archmage",
           "count": 1,
@@ -49100,6 +49107,10 @@
           "name": "Harpoon of Command",
           "quality": "RARE"
         },
+        "275045": {
+          "name": "Ogre Horn Ring",
+          "quality": "RARE"
+        },
         "3230": {
           "name": "Black Wolf Bracers",
           "quality": "RARE"
@@ -49127,8 +49138,8 @@
       },
       "ilvl": 23,
       "last_explored": "Badlands",
-      "last_login": 1797609930000,
-      "level": 44,
+      "last_login": 1797690787000,
+      "level": 45,
       "level_at": {
         "25": 1794866470,
         "26": 1794994743,
@@ -49149,11 +49160,12 @@
         "41": 1797011751,
         "42": 1797162957,
         "43": 1797275837,
-        "44": 1797448282
+        "44": 1797448282,
+        "45": 1797691221
       },
       "professions": {
         "Alchemy": 246,
-        "Cooking": 236,
+        "Cooking": 240,
         "Fishing": 75,
         "Herbalism": 258
       },
@@ -49310,6 +49322,10 @@
             "name": "Philosopher's Stone"
           },
           {
+            "id": 1822,
+            "name": "Elixir of Ogre Strength"
+          },
+          {
             "id": 4393,
             "name": "Blackmouth Oil"
           },
@@ -49370,6 +49386,10 @@
           {
             "id": 58469,
             "name": "Plain Ol' Paletusk"
+          },
+          {
+            "id": 11977,
+            "name": "Gingerbread Cookie"
           },
           {
             "id": 1546,
@@ -49462,6 +49482,10 @@
           {
             "id": 1535,
             "name": "Charred Wolf Meat"
+          },
+          {
+            "id": 11976,
+            "name": "Egg Nog"
           },
           {
             "id": 11873,
@@ -49565,13 +49589,13 @@
           "tier": 0
         },
         "Bolder'ok Clan": {
-          "name": "Neutral",
-          "raw": 1951,
-          "tier": 3
+          "name": "Friendly",
+          "raw": 3711,
+          "tier": 4
         },
         "Booty Bay": {
           "name": "Friendly",
-          "raw": 3241,
+          "raw": 3633,
           "tier": 4
         },
         "Cenarion Circle": {
@@ -49581,7 +49605,7 @@
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 9823,
+          "raw": 10051,
           "tier": 5
         },
         "Durotar Supply and Logistics": {
@@ -49596,12 +49620,12 @@
         },
         "Everlook": {
           "name": "Friendly",
-          "raw": 3178,
+          "raw": 3571,
           "tier": 4
         },
         "Gadgetzan": {
           "name": "Friendly",
-          "raw": 3191,
+          "raw": 3583,
           "tier": 4
         },
         "Gelkis Clan Centaur": {
@@ -49616,45 +49640,45 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 12270,
+          "raw": 12422,
           "tier": 5
         },
         "Powderfuse": {
           "name": "Friendly",
-          "raw": 3688,
+          "raw": 4473,
           "tier": 4
         },
         "Ratchet": {
           "name": "Friendly",
-          "raw": 5122,
+          "raw": 5514,
           "tier": 4
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 17241,
+          "raw": 17663,
           "tier": 5
         },
         "Undercity": {
           "name": "Honored",
-          "raw": 9001,
+          "raw": 9266,
           "tier": 5
         }
       },
       "spec": "Feral Combat",
       "stats": {
-        "critters": 65,
+        "critters": 66,
         "deaths": 37,
         "drinks": 20,
-        "flights": 107,
-        "food": 78,
-        "health_potions": 22,
-        "hearths": 57,
-        "killing_blows": 2968,
+        "flights": 115,
+        "food": 82,
+        "health_potions": 26,
+        "hearths": 58,
+        "killing_blows": 3096,
         "mana_potions": 1,
-        "mobs": 5598,
-        "quests": 431
+        "mobs": 5978,
+        "quests": 456
       },
-      "xp": 83508
+      "xp": 90319
     },
     "eu:sainex-stampfhuf": {
       "achievements": {
@@ -63713,6 +63737,21 @@
           "level": 33
         }
       },
+      "eu:pfeil-gail": {
+        "c": {
+          "name": "Pfeil",
+          "rank_name": "Gildenmitglied",
+          "region": "eu",
+          "surname": "Gail"
+        },
+        "lines": [
+          "🎖️ [Experienced Druid](https://www.wowhead.com/forever/de/achievement=61503)"
+        ],
+        "snap": {
+          "class": "Hunter",
+          "level": 25
+        }
+      },
       "eu:rammsie-durchdiewand": {
         "c": {
           "name": "Rammsie",
@@ -63725,6 +63764,22 @@
         "snap": {
           "class": "Warrior",
           "level": 41
+        }
+      },
+      "eu:redbully-badbully": {
+        "c": {
+          "name": "Redbully",
+          "rank_name": "Gildenmitglied",
+          "region": "eu",
+          "surname": "Badbully"
+        },
+        "lines": [
+          "🗝️ **[Uldaman](https://www.wowhead.com/forever/de/search?q=Uldaman)** zum ersten Mal abgeschlossen",
+          "🎖️ [Experienced Druid](https://www.wowhead.com/forever/de/achievement=61503)"
+        ],
+        "snap": {
+          "class": "Druid",
+          "level": 45
         }
       },
       "eu:sainex-stampfhuf": {
@@ -65452,6 +65507,7 @@
     "Kodobone Necklace": "Kodoknochenhalskette",
     "Kolkar Bow": "Bogen der Kolkar",
     "Kolkar Hammer": "Hammer der Kolkar",
+    "Kolkar Hunter's Belt": "Jägergürtel der Kolkar",
     "Kolkar Marauder Chain": "Marodeurskette der Kolkar",
     "Kor'kron Battle Gauntlets": "Kampfstulpen der Kor'kron",
     "Korg Bat": "Eisenprügel",
@@ -69054,7 +69110,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1797690413,
+  "saved_at": 1797691223,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
