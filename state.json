@@ -3692,6 +3692,7 @@
       "achievements": {
         "62009": "Novice Warlock",
         "62012": "Journeyman Alchemist",
+        "62013": "Expert Alchemist",
         "728": "Explore Durotar",
         "750": "Explore The Barrens",
         "846": "Explore Thousand Needles",
@@ -3774,7 +3775,7 @@
       },
       "ilvl": null,
       "last_explored": "The Barrens",
-      "last_login": 1797681837000,
+      "last_login": 1797685725000,
       "level": 31,
       "level_at": {
         "10": 1796318366,
@@ -3798,11 +3799,11 @@
         "31": 1797634590
       },
       "professions": {
-        "Alchemy": 216,
+        "Alchemy": 225,
         "Cooking": 150,
         "First Aid": 89,
         "Fishing": 1,
-        "Herbalism": 176
+        "Herbalism": 177
       },
       "race": "Troll",
       "raids": {},
@@ -3811,6 +3812,10 @@
           {
             "id": 5998,
             "name": "Elixir of Defense"
+          },
+          {
+            "id": 12322,
+            "name": "Draught of Greater Water Breathing"
           },
           {
             "id": 1931,
@@ -3867,6 +3872,10 @@
           {
             "id": 1378,
             "name": "Elixir of Minor Strength"
+          },
+          {
+            "id": 54455,
+            "name": "Viridian Dye"
           },
           {
             "id": 4395,
@@ -4060,7 +4069,7 @@
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 11985,
+          "raw": 12010,
           "tier": 5
         },
         "Earthen Ring": {
@@ -4080,7 +4089,7 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 13828,
+          "raw": 13853,
           "tier": 5
         },
         "Powderfuse": {
@@ -4095,30 +4104,30 @@
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 9883,
+          "raw": 9908,
           "tier": 5
         },
         "Undercity": {
           "name": "Friendly",
-          "raw": 5692,
+          "raw": 5792,
           "tier": 4
         }
       },
       "spec": "Affliction",
       "stats": {
         "critters": 33,
-        "deaths": 60,
+        "deaths": 62,
         "drinks": 17,
         "flights": 56,
         "food": 48,
         "health_potions": 20,
-        "hearths": 43,
-        "killing_blows": 2501,
+        "hearths": 44,
+        "killing_blows": 2507,
         "mana_potions": 30,
-        "mobs": 4394,
-        "quests": 283
+        "mobs": 4400,
+        "quests": 285
       },
-      "xp": 25726
+      "xp": 33518
     },
     "eu:ayahuas-ca": {
       "achievements": {
@@ -10767,7 +10776,7 @@
       },
       "ilvl": 19,
       "last_explored": "Thousand Needles",
-      "last_login": 1797623396000,
+      "last_login": 1797685598000,
       "level": 44,
       "level_at": {
         "21": 1794866470,
@@ -10800,7 +10809,7 @@
         "First Aid": 225,
         "Fishing": 100,
         "Leatherworking": 203,
-        "Skinning": 225
+        "Skinning": 227
       },
       "race": "Tauren",
       "raids": {},
@@ -11334,9 +11343,9 @@
           "tier": 3
         },
         "Darkspear Trolls": {
-          "name": "Friendly",
-          "raw": 8980,
-          "tier": 4
+          "name": "Honored",
+          "raw": 9017,
+          "tier": 5
         },
         "Durotar Supply and Logistics": {
           "name": "Neutral",
@@ -11360,7 +11369,7 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 12163,
+          "raw": 12313,
           "tier": 5
         },
         "Powderfuse": {
@@ -11375,30 +11384,30 @@
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 17656,
+          "raw": 17693,
           "tier": 5
         },
         "Undercity": {
           "name": "Friendly",
-          "raw": 5742,
+          "raw": 5780,
           "tier": 4
         }
       },
       "spec": "Enhancement",
       "stats": {
         "critters": 34,
-        "deaths": 50,
-        "drinks": 326,
-        "flights": 114,
-        "food": 267,
+        "deaths": 51,
+        "drinks": 327,
+        "flights": 115,
+        "food": 269,
         "health_potions": 69,
         "hearths": 54,
-        "killing_blows": 3505,
+        "killing_blows": 3508,
         "mana_potions": 40,
-        "mobs": 4551,
-        "quests": 490
+        "mobs": 4556,
+        "quests": 492
       },
-      "xp": 39504
+      "xp": 49164
     },
     "eu:damien-thoorn": {
       "achievements": {
@@ -16952,10 +16961,11 @@
       },
       "ilvl": null,
       "last_explored": "Mulgore",
-      "last_login": 1797684511000,
-      "level": 12,
+      "last_login": 1797685661000,
+      "level": 13,
       "level_at": {
-        "12": 1797681366
+        "12": 1797681366,
+        "13": 1797686722
       },
       "professions": {
         "Cooking": 1,
@@ -17175,35 +17185,35 @@
         },
         "Darkspear Trolls": {
           "name": "Neutral",
-          "raw": 2106,
+          "raw": 2206,
           "tier": 3
         },
         "Orgrimmar": {
           "name": "Neutral",
-          "raw": 2143,
+          "raw": 2318,
           "tier": 3
         },
         "Thunder Bluff": {
           "name": "Neutral",
-          "raw": 606,
+          "raw": 631,
           "tier": 3
         },
         "Undercity": {
           "name": "Friendly",
-          "raw": 8272,
+          "raw": 8297,
           "tier": 4
         }
       },
-      "spec": "Frost",
+      "spec": "Arcane",
       "stats": {
         "deaths": 2,
         "drinks": 2,
         "hearths": 5,
-        "killing_blows": 381,
-        "mobs": 400,
-        "quests": 63
+        "killing_blows": 392,
+        "mobs": 411,
+        "quests": 65
       },
-      "xp": 9929
+      "xp": 2257
     },
     "eu:emrakul-aschenhaupt": {
       "achievements": {
@@ -29973,7 +29983,7 @@
       },
       "ilvl": null,
       "last_explored": "Blasted Lands",
-      "last_login": 1797658561000,
+      "last_login": 1797684912000,
       "level": 60,
       "level_at": {
         "50": 1796649522,
@@ -30966,7 +30976,7 @@
         },
         "Booty Bay": {
           "name": "Honored",
-          "raw": 9154,
+          "raw": 9191,
           "tier": 5
         },
         "Cenarion Circle": {
@@ -30996,12 +31006,12 @@
         },
         "Everlook": {
           "name": "Friendly",
-          "raw": 7649,
+          "raw": 7724,
           "tier": 4
         },
         "Gadgetzan": {
           "name": "Honored",
-          "raw": 9209,
+          "raw": 9246,
           "tier": 5
         },
         "Gelkis Clan Centaur": {
@@ -31026,12 +31036,12 @@
         },
         "Powderfuse": {
           "name": "Friendly",
-          "raw": 8539,
+          "raw": 8576,
           "tier": 4
         },
         "Ratchet": {
           "name": "Honored",
-          "raw": 9443,
+          "raw": 9480,
           "tier": 5
         },
         "Thunder Bluff": {
@@ -31041,7 +31051,7 @@
         },
         "Timbermaw Hold": {
           "name": "Neutral",
-          "raw": 306,
+          "raw": 321,
           "tier": 3
         },
         "Undercity": {
@@ -31053,17 +31063,17 @@
       "spec": "Affliction",
       "stats": {
         "critters": 35,
-        "deaths": 99,
-        "drinks": 579,
+        "deaths": 100,
+        "drinks": 580,
         "flights": 238,
         "food": 445,
-        "health_potions": 113,
+        "health_potions": 114,
         "hearths": 82,
         "honorable_kills": 1,
-        "killing_blows": 8287,
+        "killing_blows": 8324,
         "mana_potions": 63,
-        "mobs": 11257,
-        "quests": 904
+        "mobs": 11293,
+        "quests": 905
       },
       "xp": 0
     },
@@ -49684,6 +49694,16 @@
           "count": 1,
           "instance": "Blackfathom Deeps"
         },
+        "6139": {
+          "boss": "Charlga Razorflank",
+          "count": 1,
+          "instance": "Razorfen Kraul"
+        },
+        "6140": {
+          "boss": "Mekgineer Thermaplugg",
+          "count": 1,
+          "instance": "Gnomeregan"
+        },
         "63571": {
           "boss": "Rath'mael",
           "count": 1,
@@ -49759,23 +49779,28 @@
         "6902": {
           "name": "Bands of Serra'kis",
           "quality": "RARE"
+        },
+        "9624": {
+          "name": "Triprunner Dungarees",
+          "quality": "RARE"
         }
       },
       "ilvl": null,
       "last_explored": "Thousand Needles",
-      "last_login": 1797669191000,
-      "level": 35,
+      "last_login": 1797685105000,
+      "level": 36,
       "level_at": {
         "28": 1797442789,
         "31": 1797469082,
         "32": 1797512101,
         "34": 1797547292,
-        "35": 1797591338
+        "35": 1797591338,
+        "36": 1797686722
       },
       "professions": {
-        "Cooking": 150,
+        "Cooking": 169,
         "First Aid": 150,
-        "Fishing": 183,
+        "Fishing": 191,
         "Leatherworking": 155,
         "Skinning": 237
       },
@@ -50007,9 +50032,14 @@
           "raw": 400,
           "tier": 3
         },
+        "Bloodsail Buccaneers": {
+          "name": "Hated",
+          "raw": -6625,
+          "tier": 0
+        },
         "Booty Bay": {
           "name": "Neutral",
-          "raw": 2419,
+          "raw": 2544,
           "tier": 3
         },
         "Cenarion Circle": {
@@ -50019,7 +50049,7 @@
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 12345,
+          "raw": 12395,
           "tier": 5
         },
         "Durotar Supply and Logistics": {
@@ -50034,37 +50064,37 @@
         },
         "Everlook": {
           "name": "Neutral",
-          "raw": 2419,
+          "raw": 2532,
           "tier": 3
         },
         "Gadgetzan": {
           "name": "Neutral",
-          "raw": 2419,
+          "raw": 2532,
           "tier": 3
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 15633,
+          "raw": 15833,
           "tier": 5
         },
         "Powderfuse": {
           "name": "Neutral",
-          "raw": 2419,
+          "raw": 2532,
           "tier": 3
         },
         "Ratchet": {
           "name": "Friendly",
-          "raw": 4739,
+          "raw": 4951,
           "tier": 4
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 17937,
+          "raw": 17987,
           "tier": 5
         },
         "Undercity": {
           "name": "Friendly",
-          "raw": 7131,
+          "raw": 7181,
           "tier": 4
         }
       },
@@ -50073,16 +50103,16 @@
         "critters": 34,
         "deaths": 3,
         "drinks": 14,
-        "flights": 58,
-        "food": 15,
+        "flights": 66,
+        "food": 21,
         "health_potions": 11,
-        "hearths": 36,
-        "killing_blows": 2585,
+        "hearths": 37,
+        "killing_blows": 2711,
         "mana_potions": 1,
-        "mobs": 3786,
-        "quests": 387
+        "mobs": 4256,
+        "quests": 400
       },
-      "xp": 42912
+      "xp": 26590
     },
     "eu:satarion-zed": {
       "achievements": {
@@ -54802,7 +54832,7 @@
       },
       "ilvl": null,
       "last_explored": "Mount Hyjal",
-      "last_login": 1797678844000,
+      "last_login": 1797686321000,
       "level": 58,
       "level_at": {
         "50": 1796663720,
@@ -55425,7 +55455,7 @@
         },
         "The Defilers": {
           "name": "Neutral",
-          "raw": 350,
+          "raw": 480,
           "tier": 3
         },
         "Thunder Bluff": {
@@ -55445,23 +55475,23 @@
         },
         "Warsong Outriders": {
           "name": "Neutral",
-          "raw": 290,
+          "raw": 395,
           "tier": 3
         }
       },
       "spec": "Beast Mastery",
       "stats": {
         "critters": 32,
-        "deaths": 153,
-        "drinks": 457,
+        "deaths": 171,
+        "drinks": 459,
         "flights": 370,
-        "food": 388,
+        "food": 390,
         "health_potions": 72,
         "hearths": 46,
-        "honorable_kills": 575,
-        "killing_blows": 9413,
+        "honorable_kills": 688,
+        "killing_blows": 9432,
         "mana_potions": 19,
-        "mobs": 10769,
+        "mobs": 10776,
         "quests": 718
       },
       "xp": 8189
@@ -63502,7 +63532,9 @@
           "surname": "Nazume"
         },
         "lines": [
-          "🛠️ **Kochkunst** auf 150"
+          "🛠️ **Kochkunst** auf 150",
+          "🛠️ **Alchemie** auf 225",
+          "🎖️ [Expert Alchemist](https://www.wowhead.com/forever/de/achievement=62013)"
         ],
         "snap": {
           "class": "Warlock",
@@ -63524,6 +63556,20 @@
         "snap": {
           "class": "Shaman",
           "level": 55
+        }
+      },
+      "eu:christopher-kuhlumbus": {
+        "c": {
+          "name": "Christopher",
+          "region": "eu",
+          "surname": "Kuhlumbus"
+        },
+        "lines": [
+          "🤝 **Wohlwollend** bei Darkspear"
+        ],
+        "snap": {
+          "class": "Shaman",
+          "level": 44
         }
       },
       "eu:efrye-frostheal": {
@@ -63683,11 +63729,13 @@
           "surname": "Stampfhuf"
         },
         "lines": [
-          "⚔️ Erster Kill: **[Lyn der Ignorierte](https://www.wowhead.com/forever/de/search?q=Lyn%20der%20Ignorierte)** (City of Dalaran)"
+          "⚔️ Erster Kill: **[Lyn der Ignorierte](https://www.wowhead.com/forever/de/search?q=Lyn%20der%20Ignorierte)** (City of Dalaran)",
+          "🗝️ **[Gnomeregan](https://www.wowhead.com/forever/de/search?q=Gnomeregan)** zum ersten Mal abgeschlossen",
+          "🗝️ **[Kral von Razorfen](https://www.wowhead.com/forever/de/search?q=Kral%20von%20Razorfen)** zum ersten Mal abgeschlossen"
         ],
         "snap": {
           "class": "Druid",
-          "level": 35
+          "level": 36
         }
       },
       "eu:upsi-gepullt": {
@@ -66941,6 +66989,7 @@
     "Zarmok's Plated Signet": "Zarmoks Plattensignet",
     "Zealot Blade": "Zelotenklinge",
     "Zealot's Robe": "Zelotenrobe",
+    "Zephrali Blade": "Klinge der Zephrali",
     "Zhovur Axe": "Zhovur-Axt",
     "Zircon Band of Spirit": "Zirkonband der Willenskraft",
     "Zircon Band of the Whale": "Zirkonband des Wals",
@@ -69000,7 +69049,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1797684990,
+  "saved_at": 1797686723,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
