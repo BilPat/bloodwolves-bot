@@ -25635,11 +25635,11 @@
       },
       "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6945/174/13081774-avatar.jpg",
       "best_item": {
-        "id": 19323,
+        "id": 19325,
         "ilvl": null,
-        "name": "The Unstoppable Force",
+        "name": "Don Julio's Band",
         "quality": "EPIC",
-        "slot": "Main Hand"
+        "slot": "Ring 1"
       },
       "boss_kills": {
         "1092": {
@@ -25682,6 +25682,11 @@
           "count": 2,
           "instance": "Maraudon"
         },
+        "6144": {
+          "boss": "Shade of Eranikus",
+          "count": 1,
+          "instance": "Sunken Temple"
+        },
         "6145": {
           "boss": "Overlord Wyrmthalak",
           "count": 1,
@@ -25696,6 +25701,11 @@
           "boss": "Shade of the Archmage",
           "count": 1,
           "instance": "City of Dalaran"
+        },
+        "63574": {
+          "boss": "Nanaya",
+          "count": 1,
+          "instance": "Shaper's Terrace"
         },
         "63575": {
           "boss": "Blazeroar",
@@ -25740,6 +25750,10 @@
           "name": "The Unstoppable Force",
           "quality": "EPIC"
         },
+        "19325": {
+          "name": "Don Julio's Band",
+          "quality": "EPIC"
+        },
         "22232": {
           "name": "Marksman's Girdle",
           "quality": "RARE"
@@ -25775,11 +25789,15 @@
         "276739": {
           "name": "Cutthroat Chestguard",
           "quality": "RARE"
+        },
+        "280045": {
+          "name": "Regal Direhorn Drape",
+          "quality": "RARE"
         }
       },
       "ilvl": null,
       "last_explored": "Tirisfal Glades",
-      "last_login": 1797635385000,
+      "last_login": 1797701681000,
       "level": 60,
       "level_at": {
         "52": 1796577188,
@@ -25797,7 +25815,7 @@
         "Cooking": 221,
         "First Aid": 300,
         "Fishing": 202,
-        "Mining": 298
+        "Mining": 299
       },
       "race": "Undead",
       "raids": {},
@@ -26235,7 +26253,7 @@
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 12261,
+          "raw": 12363,
           "tier": 5
         },
         "Durotar Supply and Logistics": {
@@ -26265,7 +26283,7 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 17883,
+          "raw": 18143,
           "tier": 5
         },
         "Powderfuse": {
@@ -26290,17 +26308,17 @@
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 11830,
+          "raw": 11932,
           "tier": 5
         },
         "Timbermaw Hold": {
-          "name": "Hostile",
-          "raw": -3060,
-          "tier": 1
+          "name": "Unfriendly",
+          "raw": -2679,
+          "tier": 2
         },
         "Undercity": {
           "name": "Revered",
-          "raw": 26436,
+          "raw": 26688,
           "tier": 6
         },
         "Warsong Outriders": {
@@ -26311,18 +26329,18 @@
       },
       "spec": "Retribution",
       "stats": {
-        "critters": 81,
-        "deaths": 190,
-        "drinks": 265,
-        "flights": 239,
+        "critters": 88,
+        "deaths": 197,
+        "drinks": 282,
+        "flights": 249,
         "food": 170,
         "health_potions": 81,
-        "hearths": 57,
-        "honorable_kills": 1205,
-        "killing_blows": 7253,
-        "mana_potions": 41,
-        "mobs": 13174,
-        "quests": 822
+        "hearths": 59,
+        "honorable_kills": 1209,
+        "killing_blows": 7318,
+        "mana_potions": 43,
+        "mobs": 13491,
+        "quests": 829
       },
       "xp": 0
     },
@@ -63734,7 +63752,10 @@
         },
         "lines": [
           "🗝️ **[Untere Schwarzfelsspitze](https://www.wowhead.com/forever/de/search?q=Untere%20Schwarzfelsspitze)** zum ersten Mal abgeschlossen",
-          "🎖️ [Master Paladin](https://www.wowhead.com/forever/de/achievement=61999)"
+          "🎖️ [Master Paladin](https://www.wowhead.com/forever/de/achievement=61999)",
+          "⚔️ Erster Kill: **[Nanaya](https://www.wowhead.com/forever/de/search?q=Nanaya)** (Shaper's Terrace)",
+          "🗝️ **[Versunkener Tempel](https://www.wowhead.com/forever/de/search?q=Versunkener%20Tempel)** zum ersten Mal abgeschlossen",
+          "🟣 Neu angelegt: **[Don Julios Band](https://www.wowhead.com/forever/de/item=19325)** (Ring 1)"
         ],
         "snap": {
           "class": "Paladin",
@@ -66153,6 +66174,7 @@
     "Reflection": "Reflexion",
     "Refractory Scaleguards": "Lichtbrechende Schuppengamaschen",
     "Regal Cloak of the Prophet": "Königlicher Umhang des Propheten",
+    "Regal Direhorn Drape": "Königliches Terrorhorntuch",
     "Regal Gloves of the Prophet": "Königliche Handschuhe des Propheten",
     "Regal Leggings of the Elder": "Königliche Gamaschen des Ältesten",
     "Regal Star of the Physician": "Königlicher Stern des Heilers",
@@ -69207,7 +69229,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1797701117,
+  "saved_at": 1797702090,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
