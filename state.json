@@ -17699,6 +17699,11 @@
           "count": 2,
           "instance": "Wailing Caverns"
         },
+        "63570": {
+          "boss": "Edwin VanCleef",
+          "count": 2,
+          "instance": "Deadmines"
+        },
         "63571": {
           "boss": "Rath'mael",
           "count": 5,
@@ -17737,6 +17742,10 @@
           "name": "Death Bindings",
           "quality": "RARE"
         },
+        "3230": {
+          "name": "Black Wolf Bracers",
+          "quality": "RARE"
+        },
         "6321": {
           "name": "Silverlaine's Family Seal",
           "quality": "RARE"
@@ -17748,22 +17757,23 @@
       },
       "ilvl": null,
       "last_explored": "Moonglade",
-      "last_login": 1797605673000,
-      "level": 22,
+      "last_login": 1797638799000,
+      "level": 23,
       "level_at": {
         "12": 1797218738,
         "15": 1797290220,
         "18": 1797374638,
         "19": 1797431277,
         "21": 1797549165,
-        "22": 1797605783
+        "22": 1797605783,
+        "23": 1797640227
       },
       "professions": {
         "Blacksmithing": 80,
         "Cooking": 150,
-        "First Aid": 95,
+        "First Aid": 117,
         "Fishing": 4,
-        "Mining": 82
+        "Mining": 94
       },
       "race": "Undead",
       "raids": {},
@@ -18033,41 +18043,71 @@
           "raw": 1050,
           "tier": 3
         },
+        "Booty Bay": {
+          "name": "Neutral",
+          "raw": 550,
+          "tier": 3
+        },
         "Darkspear Trolls": {
           "name": "Neutral",
-          "raw": 2342,
+          "raw": 2405,
+          "tier": 3
+        },
+        "Durotar Supply and Logistics": {
+          "name": "Neutral",
+          "raw": 0,
+          "tier": 3
+        },
+        "Everlook": {
+          "name": "Neutral",
+          "raw": 550,
+          "tier": 3
+        },
+        "Gadgetzan": {
+          "name": "Neutral",
+          "raw": 550,
           "tier": 3
         },
         "Orgrimmar": {
           "name": "Neutral",
-          "raw": 2342,
+          "raw": 2405,
+          "tier": 3
+        },
+        "Powderfuse": {
+          "name": "Neutral",
+          "raw": 550,
+          "tier": 3
+        },
+        "Ratchet": {
+          "name": "Neutral",
+          "raw": 600,
           "tier": 3
         },
         "Thunder Bluff": {
           "name": "Neutral",
-          "raw": 1030,
+          "raw": 1167,
           "tier": 3
         },
         "Undercity": {
           "name": "Honored",
-          "raw": 10192,
+          "raw": 10367,
           "tier": 5
         }
       },
       "spec": "Fury",
       "stats": {
-        "critters": 27,
+        "critters": 31,
         "deaths": 1,
-        "flights": 4,
-        "food": 8,
-        "health_potions": 8,
-        "hearths": 6,
+        "flights": 7,
+        "food": 14,
+        "health_potions": 9,
+        "hearths": 8,
         "honorable_kills": 1,
-        "killing_blows": 794,
-        "mobs": 2094,
-        "quests": 95
+        "killing_blows": 884,
+        "mobs": 2506,
+        "quests": 103
       },
-      "xp": 4344
+      "xp": 14783
     },
     "eu:finn-graufuss": {
       "achievements": {
@@ -31510,8 +31550,8 @@
       },
       "ilvl": 28,
       "last_explored": "The Barrens",
-      "last_login": 1797504122000,
-      "level": 43,
+      "last_login": 1797639250000,
+      "level": 44,
       "level_at": {
         "27": 1794866470,
         "28": 1795022064,
@@ -31529,7 +31569,8 @@
         "40": 1796258907,
         "41": 1796411594,
         "42": 1796854718,
-        "43": 1797462741
+        "43": 1797462741,
+        "44": 1797640227
       },
       "professions": {
         "Cooking": 27,
@@ -31594,6 +31635,10 @@
           {
             "id": 4291,
             "name": "Runed Copper Rod"
+          },
+          {
+            "id": 7416,
+            "name": "Enchant Shield - Lesser Protection"
           },
           {
             "id": 4301,
@@ -31812,7 +31857,7 @@
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 12426,
+          "raw": 12451,
           "tier": 5
         },
         "Durotar Supply and Logistics": {
@@ -31847,7 +31892,7 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 15953,
+          "raw": 16053,
           "tier": 5
         },
         "Powderfuse": {
@@ -31862,30 +31907,35 @@
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 11152,
+          "raw": 11177,
           "tier": 5
         },
         "Undercity": {
           "name": "Friendly",
-          "raw": 6708,
+          "raw": 6733,
           "tier": 4
+        },
+        "Windshapers": {
+          "name": "Neutral",
+          "raw": 0,
+          "tier": 3
         }
       },
       "spec": "Arcane",
       "stats": {
         "critters": 37,
         "deaths": 28,
-        "drinks": 1286,
-        "flights": 99,
-        "food": 635,
+        "drinks": 1288,
+        "flights": 101,
+        "food": 637,
         "health_potions": 14,
-        "hearths": 52,
-        "killing_blows": 3443,
+        "hearths": 53,
+        "killing_blows": 3468,
         "mana_potions": 11,
-        "mobs": 6464,
-        "quests": 388
+        "mobs": 6489,
+        "quests": 390
       },
-      "xp": 100337
+      "xp": 5859
     },
     "eu:klebrige-finger": {
       "achievements": {
@@ -65032,6 +65082,7 @@
     "Mogra's Friendship Bracelet": "Mogras Freundschaftsband",
     "Mograine's Might": "Mograines Macht",
     "Monkey Ring": "Affenring",
+    "Monstrous Cleaver": "Monströses Spaltbeil",
     "Moon and Stars": "Mond und Sterne",
     "Moonglow": "Mondschein",
     "Moonkin Form": "Moonkingestalt",
@@ -65323,6 +65374,7 @@
     "Ragefire Wand": "Zauberstab des Wutfeuers",
     "Ragged Leather Belt": "Struppiger Ledergürtel",
     "Ragged Leather Boots": "Struppige Lederstiefel",
+    "Ragged Leather Bracers": "Struppige Lederarmschienen",
     "Ragged Leather Vest": "Struppige Lederweste",
     "Raging Berserker's Helm": "Helm des tobenden Berserkers",
     "Raider's Chestpiece of the Gorilla": "Räuber-Brustharnisch des Gorillas",
@@ -65337,7 +65389,7 @@
     "Raincaster Drape": "Regenzauberertuch",
     "Rainstrider Leggings": "Regenschreitergamaschen",
     "Rambling Boots": "Stromer-Stiefel",
-    "Ranged": "Distanz",
+    "Ranged": "Distanzwaffe",
     "Ranged Weapon Specialization": "Distanzwaffen-Spezialisierung",
     "Ranger Cloak of the Beast": "Waldläuferumhang der Bestie",
     "Ranger Wristguards of the Sorcerer": "Waldläuferhandgelenksschutz des Zauberers",
@@ -68408,7 +68460,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1797638138,
+  "saved_at": 1797640228,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
