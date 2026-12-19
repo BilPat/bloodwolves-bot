@@ -1253,6 +1253,7 @@
     "eu:anna-graufuss": {
       "achievements": {
         "61502": "Novice Druid",
+        "61989": "Novice Hunter",
         "62000": "Novice Priest",
         "62006": "Novice Shaman",
         "62012": "Journeyman Alchemist",
@@ -1295,7 +1296,7 @@
       },
       "ilvl": 20,
       "last_explored": "Moonglade",
-      "last_login": 1797455319000,
+      "last_login": 1797643544000,
       "level": 31,
       "level_at": {
         "24": 1795289063,
@@ -1319,28 +1320,8 @@
       "recipes": {
         "Cooking": [
           {
-            "id": 8616,
-            "name": "Crispy Bat Wing"
-          },
-          {
-            "id": 1535,
-            "name": "Charred Wolf Meat"
-          },
-          {
-            "id": 1536,
-            "name": "Spiced Wolf Meat"
-          },
-          {
-            "id": 1537,
-            "name": "Roasted Boar Meat"
-          },
-          {
             "id": 11977,
             "name": "Gingerbread Cookie"
-          },
-          {
-            "id": 4353,
-            "name": "Brilliant Smallfish"
           },
           {
             "id": 4354,
@@ -1355,196 +1336,216 @@
             "name": "Basic Campfire"
           },
           {
+            "id": 1536,
+            "name": "Spiced Wolf Meat"
+          },
+          {
+            "id": 4353,
+            "name": "Brilliant Smallfish"
+          },
+          {
+            "id": 8616,
+            "name": "Crispy Bat Wing"
+          },
+          {
+            "id": 1535,
+            "name": "Charred Wolf Meat"
+          },
+          {
             "id": 54504,
             "name": "Tasty Raptor Bites"
+          },
+          {
+            "id": 1537,
+            "name": "Roasted Boar Meat"
           }
         ],
         "Enchanting": [
           {
-            "id": 4402,
-            "name": "Enchant Boots - Minor Stamina"
-          },
-          {
-            "id": 4404,
-            "name": "Enchant Boots - Minor Agility"
-          },
-          {
-            "id": 7422,
-            "name": "Enchant Shield - Lesser Spirit"
-          },
-          {
-            "id": 7425,
-            "name": "Enchant Bracer - Lesser Stamina"
-          },
-          {
-            "id": 7437,
-            "name": "Enchant 2H Weapon - Lesser Impact"
-          },
-          {
-            "id": 7457,
-            "name": "Enchant Chest - Lesser Absorption"
-          },
-          {
-            "id": 7496,
-            "name": "Enchant Chest - Intellect"
-          },
-          {
             "id": 7500,
             "name": "Enchant Bracer - Lesser Intellect"
-          },
-          {
-            "id": 7501,
-            "name": "Enchant Chest - Minor Stats"
-          },
-          {
-            "id": 7502,
-            "name": "Runed Golden Rod"
-          },
-          {
-            "id": 7503,
-            "name": "Enchant Shield - Lesser Stamina"
-          },
-          {
-            "id": 7504,
-            "name": "Enchant Cloak - Defense"
-          },
-          {
-            "id": 7505,
-            "name": "Enchant Boots - Lesser Agility"
-          },
-          {
-            "id": 7506,
-            "name": "Enchant Chest - Greater Stamina"
-          },
-          {
-            "id": 7507,
-            "name": "Enchant Bracer - Spirit"
-          },
-          {
-            "id": 7508,
-            "name": "Enchant Boots - Lesser Stamina"
-          },
-          {
-            "id": 7510,
-            "name": "Enchant Bracer - Stamina"
-          },
-          {
-            "id": 7426,
-            "name": "Enchant Weapon - Lesser Striking"
-          },
-          {
-            "id": 7999,
-            "name": "Lesser Magic Wand"
-          },
-          {
-            "id": 8000,
-            "name": "Greater Magic Wand"
-          },
-          {
-            "id": 8001,
-            "name": "Lesser Mystic Wand"
-          },
-          {
-            "id": 13137,
-            "name": "Minor Wizard Oil"
-          },
-          {
-            "id": 13138,
-            "name": "Minor Mana Oil"
-          },
-          {
-            "id": 4352,
-            "name": "Enchant Chest - Lesser Stamina"
-          },
-          {
-            "id": 4362,
-            "name": "Enchant Cloak - Minor Protection"
-          },
-          {
-            "id": 4364,
-            "name": "Enchant Bracer - Minor Agility"
           },
           {
             "id": 4367,
             "name": "Enchant Weapon - Minor Striking"
           },
           {
-            "id": 4368,
-            "name": "Enchant 2H Weapon - Minor Impact"
+            "id": 52649,
+            "name": "Enchanted Lute"
           },
           {
-            "id": 4370,
-            "name": "Runed Silver Rod"
+            "id": 7505,
+            "name": "Enchant Boots - Lesser Agility"
           },
           {
-            "id": 4399,
-            "name": "Enchant Chest - Stamina"
+            "id": 13138,
+            "name": "Minor Mana Oil"
+          },
+          {
+            "id": 7422,
+            "name": "Enchant Shield - Lesser Spirit"
+          },
+          {
+            "id": 7999,
+            "name": "Lesser Magic Wand"
+          },
+          {
+            "id": 4362,
+            "name": "Enchant Cloak - Minor Protection"
+          },
+          {
+            "id": 7503,
+            "name": "Enchant Shield - Lesser Stamina"
+          },
+          {
+            "id": 7510,
+            "name": "Enchant Bracer - Stamina"
           },
           {
             "id": 4401,
             "name": "Enchant Cloak - Lesser Fire Resistance"
           },
           {
-            "id": 7316,
-            "name": "Disenchant"
+            "id": 4399,
+            "name": "Enchant Chest - Stamina"
           },
           {
-            "id": 7356,
-            "name": "Enchant Shield - Minor Stamina"
-          },
-          {
-            "id": 7377,
-            "name": "Enchant Cloak - Lesser Protection"
-          },
-          {
-            "id": 4289,
-            "name": "Enchant Bracer - Inferior Stamina"
+            "id": 13137,
+            "name": "Minor Wizard Oil"
           },
           {
             "id": 4290,
             "name": "Enchant Chest - Inferior Stamina"
           },
           {
-            "id": 4291,
-            "name": "Runed Copper Rod"
+            "id": 4368,
+            "name": "Enchant 2H Weapon - Minor Impact"
           },
           {
-            "id": 4292,
-            "name": "Enchant Chest - Minor Absorption"
+            "id": 7496,
+            "name": "Enchant Chest - Intellect"
           },
           {
-            "id": 4293,
-            "name": "Enchant Bracer - Minor Deflect"
+            "id": 7507,
+            "name": "Enchant Bracer - Spirit"
           },
           {
-            "id": 4297,
-            "name": "Enchant Chest - Minor Intellect"
+            "id": 4370,
+            "name": "Runed Silver Rod"
+          },
+          {
+            "id": 7425,
+            "name": "Enchant Bracer - Lesser Stamina"
+          },
+          {
+            "id": 4289,
+            "name": "Enchant Bracer - Inferior Stamina"
+          },
+          {
+            "id": 7508,
+            "name": "Enchant Boots - Lesser Stamina"
+          },
+          {
+            "id": 4404,
+            "name": "Enchant Boots - Minor Agility"
+          },
+          {
+            "id": 7377,
+            "name": "Enchant Cloak - Lesser Protection"
+          },
+          {
+            "id": 7457,
+            "name": "Enchant Chest - Lesser Absorption"
           },
           {
             "id": 4300,
             "name": "Enchant Cloak - Minor Resistance"
           },
           {
-            "id": 4301,
-            "name": "Enchant Bracer - Minor Stamina"
-          },
-          {
-            "id": 52649,
-            "name": "Enchanted Lute"
-          },
-          {
             "id": 54213,
             "name": "Dust to Motes"
           },
           {
+            "id": 7501,
+            "name": "Enchant Chest - Minor Stats"
+          },
+          {
+            "id": 4292,
+            "name": "Enchant Chest - Minor Absorption"
+          },
+          {
             "id": 54214,
             "name": "Novice's Practice Wand"
+          },
+          {
+            "id": 4364,
+            "name": "Enchant Bracer - Minor Agility"
+          },
+          {
+            "id": 4291,
+            "name": "Runed Copper Rod"
+          },
+          {
+            "id": 4301,
+            "name": "Enchant Bracer - Minor Stamina"
+          },
+          {
+            "id": 4402,
+            "name": "Enchant Boots - Minor Stamina"
+          },
+          {
+            "id": 4352,
+            "name": "Enchant Chest - Lesser Stamina"
+          },
+          {
+            "id": 4297,
+            "name": "Enchant Chest - Minor Intellect"
+          },
+          {
+            "id": 7437,
+            "name": "Enchant 2H Weapon - Lesser Impact"
+          },
+          {
+            "id": 7356,
+            "name": "Enchant Shield - Minor Stamina"
+          },
+          {
+            "id": 8000,
+            "name": "Greater Magic Wand"
+          },
+          {
+            "id": 7504,
+            "name": "Enchant Cloak - Defense"
+          },
+          {
+            "id": 7502,
+            "name": "Runed Golden Rod"
+          },
+          {
+            "id": 8001,
+            "name": "Lesser Mystic Wand"
+          },
+          {
+            "id": 7316,
+            "name": "Disenchant"
+          },
+          {
+            "id": 7506,
+            "name": "Enchant Chest - Greater Stamina"
+          },
+          {
+            "id": 7426,
+            "name": "Enchant Weapon - Lesser Striking"
+          },
+          {
+            "id": 4293,
+            "name": "Enchant Bracer - Minor Deflect"
           }
         ],
         "First Aid": [
           {
-            "id": 1838,
-            "name": "Linen Bandage"
+            "id": 54192,
+            "name": "Lesser Healing Potion"
           },
           {
             "id": 1839,
@@ -1555,12 +1556,12 @@
             "name": "First Aid Kit"
           },
           {
-            "id": 54191,
-            "name": "Minor Healing Potion"
+            "id": 1838,
+            "name": "Linen Bandage"
           },
           {
-            "id": 54192,
-            "name": "Lesser Healing Potion"
+            "id": 54191,
+            "name": "Minor Healing Potion"
           }
         ],
         "Fishing": [
@@ -1571,236 +1572,80 @@
         ],
         "Tailoring": [
           {
-            "id": 6577,
-            "name": "Simple Linen Boots"
-          },
-          {
-            "id": 6578,
-            "name": "Simple Kilt"
-          },
-          {
-            "id": 55423,
-            "name": "Novice Arcanist's Sash"
-          },
-          {
-            "id": 6576,
-            "name": "Simple Linen Pants"
+            "id": 2366,
+            "name": "Blue Linen Shirt"
           },
           {
             "id": 2401,
             "name": "Stylish Red Shirt"
           },
           {
-            "id": 2408,
-            "name": "Brown Linen Pants"
-          },
-          {
-            "id": 2409,
-            "name": "Brown Linen Shirt"
-          },
-          {
-            "id": 4848,
-            "name": "Linen Belt"
-          },
-          {
-            "id": 4849,
-            "name": "Azure Silk Pants"
-          },
-          {
-            "id": 4850,
-            "name": "Azure Silk Hood"
-          },
-          {
             "id": 4851,
             "name": "Silk Headband"
-          },
-          {
-            "id": 2359,
-            "name": "Bolt of Linen Cloth"
-          },
-          {
-            "id": 2360,
-            "name": "Linen Cloak"
-          },
-          {
-            "id": 2361,
-            "name": "Brown Linen Vest"
-          },
-          {
-            "id": 2363,
-            "name": "Linen Boots"
-          },
-          {
-            "id": 2364,
-            "name": "Red Linen Shirt"
-          },
-          {
-            "id": 2365,
-            "name": "White Linen Shirt"
-          },
-          {
-            "id": 2366,
-            "name": "Blue Linen Shirt"
-          },
-          {
-            "id": 2367,
-            "name": "Reinforced Linen Cape"
-          },
-          {
-            "id": 2368,
-            "name": "Barbaric Linen Vest"
-          },
-          {
-            "id": 2369,
-            "name": "Green Linen Shirt"
-          },
-          {
-            "id": 2370,
-            "name": "Bolt of Woolen Cloth"
-          },
-          {
-            "id": 2371,
-            "name": "Woolen Cape"
-          },
-          {
-            "id": 2372,
-            "name": "Green Woolen Vest"
-          },
-          {
-            "id": 2373,
-            "name": "Woolen Boots"
-          },
-          {
-            "id": 2374,
-            "name": "Gray Woolen Robe"
-          },
-          {
-            "id": 2375,
-            "name": "Gray Woolen Shirt"
-          },
-          {
-            "id": 2376,
-            "name": "Bolt of Silk Cloth"
-          },
-          {
-            "id": 2378,
-            "name": "Heavy Linen Gloves"
-          },
-          {
-            "id": 2379,
-            "name": "Green Linen Bracers"
-          },
-          {
-            "id": 2380,
-            "name": "Handstitched Linen Britches"
-          },
-          {
-            "id": 2381,
-            "name": "Heavy Woolen Gloves"
-          },
-          {
-            "id": 2383,
-            "name": "Soft-soled Linen Boots"
-          },
-          {
-            "id": 2384,
-            "name": "Red Woolen Boots"
-          },
-          {
-            "id": 2385,
-            "name": "Double-stitched Woolen Shoulders"
-          },
-          {
-            "id": 2386,
-            "name": "Reinforced Woolen Shoulders"
-          },
-          {
-            "id": 2387,
-            "name": "Heavy Woolen Pants"
           },
           {
             "id": 2388,
             "name": "Phoenix Pants"
           },
           {
-            "id": 2389,
-            "name": "Gloves of Meditation"
+            "id": 4715,
+            "name": "White Swashbuckler's Shirt"
           },
           {
-            "id": 2391,
-            "name": "Spidersilk Boots"
+            "id": 2373,
+            "name": "Woolen Boots"
           },
           {
-            "id": 2395,
-            "name": "Azure Silk Vest"
+            "id": 2367,
+            "name": "Reinforced Linen Cape"
+          },
+          {
+            "id": 2376,
+            "name": "Bolt of Silk Cloth"
           },
           {
             "id": 3973,
             "name": "Pearl-clasped Cloak"
           },
           {
-            "id": 4000,
-            "name": "Green Woolen Bag"
-          },
-          {
-            "id": 4001,
-            "name": "Linen Bag"
-          },
-          {
-            "id": 4002,
-            "name": "Woolen Bag"
-          },
-          {
-            "id": 4003,
-            "name": "Small Silk Pack"
-          },
-          {
-            "id": 4020,
-            "name": "Red Woolen Bag"
-          },
-          {
-            "id": 4021,
-            "name": "Lesser Wizard's Robe"
-          },
-          {
-            "id": 4715,
-            "name": "White Swashbuckler's Shirt"
-          },
-          {
-            "id": 4708,
-            "name": "Simple Dress"
-          },
-          {
-            "id": 4709,
-            "name": "White Woolen Dress"
-          },
-          {
-            "id": 4302,
-            "name": "Brown Linen Robe"
-          },
-          {
-            "id": 4303,
-            "name": "White Linen Robe"
-          },
-          {
-            "id": 4304,
-            "name": "Blue Linen Vest"
-          },
-          {
-            "id": 4306,
-            "name": "Blue Linen Robe"
-          },
-          {
-            "id": 4308,
-            "name": "Blue Overalls"
-          },
-          {
-            "id": 4311,
-            "name": "Greater Adept's Robe"
-          },
-          {
             "id": 52648,
             "name": "Faction Banner"
+          },
+          {
+            "id": 4848,
+            "name": "Linen Belt"
+          },
+          {
+            "id": 2383,
+            "name": "Soft-soled Linen Boots"
+          },
+          {
+            "id": 2374,
+            "name": "Gray Woolen Robe"
+          },
+          {
+            "id": 4849,
+            "name": "Azure Silk Pants"
+          },
+          {
+            "id": 6576,
+            "name": "Simple Linen Pants"
+          },
+          {
+            "id": 2391,
+            "name": "Spidersilk Boots"
+          },
+          {
+            "id": 2380,
+            "name": "Handstitched Linen Britches"
+          },
+          {
+            "id": 2365,
+            "name": "White Linen Shirt"
+          },
+          {
+            "id": 2387,
+            "name": "Heavy Woolen Pants"
           },
           {
             "id": 55424,
@@ -1811,12 +1656,168 @@
             "name": "Filigreed Shining Gown"
           },
           {
-            "id": 55366,
-            "name": "Linen Reagent Bag"
+            "id": 4001,
+            "name": "Linen Bag"
+          },
+          {
+            "id": 2369,
+            "name": "Green Linen Shirt"
+          },
+          {
+            "id": 4303,
+            "name": "White Linen Robe"
+          },
+          {
+            "id": 2408,
+            "name": "Brown Linen Pants"
+          },
+          {
+            "id": 2381,
+            "name": "Heavy Woolen Gloves"
+          },
+          {
+            "id": 2364,
+            "name": "Red Linen Shirt"
+          },
+          {
+            "id": 6577,
+            "name": "Simple Linen Boots"
+          },
+          {
+            "id": 4000,
+            "name": "Green Woolen Bag"
+          },
+          {
+            "id": 2379,
+            "name": "Green Linen Bracers"
+          },
+          {
+            "id": 4020,
+            "name": "Red Woolen Bag"
+          },
+          {
+            "id": 2378,
+            "name": "Heavy Linen Gloves"
+          },
+          {
+            "id": 4308,
+            "name": "Blue Overalls"
+          },
+          {
+            "id": 2395,
+            "name": "Azure Silk Vest"
+          },
+          {
+            "id": 4708,
+            "name": "Simple Dress"
+          },
+          {
+            "id": 4003,
+            "name": "Small Silk Pack"
+          },
+          {
+            "id": 55423,
+            "name": "Novice Arcanist's Sash"
+          },
+          {
+            "id": 2368,
+            "name": "Barbaric Linen Vest"
+          },
+          {
+            "id": 4302,
+            "name": "Brown Linen Robe"
+          },
+          {
+            "id": 4304,
+            "name": "Blue Linen Vest"
           },
           {
             "id": 55367,
             "name": "Woolen Reagent Bag"
+          },
+          {
+            "id": 2371,
+            "name": "Woolen Cape"
+          },
+          {
+            "id": 2360,
+            "name": "Linen Cloak"
+          },
+          {
+            "id": 2386,
+            "name": "Reinforced Woolen Shoulders"
+          },
+          {
+            "id": 2389,
+            "name": "Gloves of Meditation"
+          },
+          {
+            "id": 4002,
+            "name": "Woolen Bag"
+          },
+          {
+            "id": 2384,
+            "name": "Red Woolen Boots"
+          },
+          {
+            "id": 2409,
+            "name": "Brown Linen Shirt"
+          },
+          {
+            "id": 4021,
+            "name": "Lesser Wizard's Robe"
+          },
+          {
+            "id": 4709,
+            "name": "White Woolen Dress"
+          },
+          {
+            "id": 6578,
+            "name": "Simple Kilt"
+          },
+          {
+            "id": 4311,
+            "name": "Greater Adept's Robe"
+          },
+          {
+            "id": 2372,
+            "name": "Green Woolen Vest"
+          },
+          {
+            "id": 4306,
+            "name": "Blue Linen Robe"
+          },
+          {
+            "id": 2363,
+            "name": "Linen Boots"
+          },
+          {
+            "id": 4850,
+            "name": "Azure Silk Hood"
+          },
+          {
+            "id": 2370,
+            "name": "Bolt of Woolen Cloth"
+          },
+          {
+            "id": 2385,
+            "name": "Double-stitched Woolen Shoulders"
+          },
+          {
+            "id": 2359,
+            "name": "Bolt of Linen Cloth"
+          },
+          {
+            "id": 2361,
+            "name": "Brown Linen Vest"
+          },
+          {
+            "id": 2375,
+            "name": "Gray Woolen Shirt"
+          },
+          {
+            "id": 55366,
+            "name": "Linen Reagent Bag"
           }
         ]
       },
@@ -14450,7 +14451,7 @@
         },
         "1093": {
           "boss": "Scarlet Commander Mograine",
-          "count": 1,
+          "count": 2,
           "instance": "Scarlet Monastery"
         },
         "15028": {
@@ -14480,7 +14481,7 @@
         },
         "6786": {
           "boss": "High Inquisitor Whitemane",
-          "count": 1,
+          "count": 2,
           "instance": "Scarlet Monastery"
         }
       },
@@ -14567,11 +14568,15 @@
         "7720": {
           "name": "Whitemane's Chapeau",
           "quality": "RARE"
+        },
+        "7721": {
+          "name": "Hand of Righteousness",
+          "quality": "RARE"
         }
       },
       "ilvl": 25,
       "last_explored": "Blasted Lands",
-      "last_login": 1797625245000,
+      "last_login": 1797644147000,
       "level": 43,
       "level_at": {
         "22": 1794866470,
@@ -15030,6 +15035,10 @@
             "name": "Green Silk Armor"
           },
           {
+            "id": 55472,
+            "name": "Filigreed Pearly Circlet"
+          },
+          {
             "id": 4714,
             "name": "Red Swashbuckler's Shirt"
           },
@@ -15192,6 +15201,10 @@
           {
             "id": 57042,
             "name": "Loom"
+          },
+          {
+            "id": 4875,
+            "name": "Earthen Silk Belt"
           },
           {
             "id": 6598,
@@ -15641,19 +15654,19 @@
       },
       "spec": "Holy",
       "stats": {
-        "critters": 53,
-        "deaths": 230,
-        "drinks": 381,
-        "flights": 276,
-        "food": 429,
+        "critters": 57,
+        "deaths": 250,
+        "drinks": 399,
+        "flights": 279,
+        "food": 442,
         "health_potions": 16,
-        "hearths": 172,
-        "killing_blows": 2672,
-        "mana_potions": 93,
-        "mobs": 6244,
+        "hearths": 175,
+        "killing_blows": 2699,
+        "mana_potions": 97,
+        "mobs": 6372,
         "quests": 436
       },
-      "xp": 9406
+      "xp": 32250
     },
     "eu:efrye-frostmage": {
       "achievements": {
@@ -63078,6 +63091,21 @@
           "level": 56
         }
       },
+      "eu:anna-graufuss": {
+        "c": {
+          "name": "Anna",
+          "rank_name": "Gildenmitglied",
+          "region": "eu",
+          "surname": "Graufuss"
+        },
+        "lines": [
+          "🎖️ [Novice Hunter](https://www.wowhead.com/forever/de/achievement=61989)"
+        ],
+        "snap": {
+          "class": "Priest",
+          "level": 31
+        }
+      },
       "eu:aya-nazume": {
         "c": {
           "name": "Aya",
@@ -68481,7 +68509,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1797643644,
+  "saved_at": 1797644610,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
