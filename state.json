@@ -18504,19 +18504,20 @@
       "gear": {},
       "ilvl": 4,
       "last_explored": "Moonglade",
-      "last_login": 1797677732000,
-      "level": 14,
+      "last_login": 1797706935000,
+      "level": 16,
       "level_at": {
         "12": 1795289063,
         "13": 1795314038,
-        "14": 1795366451
+        "14": 1795366451,
+        "16": 1797708311
       },
       "professions": {
-        "Alchemy": 56,
+        "Alchemy": 76,
         "Cooking": 97,
-        "First Aid": 45,
+        "First Aid": 105,
         "Fishing": 106,
-        "Herbalism": 61
+        "Herbalism": 74
       },
       "race": "Undead",
       "raids": {},
@@ -18537,6 +18538,10 @@
           {
             "id": 4178,
             "name": "Elixir of Minor Defense"
+          },
+          {
+            "id": 2907,
+            "name": "Minor Discolored Healing Potion"
           },
           {
             "id": 1378,
@@ -18623,6 +18628,22 @@
         ],
         "First Aid": [
           {
+            "id": 54192,
+            "name": "Lesser Healing Potion"
+          },
+          {
+            "id": 1839,
+            "name": "Heavy Linen Bandage"
+          },
+          {
+            "id": 4417,
+            "name": "Anti-Venom"
+          },
+          {
+            "id": 1840,
+            "name": "Wool Bandage"
+          },
+          {
             "id": 52641,
             "name": "First Aid Kit"
           },
@@ -18633,6 +18654,10 @@
           {
             "id": 54191,
             "name": "Minor Healing Potion"
+          },
+          {
+            "id": 55747,
+            "name": "Simple Poultice"
           }
         ],
         "Fishing": [
@@ -18664,22 +18689,22 @@
         },
         "Darkspear Trolls": {
           "name": "Neutral",
-          "raw": 2148,
+          "raw": 2403,
           "tier": 3
         },
         "Orgrimmar": {
           "name": "Neutral",
-          "raw": 2148,
+          "raw": 2403,
           "tier": 3
         },
         "Thunder Bluff": {
           "name": "Neutral",
-          "raw": 648,
+          "raw": 903,
           "tier": 3
         },
         "Undercity": {
           "name": "Honored",
-          "raw": 9530,
+          "raw": 10550,
           "tier": 5
         }
       },
@@ -18690,12 +18715,12 @@
         "flights": 3,
         "food": 2,
         "health_potions": 2,
-        "hearths": 3,
-        "killing_blows": 456,
-        "mobs": 521,
-        "quests": 83
+        "hearths": 4,
+        "killing_blows": 516,
+        "mobs": 581,
+        "quests": 99
       },
-      "xp": 12498
+      "xp": 4306
     },
     "eu:finneck-bonewarden": {
       "achievements": {
@@ -21058,6 +21083,7 @@
     "eu:freya-graufuss": {
       "achievements": {
         "61502": "Novice Druid",
+        "61989": "Novice Hunter",
         "62000": "Novice Priest",
         "62006": "Novice Shaman",
         "62012": "Journeyman Alchemist",
@@ -21092,7 +21118,7 @@
       },
       "ilvl": 19,
       "last_explored": "Moonglade",
-      "last_login": 1797467111000,
+      "last_login": 1797707140000,
       "level": 30,
       "level_at": {
         "26": 1794866470,
@@ -21112,26 +21138,26 @@
       "recipes": {
         "Cooking": [
           {
-            "id": 1535,
-            "name": "Charred Wolf Meat"
-          },
-          {
-            "id": 1537,
-            "name": "Roasted Boar Meat"
-          },
-          {
             "id": 4786,
             "name": "Herb Baked Egg"
           },
           {
             "id": 52640,
             "name": "Basic Campfire"
+          },
+          {
+            "id": 1535,
+            "name": "Charred Wolf Meat"
+          },
+          {
+            "id": 1537,
+            "name": "Roasted Boar Meat"
           }
         ],
         "First Aid": [
           {
-            "id": 1838,
-            "name": "Linen Bandage"
+            "id": 54192,
+            "name": "Lesser Healing Potion"
           },
           {
             "id": 1839,
@@ -21142,70 +21168,70 @@
             "name": "First Aid Kit"
           },
           {
-            "id": 54191,
-            "name": "Minor Healing Potion"
+            "id": 1838,
+            "name": "Linen Bandage"
           },
           {
-            "id": 54192,
-            "name": "Lesser Healing Potion"
+            "id": 54191,
+            "name": "Minor Healing Potion"
           }
         ],
         "Leatherworking": [
           {
-            "id": 4419,
-            "name": "Deviate Scale Belt"
+            "id": 5048,
+            "name": "Heavy Leather Ammo Pouch"
           },
           {
-            "id": 1353,
-            "name": "Handstitched Leather Boots"
+            "id": 55185,
+            "name": "Mystic Medium Armor Kit"
           },
           {
-            "id": 1355,
-            "name": "Handstitched Leather Pants"
+            "id": 4987,
+            "name": "Handstitched Leather Cloak"
           },
           {
-            "id": 1356,
-            "name": "Light Armor Kit"
+            "id": 4996,
+            "name": "Nimble Leather Gloves"
           },
           {
-            "id": 1360,
-            "name": "Fine Leather Cloak"
+            "id": 5047,
+            "name": "Heavy Quiver"
           },
           {
-            "id": 1362,
-            "name": "Embossed Leather Vest"
+            "id": 55207,
+            "name": "Black Whelp Slippers"
           },
           {
-            "id": 1363,
-            "name": "Embossed Leather Boots"
-          },
-          {
-            "id": 1364,
-            "name": "Embossed Leather Cloak"
-          },
-          {
-            "id": 1367,
-            "name": "Medium Armor Kit"
-          },
-          {
-            "id": 1368,
-            "name": "Toughened Leather Armor"
-          },
-          {
-            "id": 1369,
-            "name": "Gray Leather Boots"
-          },
-          {
-            "id": 1370,
-            "name": "Dark Leather Cloak"
+            "id": 55205,
+            "name": "Murloc Scale Shoes"
           },
           {
             "id": 1708,
             "name": "Light Leather"
           },
           {
-            "id": 2162,
-            "name": "Handstitched Leather Belt"
+            "id": 1368,
+            "name": "Toughened Leather Armor"
+          },
+          {
+            "id": 4989,
+            "name": "Light Leather Quiver"
+          },
+          {
+            "id": 1370,
+            "name": "Dark Leather Cloak"
+          },
+          {
+            "id": 11756,
+            "name": "Medium Leather"
+          },
+          {
+            "id": 5026,
+            "name": "Fletcher's Gloves"
+          },
+          {
+            "id": 52647,
+            "name": "Camp Tent"
           },
           {
             "id": 2164,
@@ -21216,146 +21242,146 @@
             "name": "Embossed Leather Pants"
           },
           {
-            "id": 2168,
-            "name": "Hillman's Cloak"
-          },
-          {
-            "id": 2170,
-            "name": "Fine Leather Tunic"
-          },
-          {
-            "id": 4987,
-            "name": "Handstitched Leather Cloak"
-          },
-          {
-            "id": 4988,
-            "name": "Handstitched Leather Bracers"
-          },
-          {
-            "id": 4989,
-            "name": "Light Leather Quiver"
-          },
-          {
-            "id": 4990,
-            "name": "Small Leather Ammo Pouch"
-          },
-          {
-            "id": 4992,
-            "name": "Light Leather Bracers"
-          },
-          {
-            "id": 4993,
-            "name": "Light Leather Pants"
-          },
-          {
-            "id": 4996,
-            "name": "Nimble Leather Gloves"
-          },
-          {
-            "id": 5026,
-            "name": "Fletcher's Gloves"
-          },
-          {
-            "id": 5028,
-            "name": "Earthen Leather Shoulders"
-          },
-          {
-            "id": 5047,
-            "name": "Heavy Quiver"
-          },
-          {
-            "id": 5048,
-            "name": "Heavy Leather Ammo Pouch"
-          },
-          {
-            "id": 2172,
-            "name": "Fine Leather Belt"
-          },
-          {
-            "id": 2173,
-            "name": "Hillman's Leather Gloves"
-          },
-          {
-            "id": 2175,
-            "name": "Dark Leather Belt"
-          },
-          {
-            "id": 2177,
-            "name": "Hillman's Shoulders"
-          },
-          {
-            "id": 2179,
-            "name": "Toughened Leather Gloves"
-          },
-          {
-            "id": 2195,
-            "name": "Cured Light Hide"
-          },
-          {
-            "id": 2196,
-            "name": "Cured Medium Hide"
-          },
-          {
-            "id": 2197,
-            "name": "Cured Heavy Hide"
-          },
-          {
-            "id": 2199,
-            "name": "Heavy Armor Kit"
-          },
-          {
-            "id": 11756,
-            "name": "Medium Leather"
-          },
-          {
-            "id": 11757,
-            "name": "Heavy Leather"
-          },
-          {
             "id": 4156,
             "name": "Handstitched Leather Vest"
           },
           {
-            "id": 4159,
-            "name": "Dark Leather Pants"
+            "id": 2168,
+            "name": "Hillman's Cloak"
           },
           {
-            "id": 52647,
-            "name": "Camp Tent"
-          },
-          {
-            "id": 55184,
-            "name": "Forceful Medium Armor Kit"
-          },
-          {
-            "id": 55185,
-            "name": "Mystic Medium Armor Kit"
-          },
-          {
-            "id": 55204,
-            "name": "Moonglow Boots"
-          },
-          {
-            "id": 55205,
-            "name": "Murloc Scale Shoes"
+            "id": 1356,
+            "name": "Light Armor Kit"
           },
           {
             "id": 55206,
             "name": "Dark Leather Boots"
           },
           {
-            "id": 55207,
-            "name": "Black Whelp Slippers"
+            "id": 2170,
+            "name": "Fine Leather Tunic"
+          },
+          {
+            "id": 2162,
+            "name": "Handstitched Leather Belt"
+          },
+          {
+            "id": 2173,
+            "name": "Hillman's Leather Gloves"
+          },
+          {
+            "id": 5028,
+            "name": "Earthen Leather Shoulders"
+          },
+          {
+            "id": 1362,
+            "name": "Embossed Leather Vest"
+          },
+          {
+            "id": 2196,
+            "name": "Cured Medium Hide"
+          },
+          {
+            "id": 2179,
+            "name": "Toughened Leather Gloves"
+          },
+          {
+            "id": 11757,
+            "name": "Heavy Leather"
+          },
+          {
+            "id": 4993,
+            "name": "Light Leather Pants"
+          },
+          {
+            "id": 2177,
+            "name": "Hillman's Shoulders"
+          },
+          {
+            "id": 2175,
+            "name": "Dark Leather Belt"
+          },
+          {
+            "id": 1369,
+            "name": "Gray Leather Boots"
+          },
+          {
+            "id": 1363,
+            "name": "Embossed Leather Boots"
+          },
+          {
+            "id": 4988,
+            "name": "Handstitched Leather Bracers"
+          },
+          {
+            "id": 2195,
+            "name": "Cured Light Hide"
+          },
+          {
+            "id": 55204,
+            "name": "Moonglow Boots"
+          },
+          {
+            "id": 2172,
+            "name": "Fine Leather Belt"
+          },
+          {
+            "id": 1367,
+            "name": "Medium Armor Kit"
+          },
+          {
+            "id": 1360,
+            "name": "Fine Leather Cloak"
+          },
+          {
+            "id": 2199,
+            "name": "Heavy Armor Kit"
+          },
+          {
+            "id": 2197,
+            "name": "Cured Heavy Hide"
+          },
+          {
+            "id": 4419,
+            "name": "Deviate Scale Belt"
+          },
+          {
+            "id": 4990,
+            "name": "Small Leather Ammo Pouch"
+          },
+          {
+            "id": 1355,
+            "name": "Handstitched Leather Pants"
+          },
+          {
+            "id": 1353,
+            "name": "Handstitched Leather Boots"
+          },
+          {
+            "id": 4992,
+            "name": "Light Leather Bracers"
+          },
+          {
+            "id": 1364,
+            "name": "Embossed Leather Cloak"
+          },
+          {
+            "id": 4159,
+            "name": "Dark Leather Pants"
+          },
+          {
+            "id": 55184,
+            "name": "Forceful Medium Armor Kit"
           }
         ],
         "Skinning": [
           {
-            "id": 4768,
-            "name": "Skinning"
-          },
-          {
             "id": 52644,
             "name": "Camp Chair"
+          },
+          {
+            "id": 4768,
+            "name": "Skinning"
           }
         ]
       },
@@ -38111,7 +38137,7 @@
       },
       "ilvl": 5,
       "last_explored": "Silverpine Forest",
-      "last_login": 1797691952000,
+      "last_login": 1797708075000,
       "level": 10,
       "level_at": {
         "10": 1795316059
@@ -40108,6 +40134,7 @@
     "eu:mia-graufuss": {
       "achievements": {
         "61502": "Novice Druid",
+        "61989": "Novice Hunter",
         "62000": "Novice Priest",
         "62006": "Novice Shaman",
         "62012": "Journeyman Alchemist",
@@ -40136,7 +40163,7 @@
       },
       "ilvl": 6,
       "last_explored": "Moonglade",
-      "last_login": 1797383111000,
+      "last_login": 1797707193000,
       "level": 22,
       "level_at": {
         "15": 1794866470,
@@ -40158,52 +40185,16 @@
       "recipes": {
         "Cooking": [
           {
-            "id": 13344,
-            "name": "Smoked Sagefish"
-          },
-          {
-            "id": 1535,
-            "name": "Charred Wolf Meat"
-          },
-          {
-            "id": 1536,
-            "name": "Spiced Wolf Meat"
-          },
-          {
-            "id": 1537,
-            "name": "Roasted Boar Meat"
-          },
-          {
-            "id": 1538,
-            "name": "Coyote Steak"
-          },
-          {
-            "id": 1543,
-            "name": "Crab Cake"
+            "id": 4391,
+            "name": "Rainbow Fin Albacore"
           },
           {
             "id": 1545,
             "name": "Dry Pork Ribs"
           },
           {
-            "id": 4353,
-            "name": "Brilliant Smallfish"
-          },
-          {
             "id": 4354,
             "name": "Slitherskin Mackerel"
-          },
-          {
-            "id": 4355,
-            "name": "Longjaw Mud Snapper"
-          },
-          {
-            "id": 4391,
-            "name": "Rainbow Fin Albacore"
-          },
-          {
-            "id": 3964,
-            "name": "Boiled Clams"
           },
           {
             "id": 4786,
@@ -40212,28 +40203,52 @@
           {
             "id": 52640,
             "name": "Basic Campfire"
+          },
+          {
+            "id": 1536,
+            "name": "Spiced Wolf Meat"
+          },
+          {
+            "id": 4353,
+            "name": "Brilliant Smallfish"
+          },
+          {
+            "id": 3964,
+            "name": "Boiled Clams"
+          },
+          {
+            "id": 1535,
+            "name": "Charred Wolf Meat"
+          },
+          {
+            "id": 1543,
+            "name": "Crab Cake"
+          },
+          {
+            "id": 13344,
+            "name": "Smoked Sagefish"
+          },
+          {
+            "id": 1538,
+            "name": "Coyote Steak"
+          },
+          {
+            "id": 4355,
+            "name": "Longjaw Mud Snapper"
+          },
+          {
+            "id": 1537,
+            "name": "Roasted Boar Meat"
           }
         ],
         "Engineering": [
           {
-            "id": 2413,
-            "name": "Rough Blasting Powder"
+            "id": 52650,
+            "name": "Reagent Bot"
           },
           {
             "id": 2414,
             "name": "Rough Dynamite"
-          },
-          {
-            "id": 2415,
-            "name": "Crafted Light Shot"
-          },
-          {
-            "id": 2417,
-            "name": "Handful of Copper Bolts"
-          },
-          {
-            "id": 2418,
-            "name": "Rough Copper Bomb"
           },
           {
             "id": 2419,
@@ -40244,54 +40259,66 @@
             "name": "Rough Boomstick"
           },
           {
+            "id": 2418,
+            "name": "Rough Copper Bomb"
+          },
+          {
+            "id": 2413,
+            "name": "Rough Blasting Powder"
+          },
+          {
             "id": 4294,
             "name": "Arclight Spanner"
           },
           {
-            "id": 52650,
-            "name": "Reagent Bot"
+            "id": 2415,
+            "name": "Crafted Light Shot"
+          },
+          {
+            "id": 2417,
+            "name": "Handful of Copper Bolts"
           }
         ],
         "First Aid": [
           {
-            "id": 4417,
-            "name": "Anti-Venom"
-          },
-          {
-            "id": 1838,
-            "name": "Linen Bandage"
-          },
-          {
-            "id": 1839,
-            "name": "Heavy Linen Bandage"
-          },
-          {
-            "id": 1840,
-            "name": "Wool Bandage"
+            "id": 54192,
+            "name": "Lesser Healing Potion"
           },
           {
             "id": 1841,
             "name": "Heavy Wool Bandage"
           },
           {
-            "id": 52641,
-            "name": "First Aid Kit"
-          },
-          {
-            "id": 54191,
-            "name": "Minor Healing Potion"
-          },
-          {
-            "id": 54192,
-            "name": "Lesser Healing Potion"
+            "id": 1839,
+            "name": "Heavy Linen Bandage"
           },
           {
             "id": 54193,
             "name": "Healing Potion"
           },
           {
+            "id": 4417,
+            "name": "Anti-Venom"
+          },
+          {
             "id": 55743,
             "name": "Woolen Tourniquet"
+          },
+          {
+            "id": 1840,
+            "name": "Wool Bandage"
+          },
+          {
+            "id": 52641,
+            "name": "First Aid Kit"
+          },
+          {
+            "id": 1838,
+            "name": "Linen Bandage"
+          },
+          {
+            "id": 54191,
+            "name": "Minor Healing Potion"
           },
           {
             "id": 55747,
@@ -40300,22 +40327,22 @@
         ],
         "Fishing": [
           {
-            "id": 4345,
-            "name": "Fishing"
-          },
-          {
             "id": 52639,
             "name": "Fish Bowl"
+          },
+          {
+            "id": 4345,
+            "name": "Fishing"
           }
         ],
         "Mining": [
           {
-            "id": 1570,
-            "name": "Mining"
-          },
-          {
             "id": 3324,
             "name": "Smelt Copper"
+          },
+          {
+            "id": 1570,
+            "name": "Mining"
           },
           {
             "id": 52643,
@@ -59045,8 +59072,10 @@
     "eu:zugzug-graufuss": {
       "achievements": {
         "61502": "Novice Druid",
+        "61989": "Novice Hunter",
         "62000": "Novice Priest",
         "62006": "Novice Shaman",
+        "62012": "Journeyman Alchemist",
         "62018": "Journeyman Enchanter",
         "728": "Explore Durotar",
         "847": "Explore Stonetalon Mountains",
@@ -59076,7 +59105,7 @@
       },
       "ilvl": null,
       "last_explored": "Moonglade",
-      "last_login": 1797212557000,
+      "last_login": 1797707039000,
       "level": 24,
       "level_at": {
         "13": 1795719303,
@@ -59100,90 +59129,90 @@
       "recipes": {
         "Cooking": [
           {
-            "id": 1535,
-            "name": "Charred Wolf Meat"
-          },
-          {
-            "id": 1536,
-            "name": "Spiced Wolf Meat"
-          },
-          {
-            "id": 1537,
-            "name": "Roasted Boar Meat"
-          },
-          {
-            "id": 1538,
-            "name": "Coyote Steak"
-          },
-          {
-            "id": 1543,
-            "name": "Crab Cake"
-          },
-          {
             "id": 1545,
             "name": "Dry Pork Ribs"
-          },
-          {
-            "id": 3964,
-            "name": "Boiled Clams"
-          },
-          {
-            "id": 4786,
-            "name": "Herb Baked Egg"
           },
           {
             "id": 5149,
             "name": "Thistle Tea"
           },
           {
+            "id": 4786,
+            "name": "Herb Baked Egg"
+          },
+          {
             "id": 52640,
             "name": "Basic Campfire"
           },
           {
+            "id": 1536,
+            "name": "Spiced Wolf Meat"
+          },
+          {
+            "id": 3964,
+            "name": "Boiled Clams"
+          },
+          {
+            "id": 1535,
+            "name": "Charred Wolf Meat"
+          },
+          {
+            "id": 1543,
+            "name": "Crab Cake"
+          },
+          {
+            "id": 1538,
+            "name": "Coyote Steak"
+          },
+          {
             "id": 54504,
             "name": "Tasty Raptor Bites"
+          },
+          {
+            "id": 1537,
+            "name": "Roasted Boar Meat"
           }
         ],
         "First Aid": [
           {
-            "id": 4417,
-            "name": "Anti-Venom"
-          },
-          {
-            "id": 1838,
-            "name": "Linen Bandage"
-          },
-          {
-            "id": 1839,
-            "name": "Heavy Linen Bandage"
-          },
-          {
-            "id": 1840,
-            "name": "Wool Bandage"
+            "id": 54192,
+            "name": "Lesser Healing Potion"
           },
           {
             "id": 1841,
             "name": "Heavy Wool Bandage"
           },
           {
-            "id": 52641,
-            "name": "First Aid Kit"
-          },
-          {
-            "id": 54191,
-            "name": "Minor Healing Potion"
-          },
-          {
-            "id": 54192,
-            "name": "Lesser Healing Potion"
+            "id": 1839,
+            "name": "Heavy Linen Bandage"
           },
           {
             "id": 54193,
             "name": "Healing Potion"
           },
           {
+            "id": 4417,
+            "name": "Anti-Venom"
+          },
+          {
             "id": 55743,
             "name": "Woolen Tourniquet"
+          },
+          {
+            "id": 1840,
+            "name": "Wool Bandage"
+          },
+          {
+            "id": 52641,
+            "name": "First Aid Kit"
+          },
+          {
+            "id": 1838,
+            "name": "Linen Bandage"
+          },
+          {
+            "id": 54191,
+            "name": "Minor Healing Potion"
           },
           {
             "id": 55747,
@@ -59192,16 +59221,16 @@
         ],
         "Mining": [
           {
-            "id": 1569,
-            "name": "Mining"
-          },
-          {
             "id": 3324,
             "name": "Smelt Copper"
           },
           {
             "id": 52643,
             "name": "Lodestone"
+          },
+          {
+            "id": 1569,
+            "name": "Mining"
           }
         ],
         "Skinning": [
@@ -63756,11 +63785,13 @@
           "🎖️ [Erkundet Mondlichtung](https://www.wowhead.com/forever/de/achievement=855)",
           "🎖️ [Novice Druid](https://www.wowhead.com/forever/de/achievement=61502)",
           "🎖️ [Novice Hunter](https://www.wowhead.com/forever/de/achievement=61989)",
-          "🎖️ [Journeyman Alchemist](https://www.wowhead.com/forever/de/achievement=62012)"
+          "🎖️ [Journeyman Alchemist](https://www.wowhead.com/forever/de/achievement=62012)",
+          "🛠️ **Alchemie** auf 75",
+          "🛠️ **Erste Hilfe** auf 75"
         ],
         "snap": {
           "class": "Warlock",
-          "level": 14
+          "level": 16
         }
       },
       "eu:fred-haudrauf": {
@@ -63775,6 +63806,21 @@
         "snap": {
           "class": "Warrior",
           "level": 54
+        }
+      },
+      "eu:freya-graufuss": {
+        "c": {
+          "name": "Freya",
+          "rank_name": "Gildenmitglied",
+          "region": "eu",
+          "surname": "Graufuss"
+        },
+        "lines": [
+          "🎖️ [Novice Hunter](https://www.wowhead.com/forever/de/achievement=61989)"
+        ],
+        "snap": {
+          "class": "Shaman",
+          "level": 30
         }
       },
       "eu:gertruda-heckmeck": {
@@ -63866,6 +63912,21 @@
         "snap": {
           "class": "Warlock",
           "level": 49
+        }
+      },
+      "eu:mia-graufuss": {
+        "c": {
+          "name": "Mia",
+          "rank_name": "Gildenmitglied",
+          "region": "eu",
+          "surname": "Graufuss"
+        },
+        "lines": [
+          "🎖️ [Novice Hunter](https://www.wowhead.com/forever/de/achievement=61989)"
+        ],
+        "snap": {
+          "class": "Paladin",
+          "level": 22
         }
       },
       "eu:mosho-mosho": {
@@ -64005,6 +64066,22 @@
         "snap": {
           "class": "Warrior",
           "level": 44
+        }
+      },
+      "eu:zugzug-graufuss": {
+        "c": {
+          "name": "Zugzug",
+          "rank_name": "Offizier",
+          "region": "eu",
+          "surname": "Graufuss"
+        },
+        "lines": [
+          "🎖️ [Novice Hunter](https://www.wowhead.com/forever/de/achievement=61989)",
+          "🎖️ [Journeyman Alchemist](https://www.wowhead.com/forever/de/achievement=62012)"
+        ],
+        "snap": {
+          "class": "Rogue",
+          "level": 24
         }
       }
     },
@@ -66183,6 +66260,7 @@
     "Quilboar Toothpick": "Stacheleberzahnstocher",
     "Quillord Mail Leggings": "Panzergamaschen des Stachelfürsten",
     "Quilrager Throwing Axe": "Wurfaxt des Stachelwüters",
+    "Quilted Bracers": "Gesteppte Armschienen",
     "Quilted Cloak": "Gesteppter Umhang",
     "Radiant Silver Bracers": "Strahlende Silber-Armschienen",
     "Rage": "Wut",
@@ -69310,7 +69388,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1797706575,
+  "saved_at": 1797708313,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
