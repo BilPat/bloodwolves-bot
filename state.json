@@ -6772,9 +6772,9 @@
       },
       "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6947/165/133032357-avatar.jpg",
       "best_item": {
-        "id": 274644,
+        "id": 11124,
         "ilvl": null,
-        "name": "Undying Headdress",
+        "name": "Helm of Exile",
         "quality": "RARE",
         "slot": "Head"
       },
@@ -6864,6 +6864,10 @@
         },
         "10846": {
           "name": "Bloodshot Greaves",
+          "quality": "RARE"
+        },
+        "11124": {
+          "name": "Helm of Exile",
           "quality": "RARE"
         },
         "13136": {
@@ -6961,7 +6965,7 @@
       },
       "ilvl": null,
       "last_explored": "Un'Goro Crater",
-      "last_login": 1797605556000,
+      "last_login": 1797674726000,
       "level": 52,
       "level_at": {
         "21": 1795806742,
@@ -7451,7 +7455,7 @@
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 12637,
+          "raw": 12787,
           "tier": 5
         },
         "Earthen Ring": {
@@ -7466,7 +7470,7 @@
         },
         "Frostwolf Clan": {
           "name": "Neutral",
-          "raw": 1483,
+          "raw": 1583,
           "tier": 3
         },
         "Gadgetzan": {
@@ -7476,7 +7480,7 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 16796,
+          "raw": 17021,
           "tier": 5
         },
         "Powderfuse": {
@@ -7501,12 +7505,12 @@
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 10342,
+          "raw": 10417,
           "tier": 5
         },
         "Undercity": {
           "name": "Friendly",
-          "raw": 7567,
+          "raw": 7642,
           "tier": 4
         },
         "Warsong Outriders": {
@@ -7519,18 +7523,18 @@
       "stats": {
         "critters": 111,
         "deaths": 80,
-        "drinks": 692,
-        "flights": 90,
-        "food": 414,
+        "drinks": 695,
+        "flights": 96,
+        "food": 418,
         "health_potions": 38,
         "hearths": 38,
         "honorable_kills": 679,
-        "killing_blows": 5890,
+        "killing_blows": 5912,
         "mana_potions": 29,
-        "mobs": 9655,
-        "quests": 501
+        "mobs": 9677,
+        "quests": 506
       },
-      "xp": 15065
+      "xp": 60290
     },
     "eu:blck-jck": {
       "achievements": {
@@ -18142,11 +18146,15 @@
     },
     "eu:finn-graufuss": {
       "achievements": {
+        "61502": "Novice Druid",
+        "61989": "Novice Hunter",
         "62000": "Novice Priest",
         "62006": "Novice Shaman",
+        "62012": "Journeyman Alchemist",
         "62018": "Journeyman Enchanter",
         "728": "Explore Durotar",
-        "847": "Explore Stonetalon Mountains"
+        "847": "Explore Stonetalon Mountains",
+        "855": "Explore Moonglade"
       },
       "avatar": "https://render.worldofwarcraft.com/forever-eu/character/48/117476144-avatar.jpg",
       "best_item": {
@@ -18162,8 +18170,8 @@
       "first_seen": 1795289063,
       "gear": {},
       "ilvl": 4,
-      "last_explored": "Stonetalon Mountains",
-      "last_login": 1796045350000,
+      "last_explored": "Moonglade",
+      "last_login": 1797675190000,
       "level": 14,
       "level_at": {
         "12": 1795289063,
@@ -18182,18 +18190,6 @@
       "recipes": {
         "Alchemy": [
           {
-            "id": 1832,
-            "name": "Minor Troll's Blood Elixir"
-          },
-          {
-            "id": 1378,
-            "name": "Elixir of Minor Strength"
-          },
-          {
-            "id": 4178,
-            "name": "Elixir of Minor Defense"
-          },
-          {
             "id": 52646,
             "name": "Mana Well"
           },
@@ -18202,54 +18198,30 @@
             "name": "Minor Arcane Elixir"
           },
           {
+            "id": 4178,
+            "name": "Elixir of Minor Defense"
+          },
+          {
+            "id": 1378,
+            "name": "Elixir of Minor Strength"
+          },
+          {
             "id": 54211,
             "name": "Elixir of Minor Force"
+          },
+          {
+            "id": 1832,
+            "name": "Minor Troll's Blood Elixir"
           }
         ],
         "Cooking": [
-          {
-            "id": 8616,
-            "name": "Crispy Bat Wing"
-          },
-          {
-            "id": 13344,
-            "name": "Smoked Sagefish"
-          },
-          {
-            "id": 1535,
-            "name": "Charred Wolf Meat"
-          },
-          {
-            "id": 1536,
-            "name": "Spiced Wolf Meat"
-          },
-          {
-            "id": 1537,
-            "name": "Roasted Boar Meat"
-          },
-          {
-            "id": 1538,
-            "name": "Coyote Steak"
-          },
-          {
-            "id": 4353,
-            "name": "Brilliant Smallfish"
-          },
-          {
-            "id": 4354,
-            "name": "Slitherskin Mackerel"
-          },
-          {
-            "id": 4355,
-            "name": "Longjaw Mud Snapper"
-          },
           {
             "id": 4391,
             "name": "Rainbow Fin Albacore"
           },
           {
-            "id": 3964,
-            "name": "Boiled Clams"
+            "id": 4354,
+            "name": "Slitherskin Mackerel"
           },
           {
             "id": 4786,
@@ -18258,16 +18230,52 @@
           {
             "id": 52640,
             "name": "Basic Campfire"
+          },
+          {
+            "id": 1536,
+            "name": "Spiced Wolf Meat"
+          },
+          {
+            "id": 4353,
+            "name": "Brilliant Smallfish"
+          },
+          {
+            "id": 3964,
+            "name": "Boiled Clams"
+          },
+          {
+            "id": 8616,
+            "name": "Crispy Bat Wing"
+          },
+          {
+            "id": 1535,
+            "name": "Charred Wolf Meat"
+          },
+          {
+            "id": 13344,
+            "name": "Smoked Sagefish"
+          },
+          {
+            "id": 1538,
+            "name": "Coyote Steak"
+          },
+          {
+            "id": 4355,
+            "name": "Longjaw Mud Snapper"
+          },
+          {
+            "id": 1537,
+            "name": "Roasted Boar Meat"
           }
         ],
         "First Aid": [
           {
-            "id": 1838,
-            "name": "Linen Bandage"
-          },
-          {
             "id": 52641,
             "name": "First Aid Kit"
+          },
+          {
+            "id": 1838,
+            "name": "Linen Bandage"
           },
           {
             "id": 54191,
@@ -18282,7 +18290,7 @@
         ],
         "Herbalism": [
           {
-            "id": 54114,
+            "id": 56960,
             "name": "Herbalism"
           },
           {
@@ -18290,7 +18298,7 @@
             "name": "Incense Candle"
           },
           {
-            "id": 56960,
+            "id": 54114,
             "name": "Herbalism"
           }
         ]
@@ -19439,7 +19447,7 @@
       },
       "ilvl": 32,
       "last_explored": "Moonglade",
-      "last_login": 1797624188000,
+      "last_login": 1797674113000,
       "level": 51,
       "level_at": {
         "28": 1794866470,
@@ -19471,7 +19479,7 @@
         "Cooking": 279,
         "Enchanting": 265,
         "Fishing": 225,
-        "Tailoring": 239
+        "Tailoring": 240
       },
       "race": "Undead",
       "raids": {},
@@ -20147,7 +20155,7 @@
         },
         "Booty Bay": {
           "name": "Friendly",
-          "raw": 4952,
+          "raw": 5027,
           "tier": 4
         },
         "Cenarion Circle": {
@@ -20162,7 +20170,7 @@
         },
         "Darkspear Trolls": {
           "name": "Friendly",
-          "raw": 7135,
+          "raw": 7462,
           "tier": 4
         },
         "Durotar Supply and Logistics": {
@@ -20177,27 +20185,27 @@
         },
         "Everlook": {
           "name": "Friendly",
-          "raw": 3782,
+          "raw": 3857,
           "tier": 4
         },
         "Gadgetzan": {
           "name": "Friendly",
-          "raw": 5040,
+          "raw": 5190,
           "tier": 4
         },
         "Orgrimmar": {
           "name": "Friendly",
-          "raw": 7403,
+          "raw": 7663,
           "tier": 4
         },
         "Powderfuse": {
           "name": "Friendly",
-          "raw": 4112,
+          "raw": 4187,
           "tier": 4
         },
         "Ratchet": {
           "name": "Friendly",
-          "raw": 4007,
+          "raw": 4082,
           "tier": 4
         },
         "Thorium Brotherhood": {
@@ -20207,12 +20215,12 @@
         },
         "Thunder Bluff": {
           "name": "Friendly",
-          "raw": 6017,
+          "raw": 6495,
           "tier": 4
         },
         "Undercity": {
           "name": "Honored",
-          "raw": 18596,
+          "raw": 18848,
           "tier": 5
         }
       },
@@ -20221,7 +20229,7 @@
         "critters": 111,
         "deaths": 39,
         "drinks": 1242,
-        "flights": 104,
+        "flights": 106,
         "food": 470,
         "health_potions": 57,
         "hearths": 37,
@@ -20229,9 +20237,9 @@
         "killing_blows": 4317,
         "mana_potions": 29,
         "mobs": 9672,
-        "quests": 489
+        "quests": 494
       },
-      "xp": 98360
+      "xp": 114785
     },
     "eu:fred-haudrauf": {
       "achievements": {
@@ -63194,6 +63202,24 @@
           "level": 43
         }
       },
+      "eu:finn-graufuss": {
+        "c": {
+          "name": "Finn",
+          "rank_name": "Gildenmitglied",
+          "region": "eu",
+          "surname": "Graufuss"
+        },
+        "lines": [
+          "🎖️ [Erkundet Mondlichtung](https://www.wowhead.com/forever/de/achievement=855)",
+          "🎖️ [Novice Druid](https://www.wowhead.com/forever/de/achievement=61502)",
+          "🎖️ [Novice Hunter](https://www.wowhead.com/forever/de/achievement=61989)",
+          "🎖️ [Journeyman Alchemist](https://www.wowhead.com/forever/de/achievement=62012)"
+        ],
+        "snap": {
+          "class": "Warlock",
+          "level": 14
+        }
+      },
       "eu:fred-haudrauf": {
         "c": {
           "name": "Fred",
@@ -64754,6 +64780,7 @@
     "Hefty Battlehammer": "Kräftiger Kampfhammer",
     "Held In Off-hand": "In Schildhand geführt",
     "Hellslayer Battle Axe": "Streitaxt des Höllenschlächters",
+    "Helm of Exile": "Helm des Banns",
     "Helm of Heroism": "Helm des Heldentums",
     "Helm of The Five Thunders": "Helm der fünf Donner",
     "Helm of Valor": "Helm der Ehre",
@@ -68596,7 +68623,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1797674225,
+  "saved_at": 1797675255,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
