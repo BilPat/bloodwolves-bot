@@ -24103,20 +24103,21 @@
       },
       "ilvl": null,
       "last_explored": "Searing Gorge",
-      "last_login": 1797672877000,
-      "level": 54,
+      "last_login": 1797719907000,
+      "level": 55,
       "level_at": {
         "50": 1797190045,
         "51": 1797283753,
         "52": 1797371717,
         "53": 1797547292,
-        "54": 1797622873
+        "54": 1797622873,
+        "55": 1797720024
       },
       "professions": {
         "Alchemy": 250,
         "Cooking": 239,
         "First Aid": 60,
-        "Fishing": 270,
+        "Fishing": 276,
         "Herbalism": 300
       },
       "race": "Troll",
@@ -24142,6 +24143,10 @@
           {
             "id": 13417,
             "name": "Elixir of Holy Power"
+          },
+          {
+            "id": 6006,
+            "name": "Wildvine Potion"
           },
           {
             "id": 52646,
@@ -24525,7 +24530,7 @@
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 17458,
+          "raw": 17608,
           "tier": 5
         },
         "Durotar Supply and Logistics": {
@@ -24560,7 +24565,7 @@
         },
         "Orgrimmar": {
           "name": "Revered",
-          "raw": 22645,
+          "raw": 22870,
           "tier": 6
         },
         "Powderfuse": {
@@ -24580,17 +24585,17 @@
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 15983,
+          "raw": 16058,
           "tier": 5
         },
         "Timbermaw Hold": {
           "name": "Unfriendly",
-          "raw": -2280,
+          "raw": -1880,
           "tier": 2
         },
         "Undercity": {
           "name": "Honored",
-          "raw": 14162,
+          "raw": 14237,
           "tier": 5
         },
         "Windshapers": {
@@ -24603,17 +24608,17 @@
       "stats": {
         "critters": 82,
         "deaths": 84,
-        "drinks": 2022,
-        "flights": 203,
-        "food": 274,
-        "health_potions": 73,
-        "hearths": 89,
-        "killing_blows": 5824,
-        "mana_potions": 74,
-        "mobs": 9763,
-        "quests": 729
+        "drinks": 2045,
+        "flights": 206,
+        "food": 275,
+        "health_potions": 74,
+        "hearths": 90,
+        "killing_blows": 5894,
+        "mana_potions": 76,
+        "mobs": 9877,
+        "quests": 748
       },
-      "xp": 65374
+      "xp": 424
     },
     "eu:gnom-brecher": {
       "achievements": {
@@ -25715,6 +25720,7 @@
         "61998": "Experienced Paladin",
         "61999": "Master Paladin",
         "62015": "Journeyman Blacksmith",
+        "62016": "Expert Blacksmith",
         "62046": "Master of Alterac Valley",
         "760": "Explore Alterac Mountains",
         "768": "Explore Tirisfal Glades",
@@ -25754,6 +25760,11 @@
           "boss": "Mutanus the Devourer",
           "count": 1,
           "instance": "Wailing Caverns"
+        },
+        "15030": {
+          "boss": "Darkmaster Gandling",
+          "count": 3,
+          "instance": "Scholomance"
         },
         "6139": {
           "boss": "Charlga Razorflank",
@@ -25816,6 +25827,14 @@
         },
         "11632": {
           "name": "Earthslag Shoulders",
+          "quality": "RARE"
+        },
+        "16722": {
+          "name": "Lightforge Bracers",
+          "quality": "RARE"
+        },
+        "16723": {
+          "name": "Lightforge Belt",
           "quality": "RARE"
         },
         "17713": {
@@ -25885,7 +25904,7 @@
       },
       "ilvl": null,
       "last_explored": "Tirisfal Glades",
-      "last_login": 1797701681000,
+      "last_login": 1797719758000,
       "level": 60,
       "level_at": {
         "52": 1796577188,
@@ -25899,7 +25918,7 @@
         "60": 1797635501
       },
       "professions": {
-        "Blacksmithing": 210,
+        "Blacksmithing": 235,
         "Cooking": 221,
         "First Aid": 300,
         "Fishing": 202,
@@ -25924,6 +25943,10 @@
           {
             "id": 5338,
             "name": "Copper Claymore"
+          },
+          {
+            "id": 5333,
+            "name": "Heavy Mithril Helm"
           },
           {
             "id": 1990,
@@ -25952,6 +25975,10 @@
           {
             "id": 4389,
             "name": "Rough Bronze Boots"
+          },
+          {
+            "id": 9157,
+            "name": "Dense Weightstone"
           },
           {
             "id": 1798,
@@ -25990,6 +26017,10 @@
             "name": "Golden Skeleton Key"
           },
           {
+            "id": 5330,
+            "name": "Mithril Spurs"
+          },
+          {
             "id": 5313,
             "name": "Solid Weightstone"
           },
@@ -26016,6 +26047,10 @@
           {
             "id": 7836,
             "name": "Golden Rod"
+          },
+          {
+            "id": 9158,
+            "name": "Dense Grinding Stone"
           },
           {
             "id": 5317,
@@ -26072,6 +26107,10 @@
           {
             "id": 1861,
             "name": "Coarse Grinding Stone"
+          },
+          {
+            "id": 9156,
+            "name": "Dense Sharpening Stone"
           },
           {
             "id": 4910,
@@ -26305,9 +26344,9 @@
       },
       "reputations": {
         "Argent Dawn": {
-          "name": "Neutral",
-          "raw": 2945,
-          "tier": 3
+          "name": "Friendly",
+          "raw": 6605,
+          "tier": 4
         },
         "Bloodsail Buccaneers": {
           "name": "Hated",
@@ -26341,7 +26380,7 @@
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 12363,
+          "raw": 12376,
           "tier": 5
         },
         "Durotar Supply and Logistics": {
@@ -26350,9 +26389,9 @@
           "tier": 4
         },
         "Earthen Ring": {
-          "name": "Neutral",
-          "raw": 2350,
-          "tier": 3
+          "name": "Friendly",
+          "raw": 7550,
+          "tier": 4
         },
         "Everlook": {
           "name": "Friendly",
@@ -26371,7 +26410,7 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 18143,
+          "raw": 18193,
           "tier": 5
         },
         "Powderfuse": {
@@ -26396,7 +26435,7 @@
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 11932,
+          "raw": 11945,
           "tier": 5
         },
         "Timbermaw Hold": {
@@ -26406,29 +26445,34 @@
         },
         "Undercity": {
           "name": "Revered",
-          "raw": 26688,
+          "raw": 26701,
           "tier": 6
         },
         "Warsong Outriders": {
           "name": "Neutral",
           "raw": 1425,
           "tier": 3
+        },
+        "Windshapers": {
+          "name": "Neutral",
+          "raw": 0,
+          "tier": 3
         }
       },
       "spec": "Retribution",
       "stats": {
-        "critters": 88,
-        "deaths": 197,
-        "drinks": 282,
-        "flights": 249,
-        "food": 170,
+        "critters": 153,
+        "deaths": 199,
+        "drinks": 309,
+        "flights": 252,
+        "food": 172,
         "health_potions": 81,
         "hearths": 59,
         "honorable_kills": 1209,
-        "killing_blows": 7318,
+        "killing_blows": 7503,
         "mana_potions": 43,
-        "mobs": 13491,
-        "quests": 829
+        "mobs": 14107,
+        "quests": 830
       },
       "xp": 0
     },
@@ -63795,6 +63839,22 @@
           "level": 28
         }
       },
+      "eu:haxor-andersguat": {
+        "c": {
+          "name": "Haxor",
+          "region": "eu",
+          "surname": "Andersguat"
+        },
+        "lines": [
+          "🛠️ **Schmiedekunst** auf 225",
+          "🗝️ **[Scholomance](https://www.wowhead.com/forever/de/search?q=Scholomance)** zum ersten Mal abgeschlossen",
+          "🎖️ [Expert Blacksmith](https://www.wowhead.com/forever/de/achievement=62016)"
+        ],
+        "snap": {
+          "class": "Paladin",
+          "level": 60
+        }
+      },
       "us:whizz-aard": {
         "c": {
           "name": "whizz",
@@ -64219,6 +64279,7 @@
     "Branchclaw Gauntlets": "Astkrallenstulpen",
     "Branded Leather Bracers": "Gebrandmarkte Lederarmschienen",
     "Branding Rod": "Brandzeichenrute",
+    "Brantwood Sash": "Brandholzschärpe",
     "Brass Scale Pants": "Messingschuppenhose",
     "Bravo's Armbands": "Bravos Armbänder",
     "Brawler Gloves": "Muskelprotzhandschuhe",
@@ -65567,6 +65628,15 @@
     "Light Leather Bracers": "Leichte Lederarmschienen",
     "Light Leather Pants": "Leichte Lederhose",
     "Light Shot": "Leichtes Geschoss",
+    "Lightforge Armor": "Esse des Lichts",
+    "Lightforge Belt": "Gürtel des Lichts",
+    "Lightforge Boots": "Stiefel des Lichts",
+    "Lightforge Bracers": "Armschienen des Lichts",
+    "Lightforge Breastplate": "Brustplatte des Lichts",
+    "Lightforge Gauntlets": "Stulpen des Lichts",
+    "Lightforge Helm": "Helm des Lichts",
+    "Lightforge Legplates": "Beinplatten des Lichts",
+    "Lightforge Spaulders": "Schiftung des Lichts",
     "Lightheel Boots": "Leichtfußstiefel",
     "Lightning Bolt": "Blitzschlag",
     "Lightning Bolt Can Activate Maelstrom Weapon": "'Blitzschlag' kann 'Waffe des Mahlstroms' aktivieren",
@@ -69117,7 +69187,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1797719156,
+  "saved_at": 1797720025,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
