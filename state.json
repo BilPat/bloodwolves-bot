@@ -10776,7 +10776,7 @@
       },
       "ilvl": 19,
       "last_explored": "Thousand Needles",
-      "last_login": 1797693698000,
+      "last_login": 1797698625000,
       "level": 44,
       "level_at": {
         "21": 1794866470,
@@ -10805,7 +10805,7 @@
         "44": 1797599695
       },
       "professions": {
-        "Cooking": 164,
+        "Cooking": 225,
         "First Aid": 225,
         "Fishing": 100,
         "Leatherworking": 203,
@@ -10824,8 +10824,16 @@
             "name": "Dry Pork Ribs"
           },
           {
+            "id": 11997,
+            "name": "Spider Sausage"
+          },
+          {
             "id": 4786,
             "name": "Herb Baked Egg"
+          },
+          {
+            "id": 4392,
+            "name": "Rockscale Cod"
           },
           {
             "id": 3931,
@@ -10840,6 +10848,10 @@
             "name": "Spiced Wolf Meat"
           },
           {
+            "id": 13375,
+            "name": "Sagefish Delight"
+          },
+          {
             "id": 4353,
             "name": "Brilliant Smallfish"
           },
@@ -10850,6 +10862,10 @@
           {
             "id": 1535,
             "name": "Charred Wolf Meat"
+          },
+          {
+            "id": 11873,
+            "name": "Mithril Headed Trout"
           },
           {
             "id": 1543,
@@ -11349,7 +11365,7 @@
         },
         "Durotar Supply and Logistics": {
           "name": "Neutral",
-          "raw": 2450,
+          "raw": 2675,
           "tier": 3
         },
         "Earthen Ring": {
@@ -11398,16 +11414,16 @@
         "critters": 34,
         "deaths": 52,
         "drinks": 328,
-        "flights": 117,
+        "flights": 120,
         "food": 273,
         "health_potions": 69,
         "hearths": 54,
         "killing_blows": 3570,
         "mana_potions": 40,
         "mobs": 4655,
-        "quests": 497
+        "quests": 499
       },
-      "xp": 88672
+      "xp": 88908
     },
     "eu:damien-thoorn": {
       "achievements": {
@@ -51443,11 +51459,14 @@
         "62014": "Artisan Alchemist",
         "62015": "Journeyman Blacksmith",
         "62018": "Journeyman Enchanter",
+        "62021": "Journeyman Engineer",
+        "62022": "Expert Engineer",
         "62024": "Journeyman Leatherworker",
         "62028": "Journeyman Tailor",
         "62031": "Novice Spelunker",
         "62356": "Explore Mount Hyjal",
         "728": "Explore Durotar",
+        "736": "Explore Mulgore",
         "760": "Explore Alterac Mountains",
         "761": "Explore Arathi Highlands",
         "765": "Explore Badlands",
@@ -51574,8 +51593,8 @@
         }
       },
       "ilvl": null,
-      "last_explored": "Eastern Plaguelands",
-      "last_login": 1797602766000,
+      "last_explored": "Mulgore",
+      "last_login": 1797700125000,
       "level": 60,
       "level_at": {
         "57": 1795968947,
@@ -63609,7 +63628,8 @@
           "surname": "Kuhlumbus"
         },
         "lines": [
-          "🤝 **Wohlwollend** bei Darkspear"
+          "🤝 **Wohlwollend** bei Darkspear",
+          "🛠️ **Kochkunst** auf 225"
         ],
         "snap": {
           "class": "Shaman",
@@ -63825,6 +63845,22 @@
         "snap": {
           "class": "Druid",
           "level": 36
+        }
+      },
+      "eu:sloth-pride": {
+        "c": {
+          "name": "Sloth",
+          "region": "eu",
+          "surname": "Pride"
+        },
+        "lines": [
+          "🎖️ [Erkundet Mulgore](https://www.wowhead.com/forever/de/achievement=736)",
+          "🎖️ [Journeyman Engineer](https://www.wowhead.com/forever/de/achievement=62021)",
+          "🎖️ [Expert Engineer](https://www.wowhead.com/forever/de/achievement=62022)"
+        ],
+        "snap": {
+          "class": "Paladin",
+          "level": 60
         }
       },
       "eu:upsi-gepullt": {
@@ -67266,8 +67302,8 @@
     }
   },
   "group_board": {
-    "last": "2026-12-18",
-    "message_id": "1583532983153987655"
+    "last": "2026-12-19",
+    "message_id": "1583894947562655865"
   },
   "officer_board": {
     "message_ids": [
@@ -69141,7 +69177,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1797699388,
+  "saved_at": 1797700382,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
