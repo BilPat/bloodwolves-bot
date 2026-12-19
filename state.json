@@ -16971,11 +16971,21 @@
         "quality": "RARE",
         "slot": "Waist"
       },
-      "boss_kills": {},
+      "boss_kills": {
+        "15027": {
+          "boss": "Bazzalan",
+          "count": 1,
+          "instance": "Ragefire Chasm"
+        }
+      },
       "class": "Mage",
       "dungeons": {},
       "first_seen": 1797681366,
       "gear": {
+        "15444": {
+          "name": "Staff of Orgrimmar",
+          "quality": "RARE"
+        },
         "253885": {
           "name": "Novice Arcanist's Sash",
           "quality": "RARE"
@@ -16983,15 +16993,16 @@
       },
       "ilvl": null,
       "last_explored": "Mulgore",
-      "last_login": 1797688416000,
-      "level": 13,
+      "last_login": 1797714467000,
+      "level": 14,
       "level_at": {
         "12": 1797681366,
-        "13": 1797686722
+        "13": 1797686722,
+        "14": 1797714778
       },
       "professions": {
         "Cooking": 1,
-        "Enchanting": 43,
+        "Enchanting": 72,
         "First Aid": 1,
         "Tailoring": 75
       },
@@ -17026,12 +17037,32 @@
             "name": "Lesser Magic Wand"
           },
           {
+            "id": 4362,
+            "name": "Enchant Cloak - Minor Protection"
+          },
+          {
+            "id": 13137,
+            "name": "Minor Wizard Oil"
+          },
+          {
+            "id": 4290,
+            "name": "Enchant Chest - Inferior Stamina"
+          },
+          {
             "id": 4289,
             "name": "Enchant Bracer - Inferior Stamina"
           },
           {
+            "id": 4300,
+            "name": "Enchant Cloak - Minor Resistance"
+          },
+          {
             "id": 54213,
             "name": "Dust to Motes"
+          },
+          {
+            "id": 4292,
+            "name": "Enchant Chest - Minor Absorption"
           },
           {
             "id": 54214,
@@ -17040,6 +17071,22 @@
           {
             "id": 4291,
             "name": "Runed Copper Rod"
+          },
+          {
+            "id": 4301,
+            "name": "Enchant Bracer - Minor Stamina"
+          },
+          {
+            "id": 4352,
+            "name": "Enchant Chest - Lesser Stamina"
+          },
+          {
+            "id": 4297,
+            "name": "Enchant Chest - Minor Intellect"
+          },
+          {
+            "id": 8000,
+            "name": "Greater Magic Wand"
           },
           {
             "id": 7316,
@@ -17207,22 +17254,22 @@
         },
         "Darkspear Trolls": {
           "name": "Neutral",
-          "raw": 2206,
+          "raw": 2281,
           "tier": 3
         },
         "Orgrimmar": {
           "name": "Neutral",
-          "raw": 2318,
+          "raw": 2618,
           "tier": 3
         },
         "Thunder Bluff": {
           "name": "Neutral",
-          "raw": 631,
+          "raw": 706,
           "tier": 3
         },
         "Undercity": {
           "name": "Friendly",
-          "raw": 8297,
+          "raw": 8372,
           "tier": 4
         }
       },
@@ -17231,11 +17278,11 @@
         "deaths": 2,
         "drinks": 2,
         "hearths": 5,
-        "killing_blows": 392,
-        "mobs": 411,
-        "quests": 65
+        "killing_blows": 413,
+        "mobs": 524,
+        "quests": 72
       },
-      "xp": 2257
+      "xp": 5104
     },
     "eu:emrakul-aschenhaupt": {
       "achievements": {
@@ -20784,7 +20831,7 @@
       },
       "ilvl": null,
       "last_explored": "Moonglade",
-      "last_login": 1797633176000,
+      "last_login": 1797714445000,
       "level": 55,
       "level_at": {
         "50": 1797161288,
@@ -66057,6 +66104,7 @@
     "Riptear's Spare Arm": "Reißers Ersatzarm",
     "Riptide": "Springflut",
     "Risen Sentry's Links": "Kettenglieder des auferstandenen Wachpostens",
+    "Ritual Bands of the Owl": "Rituelle Bänder der Eule",
     "Ritual Belt of Stamina": "Ritueller Gürtel der Ausdauer",
     "Ritual Belt of the Eagle": "Ritueller Gürtel des Adlers",
     "Ritual Belt of the Owl": "Ritueller Gürtel der Eule",
@@ -69040,7 +69088,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1797713793,
+  "saved_at": 1797714780,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
