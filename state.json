@@ -36872,8 +36872,10 @@
     "eu:lagertha-graufuss": {
       "achievements": {
         "61502": "Novice Druid",
+        "61989": "Novice Hunter",
         "62000": "Novice Priest",
         "62006": "Novice Shaman",
+        "62012": "Journeyman Alchemist",
         "62018": "Journeyman Enchanter",
         "728": "Explore Durotar",
         "847": "Explore Stonetalon Mountains",
@@ -36894,7 +36896,7 @@
       "gear": {},
       "ilvl": 12,
       "last_explored": "Moonglade",
-      "last_login": 1797212661000,
+      "last_login": 1797809725000,
       "level": 22,
       "level_at": {
         "20": 1794866470,
@@ -36912,136 +36914,8 @@
       "recipes": {
         "Blacksmithing": [
           {
-            "id": 1984,
-            "name": "Big Bronze Knife"
-          },
-          {
-            "id": 1798,
-            "name": "Rough Weightstone"
-          },
-          {
-            "id": 1800,
-            "name": "Coarse Weightstone"
-          },
-          {
-            "id": 1849,
-            "name": "Heavy Copper Broadsword"
-          },
-          {
-            "id": 1850,
-            "name": "Copper Battle Axe"
-          },
-          {
-            "id": 1851,
-            "name": "Thick War Axe"
-          },
-          {
-            "id": 1855,
-            "name": "Copper Chain Boots"
-          },
-          {
-            "id": 1856,
-            "name": "Rough Grinding Stone"
-          },
-          {
-            "id": 1858,
-            "name": "Runed Copper Gauntlets"
-          },
-          {
-            "id": 1859,
-            "name": "Runed Copper Pants"
-          },
-          {
-            "id": 1860,
-            "name": "Gemmed Copper Gauntlets"
-          },
-          {
-            "id": 1861,
-            "name": "Coarse Grinding Stone"
-          },
-          {
-            "id": 1862,
-            "name": "Rough Bronze Shoulders"
-          },
-          {
-            "id": 6636,
-            "name": "Rough Copper Vest"
-          },
-          {
-            "id": 1631,
-            "name": "Rough Sharpening Stone"
-          },
-          {
-            "id": 1632,
-            "name": "Copper Chain Belt"
-          },
-          {
-            "id": 1633,
-            "name": "Copper Chain Pants"
-          },
-          {
-            "id": 1634,
-            "name": "Copper Bracers"
-          },
-          {
-            "id": 1635,
-            "name": "Runed Copper Bracers"
-          },
-          {
-            "id": 1636,
-            "name": "Coarse Sharpening Stone"
-          },
-          {
-            "id": 1637,
-            "name": "Runed Copper Belt"
-          },
-          {
-            "id": 1638,
-            "name": "Runed Copper Breastplate"
-          },
-          {
-            "id": 1639,
-            "name": "Rough Bronze Leggings"
-          },
-          {
-            "id": 1640,
-            "name": "Rough Bronze Cuirass"
-          },
-          {
-            "id": 1646,
-            "name": "Copper Mace"
-          },
-          {
-            "id": 1649,
-            "name": "Bronze Mace"
-          },
-          {
-            "id": 1651,
-            "name": "Copper Axe"
-          },
-          {
-            "id": 1652,
-            "name": "Copper Shortsword"
-          },
-          {
-            "id": 4389,
-            "name": "Rough Bronze Boots"
-          },
-          {
-            "id": 4390,
-            "name": "Silver Rod"
-          },
-          {
-            "id": 11183,
-            "name": "Silver Skeleton Key"
-          },
-          {
-            "id": 3972,
-            "name": "Pearl-handled Dagger"
-          },
-          {
-            "id": 4910,
-            "name": "Copper Dagger"
+            "id": 54212,
+            "name": "Copper Rod"
           },
           {
             "id": 5338,
@@ -37052,38 +36926,162 @@
             "name": "Heavy Copper Maul"
           },
           {
-            "id": 52645,
-            "name": "Sharpening Wheel"
+            "id": 1984,
+            "name": "Big Bronze Knife"
           },
           {
-            "id": 54692,
-            "name": "Gemmed Copper Boots"
+            "id": 4390,
+            "name": "Silver Rod"
           },
           {
-            "id": 54693,
-            "name": "Strange Copper Boots"
+            "id": 1855,
+            "name": "Copper Chain Boots"
+          },
+          {
+            "id": 11183,
+            "name": "Silver Skeleton Key"
+          },
+          {
+            "id": 4389,
+            "name": "Rough Bronze Boots"
           },
           {
             "id": 54694,
             "name": "Glowing Copper Boots"
           },
           {
-            "id": 54212,
-            "name": "Copper Rod"
+            "id": 1638,
+            "name": "Runed Copper Breastplate"
+          },
+          {
+            "id": 54693,
+            "name": "Strange Copper Boots"
+          },
+          {
+            "id": 1798,
+            "name": "Rough Weightstone"
+          },
+          {
+            "id": 1635,
+            "name": "Runed Copper Bracers"
+          },
+          {
+            "id": 1652,
+            "name": "Copper Shortsword"
+          },
+          {
+            "id": 1851,
+            "name": "Thick War Axe"
+          },
+          {
+            "id": 1640,
+            "name": "Rough Bronze Cuirass"
+          },
+          {
+            "id": 1651,
+            "name": "Copper Axe"
+          },
+          {
+            "id": 1636,
+            "name": "Coarse Sharpening Stone"
+          },
+          {
+            "id": 1862,
+            "name": "Rough Bronze Shoulders"
+          },
+          {
+            "id": 1637,
+            "name": "Runed Copper Belt"
+          },
+          {
+            "id": 6636,
+            "name": "Rough Copper Vest"
+          },
+          {
+            "id": 1634,
+            "name": "Copper Bracers"
+          },
+          {
+            "id": 3972,
+            "name": "Pearl-handled Dagger"
+          },
+          {
+            "id": 1860,
+            "name": "Gemmed Copper Gauntlets"
+          },
+          {
+            "id": 1800,
+            "name": "Coarse Weightstone"
+          },
+          {
+            "id": 1856,
+            "name": "Rough Grinding Stone"
+          },
+          {
+            "id": 1639,
+            "name": "Rough Bronze Leggings"
+          },
+          {
+            "id": 1858,
+            "name": "Runed Copper Gauntlets"
+          },
+          {
+            "id": 52645,
+            "name": "Sharpening Wheel"
+          },
+          {
+            "id": 1632,
+            "name": "Copper Chain Belt"
+          },
+          {
+            "id": 1646,
+            "name": "Copper Mace"
+          },
+          {
+            "id": 1631,
+            "name": "Rough Sharpening Stone"
+          },
+          {
+            "id": 1849,
+            "name": "Heavy Copper Broadsword"
+          },
+          {
+            "id": 1861,
+            "name": "Coarse Grinding Stone"
+          },
+          {
+            "id": 1649,
+            "name": "Bronze Mace"
           },
           {
             "id": 58811,
             "name": "Rough Copper Chain Boots"
+          },
+          {
+            "id": 1859,
+            "name": "Runed Copper Pants"
+          },
+          {
+            "id": 4910,
+            "name": "Copper Dagger"
+          },
+          {
+            "id": 54692,
+            "name": "Gemmed Copper Boots"
+          },
+          {
+            "id": 1850,
+            "name": "Copper Battle Axe"
+          },
+          {
+            "id": 1633,
+            "name": "Copper Chain Pants"
           }
         ],
         "Cooking": [
           {
-            "id": 1535,
-            "name": "Charred Wolf Meat"
-          },
-          {
-            "id": 1537,
-            "name": "Roasted Boar Meat"
+            "id": 56882,
+            "name": "Pincer Bites"
           },
           {
             "id": 4786,
@@ -37094,22 +37092,26 @@
             "name": "Basic Campfire"
           },
           {
-            "id": 54504,
-            "name": "Tasty Raptor Bites"
-          },
-          {
             "id": 56881,
             "name": "Skywall Souffle"
           },
           {
-            "id": 56882,
-            "name": "Pincer Bites"
+            "id": 1535,
+            "name": "Charred Wolf Meat"
+          },
+          {
+            "id": 54504,
+            "name": "Tasty Raptor Bites"
+          },
+          {
+            "id": 1537,
+            "name": "Roasted Boar Meat"
           }
         ],
         "First Aid": [
           {
-            "id": 1838,
-            "name": "Linen Bandage"
+            "id": 54192,
+            "name": "Lesser Healing Potion"
           },
           {
             "id": 1839,
@@ -37120,12 +37122,12 @@
             "name": "First Aid Kit"
           },
           {
-            "id": 54191,
-            "name": "Minor Healing Potion"
+            "id": 1838,
+            "name": "Linen Bandage"
           },
           {
-            "id": 54192,
-            "name": "Lesser Healing Potion"
+            "id": 54191,
+            "name": "Minor Healing Potion"
           }
         ],
         "Fishing": [
@@ -37140,24 +37142,24 @@
         ],
         "Mining": [
           {
-            "id": 1848,
-            "name": "Smelt Tin"
+            "id": 1599,
+            "name": "Smelt Silver"
+          },
+          {
+            "id": 3324,
+            "name": "Smelt Copper"
           },
           {
             "id": 1570,
             "name": "Mining"
           },
           {
-            "id": 1599,
-            "name": "Smelt Silver"
-          },
-          {
             "id": 1600,
             "name": "Smelt Bronze"
           },
           {
-            "id": 3324,
-            "name": "Smelt Copper"
+            "id": 1848,
+            "name": "Smelt Tin"
           },
           {
             "id": 52643,
@@ -37173,7 +37175,7 @@
         },
         "Darkspear Trolls": {
           "name": "Friendly",
-          "raw": 3968,
+          "raw": 3993,
           "tier": 4
         },
         "Earthen Ring": {
@@ -37198,7 +37200,7 @@
         },
         "Orgrimmar": {
           "name": "Friendly",
-          "raw": 6395,
+          "raw": 6420,
           "tier": 4
         },
         "Powderfuse": {
@@ -37213,12 +37215,12 @@
         },
         "Thunder Bluff": {
           "name": "Friendly",
-          "raw": 5460,
+          "raw": 5485,
           "tier": 4
         },
         "Undercity": {
           "name": "Friendly",
-          "raw": 3152,
+          "raw": 3252,
           "tier": 4
         },
         "Windshapers": {
@@ -37230,16 +37232,16 @@
       "spec": "Protection",
       "stats": {
         "critters": 5,
-        "deaths": 3,
+        "deaths": 4,
         "flights": 18,
         "food": 26,
-        "health_potions": 13,
+        "health_potions": 14,
         "hearths": 9,
-        "killing_blows": 1145,
-        "mobs": 1425,
-        "quests": 206
+        "killing_blows": 1169,
+        "mobs": 1449,
+        "quests": 207
       },
-      "xp": 8679
+      "xp": 10502
     },
     "eu:lazy-quinn": {
       "achievements": {
@@ -44509,7 +44511,7 @@
         },
         "15030": {
           "boss": "Darkmaster Gandling",
-          "count": 3,
+          "count": 5,
           "instance": "Scholomance"
         },
         "6139": {
@@ -44641,7 +44643,7 @@
       },
       "ilvl": null,
       "last_explored": "Silithus",
-      "last_login": 1797545431000,
+      "last_login": 1797809389000,
       "level": 60,
       "level_at": {
         "60": 1796768074
@@ -45286,7 +45288,7 @@
       "reputations": {
         "Argent Dawn": {
           "name": "Friendly",
-          "raw": 4245,
+          "raw": 7265,
           "tier": 4
         },
         "Barkskin Burrow": {
@@ -45316,7 +45318,7 @@
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 17215,
+          "raw": 17465,
           "tier": 5
         },
         "Durotar Supply and Logistics": {
@@ -45341,7 +45343,7 @@
         },
         "Orgrimmar": {
           "name": "Revered",
-          "raw": 21997,
+          "raw": 22247,
           "tier": 6
         },
         "Powderfuse": {
@@ -45361,7 +45363,7 @@
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 14015,
+          "raw": 14265,
           "tier": 5
         },
         "Timbermaw Hold": {
@@ -45371,29 +45373,24 @@
         },
         "Undercity": {
           "name": "Honored",
-          "raw": 11421,
+          "raw": 11971,
           "tier": 5
-        },
-        "Windshapers": {
-          "name": "Neutral",
-          "raw": 0,
-          "tier": 3
         }
       },
       "spec": "Beast Mastery",
       "stats": {
-        "critters": 325,
-        "deaths": 82,
-        "drinks": 568,
-        "flights": 253,
-        "food": 41,
-        "health_potions": 69,
-        "hearths": 61,
+        "critters": 354,
+        "deaths": 88,
+        "drinks": 597,
+        "flights": 256,
+        "food": 43,
+        "health_potions": 70,
+        "hearths": 63,
         "honorable_kills": 1,
-        "killing_blows": 9813,
+        "killing_blows": 9949,
         "mana_potions": 15,
-        "mobs": 19933,
-        "quests": 796
+        "mobs": 20424,
+        "quests": 806
       },
       "xp": 0
     },
@@ -65006,6 +65003,22 @@
           "level": 60
         }
       },
+      "eu:lagertha-graufuss": {
+        "c": {
+          "name": "Lagertha",
+          "rank_name": "Gildenmitglied",
+          "region": "eu",
+          "surname": "Graufuss"
+        },
+        "lines": [
+          "🎖️ [Novice Hunter](https://www.wowhead.com/forever/de/achievement=61989)",
+          "🎖️ [Journeyman Alchemist](https://www.wowhead.com/forever/de/achievement=62012)"
+        ],
+        "snap": {
+          "class": "Warrior",
+          "level": 22
+        }
+      },
       "eu:mimisiku-meatshield": {
         "c": {
           "name": "Mimisiku",
@@ -70468,7 +70481,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1797809136,
+  "saved_at": 1797810169,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
