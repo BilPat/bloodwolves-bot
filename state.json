@@ -10795,6 +10795,10 @@
           "name": "Warsong Boots",
           "quality": "RARE"
         },
+        "18585": {
+          "name": "Band of Allegiance",
+          "quality": "RARE"
+        },
         "252425": {
           "name": "Dark Leather Boots",
           "quality": "RARE"
@@ -10862,7 +10866,7 @@
       },
       "ilvl": 19,
       "last_explored": "Thousand Needles",
-      "last_login": 1797788145000,
+      "last_login": 1797799202000,
       "level": 45,
       "level_at": {
         "21": 1794866470,
@@ -10896,7 +10900,7 @@
         "First Aid": 252,
         "Fishing": 100,
         "Leatherworking": 225,
-        "Skinning": 240
+        "Skinning": 262
       },
       "race": "Tauren",
       "raids": {},
@@ -10989,6 +10993,10 @@
           {
             "id": 4355,
             "name": "Longjaw Mud Snapper"
+          },
+          {
+            "id": 54501,
+            "name": "Raptor Rouladen"
           },
           {
             "id": 1537,
@@ -11145,6 +11153,10 @@
             "name": "Murloc Scale Shoes"
           },
           {
+            "id": 10756,
+            "name": "Cured Rugged Hide"
+          },
+          {
             "id": 1708,
             "name": "Light Leather"
           },
@@ -11189,6 +11201,10 @@
             "name": "Hillman's Leather Boots"
           },
           {
+            "id": 12196,
+            "name": "Rugged Leather"
+          },
+          {
             "id": 5667,
             "name": "Thick Armor Kit"
           },
@@ -11211,6 +11227,10 @@
           {
             "id": 5053,
             "name": "Dusky Bracers"
+          },
+          {
+            "id": 5671,
+            "name": "Turtle Scale Gloves"
           },
           {
             "id": 2167,
@@ -11245,6 +11265,10 @@
             "name": "Hillman's Cloak"
           },
           {
+            "id": 5691,
+            "name": "Nightscape Boots"
+          },
+          {
             "id": 1356,
             "name": "Light Armor Kit"
           },
@@ -11261,12 +11285,20 @@
             "name": "Dusky Belt"
           },
           {
+            "id": 10757,
+            "name": "Rugged Armor Kit"
+          },
+          {
             "id": 4164,
             "name": "Guardian Cloak"
           },
           {
             "id": 5696,
             "name": "Tough Scorpid Leggings"
+          },
+          {
+            "id": 5054,
+            "name": "Green Whelp Bracers"
           },
           {
             "id": 2170,
@@ -11295,6 +11327,10 @@
           {
             "id": 1362,
             "name": "Embossed Leather Vest"
+          },
+          {
+            "id": 5673,
+            "name": "Nightscape Shoulders"
           },
           {
             "id": 2196,
@@ -11329,6 +11365,10 @@
             "name": "Turtle Scale Bracers"
           },
           {
+            "id": 5685,
+            "name": "Nightscape Pants"
+          },
+          {
             "id": 2175,
             "name": "Dark Leather Belt"
           },
@@ -11355,6 +11395,10 @@
           {
             "id": 55139,
             "name": "Warden's Leather Belt"
+          },
+          {
+            "id": 5690,
+            "name": "Turtle Scale Leggings"
           },
           {
             "id": 55204,
@@ -11413,6 +11457,10 @@
             "name": "Handstitched Leather Boots"
           },
           {
+            "id": 5687,
+            "name": "Turtle Scale Helm"
+          },
+          {
             "id": 4992,
             "name": "Light Leather Bracers"
           },
@@ -11469,8 +11517,13 @@
         },
         "Booty Bay": {
           "name": "Friendly",
-          "raw": 7639,
+          "raw": 7789,
           "tier": 4
+        },
+        "Cenarion Circle": {
+          "name": "Neutral",
+          "raw": 0,
+          "tier": 3
         },
         "Darkmoon Faire": {
           "name": "Neutral",
@@ -11479,7 +11532,7 @@
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 9417,
+          "raw": 9517,
           "tier": 5
         },
         "Durotar Supply and Logistics": {
@@ -11494,55 +11547,55 @@
         },
         "Everlook": {
           "name": "Friendly",
-          "raw": 5852,
+          "raw": 6002,
           "tier": 4
         },
         "Gadgetzan": {
           "name": "Friendly",
-          "raw": 5877,
+          "raw": 6177,
           "tier": 4
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 12413,
+          "raw": 12813,
           "tier": 5
         },
         "Powderfuse": {
           "name": "Friendly",
-          "raw": 7127,
+          "raw": 7277,
           "tier": 4
         },
         "Ratchet": {
           "name": "Friendly",
-          "raw": 8116,
+          "raw": 8266,
           "tier": 4
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 17793,
+          "raw": 17893,
           "tier": 5
         },
         "Undercity": {
           "name": "Friendly",
-          "raw": 5880,
+          "raw": 5980,
           "tier": 4
         }
       },
       "spec": "Enhancement",
       "stats": {
         "critters": 34,
-        "deaths": 52,
-        "drinks": 338,
-        "flights": 124,
-        "food": 280,
-        "health_potions": 71,
+        "deaths": 54,
+        "drinks": 349,
+        "flights": 129,
+        "food": 291,
+        "health_potions": 72,
         "hearths": 54,
-        "killing_blows": 3634,
-        "mana_potions": 40,
-        "mobs": 4746,
-        "quests": 509
+        "killing_blows": 3743,
+        "mana_potions": 44,
+        "mobs": 4857,
+        "quests": 524
       },
-      "xp": 43314
+      "xp": 111787
     },
     "eu:damien-thoorn": {
       "achievements": {
@@ -63813,7 +63866,7 @@
       },
       "ilvl": 25,
       "last_explored": "Moonglade",
-      "last_login": 1797745461000,
+      "last_login": 1797798951000,
       "level": 47,
       "level_at": {
         "28": 1794965196,
@@ -64722,7 +64775,7 @@
         },
         "Cenarion Circle": {
           "name": "Neutral",
-          "raw": 150,
+          "raw": 300,
           "tier": 3
         },
         "Darkmoon Faire": {
@@ -64781,17 +64834,17 @@
         "critters": 171,
         "deaths": 105,
         "drinks": 2114,
-        "flights": 124,
+        "flights": 125,
         "food": 331,
         "health_potions": 65,
-        "hearths": 37,
+        "hearths": 38,
         "honorable_kills": 1,
         "killing_blows": 4009,
         "mana_potions": 36,
         "mobs": 10022,
-        "quests": 520
+        "quests": 521
       },
-      "xp": 113137
+      "xp": 125037
     }
   },
   "craft_board": {
@@ -64965,6 +65018,7 @@
     "Balanced Quarterstaff": "Ausbalancierter Bauernstecken",
     "Balanced Throwing Dagger": "Ausbalancierter Wurfdolch",
     "Ballast Maul of Power": "Ballastschlägel der Macht",
+    "Band of Allegiance": "Ring der Treue",
     "Band of Crimson Light": "Ring des purpurroten Lichts",
     "Band of Purification": "Band der Läuterung",
     "Band of the Better Half": "Band der besseren Hälfte",
@@ -65127,6 +65181,7 @@
     "Blazewind Breastplate": "Lohenwindbrustplatte",
     "Blazing Emblem": "Loderflammenemblem",
     "Blazing Wand": "Loderflammenzauberstab",
+    "Bleached Scale Vest": "Gebleichte Schuppenweste",
     "Bleak Howler Armguards": "Armschützer des kahlen Heulers",
     "Blemished Wooden Staff": "Verunstalteter Holzstab",
     "Blessed Band of Light": "Gesegnetes Band des Lichts",
@@ -65809,6 +65864,7 @@
     "Engraved Breastplate of Agility": "Gravierte Brustplatte der Beweglichkeit",
     "Enhancement": "Verstärkung",
     "Enormous Ogre Belt": "Riesiger Ogergürtel",
+    "Enormous Ogre Boots": "Riesige Ogerstiefel",
     "Enrage": "Wutanfall",
     "Ensign Cloak": "Fähnrich-Umhang",
     "Ephemeral Choker": "Ephemerer Halsreif",
@@ -67046,7 +67102,7 @@
     "Raincaster Drape": "Regenzauberertuch",
     "Rainstrider Leggings": "Regenschreitergamaschen",
     "Rambling Boots": "Stromer-Stiefel",
-    "Ranged": "Distanzwaffe",
+    "Ranged": "Distanz",
     "Ranged Weapon Specialization": "Distanzwaffen-Spezialisierung",
     "Ranger Cloak of the Beast": "Waldläuferumhang der Bestie",
     "Ranger Wristguards of the Sorcerer": "Waldläuferhandgelenksschutz des Zauberers",
@@ -70181,7 +70237,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1797798577,
+  "saved_at": 1797799410,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
