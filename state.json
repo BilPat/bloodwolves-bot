@@ -39105,13 +39105,18 @@
       },
       "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6937/75/195786571-avatar.jpg",
       "best_item": {
-        "id": 271207,
+        "id": 6226,
         "ilvl": null,
-        "name": "Rotmender's Leggings",
+        "name": "Bloody Apron",
         "quality": "RARE",
-        "slot": "Legs"
+        "slot": "Chest"
       },
       "boss_kills": {
+        "1092": {
+          "boss": "Archmage Arugal",
+          "count": 1,
+          "instance": "Shadowfang Keep"
+        },
         "15027": {
           "boss": "Bazzalan",
           "count": 1,
@@ -39138,12 +39143,16 @@
         "286979": {
           "name": "Rotmender's Gloves",
           "quality": "RARE"
+        },
+        "6226": {
+          "name": "Bloody Apron",
+          "quality": "RARE"
         }
       },
       "ilvl": null,
       "last_explored": "Deadwind Pass",
-      "last_login": 1797711284000,
-      "level": 20,
+      "last_login": 1797745880000,
+      "level": 21,
       "level_at": {
         "11": 1797358979,
         "12": 1797452207,
@@ -39151,14 +39160,15 @@
         "17": 1797542101,
         "18": 1797631929,
         "19": 1797704840,
-        "20": 1797712086
+        "20": 1797712086,
+        "21": 1797746173
       },
       "professions": {
         "Alchemy": 29,
         "Cooking": 39,
         "First Aid": 90,
         "Fishing": 20,
-        "Herbalism": 60
+        "Herbalism": 68
       },
       "race": "Undead",
       "raids": {},
@@ -39261,15 +39271,15 @@
         ],
         "Herbalism": [
           {
-            "id": 56960,
-            "name": "Herbalism"
-          },
-          {
             "id": 52642,
             "name": "Incense Candle"
           },
           {
-            "id": 54114,
+            "id": 1419,
+            "name": "Herbalism"
+          },
+          {
+            "id": 54115,
             "name": "Herbalism"
           }
         ]
@@ -39282,40 +39292,40 @@
         },
         "Darkspear Trolls": {
           "name": "Neutral",
-          "raw": 2510,
+          "raw": 2641,
           "tier": 3
         },
         "Orgrimmar": {
           "name": "Neutral",
-          "raw": 2510,
+          "raw": 2641,
           "tier": 3
         },
         "Thunder Bluff": {
           "name": "Neutral",
-          "raw": 1010,
+          "raw": 1141,
           "tier": 3
         },
         "Undercity": {
           "name": "Honored",
-          "raw": 10775,
+          "raw": 11300,
           "tier": 5
         }
       },
       "spec": "Frost",
       "stats": {
-        "critters": 4,
+        "critters": 10,
         "deaths": 10,
-        "drinks": 137,
-        "flights": 9,
-        "food": 67,
+        "drinks": 151,
+        "flights": 13,
+        "food": 75,
         "health_potions": 5,
         "hearths": 6,
-        "killing_blows": 836,
+        "killing_blows": 924,
         "mana_potions": 3,
-        "mobs": 1200,
-        "quests": 108
+        "mobs": 1405,
+        "quests": 120
       },
-      "xp": 7796
+      "xp": 14020
     },
     "eu:mamulo-sham%C3%A4sich": {
       "achievements": {
@@ -63376,7 +63386,7 @@
       },
       "ilvl": 25,
       "last_explored": "Moonglade",
-      "last_login": 1797743031000,
+      "last_login": 1797745461000,
       "level": 47,
       "level_at": {
         "28": 1794965196,
@@ -64285,7 +64295,7 @@
         },
         "Cenarion Circle": {
           "name": "Neutral",
-          "raw": 0,
+          "raw": 150,
           "tier": 3
         },
         "Darkmoon Faire": {
@@ -64344,17 +64354,17 @@
         "critters": 171,
         "deaths": 105,
         "drinks": 2114,
-        "flights": 122,
+        "flights": 124,
         "food": 331,
         "health_potions": 65,
-        "hearths": 36,
+        "hearths": 37,
         "honorable_kills": 1,
         "killing_blows": 4009,
         "mana_potions": 36,
         "mobs": 10022,
-        "quests": 518
+        "quests": 520
       },
-      "xp": 90196
+      "xp": 113137
     }
   },
   "craft_board": {
@@ -64526,6 +64536,7 @@
     "Acolyte's Chain Helm": "Kettenhelm des Akolythen",
     "Acolyte's Robe": "Akolythenrobe",
     "Acolyte's Shoes": "Akolythenschuhe",
+    "Acumen Robes": "Scharfsinn-Roben",
     "Adept's Cloak": "Adepten-Umhang",
     "Adept's Gloves": "Adepten-Handschuhe",
     "Aegis of the Scarlet Commander": "Aegis des Scharlachroten Kommandanten",
@@ -66728,7 +66739,7 @@
     "Raincaster Drape": "Regenzauberertuch",
     "Rainstrider Leggings": "Regenschreitergamaschen",
     "Rambling Boots": "Stromer-Stiefel",
-    "Ranged": "Distanz",
+    "Ranged": "Distanzwaffe",
     "Ranged Weapon Specialization": "Distanzwaffen-Spezialisierung",
     "Ranger Cloak of the Beast": "Waldläuferumhang der Bestie",
     "Ranger Wristguards of the Sorcerer": "Waldläuferhandgelenksschutz des Zauberers",
@@ -69849,7 +69860,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1797744439,
+  "saved_at": 1797746174,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
