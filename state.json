@@ -13079,6 +13079,7 @@
         "61499": "Novice Warrior",
         "728": "Explore Durotar",
         "736": "Explore Mulgore",
+        "750": "Explore The Barrens",
         "855": "Explore Moonglade"
       },
       "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6945/155/76305051-avatar.jpg",
@@ -13189,9 +13190,9 @@
         }
       },
       "ilvl": null,
-      "last_explored": "Durotar",
-      "last_login": 1797724558000,
-      "level": 28,
+      "last_explored": "The Barrens",
+      "last_login": 1797730355000,
+      "level": 29,
       "level_at": {
         "17": 1796577188,
         "18": 1796581007,
@@ -13202,14 +13203,15 @@
         "25": 1797029748,
         "26": 1797175784,
         "27": 1797210670,
-        "28": 1797718357
+        "28": 1797718357,
+        "29": 1797730907
       },
       "professions": {
         "Blacksmithing": 130,
         "Cooking": 155,
         "First Aid": 207,
         "Fishing": 1,
-        "Mining": 134
+        "Mining": 136
       },
       "race": "Orc",
       "raids": {},
@@ -13633,12 +13635,12 @@
         },
         "Booty Bay": {
           "name": "Neutral",
-          "raw": 2041,
+          "raw": 2091,
           "tier": 3
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 9658,
+          "raw": 9933,
           "tier": 5
         },
         "Durotar Supply and Logistics": {
@@ -13653,53 +13655,53 @@
         },
         "Everlook": {
           "name": "Neutral",
-          "raw": 2041,
+          "raw": 2091,
           "tier": 3
         },
         "Gadgetzan": {
           "name": "Neutral",
-          "raw": 2041,
+          "raw": 2091,
           "tier": 3
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 13241,
+          "raw": 13647,
           "tier": 5
         },
         "Powderfuse": {
           "name": "Neutral",
-          "raw": 2041,
+          "raw": 2091,
           "tier": 3
         },
         "Ratchet": {
           "name": "Friendly",
-          "raw": 3982,
+          "raw": 4082,
           "tier": 4
         },
         "Thunder Bluff": {
           "name": "Friendly",
-          "raw": 6353,
+          "raw": 6922,
           "tier": 4
         },
         "Undercity": {
-          "name": "Neutral",
-          "raw": 2995,
-          "tier": 3
+          "name": "Friendly",
+          "raw": 3195,
+          "tier": 4
         }
       },
       "spec": "Protection",
       "stats": {
         "critters": 33,
         "deaths": 9,
-        "flights": 42,
-        "food": 28,
-        "health_potions": 34,
-        "hearths": 24,
-        "killing_blows": 1646,
-        "mobs": 2528,
-        "quests": 182
+        "flights": 44,
+        "food": 29,
+        "health_potions": 35,
+        "hearths": 25,
+        "killing_blows": 1704,
+        "mobs": 2601,
+        "quests": 194
       },
-      "xp": 26698
+      "xp": 17174
     },
     "eu:duero-knusper": {
       "achievements": {
@@ -18634,33 +18636,40 @@
       },
       "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6855/48/117476144-avatar.jpg",
       "best_item": {
-        "id": 2957,
+        "id": 281265,
         "ilvl": null,
-        "name": "Journeyman's Vest",
+        "name": "Roadwatcher's Confidence",
         "quality": "UNCOMMON",
-        "slot": "Chest"
+        "slot": "Neck"
       },
-      "boss_kills": {},
+      "boss_kills": {
+        "15027": {
+          "boss": "Bazzalan",
+          "count": 1,
+          "instance": "Ragefire Chasm"
+        }
+      },
       "class": "Warlock",
       "dungeons": {},
       "first_seen": 1795289063,
       "gear": {},
       "ilvl": 4,
       "last_explored": "Moonglade",
-      "last_login": 1797706935000,
-      "level": 16,
+      "last_login": 1797730584000,
+      "level": 20,
       "level_at": {
         "12": 1795289063,
         "13": 1795314038,
         "14": 1795366451,
-        "16": 1797708311
+        "16": 1797708311,
+        "20": 1797730907
       },
       "professions": {
         "Alchemy": 76,
         "Cooking": 97,
-        "First Aid": 105,
+        "First Aid": 150,
         "Fishing": 106,
-        "Herbalism": 74
+        "Herbalism": 83
       },
       "race": "Undead",
       "raids": {},
@@ -18775,12 +18784,24 @@
             "name": "Lesser Healing Potion"
           },
           {
+            "id": 1841,
+            "name": "Heavy Wool Bandage"
+          },
+          {
             "id": 1839,
             "name": "Heavy Linen Bandage"
           },
           {
+            "id": 54193,
+            "name": "Healing Potion"
+          },
+          {
             "id": 4417,
             "name": "Anti-Venom"
+          },
+          {
+            "id": 55743,
+            "name": "Woolen Tourniquet"
           },
           {
             "id": 1840,
@@ -18811,15 +18832,15 @@
         ],
         "Herbalism": [
           {
-            "id": 56960,
-            "name": "Herbalism"
-          },
-          {
             "id": 52642,
             "name": "Incense Candle"
           },
           {
-            "id": 54114,
+            "id": 1419,
+            "name": "Herbalism"
+          },
+          {
+            "id": 54115,
             "name": "Herbalism"
           }
         ]
@@ -18830,40 +18851,65 @@
           "raw": 1050,
           "tier": 3
         },
-        "Darkspear Trolls": {
+        "Booty Bay": {
           "name": "Neutral",
-          "raw": 2403,
+          "raw": 725,
+          "tier": 3
+        },
+        "Darkspear Trolls": {
+          "name": "Friendly",
+          "raw": 3321,
+          "tier": 4
+        },
+        "Everlook": {
+          "name": "Neutral",
+          "raw": 725,
+          "tier": 3
+        },
+        "Gadgetzan": {
+          "name": "Neutral",
+          "raw": 725,
           "tier": 3
         },
         "Orgrimmar": {
+          "name": "Friendly",
+          "raw": 4903,
+          "tier": 4
+        },
+        "Powderfuse": {
           "name": "Neutral",
-          "raw": 2403,
+          "raw": 725,
+          "tier": 3
+        },
+        "Ratchet": {
+          "name": "Neutral",
+          "raw": 950,
           "tier": 3
         },
         "Thunder Bluff": {
           "name": "Neutral",
-          "raw": 903,
+          "raw": 2166,
           "tier": 3
         },
         "Undercity": {
           "name": "Honored",
-          "raw": 10550,
+          "raw": 11917,
           "tier": 5
         }
       },
       "spec": "Affliction",
       "stats": {
-        "deaths": 1,
+        "deaths": 3,
         "drinks": 1,
-        "flights": 3,
-        "food": 2,
-        "health_potions": 2,
-        "hearths": 4,
-        "killing_blows": 516,
-        "mobs": 581,
-        "quests": 99
+        "flights": 15,
+        "food": 4,
+        "health_potions": 12,
+        "hearths": 5,
+        "killing_blows": 842,
+        "mobs": 1023,
+        "quests": 147
       },
-      "xp": 4306
+      "xp": 7104
     },
     "eu:finneck-bonewarden": {
       "achievements": {
@@ -61959,7 +62005,7 @@
       },
       "ilvl": 29,
       "last_explored": "Wetlands",
-      "last_login": 1797659914000,
+      "last_login": 1797730760000,
       "level": 46,
       "level_at": {
         "31": 1794965196,
@@ -63916,11 +63962,12 @@
         "lines": [
           "🤝 **Wohlwollend** bei Versorgung und Logistik Durotar",
           "🛠️ **Kochkunst** auf 150",
-          "🛠️ **Erste Hilfe** auf 150"
+          "🛠️ **Erste Hilfe** auf 150",
+          "🎖️ [Erkundet Brachland](https://www.wowhead.com/forever/de/achievement=750)"
         ],
         "snap": {
           "class": "Warrior",
-          "level": 28
+          "level": 29
         }
       },
       "eu:f%C3%A9aral-seelentod": {
@@ -63935,6 +63982,22 @@
         "snap": {
           "class": "Warrior",
           "level": 26
+        }
+      },
+      "eu:finn-graufuss": {
+        "c": {
+          "name": "Finn",
+          "rank_name": "Gildenmitglied",
+          "region": "eu",
+          "surname": "Graufuss"
+        },
+        "lines": [
+          "🛠️ **Erste Hilfe** auf 150",
+          "🛠️ **Kräuterkunde** auf 75"
+        ],
+        "snap": {
+          "class": "Warlock",
+          "level": 20
         }
       },
       "eu:haxor-andersguat": {
@@ -63977,6 +64040,7 @@
     "Abomination Bones": "Monstrositätenknochen",
     "Abomination Chain": "Monstrositätenkette",
     "Aboriginal Cape": "Ureinwohnercape",
+    "Aboriginal Footwraps of Frozen Wrath": "Ureinwohnerfußlappen des frostigen Zorns",
     "Aboriginal Footwraps of Intellect": "Ureinwohnerfußlappen der Intelligenz",
     "Aboriginal Footwraps of Stamina": "Ureinwohnerfußlappen der Ausdauer",
     "Aboriginal Gloves of Intellect": "Ureinwohnerhandschuhe der Intelligenz",
@@ -64456,6 +64520,7 @@
     "Call of Thunder": "Ruf des Donners",
     "Camouflaged Tunic": "Tarntunika",
     "Camper's Lure": "Köder des Lagerers",
+    "Canvas Cloak": "Segeltuchumhang",
     "Canvas Shoulderpads": "Segeltuchschulterpolster",
     "Cape of the Brotherhood": "Cape der Bruderschaft",
     "Captain Rackmore's Tiller": "Käpt'n Rackmores Pinne",
@@ -67327,7 +67392,8 @@
         "eu:mia-graufuss",
         "eu:klebrige-finger",
         "eu:f%C3%A9aral-seelentod",
-        "eu:magy-spell"
+        "eu:magy-spell",
+        "eu:finn-graufuss"
       ],
       "30": [
         "eu:fred-feuersturm",
@@ -69290,7 +69356,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1797729916,
+  "saved_at": 1797730909,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
