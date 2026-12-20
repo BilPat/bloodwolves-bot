@@ -3785,7 +3785,7 @@
       },
       "ilvl": null,
       "last_explored": "The Barrens",
-      "last_login": 1797777349000,
+      "last_login": 1797788283000,
       "level": 32,
       "level_at": {
         "10": 1796318366,
@@ -4139,7 +4139,7 @@
         "critters": 34,
         "deaths": 63,
         "drinks": 17,
-        "flights": 64,
+        "flights": 65,
         "food": 48,
         "health_potions": 20,
         "hearths": 46,
@@ -4194,6 +4194,11 @@
           "boss": "Chief Ukorz Sandscalp",
           "count": 1,
           "instance": "Zul'Farrak"
+        },
+        "1095": {
+          "boss": "Emperor Dagran Thaurissan",
+          "count": 1,
+          "instance": "Blackrock Depths"
         },
         "15028": {
           "boss": "Mutanus the Devourer",
@@ -4278,6 +4283,10 @@
           "name": "Bloodshot Greaves",
           "quality": "RARE"
         },
+        "11931": {
+          "name": "Dreadforge Retaliator",
+          "quality": "RARE"
+        },
         "17713": {
           "name": "Blackstone Ring",
           "quality": "RARE"
@@ -4296,6 +4305,14 @@
         },
         "20369": {
           "name": "Azurite Fists",
+          "quality": "RARE"
+        },
+        "22240": {
+          "name": "Greaves of Withering Despair",
+          "quality": "RARE"
+        },
+        "22242": {
+          "name": "Verek's Leash",
           "quality": "RARE"
         },
         "270032": {
@@ -4357,7 +4374,7 @@
       },
       "ilvl": null,
       "last_explored": "Searing Gorge",
-      "last_login": 1797779342000,
+      "last_login": 1797787826000,
       "level": 56,
       "level_at": {
         "44": 1796577188,
@@ -5027,7 +5044,7 @@
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 15680,
+          "raw": 15730,
           "tier": 5
         },
         "Durotar Supply and Logistics": {
@@ -5067,7 +5084,7 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 20765,
+          "raw": 20965,
           "tier": 5
         },
         "Powderfuse": {
@@ -5087,7 +5104,7 @@
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 13750,
+          "raw": 13800,
           "tier": 5
         },
         "Timbermaw Hold": {
@@ -5097,7 +5114,7 @@
         },
         "Undercity": {
           "name": "Honored",
-          "raw": 9787,
+          "raw": 9837,
           "tier": 5
         },
         "Warsong Outriders": {
@@ -5109,19 +5126,19 @@
       "spec": "Enhancement",
       "stats": {
         "critters": 174,
-        "deaths": 44,
-        "drinks": 271,
+        "deaths": 45,
+        "drinks": 290,
         "flights": 169,
-        "food": 248,
+        "food": 252,
         "health_potions": 34,
         "hearths": 18,
         "honorable_kills": 53,
-        "killing_blows": 5121,
-        "mana_potions": 5,
-        "mobs": 9399,
-        "quests": 749
+        "killing_blows": 5270,
+        "mana_potions": 6,
+        "mobs": 10032,
+        "quests": 752
       },
-      "xp": 11683
+      "xp": 85720
     },
     "eu:barbariana-hunter": {
       "achievements": {
@@ -10845,7 +10862,7 @@
       },
       "ilvl": 19,
       "last_explored": "Thousand Needles",
-      "last_login": 1797782441000,
+      "last_login": 1797788145000,
       "level": 45,
       "level_at": {
         "21": 1794866470,
@@ -10876,7 +10893,7 @@
       },
       "professions": {
         "Cooking": 225,
-        "First Aid": 225,
+        "First Aid": 252,
         "Fishing": 100,
         "Leatherworking": 225,
         "Skinning": 240
@@ -11030,6 +11047,10 @@
           {
             "id": 4415,
             "name": "Heavy Silk Bandage"
+          },
+          {
+            "id": 5768,
+            "name": "Heavy Mageweave Bandage"
           },
           {
             "id": 55747,
@@ -11512,16 +11533,16 @@
         "critters": 34,
         "deaths": 52,
         "drinks": 338,
-        "flights": 122,
+        "flights": 124,
         "food": 280,
         "health_potions": 71,
         "hearths": 54,
         "killing_blows": 3634,
         "mana_potions": 40,
         "mobs": 4746,
-        "quests": 506
+        "quests": 509
       },
-      "xp": 34393
+      "xp": 43314
     },
     "eu:damien-thoorn": {
       "achievements": {
@@ -18779,49 +18800,72 @@
       },
       "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6855/48/117476144-avatar.jpg",
       "best_item": {
-        "id": 281265,
+        "id": 6461,
         "ilvl": null,
-        "name": "Roadwatcher's Confidence",
-        "quality": "UNCOMMON",
-        "slot": "Neck"
+        "name": "Slime-encrusted Pads",
+        "quality": "RARE",
+        "slot": "Shoulders"
       },
       "boss_kills": {
         "15027": {
           "boss": "Bazzalan",
           "count": 1,
           "instance": "Ragefire Chasm"
+        },
+        "15028": {
+          "boss": "Mutanus the Devourer",
+          "count": 1,
+          "instance": "Wailing Caverns"
         }
       },
       "class": "Warlock",
       "dungeons": {},
       "first_seen": 1795289063,
-      "gear": {},
+      "gear": {
+        "6461": {
+          "name": "Slime-encrusted Pads",
+          "quality": "RARE"
+        },
+        "6505": {
+          "name": "Crescent Staff",
+          "quality": "RARE"
+        }
+      },
       "ilvl": 4,
       "last_explored": "Moonglade",
-      "last_login": 1797768575000,
-      "level": 21,
+      "last_login": 1797787790000,
+      "level": 24,
       "level_at": {
         "12": 1795289063,
         "13": 1795314038,
         "14": 1795366451,
         "16": 1797708311,
         "20": 1797730907,
-        "21": 1797769072
+        "21": 1797769072,
+        "24": 1797788623
       },
       "professions": {
-        "Alchemy": 76,
+        "Alchemy": 107,
         "Cooking": 97,
         "First Aid": 150,
         "Fishing": 106,
-        "Herbalism": 90
+        "Herbalism": 99
       },
       "race": "Undead",
       "raids": {},
       "recipes": {
         "Alchemy": [
           {
+            "id": 1814,
+            "name": "Elixir of Wisdom"
+          },
+          {
             "id": 52646,
             "name": "Mana Well"
+          },
+          {
+            "id": 4176,
+            "name": "Draught of Water Breathing"
           },
           {
             "id": 1380,
@@ -18844,6 +18888,10 @@
             "name": "Elixir of Minor Strength"
           },
           {
+            "id": 4395,
+            "name": "Swim Speed Potion"
+          },
+          {
             "id": 54211,
             "name": "Elixir of Minor Force"
           },
@@ -18854,6 +18902,10 @@
           {
             "id": 54453,
             "name": "Cerulean Dye"
+          },
+          {
+            "id": 4393,
+            "name": "Blackmouth Oil"
           },
           {
             "id": 1832,
@@ -18997,63 +19049,64 @@
         },
         "Booty Bay": {
           "name": "Neutral",
-          "raw": 1314,
+          "raw": 1776,
           "tier": 3
         },
         "Darkspear Trolls": {
           "name": "Friendly",
-          "raw": 3446,
+          "raw": 4061,
           "tier": 4
         },
         "Everlook": {
           "name": "Neutral",
-          "raw": 1314,
+          "raw": 1776,
           "tier": 3
         },
         "Gadgetzan": {
           "name": "Neutral",
-          "raw": 1314,
+          "raw": 1776,
           "tier": 3
         },
         "Orgrimmar": {
           "name": "Friendly",
-          "raw": 5160,
+          "raw": 6600,
           "tier": 4
         },
         "Powderfuse": {
           "name": "Neutral",
-          "raw": 1314,
+          "raw": 1776,
           "tier": 3
         },
         "Ratchet": {
-          "name": "Neutral",
-          "raw": 2128,
-          "tier": 3
+          "name": "Friendly",
+          "raw": 3052,
+          "tier": 4
         },
         "Thunder Bluff": {
-          "name": "Neutral",
-          "raw": 2366,
-          "tier": 3
+          "name": "Friendly",
+          "raw": 3513,
+          "tier": 4
         },
         "Undercity": {
           "name": "Honored",
-          "raw": 12211,
+          "raw": 12938,
           "tier": 5
         }
       },
       "spec": "Affliction",
       "stats": {
-        "deaths": 4,
+        "critters": 17,
+        "deaths": 6,
         "drinks": 1,
-        "flights": 23,
+        "flights": 31,
         "food": 4,
-        "health_potions": 13,
+        "health_potions": 17,
         "hearths": 6,
-        "killing_blows": 945,
-        "mobs": 1136,
-        "quests": 174
+        "killing_blows": 1117,
+        "mobs": 1578,
+        "quests": 202
       },
-      "xp": 13567
+      "xp": 1642
     },
     "eu:finneck-bonewarden": {
       "achievements": {
@@ -64595,11 +64648,12 @@
           "surname": "Ca"
         },
         "lines": [
-          "🎖️ [Erkundet Sengende Schlucht](https://www.wowhead.com/forever/de/achievement=774)"
+          "🎖️ [Erkundet Sengende Schlucht](https://www.wowhead.com/forever/de/achievement=774)",
+          "🗝️ **[Schwarzfelstiefen](https://www.wowhead.com/forever/de/search?q=Schwarzfelstiefen)** zum ersten Mal abgeschlossen"
         ],
         "snap": {
           "class": "Shaman",
-          "level": 55
+          "level": 56
         }
       },
       "eu:blck-jck": {
@@ -64689,11 +64743,12 @@
         },
         "lines": [
           "🛠️ **Erste Hilfe** auf 150",
-          "🛠️ **Kräuterkunde** auf 75"
+          "🛠️ **Kräuterkunde** auf 75",
+          "🔵 Erstes blaues Item: **[Schleimüberzogene Polster](https://www.wowhead.com/forever/de/item=6461)** (Shoulders)"
         ],
         "snap": {
           "class": "Warlock",
-          "level": 20
+          "level": 24
         }
       },
       "eu:fred-haudrauf": {
@@ -65037,6 +65092,7 @@
     "Barbaric Bracers": "Barbarische Armschienen",
     "Barbaric Cloth Boots": "Barbarische Stoffstiefel",
     "Barbaric Cloth Cloak": "Barbarischer Stoffumhang",
+    "Barbaric Cloth Robe": "Barbarische Stoffrobe",
     "Barbaric Crossbow": "Barbarische Armbrust",
     "Barbaric Harness": "Barbarischer Harnisch",
     "Barbaric Iron Boots": "Barbarische Eisenstiefel",
@@ -65687,6 +65743,7 @@
     "Drakefire Amulet": "Drachenfeueramulett",
     "Drakefire Headguard": "Drachenfeuerkopfschutz",
     "Drape of Shifting Energy": "Tuch der veränderlichen Energie",
+    "Dreadforge Retaliator": "Vergelter der Schicksalsschmiede",
     "Dreadfrost Saber": "Schreckensfrostsäbel",
     "Dreamer's Chestguard": "Brustschutz des Träumers",
     "Dreamweave Circlet": "Traumzwirnreif",
@@ -66138,6 +66195,7 @@
     "Greater Mystic Wand": "Großer Mystikerzauberstab",
     "Greater Spellstone": "Großer Zauberstein",
     "Greatflank Flayer": "Großflankenschinder",
+    "Greaves of Withering Despair": "Schienbeinschützer der schwindenden Verzweiflung",
     "Greaves of the People's Militia": "Schienbeinschützer der Volksmiliz",
     "Greed rolls made on loot": "Würfe für Gier bei Plünderungen",
     "Green Iron Bracers": "Grüne Eisenarmschienen",
@@ -67205,6 +67263,7 @@
     "Ritual Belt of the Eagle": "Ritueller Gürtel des Adlers",
     "Ritual Belt of the Owl": "Ritueller Gürtel der Eule",
     "Ritual Cape of Intellect": "Rituelles Cape der Intelligenz",
+    "Ritual Gloves of the Sorcerer": "Rituelle Handschuhe des Zauberers",
     "Ritual Sandals of Arcane Protection": "Ritual-Sandalen des Arkanschutzes",
     "Ritual Sandals of the Sorcerer": "Ritual-Sandalen des Zauberers",
     "Ritual-Binder's Gloves": "Ritualbinderhandschuhe",
@@ -67910,6 +67969,7 @@
     "Venomshroud Armguards": "Giftschleierarmschützer",
     "Venomstrike": "Giftschlag",
     "Verdant Keeper's Aim": "Ziel des tiefgrünen Bewahrers",
+    "Verek's Leash": "Vereks Leine",
     "Verek's Loyal Wraps": "Vereks treue Wickel",
     "Vest of Elements": "Weste der Elemente",
     "Vestments of the Devout": "Gewänder des Gläubigen",
@@ -70212,7 +70272,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1797787779,
+  "saved_at": 1797788625,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
