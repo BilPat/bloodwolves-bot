@@ -692,8 +692,8 @@
       },
       "ilvl": 29,
       "last_explored": "Alterac Mountains",
-      "last_login": 1797679718000,
-      "level": 57,
+      "last_login": 1797724744000,
+      "level": 58,
       "level_at": {
         "26": 1794866470,
         "27": 1794957233,
@@ -724,12 +724,13 @@
         "54": 1797202610,
         "55": 1797261600,
         "56": 1797374638,
-        "57": 1797641313
+        "57": 1797641313,
+        "58": 1797726747
       },
       "professions": {
         "Blacksmithing": 200,
         "Cooking": 12,
-        "Mining": 290
+        "Mining": 292
       },
       "race": "Undead",
       "raids": {},
@@ -1147,6 +1148,11 @@
           "raw": 3833,
           "tier": 4
         },
+        "Barkskin Burrow": {
+          "name": "Unfriendly",
+          "raw": -2160,
+          "tier": 2
+        },
         "Bloodsail Buccaneers": {
           "name": "Hated",
           "raw": -22200,
@@ -1235,20 +1241,20 @@
       },
       "spec": "Protection",
       "stats": {
-        "critters": 210,
-        "deaths": 71,
-        "drinks": 261,
-        "flights": 174,
-        "food": 17,
-        "health_potions": 30,
-        "hearths": 61,
+        "critters": 219,
+        "deaths": 72,
+        "drinks": 263,
+        "flights": 179,
+        "food": 19,
+        "health_potions": 31,
+        "hearths": 62,
         "honorable_kills": 21,
-        "killing_blows": 6268,
+        "killing_blows": 6434,
         "mana_potions": 17,
-        "mobs": 14092,
-        "quests": 705
+        "mobs": 14259,
+        "quests": 739
       },
-      "xp": 72140
+      "xp": 48980
     },
     "eu:anna-graufuss": {
       "achievements": {
@@ -13176,11 +13182,15 @@
         "6633": {
           "name": "Butcher's Slicer",
           "quality": "RARE"
+        },
+        "7002": {
+          "name": "Arctic Buckler",
+          "quality": "RARE"
         }
       },
       "ilvl": null,
       "last_explored": "Durotar",
-      "last_login": 1797717395000,
+      "last_login": 1797724558000,
       "level": 28,
       "level_at": {
         "17": 1796577188,
@@ -13196,8 +13206,8 @@
       },
       "professions": {
         "Blacksmithing": 130,
-        "Cooking": 73,
-        "First Aid": 140,
+        "Cooking": 155,
+        "First Aid": 207,
         "Fishing": 1,
         "Mining": 134
       },
@@ -13464,6 +13474,10 @@
             "name": "Rainbow Fin Albacore"
           },
           {
+            "id": 1545,
+            "name": "Dry Pork Ribs"
+          },
+          {
             "id": 4786,
             "name": "Herb Baked Egg"
           },
@@ -13484,8 +13498,24 @@
             "name": "Charred Wolf Meat"
           },
           {
+            "id": 1543,
+            "name": "Crab Cake"
+          },
+          {
+            "id": 13344,
+            "name": "Smoked Sagefish"
+          },
+          {
             "id": 1538,
             "name": "Coyote Steak"
+          },
+          {
+            "id": 1873,
+            "name": "Murloc Fin Soup"
+          },
+          {
+            "id": 3963,
+            "name": "Goblin Deviled Clams"
           },
           {
             "id": 54504,
@@ -13498,6 +13528,10 @@
         ],
         "First Aid": [
           {
+            "id": 4414,
+            "name": "Silk Bandage"
+          },
+          {
             "id": 54192,
             "name": "Lesser Healing Potion"
           },
@@ -13508,6 +13542,10 @@
           {
             "id": 1839,
             "name": "Heavy Linen Bandage"
+          },
+          {
+            "id": 54194,
+            "name": "Greater Healing Potion"
           },
           {
             "id": 54193,
@@ -13536,6 +13574,10 @@
           {
             "id": 54191,
             "name": "Minor Healing Potion"
+          },
+          {
+            "id": 4415,
+            "name": "Heavy Silk Bandage"
           },
           {
             "id": 55747,
@@ -13586,7 +13628,7 @@
       "reputations": {
         "Argent Dawn": {
           "name": "Neutral",
-          "raw": 200,
+          "raw": 400,
           "tier": 3
         },
         "Booty Bay": {
@@ -13636,7 +13678,7 @@
         },
         "Thunder Bluff": {
           "name": "Friendly",
-          "raw": 6153,
+          "raw": 6353,
           "tier": 4
         },
         "Undercity": {
@@ -13649,15 +13691,15 @@
       "stats": {
         "critters": 33,
         "deaths": 9,
-        "flights": 40,
+        "flights": 42,
         "food": 28,
         "health_potions": 34,
-        "hearths": 23,
-        "killing_blows": 1630,
-        "mobs": 2512,
-        "quests": 181
+        "hearths": 24,
+        "killing_blows": 1646,
+        "mobs": 2528,
+        "quests": 182
       },
-      "xp": 16576
+      "xp": 26698
     },
     "eu:duero-knusper": {
       "achievements": {
@@ -18125,6 +18167,11 @@
           "count": 2,
           "instance": "Wailing Caverns"
         },
+        "6137": {
+          "boss": "Aku'mai",
+          "count": 2,
+          "instance": "Blackfathom Deeps"
+        },
         "63570": {
           "boss": "Edwin VanCleef",
           "count": 2,
@@ -18179,12 +18226,16 @@
         "6414": {
           "name": "Seal of Sylvanas",
           "quality": "RARE"
+        },
+        "6905": {
+          "name": "Reef Axe",
+          "quality": "RARE"
         }
       },
       "ilvl": null,
       "last_explored": "Moonglade",
-      "last_login": 1797692939000,
-      "level": 24,
+      "last_login": 1797725319000,
+      "level": 26,
       "level_at": {
         "12": 1797218738,
         "15": 1797290220,
@@ -18193,14 +18244,15 @@
         "21": 1797549165,
         "22": 1797605783,
         "23": 1797640227,
-        "24": 1797693161
+        "24": 1797693161,
+        "26": 1797726747
       },
       "professions": {
         "Blacksmithing": 80,
         "Cooking": 150,
-        "First Aid": 117,
+        "First Aid": 150,
         "Fishing": 4,
-        "Mining": 107
+        "Mining": 116
       },
       "race": "Undead",
       "raids": {},
@@ -18361,6 +18413,10 @@
             "name": "Dry Pork Ribs"
           },
           {
+            "id": 1901,
+            "name": "Big Bear Steak"
+          },
+          {
             "id": 4354,
             "name": "Slitherskin Mackerel"
           },
@@ -18405,6 +18461,10 @@
             "name": "Coyote Steak"
           },
           {
+            "id": 1903,
+            "name": "Tasty Lion Steak"
+          },
+          {
             "id": 3963,
             "name": "Goblin Deviled Clams"
           },
@@ -18419,12 +18479,24 @@
             "name": "Lesser Healing Potion"
           },
           {
+            "id": 1841,
+            "name": "Heavy Wool Bandage"
+          },
+          {
             "id": 1839,
             "name": "Heavy Linen Bandage"
           },
           {
+            "id": 54193,
+            "name": "Healing Potion"
+          },
+          {
             "id": 4417,
             "name": "Anti-Venom"
+          },
+          {
+            "id": 55743,
+            "name": "Woolen Tourniquet"
           },
           {
             "id": 1840,
@@ -18441,6 +18513,10 @@
           {
             "id": 54191,
             "name": "Minor Healing Potion"
+          },
+          {
+            "id": 55747,
+            "name": "Simple Poultice"
           }
         ],
         "Fishing": [
@@ -18485,7 +18561,12 @@
         },
         "Darkspear Trolls": {
           "name": "Neutral",
-          "raw": 2536,
+          "raw": 2967,
+          "tier": 3
+        },
+        "Earthen Ring": {
+          "name": "Neutral",
+          "raw": 150,
           "tier": 3
         },
         "Everlook": {
@@ -18500,7 +18581,7 @@
         },
         "Orgrimmar": {
           "name": "Neutral",
-          "raw": 2536,
+          "raw": 2855,
           "tier": 3
         },
         "Powderfuse": {
@@ -18515,29 +18596,29 @@
         },
         "Thunder Bluff": {
           "name": "Neutral",
-          "raw": 1298,
+          "raw": 1505,
           "tier": 3
         },
         "Undercity": {
           "name": "Honored",
-          "raw": 10892,
+          "raw": 11380,
           "tier": 5
         }
       },
       "spec": "Fury",
       "stats": {
-        "critters": 31,
-        "deaths": 1,
-        "flights": 9,
-        "food": 18,
-        "health_potions": 9,
-        "hearths": 8,
+        "critters": 35,
+        "deaths": 2,
+        "flights": 11,
+        "food": 31,
+        "health_potions": 14,
+        "hearths": 9,
         "honorable_kills": 1,
-        "killing_blows": 1000,
-        "mobs": 2640,
-        "quests": 113
+        "killing_blows": 1188,
+        "mobs": 3194,
+        "quests": 120
       },
-      "xp": 13952
+      "xp": 15937
     },
     "eu:finn-graufuss": {
       "achievements": {
@@ -62849,7 +62930,7 @@
       },
       "ilvl": 25,
       "last_explored": "Darkshore",
-      "last_login": 1797720673000,
+      "last_login": 1797725979000,
       "level": 47,
       "level_at": {
         "28": 1794965196,
@@ -63804,13 +63885,13 @@
         "critters": 166,
         "deaths": 103,
         "drinks": 2042,
-        "flights": 118,
+        "flights": 119,
         "food": 324,
         "health_potions": 64,
         "hearths": 34,
         "honorable_kills": 1,
         "killing_blows": 3933,
-        "mana_potions": 35,
+        "mana_potions": 36,
         "mobs": 9696,
         "quests": 515
       },
@@ -63833,11 +63914,27 @@
           "surname": "Eisenfaust"
         },
         "lines": [
-          "🤝 **Wohlwollend** bei Versorgung und Logistik Durotar"
+          "🤝 **Wohlwollend** bei Versorgung und Logistik Durotar",
+          "🛠️ **Kochkunst** auf 150",
+          "🛠️ **Erste Hilfe** auf 150"
         ],
         "snap": {
           "class": "Warrior",
           "level": 28
+        }
+      },
+      "eu:f%C3%A9aral-seelentod": {
+        "c": {
+          "name": "Féaral",
+          "region": "eu",
+          "surname": "Seelentod"
+        },
+        "lines": [
+          "🛠️ **Erste Hilfe** auf 150"
+        ],
+        "snap": {
+          "class": "Warrior",
+          "level": 26
         }
       },
       "eu:haxor-andersguat": {
@@ -66130,6 +66227,7 @@
     "Redemption": "Erlösung",
     "Redoubt": "Verschanzen",
     "Reduced Maul and Swipe Cost": "Verringerte Kosten von 'Zermalmen' und 'Prankenhieb'",
+    "Reef Axe": "Riffaxt",
     "Reflection": "Reflexion",
     "Refractory Scaleguards": "Lichtbrechende Schuppengamaschen",
     "Regal Cloak of the Prophet": "Königlicher Umhang des Propheten",
@@ -69192,7 +69290,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1797724498,
+  "saved_at": 1797726748,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
