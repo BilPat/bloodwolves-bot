@@ -10722,6 +10722,7 @@
     "eu:christopher-kuhlumbus": {
       "achievements": {
         "62006": "Novice Shaman",
+        "62007": "Experienced Shaman",
         "62024": "Journeyman Leatherworker",
         "846": "Explore Thousand Needles",
         "847": "Explore Stonetalon Mountains"
@@ -10826,8 +10827,8 @@
       },
       "ilvl": 19,
       "last_explored": "Thousand Needles",
-      "last_login": 1797700769000,
-      "level": 44,
+      "last_login": 1797771992000,
+      "level": 45,
       "level_at": {
         "21": 1794866470,
         "22": 1794947955,
@@ -10852,14 +10853,15 @@
         "41": 1797355077,
         "42": 1797441932,
         "43": 1797530116,
-        "44": 1797599695
+        "44": 1797599695,
+        "45": 1797772439
       },
       "professions": {
         "Cooking": 225,
         "First Aid": 225,
         "Fishing": 100,
         "Leatherworking": 203,
-        "Skinning": 235
+        "Skinning": 240
       },
       "race": "Tauren",
       "raids": {},
@@ -11390,7 +11392,7 @@
       "reputations": {
         "Bloodsail Buccaneers": {
           "name": "Hated",
-          "raw": -17575,
+          "raw": -21075,
           "tier": 0
         },
         "Bolder'ok Clan": {
@@ -11400,7 +11402,7 @@
         },
         "Booty Bay": {
           "name": "Friendly",
-          "raw": 6789,
+          "raw": 7489,
           "tier": 4
         },
         "Darkmoon Faire": {
@@ -11425,12 +11427,12 @@
         },
         "Everlook": {
           "name": "Friendly",
-          "raw": 5427,
+          "raw": 5777,
           "tier": 4
         },
         "Gadgetzan": {
           "name": "Friendly",
-          "raw": 5452,
+          "raw": 5802,
           "tier": 4
         },
         "Orgrimmar": {
@@ -11440,12 +11442,12 @@
         },
         "Powderfuse": {
           "name": "Friendly",
-          "raw": 6702,
+          "raw": 7052,
           "tier": 4
         },
         "Ratchet": {
           "name": "Friendly",
-          "raw": 7691,
+          "raw": 8041,
           "tier": 4
         },
         "Thunder Bluff": {
@@ -11463,17 +11465,17 @@
       "stats": {
         "critters": 34,
         "deaths": 52,
-        "drinks": 330,
-        "flights": 120,
-        "food": 275,
-        "health_potions": 70,
+        "drinks": 335,
+        "flights": 121,
+        "food": 278,
+        "health_potions": 71,
         "hearths": 54,
-        "killing_blows": 3588,
+        "killing_blows": 3630,
         "mana_potions": 40,
-        "mobs": 4688,
-        "quests": 499
+        "mobs": 4740,
+        "quests": 504
       },
-      "xp": 96724
+      "xp": 22988
     },
     "eu:damien-thoorn": {
       "achievements": {
@@ -17097,7 +17099,7 @@
       },
       "ilvl": null,
       "last_explored": "Mulgore",
-      "last_login": 1797769603000,
+      "last_login": 1797771871000,
       "level": 14,
       "level_at": {
         "12": 1797681366,
@@ -17106,9 +17108,9 @@
       },
       "professions": {
         "Cooking": 1,
-        "Enchanting": 72,
+        "Enchanting": 104,
         "First Aid": 1,
-        "Tailoring": 82
+        "Tailoring": 103
       },
       "race": "Undead",
       "raids": {},
@@ -17135,6 +17137,10 @@
           {
             "id": 52649,
             "name": "Enchanted Lute"
+          },
+          {
+            "id": 4365,
+            "name": "Enchant Bracer - Minor Strength"
           },
           {
             "id": 7999,
@@ -17225,6 +17231,10 @@
             "name": "Reinforced Linen Cape"
           },
           {
+            "id": 55435,
+            "name": "Filigreed Pearly Gown"
+          },
+          {
             "id": 3973,
             "name": "Pearl-clasped Cloak"
           },
@@ -17285,6 +17295,10 @@
             "name": "Simple Linen Boots"
           },
           {
+            "id": 4000,
+            "name": "Green Woolen Bag"
+          },
+          {
             "id": 2379,
             "name": "Green Linen Bracers"
           },
@@ -17327,6 +17341,10 @@
           {
             "id": 2360,
             "name": "Linen Cloak"
+          },
+          {
+            "id": 2386,
+            "name": "Reinforced Woolen Shoulders"
           },
           {
             "id": 4002,
@@ -17386,6 +17404,11 @@
           "raw": 2618,
           "tier": 3
         },
+        "Ratchet": {
+          "name": "Neutral",
+          "raw": 500,
+          "tier": 3
+        },
         "Thunder Bluff": {
           "name": "Neutral",
           "raw": 706,
@@ -17402,11 +17425,11 @@
         "deaths": 2,
         "drinks": 2,
         "hearths": 5,
-        "killing_blows": 413,
-        "mobs": 524,
+        "killing_blows": 423,
+        "mobs": 534,
         "quests": 72
       },
-      "xp": 5104
+      "xp": 7263
     },
     "eu:emrakul-aschenhaupt": {
       "achievements": {
@@ -64504,6 +64527,20 @@
           "level": 45
         }
       },
+      "eu:christopher-kuhlumbus": {
+        "c": {
+          "name": "Christopher",
+          "region": "eu",
+          "surname": "Kuhlumbus"
+        },
+        "lines": [
+          "🎖️ [Experienced Shaman](https://www.wowhead.com/forever/de/achievement=62007)"
+        ],
+        "snap": {
+          "class": "Shaman",
+          "level": 45
+        }
+      },
       "eu:dokhan-eisenfaust": {
         "c": {
           "name": "Dokhan",
@@ -64520,6 +64557,20 @@
         "snap": {
           "class": "Warrior",
           "level": 30
+        }
+      },
+      "eu:elyra-totenblick": {
+        "c": {
+          "name": "Elyra",
+          "region": "eu",
+          "surname": "Totenblick"
+        },
+        "lines": [
+          "🛠️ **Verzauberkunst** auf 75"
+        ],
+        "snap": {
+          "class": "Mage",
+          "level": 14
         }
       },
       "eu:f%C3%A9aral-seelentod": {
@@ -66715,6 +66766,7 @@
     "Peacekeeper Wand": "Stab des Friedensbewahrers",
     "Peacekeeper's Legguards": "Beinschützer des Friedensbewahrers",
     "Peacekeeper's Mail": "Panzer des Friedensbewahrers",
+    "Pearl-clasped Cloak": "Perlenschnallenumhang",
     "Penance": "Sühne",
     "Pendant of Myzrael": "Anhänger von Myzrael",
     "Permafrost": "Dauerfrost",
@@ -66855,7 +66907,7 @@
     "Raincaster Drape": "Regenzauberertuch",
     "Rainstrider Leggings": "Regenschreitergamaschen",
     "Rambling Boots": "Stromer-Stiefel",
-    "Ranged": "Distanz",
+    "Ranged": "Distanzwaffe",
     "Ranged Weapon Specialization": "Distanzwaffen-Spezialisierung",
     "Ranger Cloak of the Beast": "Waldläuferumhang der Bestie",
     "Ranger Wristguards of the Sorcerer": "Waldläuferhandgelenksschutz des Zauberers",
@@ -69981,7 +70033,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1797771379,
+  "saved_at": 1797772440,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
