@@ -10724,6 +10724,7 @@
         "62006": "Novice Shaman",
         "62007": "Experienced Shaman",
         "62024": "Journeyman Leatherworker",
+        "62025": "Expert Leatherworker",
         "846": "Explore Thousand Needles",
         "847": "Explore Stonetalon Mountains"
       },
@@ -10827,7 +10828,7 @@
       },
       "ilvl": 19,
       "last_explored": "Thousand Needles",
-      "last_login": 1797771992000,
+      "last_login": 1797776844000,
       "level": 45,
       "level_at": {
         "21": 1794866470,
@@ -10860,13 +10861,17 @@
         "Cooking": 225,
         "First Aid": 225,
         "Fishing": 100,
-        "Leatherworking": 203,
+        "Leatherworking": 225,
         "Skinning": 240
       },
       "race": "Tauren",
       "raids": {},
       "recipes": {
         "Cooking": [
+          {
+            "id": 58469,
+            "name": "Plain Ol' Paletusk"
+          },
           {
             "id": 4391,
             "name": "Rainbow Fin Albacore"
@@ -10916,6 +10921,10 @@
             "name": "Charred Wolf Meat"
           },
           {
+            "id": 54499,
+            "name": "Bear Brisket"
+          },
+          {
             "id": 11873,
             "name": "Mithril Headed Trout"
           },
@@ -10926,6 +10935,10 @@
           {
             "id": 13344,
             "name": "Smoked Sagefish"
+          },
+          {
+            "id": 58468,
+            "name": "Briny Seafood Stew"
           },
           {
             "id": 1538,
@@ -11086,6 +11099,10 @@
             "name": "Black Whelp Slippers"
           },
           {
+            "id": 5694,
+            "name": "Tough Scorpid Shoulders"
+          },
+          {
             "id": 55205,
             "name": "Murloc Scale Shoes"
           },
@@ -11198,12 +11215,20 @@
             "name": "Dark Leather Boots"
           },
           {
+            "id": 5692,
+            "name": "Big Voodoo Pants"
+          },
+          {
             "id": 5055,
             "name": "Dusky Belt"
           },
           {
             "id": 4164,
             "name": "Guardian Cloak"
+          },
+          {
+            "id": 5696,
+            "name": "Tough Scorpid Leggings"
           },
           {
             "id": 2170,
@@ -11248,6 +11273,10 @@
           {
             "id": 11757,
             "name": "Heavy Leather"
+          },
+          {
+            "id": 5697,
+            "name": "Tough Scorpid Helm"
           },
           {
             "id": 4993,
@@ -11392,7 +11421,7 @@
       "reputations": {
         "Bloodsail Buccaneers": {
           "name": "Hated",
-          "raw": -21075,
+          "raw": -21825,
           "tier": 0
         },
         "Bolder'ok Clan": {
@@ -11402,7 +11431,7 @@
         },
         "Booty Bay": {
           "name": "Friendly",
-          "raw": 7489,
+          "raw": 7639,
           "tier": 4
         },
         "Darkmoon Faire": {
@@ -11412,7 +11441,7 @@
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 9267,
+          "raw": 9417,
           "tier": 5
         },
         "Durotar Supply and Logistics": {
@@ -11427,37 +11456,37 @@
         },
         "Everlook": {
           "name": "Friendly",
-          "raw": 5777,
+          "raw": 5852,
           "tier": 4
         },
         "Gadgetzan": {
           "name": "Friendly",
-          "raw": 5802,
+          "raw": 5877,
           "tier": 4
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 12376,
+          "raw": 12413,
           "tier": 5
         },
         "Powderfuse": {
           "name": "Friendly",
-          "raw": 7052,
+          "raw": 7127,
           "tier": 4
         },
         "Ratchet": {
           "name": "Friendly",
-          "raw": 8041,
+          "raw": 8116,
           "tier": 4
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 17756,
+          "raw": 17793,
           "tier": 5
         },
         "Undercity": {
           "name": "Friendly",
-          "raw": 5842,
+          "raw": 5880,
           "tier": 4
         }
       },
@@ -11465,17 +11494,17 @@
       "stats": {
         "critters": 34,
         "deaths": 52,
-        "drinks": 335,
-        "flights": 121,
-        "food": 278,
+        "drinks": 338,
+        "flights": 122,
+        "food": 280,
         "health_potions": 71,
         "hearths": 54,
-        "killing_blows": 3630,
+        "killing_blows": 3634,
         "mana_potions": 40,
-        "mobs": 4740,
-        "quests": 504
+        "mobs": 4746,
+        "quests": 506
       },
-      "xp": 22988
+      "xp": 34393
     },
     "eu:damien-thoorn": {
       "achievements": {
@@ -45087,7 +45116,7 @@
       },
       "ilvl": 15,
       "last_explored": "The Barrens",
-      "last_login": 1797770605000,
+      "last_login": 1797776808000,
       "level": 46,
       "level_at": {
         "15": 1794866470,
@@ -45367,12 +45396,12 @@
         },
         "Gelkis Clan Centaur": {
           "name": "Friendly",
-          "raw": 8130,
+          "raw": 8134,
           "tier": 4
         },
         "Magram Clan Centaur": {
           "name": "Hated",
-          "raw": -28750,
+          "raw": -28850,
           "tier": 0
         },
         "Orgrimmar": {
@@ -45403,19 +45432,19 @@
       },
       "spec": "Enhancement",
       "stats": {
-        "critters": 64,
+        "critters": 65,
         "deaths": 64,
         "drinks": 299,
-        "flights": 126,
-        "food": 87,
+        "flights": 127,
+        "food": 88,
         "health_potions": 57,
         "hearths": 21,
-        "killing_blows": 6269,
+        "killing_blows": 6305,
         "mana_potions": 13,
-        "mobs": 7227,
+        "mobs": 7282,
         "quests": 527
       },
-      "xp": 24339
+      "xp": 25261
     },
     "eu:palacetamol-sechshundert": {
       "achievements": {
@@ -64539,7 +64568,9 @@
           "surname": "Kuhlumbus"
         },
         "lines": [
-          "🎖️ [Experienced Shaman](https://www.wowhead.com/forever/de/achievement=62007)"
+          "🎖️ [Experienced Shaman](https://www.wowhead.com/forever/de/achievement=62007)",
+          "🛠️ **Lederverarbeitung** auf 225",
+          "🎖️ [Expert Leatherworker](https://www.wowhead.com/forever/de/achievement=62025)"
         ],
         "snap": {
           "class": "Shaman",
@@ -67657,6 +67688,8 @@
     "Tough Leather Shoulderpads": "Feste Lederschulterpolster",
     "Tough Love": "Harte Hand",
     "Tough Scorpid Gloves": "Feste Skorpidhandschuhe",
+    "Tough Scorpid Leggings": "Feste Skorpidgamaschen",
+    "Tough Scorpid Shoulders": "Feste Skorpidschulterstücke",
     "Toughened Leather Armor": "Gekräftigte Lederrüstung",
     "Toughened Leather Gloves": "Gekräftigte Lederhandschuhe",
     "Toughness": "Zähigkeit",
@@ -70054,7 +70087,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1797776439,
+  "saved_at": 1797777106,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
