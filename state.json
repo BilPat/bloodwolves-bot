@@ -4147,6 +4147,7 @@
         "63684": "Explore Shen'dralas",
         "728": "Explore Durotar",
         "773": "Explore The Hinterlands",
+        "774": "Explore Searing Gorge",
         "782": "Explore Swamp of Sorrows",
         "844": "Explore Darkshore",
         "846": "Explore Thousand Needles",
@@ -4340,8 +4341,8 @@
         }
       },
       "ilvl": null,
-      "last_explored": "Un'Goro Crater",
-      "last_login": 1797628703000,
+      "last_explored": "Searing Gorge",
+      "last_login": 1797760687000,
       "level": 55,
       "level_at": {
         "44": 1796577188,
@@ -4995,7 +4996,7 @@
         },
         "Booty Bay": {
           "name": "Friendly",
-          "raw": 5792,
+          "raw": 5892,
           "tier": 4
         },
         "Cenarion Circle": {
@@ -5010,7 +5011,7 @@
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 15605,
+          "raw": 15655,
           "tier": 5
         },
         "Durotar Supply and Logistics": {
@@ -5025,7 +5026,7 @@
         },
         "Everlook": {
           "name": "Friendly",
-          "raw": 5404,
+          "raw": 5504,
           "tier": 4
         },
         "Frostwolf Clan": {
@@ -5035,7 +5036,7 @@
         },
         "Gadgetzan": {
           "name": "Friendly",
-          "raw": 6852,
+          "raw": 6952,
           "tier": 4
         },
         "Gelkis Clan Centaur": {
@@ -5050,22 +5051,27 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 20615,
+          "raw": 20740,
           "tier": 5
         },
         "Powderfuse": {
           "name": "Friendly",
-          "raw": 6422,
+          "raw": 6522,
           "tier": 4
         },
         "Ratchet": {
           "name": "Friendly",
-          "raw": 7031,
+          "raw": 7131,
           "tier": 4
+        },
+        "Thorium Brotherhood": {
+          "name": "Neutral",
+          "raw": 100,
+          "tier": 3
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 13600,
+          "raw": 13650,
           "tier": 5
         },
         "Timbermaw Hold": {
@@ -5075,7 +5081,7 @@
         },
         "Undercity": {
           "name": "Honored",
-          "raw": 9637,
+          "raw": 9762,
           "tier": 5
         },
         "Warsong Outriders": {
@@ -5087,19 +5093,19 @@
       "spec": "Enhancement",
       "stats": {
         "critters": 174,
-        "deaths": 42,
-        "drinks": 262,
-        "flights": 162,
-        "food": 240,
+        "deaths": 43,
+        "drinks": 265,
+        "flights": 165,
+        "food": 243,
         "health_potions": 33,
         "hearths": 18,
         "honorable_kills": 53,
-        "killing_blows": 4957,
+        "killing_blows": 5013,
         "mana_potions": 5,
-        "mobs": 9201,
-        "quests": 714
+        "mobs": 9257,
+        "quests": 723
       },
-      "xp": 42588
+      "xp": 95416
     },
     "eu:barbariana-hunter": {
       "achievements": {
@@ -49548,7 +49554,7 @@
       },
       "ilvl": 23,
       "last_explored": "Badlands",
-      "last_login": 1797709770000,
+      "last_login": 1797761409000,
       "level": 46,
       "level_at": {
         "25": 1794866470,
@@ -49578,7 +49584,7 @@
         "Alchemy": 246,
         "Cooking": 240,
         "Fishing": 75,
-        "Herbalism": 260
+        "Herbalism": 261
       },
       "race": "Tauren",
       "raids": {},
@@ -49623,6 +49629,10 @@
           {
             "id": 6021,
             "name": "Transmute: Mithril to Truesilver"
+          },
+          {
+            "id": 54670,
+            "name": "Greater Mender's Potion"
           },
           {
             "id": 54210,
@@ -50006,7 +50016,7 @@
         },
         "Booty Bay": {
           "name": "Friendly",
-          "raw": 4018,
+          "raw": 4218,
           "tier": 4
         },
         "Cenarion Circle": {
@@ -50016,7 +50026,7 @@
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 10051,
+          "raw": 10151,
           "tier": 5
         },
         "Durotar Supply and Logistics": {
@@ -50031,12 +50041,12 @@
         },
         "Everlook": {
           "name": "Friendly",
-          "raw": 3956,
+          "raw": 4156,
           "tier": 4
         },
         "Gadgetzan": {
           "name": "Friendly",
-          "raw": 4303,
+          "raw": 4503,
           "tier": 4
         },
         "Gelkis Clan Centaur": {
@@ -50051,27 +50061,27 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 12422,
+          "raw": 12447,
           "tier": 5
         },
         "Powderfuse": {
           "name": "Friendly",
-          "raw": 4908,
+          "raw": 5158,
           "tier": 4
         },
         "Ratchet": {
           "name": "Friendly",
-          "raw": 5899,
+          "raw": 6099,
           "tier": 4
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 17663,
+          "raw": 17688,
           "tier": 5
         },
         "Undercity": {
           "name": "Honored",
-          "raw": 9266,
+          "raw": 9291,
           "tier": 5
         }
       },
@@ -50080,16 +50090,16 @@
         "critters": 66,
         "deaths": 37,
         "drinks": 20,
-        "flights": 115,
+        "flights": 120,
         "food": 82,
         "health_potions": 26,
-        "hearths": 59,
-        "killing_blows": 3130,
+        "hearths": 60,
+        "killing_blows": 3158,
         "mana_potions": 1,
-        "mobs": 6015,
-        "quests": 462
+        "mobs": 6042,
+        "quests": 472
       },
-      "xp": 6672
+      "xp": 47430
     },
     "eu:sainex-stampfhuf": {
       "achievements": {
@@ -64385,6 +64395,20 @@
   },
   "daily_digest": {
     "items": {
+      "eu:ayahuas-ca": {
+        "c": {
+          "name": "Ayahuas",
+          "region": "eu",
+          "surname": "Ca"
+        },
+        "lines": [
+          "🎖️ [Erkundet Sengende Schlucht](https://www.wowhead.com/forever/de/achievement=774)"
+        ],
+        "snap": {
+          "class": "Shaman",
+          "level": 55
+        }
+      },
       "eu:blck-jck": {
         "c": {
           "name": "Blck",
@@ -69871,7 +69895,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1797760521,
+  "saved_at": 1797761577,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
