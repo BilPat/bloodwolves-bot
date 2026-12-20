@@ -47386,19 +47386,20 @@
       },
       "ilvl": null,
       "last_explored": "Silverpine Forest",
-      "last_login": 1797718699000,
-      "level": 18,
+      "last_login": 1797765060000,
+      "level": 19,
       "level_at": {
         "14": 1795904001,
         "15": 1795906481,
         "16": 1796547297,
-        "18": 1797550876
+        "18": 1797550876,
+        "19": 1797765185
       },
       "professions": {
-        "Alchemy": 64,
+        "Alchemy": 70,
         "Cooking": 22,
-        "First Aid": 54,
-        "Herbalism": 78
+        "First Aid": 67,
+        "Herbalism": 83
       },
       "race": "Undead",
       "raids": {},
@@ -47516,38 +47517,40 @@
         },
         "Darkspear Trolls": {
           "name": "Neutral",
-          "raw": 2673,
+          "raw": 2723,
           "tier": 3
         },
         "Orgrimmar": {
-          "name": "Neutral",
-          "raw": 2973,
-          "tier": 3
+          "name": "Friendly",
+          "raw": 3023,
+          "tier": 4
         },
         "Thunder Bluff": {
           "name": "Neutral",
-          "raw": 1361,
+          "raw": 1411,
           "tier": 3
         },
         "Undercity": {
           "name": "Honored",
-          "raw": 11092,
+          "raw": 11292,
           "tier": 5
         }
       },
       "spec": "Demonology",
       "stats": {
-        "critters": 2,
-        "deaths": 4,
-        "drinks": 7,
+        "critters": 3,
+        "deaths": 5,
+        "drinks": 11,
         "flights": 10,
-        "food": 2,
-        "hearths": 6,
-        "killing_blows": 471,
-        "mobs": 1026,
-        "quests": 107
+        "food": 3,
+        "health_potions": 2,
+        "hearths": 7,
+        "killing_blows": 599,
+        "mana_potions": 1,
+        "mobs": 1242,
+        "quests": 110
       },
-      "xp": 2888
+      "xp": 3279
     },
     "eu:ragnar-lodhoof": {
       "achievements": {
@@ -50619,19 +50622,20 @@
       },
       "ilvl": null,
       "last_explored": "Moonglade",
-      "last_login": 1797548232000,
-      "level": 18,
+      "last_login": 1797764815000,
+      "level": 19,
       "level_at": {
         "14": 1795904001,
         "15": 1795906481,
         "16": 1796547297,
-        "18": 1797549165
+        "18": 1797549165,
+        "19": 1797765185
       },
       "professions": {
         "Cooking": 44,
-        "Enchanting": 47,
-        "First Aid": 53,
-        "Tailoring": 90
+        "Enchanting": 48,
+        "First Aid": 60,
+        "Tailoring": 92
       },
       "race": "Undead",
       "raids": {},
@@ -50812,6 +50816,10 @@
             "name": "Green Linen Bracers"
           },
           {
+            "id": 4020,
+            "name": "Red Woolen Bag"
+          },
+          {
             "id": 2378,
             "name": "Heavy Linen Gloves"
           },
@@ -50846,6 +50854,10 @@
           {
             "id": 6578,
             "name": "Simple Kilt"
+          },
+          {
+            "id": 4311,
+            "name": "Greater Adept's Robe"
           },
           {
             "id": 2372,
@@ -50889,40 +50901,40 @@
         },
         "Darkspear Trolls": {
           "name": "Neutral",
-          "raw": 2636,
+          "raw": 2686,
           "tier": 3
         },
         "Orgrimmar": {
           "name": "Neutral",
-          "raw": 2936,
+          "raw": 2986,
           "tier": 3
         },
         "Thunder Bluff": {
           "name": "Neutral",
-          "raw": 1323,
+          "raw": 1373,
           "tier": 3
         },
         "Undercity": {
           "name": "Honored",
-          "raw": 10867,
+          "raw": 11067,
           "tier": 5
         }
       },
       "spec": "Frost",
       "stats": {
-        "critters": 2,
-        "deaths": 2,
-        "drinks": 32,
+        "critters": 3,
+        "deaths": 4,
+        "drinks": 39,
         "flights": 9,
-        "food": 13,
-        "health_potions": 1,
-        "hearths": 7,
-        "killing_blows": 493,
+        "food": 20,
+        "health_potions": 6,
+        "hearths": 8,
+        "killing_blows": 586,
         "mana_potions": 1,
-        "mobs": 1024,
-        "quests": 108
+        "mobs": 1241,
+        "quests": 111
       },
-      "xp": 4970
+      "xp": 7952
     },
     "eu:senor-nefando": {
       "achievements": {
@@ -54623,7 +54635,7 @@
       },
       "ilvl": 36,
       "last_explored": "Un'Goro Crater",
-      "last_login": 1797742795000,
+      "last_login": 1797764445000,
       "level": 57,
       "level_at": {
         "38": 1795221303,
@@ -55300,7 +55312,7 @@
         },
         "Booty Bay": {
           "name": "Honored",
-          "raw": 10655,
+          "raw": 10767,
           "tier": 5
         },
         "Cenarion Circle": {
@@ -55310,7 +55322,7 @@
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 12210,
+          "raw": 12260,
           "tier": 5
         },
         "Durotar Supply and Logistics": {
@@ -55325,12 +55337,12 @@
         },
         "Everlook": {
           "name": "Friendly",
-          "raw": 8645,
+          "raw": 8870,
           "tier": 4
         },
         "Gadgetzan": {
           "name": "Honored",
-          "raw": 10075,
+          "raw": 10187,
           "tier": 5
         },
         "Nightclaw Druids": {
@@ -55340,32 +55352,32 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 15225,
+          "raw": 15350,
           "tier": 5
         },
         "Powderfuse": {
           "name": "Honored",
-          "raw": 9455,
+          "raw": 9567,
           "tier": 5
         },
         "Ratchet": {
           "name": "Honored",
-          "raw": 10265,
+          "raw": 10377,
           "tier": 5
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 15486,
+          "raw": 15611,
           "tier": 5
         },
         "Timbermaw Hold": {
           "name": "Unfriendly",
-          "raw": -2650,
+          "raw": -2620,
           "tier": 2
         },
         "Undercity": {
           "name": "Honored",
-          "raw": 11653,
+          "raw": 11703,
           "tier": 5
         },
         "Windshapers": {
@@ -55379,16 +55391,16 @@
         "critters": 75,
         "deaths": 27,
         "drinks": 70,
-        "flights": 311,
-        "food": 217,
+        "flights": 317,
+        "food": 225,
         "health_potions": 27,
-        "hearths": 76,
-        "killing_blows": 6264,
+        "hearths": 77,
+        "killing_blows": 6306,
         "mana_potions": 5,
-        "mobs": 11738,
-        "quests": 860
+        "mobs": 11780,
+        "quests": 865
       },
-      "xp": 78728
+      "xp": 129716
     },
     "eu:thorandir-unberogen": {
       "achievements": {
@@ -67757,6 +67769,7 @@
     "Willow Bracers of Magic": "Weidenarmschienen der Magie",
     "Willow Bracers of the Eagle": "Weidenarmschienen des Adlers",
     "Willow Cape of Intellect": "Weidencape der Intelligenz",
+    "Willow Gloves of Intellect": "Weidenhandschuhe der Intelligenz",
     "Willow Gloves of the Whale": "Weidenhandschuhe des Wals",
     "Willow Pants of Intellect": "Weidenhose der Intelligenz",
     "Willow Pants of the Owl": "Weidenhose der Eule",
@@ -69906,7 +69919,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1797764185,
+  "saved_at": 1797765187,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
