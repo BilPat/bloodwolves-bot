@@ -3785,7 +3785,7 @@
       },
       "ilvl": null,
       "last_explored": "The Barrens",
-      "last_login": 1797788283000,
+      "last_login": 1797795499000,
       "level": 32,
       "level_at": {
         "10": 1796318366,
@@ -4080,7 +4080,7 @@
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 12110,
+          "raw": 12135,
           "tier": 5
         },
         "Earthen Ring": {
@@ -4110,7 +4110,7 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 14178,
+          "raw": 14278,
           "tier": 5
         },
         "Powderfuse": {
@@ -4125,30 +4125,30 @@
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 10008,
+          "raw": 10033,
           "tier": 5
         },
         "Undercity": {
           "name": "Friendly",
-          "raw": 5967,
+          "raw": 5992,
           "tier": 4
         }
       },
       "spec": "Affliction",
       "stats": {
-        "critters": 34,
-        "deaths": 63,
+        "critters": 41,
+        "deaths": 64,
         "drinks": 17,
-        "flights": 65,
-        "food": 48,
+        "flights": 66,
+        "food": 49,
         "health_potions": 20,
-        "hearths": 46,
-        "killing_blows": 2534,
+        "hearths": 47,
+        "killing_blows": 2564,
         "mana_potions": 30,
-        "mobs": 4461,
-        "quests": 296
+        "mobs": 4562,
+        "quests": 298
       },
-      "xp": 9358
+      "xp": 21131
     },
     "eu:ayahuas-ca": {
       "achievements": {
@@ -13190,6 +13190,7 @@
     "eu:dokhan-eisenfaust": {
       "achievements": {
         "61499": "Novice Warrior",
+        "62015": "Journeyman Blacksmith",
         "728": "Explore Durotar",
         "736": "Explore Mulgore",
         "750": "Explore The Barrens",
@@ -13258,6 +13259,10 @@
           "name": "Protector's Silvered Chain Helm",
           "quality": "RARE"
         },
+        "250557": {
+          "name": "Sentinel's Belt",
+          "quality": "RARE"
+        },
         "271213": {
           "name": "Mirror of Rath'mael",
           "quality": "RARE"
@@ -13272,6 +13277,10 @@
         },
         "273643": {
           "name": "Worgenbane Talisman",
+          "quality": "RARE"
+        },
+        "274084": {
+          "name": "Quilboar Blaster",
           "quality": "RARE"
         },
         "2870": {
@@ -13302,6 +13311,10 @@
           "name": "Butcher's Slicer",
           "quality": "RARE"
         },
+        "6725": {
+          "name": "Marbled Buckler",
+          "quality": "RARE"
+        },
         "7002": {
           "name": "Arctic Buckler",
           "quality": "RARE"
@@ -13313,8 +13326,8 @@
       },
       "ilvl": null,
       "last_explored": "The Barrens",
-      "last_login": 1797786486000,
-      "level": 30,
+      "last_login": 1797795463000,
+      "level": 31,
       "level_at": {
         "17": 1796577188,
         "18": 1796581007,
@@ -13327,14 +13340,15 @@
         "27": 1797210670,
         "28": 1797718357,
         "29": 1797730907,
-        "30": 1797771375
+        "30": 1797771375,
+        "31": 1797795613
       },
       "professions": {
-        "Blacksmithing": 130,
+        "Blacksmithing": 156,
         "Cooking": 155,
         "First Aid": 207,
         "Fishing": 1,
-        "Mining": 150
+        "Mining": 151
       },
       "race": "Orc",
       "raids": {},
@@ -13343,6 +13357,10 @@
           {
             "id": 54212,
             "name": "Copper Rod"
+          },
+          {
+            "id": 1994,
+            "name": "Green Iron Helm"
           },
           {
             "id": 54716,
@@ -13391,6 +13409,10 @@
           {
             "id": 1865,
             "name": "Silvered Bronze Gauntlets"
+          },
+          {
+            "id": 54772,
+            "name": "Justicar's Belt"
           },
           {
             "id": 54693,
@@ -13445,12 +13467,24 @@
             "name": "Rough Bronze Shoulders"
           },
           {
+            "id": 2000,
+            "name": "Green Iron Hauberk"
+          },
+          {
             "id": 11184,
             "name": "Golden Skeleton Key"
           },
           {
             "id": 1637,
             "name": "Runed Copper Belt"
+          },
+          {
+            "id": 54771,
+            "name": "Prefect's Belt"
+          },
+          {
+            "id": 1998,
+            "name": "Green Iron Leggings"
           },
           {
             "id": 5340,
@@ -13465,8 +13499,24 @@
             "name": "Copper Bracers"
           },
           {
+            "id": 8636,
+            "name": "Glinting Steel Dagger"
+          },
+          {
+            "id": 1985,
+            "name": "Hardened Iron Shortsword"
+          },
+          {
             "id": 1853,
             "name": "Heavy Bronze Mace"
+          },
+          {
+            "id": 54769,
+            "name": "Sentinel's Belt"
+          },
+          {
+            "id": 54770,
+            "name": "Warder's Belt"
           },
           {
             "id": 3972,
@@ -13525,6 +13575,10 @@
             "name": "Sharpening Wheel"
           },
           {
+            "id": 54768,
+            "name": "Officer's Belt"
+          },
+          {
             "id": 54700,
             "name": "Veteran's Chain Shirt"
           },
@@ -13561,6 +13615,10 @@
             "name": "Coarse Grinding Stone"
           },
           {
+            "id": 54745,
+            "name": "Hard Gold Cuirass"
+          },
+          {
             "id": 1649,
             "name": "Bronze Mace"
           },
@@ -13579,6 +13637,10 @@
           {
             "id": 4910,
             "name": "Copper Dagger"
+          },
+          {
+            "id": 1993,
+            "name": "Green Iron Bracers"
           },
           {
             "id": 54692,
@@ -13763,7 +13825,7 @@
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 10065,
+          "raw": 10152,
           "tier": 5
         },
         "Durotar Supply and Logistics": {
@@ -13788,7 +13850,7 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 13778,
+          "raw": 13866,
           "tier": 5
         },
         "Powderfuse": {
@@ -13803,12 +13865,12 @@
         },
         "Thunder Bluff": {
           "name": "Friendly",
-          "raw": 7447,
+          "raw": 7685,
           "tier": 4
         },
         "Undercity": {
           "name": "Friendly",
-          "raw": 3326,
+          "raw": 3526,
           "tier": 4
         }
       },
@@ -13816,15 +13878,15 @@
       "stats": {
         "critters": 33,
         "deaths": 10,
-        "flights": 45,
+        "flights": 50,
         "food": 32,
         "health_potions": 36,
-        "hearths": 27,
-        "killing_blows": 1791,
-        "mobs": 2925,
-        "quests": 204
+        "hearths": 28,
+        "killing_blows": 1803,
+        "mobs": 2937,
+        "quests": 212
       },
-      "xp": 26585
+      "xp": 9975
     },
     "eu:duero-knusper": {
       "achievements": {
@@ -20117,6 +20179,10 @@
           "name": "Archaedic Stone of Intellect",
           "quality": "RARE"
         },
+        "13013": {
+          "name": "Elder Wizard's Mantle",
+          "quality": "RARE"
+        },
         "16887": {
           "name": "Witch's Finger",
           "quality": "RARE"
@@ -20240,7 +20306,7 @@
       },
       "ilvl": 32,
       "last_explored": "Moonglade",
-      "last_login": 1797767434000,
+      "last_login": 1797795265000,
       "level": 52,
       "level_at": {
         "28": 1794866470,
@@ -20934,7 +21000,7 @@
       "reputations": {
         "Argent Dawn": {
           "name": "Neutral",
-          "raw": 1050,
+          "raw": 1060,
           "tier": 3
         },
         "Bloodsail Buccaneers": {
@@ -21022,18 +21088,18 @@
       "stats": {
         "critters": 111,
         "deaths": 39,
-        "drinks": 1246,
-        "flights": 107,
-        "food": 474,
-        "health_potions": 58,
-        "hearths": 37,
-        "honorable_kills": 6,
-        "killing_blows": 4365,
+        "drinks": 1249,
+        "flights": 108,
+        "food": 478,
+        "health_potions": 59,
+        "hearths": 38,
+        "honorable_kills": 7,
+        "killing_blows": 4408,
         "mana_potions": 29,
-        "mobs": 9721,
-        "quests": 499
+        "mobs": 9763,
+        "quests": 506
       },
-      "xp": 323
+      "xp": 41887
     },
     "eu:fred-haudrauf": {
       "achievements": {
@@ -35049,7 +35115,7 @@
       },
       "ilvl": 14,
       "last_explored": "The Barrens",
-      "last_login": 1797793214000,
+      "last_login": 1797795485000,
       "level": 38,
       "level_at": {
         "23": 1794866470,
@@ -35409,17 +35475,17 @@
       },
       "spec": "Assassination",
       "stats": {
-        "critters": 154,
+        "critters": 163,
         "deaths": 20,
         "flights": 140,
         "food": 17,
         "health_potions": 25,
         "hearths": 44,
-        "killing_blows": 3338,
-        "mobs": 6557,
+        "killing_blows": 3367,
+        "mobs": 6676,
         "quests": 265
       },
-      "xp": 47968
+      "xp": 55607
     },
     "eu:kulia-kohmen": {
       "achievements": {
@@ -45967,7 +46033,7 @@
       },
       "ilvl": 9,
       "last_explored": null,
-      "last_login": 1797371018000,
+      "last_login": 1797794730000,
       "level": 24,
       "level_at": {
         "18": 1794866470,
@@ -45990,30 +46056,30 @@
       "recipes": {
         "Cooking": [
           {
-            "id": 1535,
-            "name": "Charred Wolf Meat"
-          },
-          {
-            "id": 1537,
-            "name": "Roasted Boar Meat"
-          },
-          {
             "id": 4786,
             "name": "Herb Baked Egg"
           },
           {
             "id": 52640,
             "name": "Basic Campfire"
+          },
+          {
+            "id": 1535,
+            "name": "Charred Wolf Meat"
+          },
+          {
+            "id": 1537,
+            "name": "Roasted Boar Meat"
           }
         ],
         "First Aid": [
           {
-            "id": 1838,
-            "name": "Linen Bandage"
-          },
-          {
             "id": 52641,
             "name": "First Aid Kit"
+          },
+          {
+            "id": 1838,
+            "name": "Linen Bandage"
           },
           {
             "id": 54191,
@@ -46022,32 +46088,32 @@
         ],
         "Fishing": [
           {
-            "id": 4345,
-            "name": "Fishing"
-          },
-          {
             "id": 52639,
             "name": "Fish Bowl"
+          },
+          {
+            "id": 4345,
+            "name": "Fishing"
           }
         ],
         "Herbalism": [
           {
-            "id": 54114,
+            "id": 56960,
             "name": "Herbalism"
           },
           {
-            "id": 56960,
+            "id": 54114,
             "name": "Herbalism"
           }
         ],
         "Skinning": [
           {
-            "id": 4768,
-            "name": "Skinning"
-          },
-          {
             "id": 52644,
             "name": "Camp Chair"
+          },
+          {
+            "id": 4768,
+            "name": "Skinning"
           }
         ]
       },
@@ -46064,7 +46130,7 @@
         },
         "Darkspear Trolls": {
           "name": "Friendly",
-          "raw": 3751,
+          "raw": 3888,
           "tier": 4
         },
         "Earthen Ring": {
@@ -46089,7 +46155,7 @@
         },
         "Orgrimmar": {
           "name": "Friendly",
-          "raw": 5607,
+          "raw": 5782,
           "tier": 4
         },
         "Powderfuse": {
@@ -46104,12 +46170,12 @@
         },
         "Thunder Bluff": {
           "name": "Friendly",
-          "raw": 5980,
+          "raw": 6042,
           "tier": 4
         },
         "Undercity": {
           "name": "Neutral",
-          "raw": 2270,
+          "raw": 2332,
           "tier": 3
         },
         "Windshapers": {
@@ -46123,15 +46189,15 @@
         "critters": 2,
         "deaths": 51,
         "drinks": 1,
-        "flights": 41,
+        "flights": 43,
         "food": 22,
         "health_potions": 13,
         "hearths": 26,
-        "killing_blows": 1382,
-        "mobs": 1467,
-        "quests": 181
+        "killing_blows": 1404,
+        "mobs": 1489,
+        "quests": 183
       },
-      "xp": 17731
+      "xp": 24496
     },
     "eu:pantherra-wolf": {
       "achievements": {
@@ -64783,11 +64849,13 @@
           "🛠️ **Erste Hilfe** auf 150",
           "🎖️ [Erkundet Brachland](https://www.wowhead.com/forever/de/achievement=750)",
           "🛠️ **Bergbau** auf 150",
-          "🗝️ **[Kral von Razorfen](https://www.wowhead.com/forever/de/search?q=Kral%20von%20Razorfen)** zum ersten Mal abgeschlossen"
+          "🗝️ **[Kral von Razorfen](https://www.wowhead.com/forever/de/search?q=Kral%20von%20Razorfen)** zum ersten Mal abgeschlossen",
+          "🛠️ **Schmiedekunst** auf 150",
+          "🎖️ [Journeyman Blacksmith](https://www.wowhead.com/forever/de/achievement=62015)"
         ],
         "snap": {
           "class": "Warrior",
-          "level": 30
+          "level": 31
         }
       },
       "eu:elyra-totenblick": {
@@ -65598,6 +65666,7 @@
     "Cinched Belt": "Sattelgurt-Gürtel",
     "Cinder Wand": "Glutstecken",
     "Cindercloth Boots": "Aschenstoffstiefel",
+    "Cindercloth Pants": "Aschenstoffhose",
     "City of Dalaran": "Dalaran",
     "Civinad Robes": "Civinad-Roben",
     "Clasped Belt": "Schnallengürtel",
@@ -65682,11 +65751,13 @@
     "Criminal's Pauldrons": "Schulterstücke des Verbrechers",
     "Crimson Felt Hat": "Purpurroter Filzhut",
     "Crimson Silk Pantaloons": "Purpurrote Seidenpantalons",
+    "Crimson Silk Vest": "Purpurrote Seidenweste",
     "Cripple": "Verkrüppeln",
     "Critical Mass": "Kritische Masse",
     "Critical Strike": "Kritischer Trefferwert",
     "Critters killed": "Kleintiere getötet",
     "Crocskin Waders": "Krokodilhautwatstiefel",
+    "Cross Dagger of the Tiger": "Kreuzdolch des Tigers",
     "Crossbow": "Armbrust",
     "Crude Scope": "Kunstloses Zielfernrohr",
     "Cruelty": "Grausamkeit",
@@ -65923,6 +65994,7 @@
     "Edwin VanCleef Kills (Deadmines)": "Siege über Edwin van Cleef (Todesminen)",
     "Efficiency": "Effizienz",
     "Efficient Strikes": "Effiziente Schläge",
+    "Elder Wizard's Mantle": "Hexerältestenmantel",
     "Elder's Boots of the Owl": "Ältestenstiefel der Eule",
     "Elder's Bracers of the Elder": "Ältestenarmschienen des Ältesten",
     "Elder's Pants": "Ältestenhose",
@@ -66336,6 +66408,7 @@
     "Green Leather Bracers": "Grüne Lederarmschienen",
     "Green Linen Bracers": "Grüne Leinenarmschienen",
     "Green Silk Armor": "Grüne Seidenrüstung",
+    "Green Silken Shoulders": "Grüne Seidenschultern",
     "Green Winter Clothes": "Grüne Winterkleidung",
     "Green Woolen Vest": "Grüne Wollweste",
     "Greenleaf Handwraps": "Grünblatthandlappen",
@@ -67449,6 +67522,7 @@
     "Rune-Etched Ring": "Runenverzierter Ring",
     "Runebound Gloves": "Runengebundene Handschuhe",
     "Runecloth Belt": "Runenstoffgürtel",
+    "Runecloth Cuffs": "Runenstoffmanschetten",
     "Runecloth Shoulders": "Runenstoffschultern",
     "Runed Copper Belt": "Runenverzierter Kupfergürtel",
     "Runed Copper Bracers": "Runenverzierte Kupferarmschienen",
@@ -70403,7 +70477,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1797794836,
+  "saved_at": 1797795615,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
