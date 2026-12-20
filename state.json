@@ -17175,12 +17175,13 @@
       },
       "ilvl": null,
       "last_explored": "Mulgore",
-      "last_login": 1797771871000,
-      "level": 14,
+      "last_login": 1797794795000,
+      "level": 15,
       "level_at": {
         "12": 1797681366,
         "13": 1797686722,
-        "14": 1797714778
+        "14": 1797714778,
+        "15": 1797794834
       },
       "professions": {
         "Cooking": 1,
@@ -17299,12 +17300,20 @@
             "name": "Blue Linen Shirt"
           },
           {
+            "id": 2401,
+            "name": "Stylish Red Shirt"
+          },
+          {
             "id": 2373,
             "name": "Woolen Boots"
           },
           {
             "id": 2367,
             "name": "Reinforced Linen Cape"
+          },
+          {
+            "id": 2376,
+            "name": "Bolt of Silk Cloth"
           },
           {
             "id": 55435,
@@ -17331,12 +17340,20 @@
             "name": "Simple Linen Pants"
           },
           {
+            "id": 2391,
+            "name": "Spidersilk Boots"
+          },
+          {
             "id": 2380,
             "name": "Handstitched Linen Britches"
           },
           {
             "id": 2365,
             "name": "White Linen Shirt"
+          },
+          {
+            "id": 2387,
+            "name": "Heavy Woolen Pants"
           },
           {
             "id": 55424,
@@ -17431,6 +17448,10 @@
             "name": "Brown Linen Shirt"
           },
           {
+            "id": 4709,
+            "name": "White Woolen Dress"
+          },
+          {
             "id": 6578,
             "name": "Simple Kilt"
           },
@@ -17445,6 +17466,10 @@
           {
             "id": 2370,
             "name": "Bolt of Woolen Cloth"
+          },
+          {
+            "id": 2385,
+            "name": "Double-stitched Woolen Shoulders"
           },
           {
             "id": 2359,
@@ -17472,27 +17497,22 @@
         },
         "Darkspear Trolls": {
           "name": "Neutral",
-          "raw": 2281,
+          "raw": 2343,
           "tier": 3
         },
         "Orgrimmar": {
           "name": "Neutral",
-          "raw": 2618,
-          "tier": 3
-        },
-        "Ratchet": {
-          "name": "Neutral",
-          "raw": 500,
+          "raw": 2681,
           "tier": 3
         },
         "Thunder Bluff": {
           "name": "Neutral",
-          "raw": 706,
+          "raw": 956,
           "tier": 3
         },
         "Undercity": {
           "name": "Friendly",
-          "raw": 8372,
+          "raw": 8435,
           "tier": 4
         }
       },
@@ -17500,12 +17520,12 @@
       "stats": {
         "deaths": 2,
         "drinks": 2,
-        "hearths": 5,
-        "killing_blows": 423,
-        "mobs": 534,
-        "quests": 72
+        "hearths": 6,
+        "killing_blows": 425,
+        "mobs": 536,
+        "quests": 74
       },
-      "xp": 7263
+      "xp": 99
     },
     "eu:emrakul-aschenhaupt": {
       "achievements": {
@@ -18833,7 +18853,7 @@
       },
       "ilvl": 4,
       "last_explored": "Moonglade",
-      "last_login": 1797789459000,
+      "last_login": 1797794105000,
       "level": 24,
       "level_at": {
         "12": 1795289063,
@@ -19049,64 +19069,64 @@
         },
         "Booty Bay": {
           "name": "Neutral",
-          "raw": 1776,
+          "raw": 1873,
           "tier": 3
         },
         "Darkspear Trolls": {
           "name": "Friendly",
-          "raw": 4105,
+          "raw": 4190,
           "tier": 4
         },
         "Everlook": {
           "name": "Neutral",
-          "raw": 1776,
+          "raw": 1873,
           "tier": 3
         },
         "Gadgetzan": {
           "name": "Neutral",
-          "raw": 1776,
+          "raw": 1873,
           "tier": 3
         },
         "Orgrimmar": {
           "name": "Friendly",
-          "raw": 6643,
+          "raw": 6728,
           "tier": 4
         },
         "Powderfuse": {
           "name": "Neutral",
-          "raw": 1776,
+          "raw": 1873,
           "tier": 3
         },
         "Ratchet": {
           "name": "Friendly",
-          "raw": 3052,
+          "raw": 3246,
           "tier": 4
         },
         "Thunder Bluff": {
           "name": "Friendly",
-          "raw": 3688,
+          "raw": 3773,
           "tier": 4
         },
         "Undercity": {
           "name": "Honored",
-          "raw": 12982,
+          "raw": 13067,
           "tier": 5
         }
       },
       "spec": "Affliction",
       "stats": {
         "critters": 17,
-        "deaths": 6,
+        "deaths": 7,
         "drinks": 1,
-        "flights": 32,
+        "flights": 33,
         "food": 4,
-        "health_potions": 17,
+        "health_potions": 18,
         "hearths": 6,
-        "killing_blows": 1119,
-        "mobs": 1580,
-        "quests": 204
+        "killing_blows": 1165,
+        "mobs": 1623,
+        "quests": 206
       },
-      "xp": 5229
+      "xp": 8264
     },
     "eu:finneck-bonewarden": {
       "achievements": {
@@ -24324,6 +24344,7 @@
         "769": "Explore Silverpine Forest",
         "772": "Explore Hillsbrad Foothills",
         "774": "Explore Searing Gorge",
+        "782": "Explore Swamp of Sorrows",
         "846": "Explore Thousand Needles",
         "847": "Explore Stonetalon Mountains",
         "855": "Explore Moonglade"
@@ -24438,20 +24459,21 @@
         }
       },
       "ilvl": null,
-      "last_explored": "Searing Gorge",
-      "last_login": 1797763351000,
-      "level": 55,
+      "last_explored": "Swamp of Sorrows",
+      "last_login": 1797794381000,
+      "level": 56,
       "level_at": {
         "50": 1797190045,
         "51": 1797283753,
         "52": 1797371717,
         "53": 1797547292,
         "54": 1797622873,
-        "55": 1797720024
+        "55": 1797720024,
+        "56": 1797794834
       },
       "professions": {
-        "Alchemy": 250,
-        "Cooking": 241,
+        "Alchemy": 282,
+        "Cooking": 250,
         "First Aid": 60,
         "Fishing": 277,
         "Herbalism": 300
@@ -24475,6 +24497,10 @@
           {
             "id": 1814,
             "name": "Elixir of Wisdom"
+          },
+          {
+            "id": 6018,
+            "name": "Potion of Demon Slaying"
           },
           {
             "id": 13417,
@@ -24533,6 +24559,10 @@
             "name": "Free Action Potion"
           },
           {
+            "id": 6017,
+            "name": "Elixir of Shadow Power"
+          },
+          {
             "id": 4178,
             "name": "Elixir of Minor Defense"
           },
@@ -24555,6 +24585,10 @@
           {
             "id": 1378,
             "name": "Elixir of Minor Strength"
+          },
+          {
+            "id": 9938,
+            "name": "Superior Mana Potion"
           },
           {
             "id": 6008,
@@ -24841,7 +24875,7 @@
       "reputations": {
         "Argent Dawn": {
           "name": "Neutral",
-          "raw": 1470,
+          "raw": 1945,
           "tier": 3
         },
         "Bloodsail Buccaneers": {
@@ -24856,7 +24890,7 @@
         },
         "Cenarion Circle": {
           "name": "Neutral",
-          "raw": 450,
+          "raw": 460,
           "tier": 3
         },
         "Darkmoon Faire": {
@@ -24866,7 +24900,7 @@
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 17853,
+          "raw": 18097,
           "tier": 5
         },
         "Durotar Supply and Logistics": {
@@ -24906,7 +24940,7 @@
         },
         "Orgrimmar": {
           "name": "Revered",
-          "raw": 23190,
+          "raw": 23433,
           "tier": 6
         },
         "Powderfuse": {
@@ -24926,7 +24960,7 @@
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 16386,
+          "raw": 16630,
           "tier": 5
         },
         "Timbermaw Hold": {
@@ -24936,7 +24970,7 @@
         },
         "Undercity": {
           "name": "Honored",
-          "raw": 15060,
+          "raw": 15435,
           "tier": 5
         },
         "Windshapers": {
@@ -24947,19 +24981,19 @@
       },
       "spec": "Fire",
       "stats": {
-        "critters": 86,
-        "deaths": 85,
-        "drinks": 2078,
-        "flights": 209,
-        "food": 279,
-        "health_potions": 76,
-        "hearths": 90,
-        "killing_blows": 6026,
-        "mana_potions": 79,
-        "mobs": 10009,
-        "quests": 773
+        "critters": 87,
+        "deaths": 90,
+        "drinks": 2100,
+        "flights": 210,
+        "food": 290,
+        "health_potions": 88,
+        "hearths": 91,
+        "killing_blows": 6080,
+        "mana_potions": 80,
+        "mobs": 10063,
+        "quests": 781
       },
-      "xp": 129107
+      "xp": 4542
     },
     "eu:gnom-brecher": {
       "achievements": {
@@ -59696,6 +59730,11 @@
           "count": 1,
           "instance": "Shadowfang Keep"
         },
+        "1093": {
+          "boss": "Scarlet Commander Mograine",
+          "count": 1,
+          "instance": "Scarlet Monastery"
+        },
         "6139": {
           "boss": "Charlga Razorflank",
           "count": 2,
@@ -59715,12 +59754,21 @@
           "boss": "Rath'mael",
           "count": 1,
           "instance": "Ruins of Lordaeron"
+        },
+        "6786": {
+          "boss": "High Inquisitor Whitemane",
+          "count": 1,
+          "instance": "Scarlet Monastery"
         }
       },
       "class": "Warrior",
       "dungeons": {},
       "first_seen": 1797286633,
       "gear": {
+        "10329": {
+          "name": "Scarlet Belt",
+          "quality": "RARE"
+        },
         "11311": {
           "name": "Emberscale Cape",
           "quality": "RARE"
@@ -59756,7 +59804,7 @@
       },
       "ilvl": null,
       "last_explored": "Thousand Needles",
-      "last_login": 1797705955000,
+      "last_login": 1797794226000,
       "level": 44,
       "level_at": {
         "41": 1797286633,
@@ -59893,7 +59941,7 @@
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 11621,
+          "raw": 11661,
           "tier": 5
         },
         "Durotar Supply and Logistics": {
@@ -59928,7 +59976,7 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 15411,
+          "raw": 15451,
           "tier": 5
         },
         "Powderfuse": {
@@ -59943,17 +59991,17 @@
         },
         "The Defilers": {
           "name": "Neutral",
-          "raw": 280,
+          "raw": 460,
           "tier": 3
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 9560,
+          "raw": 9720,
           "tier": 5
         },
         "Undercity": {
           "name": "Friendly",
-          "raw": 6726,
+          "raw": 6766,
           "tier": 4
         },
         "Warsong Outriders": {
@@ -59964,18 +60012,18 @@
       },
       "spec": "Arms",
       "stats": {
-        "critters": 83,
-        "deaths": 128,
+        "critters": 84,
+        "deaths": 147,
         "flights": 115,
-        "food": 339,
+        "food": 347,
         "health_potions": 39,
-        "hearths": 72,
-        "honorable_kills": 273,
-        "killing_blows": 5197,
-        "mobs": 7126,
-        "quests": 406
+        "hearths": 74,
+        "honorable_kills": 345,
+        "killing_blows": 5351,
+        "mobs": 7551,
+        "quests": 408
       },
-      "xp": 3226
+      "xp": 27629
     },
     "eu:zugzug-graufuss": {
       "achievements": {
@@ -61549,9 +61597,9 @@
       },
       "avatar": "https://render.worldofwarcraft.com/forever-us/character/6925/49/20858161-avatar.jpg",
       "best_item": {
-        "id": 9534,
+        "id": 275002,
         "ilvl": null,
-        "name": "Engineer's Guild Headpiece",
+        "name": "War Handler's Gaze",
         "quality": "RARE",
         "slot": "Head"
       },
@@ -61654,6 +61702,10 @@
         },
         "12470": {
           "name": "Sandstalker Ankleguards",
+          "quality": "RARE"
+        },
+        "17728": {
+          "name": "Albino Crocscale Boots",
           "quality": "RARE"
         },
         "18083": {
@@ -61779,7 +61831,7 @@
       },
       "ilvl": 28,
       "last_explored": "Arathi Highlands",
-      "last_login": 1797779672000,
+      "last_login": 1797793871000,
       "level": 48,
       "level_at": {
         "26": 1794965196,
@@ -61806,7 +61858,7 @@
         "48": 1797597255
       },
       "professions": {
-        "Alchemy": 276,
+        "Alchemy": 277,
         "Cooking": 206,
         "First Aid": 260,
         "Fishing": 115,
@@ -61835,6 +61887,10 @@
           {
             "id": 54547,
             "name": "Lesser Mageblood Elixir"
+          },
+          {
+            "id": 54540,
+            "name": "Greater Cleric's Elixir"
           },
           {
             "id": 52646,
@@ -62285,9 +62341,9 @@
           "tier": 3
         },
         "Azeroth Commerce Authority": {
-          "name": "Neutral",
-          "raw": 2300,
-          "tier": 3
+          "name": "Friendly",
+          "raw": 5300,
+          "tier": 4
         },
         "Bloodsail Buccaneers": {
           "name": "Hated",
@@ -62305,9 +62361,9 @@
           "tier": 4
         },
         "Cenarion Circle": {
-          "name": "Neutral",
-          "raw": 2960,
-          "tier": 3
+          "name": "Friendly",
+          "raw": 3110,
+          "tier": 4
         },
         "Darnassus": {
           "name": "Honored",
@@ -62365,12 +62421,12 @@
           "tier": 5
         }
       },
-      "spec": "Restoration",
+      "spec": "Feral Combat",
       "stats": {
         "critters": 148,
         "deaths": 85,
         "drinks": 219,
-        "flights": 140,
+        "flights": 141,
         "food": 115,
         "health_potions": 97,
         "hearths": 58,
@@ -62378,9 +62434,9 @@
         "killing_blows": 2089,
         "mana_potions": 83,
         "mobs": 8320,
-        "quests": 557
+        "quests": 559
       },
-      "xp": 104274
+      "xp": 116174
     },
     "us:steel-appeal": {
       "achievements": {
@@ -64793,6 +64849,20 @@
           "level": 56
         }
       },
+      "eu:gertruda-heckmeck": {
+        "c": {
+          "name": "Gertruda",
+          "region": "eu",
+          "surname": "Heckmeck"
+        },
+        "lines": [
+          "🎖️ [Erkundet Sümpfe des Elends](https://www.wowhead.com/forever/de/achievement=782)"
+        ],
+        "snap": {
+          "class": "Mage",
+          "level": 56
+        }
+      },
       "eu:haxor-andersguat": {
         "c": {
           "name": "Haxor",
@@ -64897,6 +64967,20 @@
         "snap": {
           "class": "Shaman",
           "level": 28
+        }
+      },
+      "eu:zar-crass": {
+        "c": {
+          "name": "Zar",
+          "region": "eu",
+          "surname": "Crass"
+        },
+        "lines": [
+          "🗝️ **[Scarlet Monastery: Cathedral](https://www.wowhead.com/forever/de/search?q=Scarlet%20Monastery%3A%20Cathedral)** zum ersten Mal abgeschlossen"
+        ],
+        "snap": {
+          "class": "Warrior",
+          "level": 44
         }
       },
       "us:pwanage-ownage": {
@@ -70319,7 +70403,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1797793966,
+  "saved_at": 1797794836,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
