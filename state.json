@@ -1269,13 +1269,7 @@
         "855": "Explore Moonglade"
       },
       "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6855/215/7847127-avatar.jpg",
-      "best_item": {
-        "id": 4320,
-        "ilvl": null,
-        "name": "Spidersilk Boots",
-        "quality": "RARE",
-        "slot": "Feet"
-      },
+      "best_item": null,
       "boss_kills": {
         "15028": {
           "boss": "Mutanus the Devourer",
@@ -14908,8 +14902,8 @@
       },
       "ilvl": 25,
       "last_explored": "Blasted Lands",
-      "last_login": 1797735112000,
-      "level": 43,
+      "last_login": 1797799607000,
+      "level": 44,
       "level_at": {
         "22": 1794866470,
         "23": 1794945303,
@@ -14929,7 +14923,8 @@
         "40": 1797305026,
         "41": 1797465318,
         "42": 1797509836,
-        "43": 1797625531
+        "43": 1797625531,
+        "44": 1797801282
       },
       "professions": {
         "Cooking": 300,
@@ -15988,17 +15983,17 @@
       "stats": {
         "critters": 57,
         "deaths": 260,
-        "drinks": 435,
-        "flights": 282,
-        "food": 460,
+        "drinks": 436,
+        "flights": 283,
+        "food": 461,
         "health_potions": 16,
-        "hearths": 176,
-        "killing_blows": 2833,
+        "hearths": 177,
+        "killing_blows": 2845,
         "mana_potions": 101,
-        "mobs": 6585,
+        "mobs": 6597,
         "quests": 444
       },
-      "xp": 102447
+      "xp": 1211
     },
     "eu:efrye-frostmage": {
       "achievements": {
@@ -26223,11 +26218,11 @@
       },
       "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6945/174/13081774-avatar.jpg",
       "best_item": {
-        "id": 19325,
+        "id": 226990,
         "ilvl": null,
-        "name": "Don Julio's Band",
+        "name": "Soulforge Handguards",
         "quality": "EPIC",
-        "slot": "Ring 1"
+        "slot": "Hands"
       },
       "boss_kills": {
         "1092": {
@@ -26257,7 +26252,7 @@
         },
         "15030": {
           "boss": "Darkmaster Gandling",
-          "count": 5,
+          "count": 7,
           "instance": "Scholomance"
         },
         "6139": {
@@ -26323,8 +26318,24 @@
           "name": "Earthslag Shoulders",
           "quality": "RARE"
         },
+        "13091": {
+          "name": "Medallion of Grand Marshal Morris",
+          "quality": "RARE"
+        },
+        "13953": {
+          "name": "Silent Fang",
+          "quality": "RARE"
+        },
         "14503": {
           "name": "Death's Clutch",
+          "quality": "RARE"
+        },
+        "14621": {
+          "name": "Deathbone Sabatons",
+          "quality": "RARE"
+        },
+        "14623": {
+          "name": "Deathbone Legguards",
           "quality": "RARE"
         },
         "16722": {
@@ -26337,6 +26348,10 @@
         },
         "17713": {
           "name": "Blackstone Ring",
+          "quality": "RARE"
+        },
+        "18696": {
+          "name": "Intricately Runed Shield",
           "quality": "RARE"
         },
         "19083": {
@@ -26362,6 +26377,18 @@
         "22232": {
           "name": "Marksman's Girdle",
           "quality": "RARE"
+        },
+        "226985": {
+          "name": "Soulforge Wristguards",
+          "quality": "RARE"
+        },
+        "226986": {
+          "name": "Soulforge Waistguard",
+          "quality": "RARE"
+        },
+        "226990": {
+          "name": "Soulforge Handguards",
+          "quality": "EPIC"
         },
         "273025": {
           "name": "Raptorclaw Greaves",
@@ -26402,7 +26429,7 @@
       },
       "ilvl": null,
       "last_explored": "Tirisfal Glades",
-      "last_login": 1797773445000,
+      "last_login": 1797800039000,
       "level": 60,
       "level_at": {
         "52": 1796577188,
@@ -26843,7 +26870,7 @@
       "reputations": {
         "Argent Dawn": {
           "name": "Honored",
-          "raw": 9130,
+          "raw": 11305,
           "tier": 5
         },
         "Bloodsail Buccaneers": {
@@ -26952,20 +26979,20 @@
           "tier": 3
         }
       },
-      "spec": "Retribution",
+      "spec": "Protection",
       "stats": {
-        "critters": 194,
-        "deaths": 200,
-        "drinks": 328,
-        "flights": 254,
-        "food": 172,
-        "health_potions": 83,
-        "hearths": 62,
+        "critters": 248,
+        "deaths": 201,
+        "drinks": 363,
+        "flights": 265,
+        "food": 173,
+        "health_potions": 86,
+        "hearths": 65,
         "honorable_kills": 1209,
-        "killing_blows": 7725,
-        "mana_potions": 43,
-        "mobs": 14593,
-        "quests": 834
+        "killing_blows": 7872,
+        "mana_potions": 45,
+        "mobs": 15075,
+        "quests": 843
       },
       "xp": 0
     },
@@ -54807,6 +54834,7 @@
         "61503": "Experienced Druid",
         "62006": "Novice Shaman",
         "62024": "Journeyman Leatherworker",
+        "62025": "Expert Leatherworker",
         "62031": "Novice Spelunker",
         "62032": "Experienced Spelunker",
         "728": "Explore Durotar",
@@ -54975,6 +55003,10 @@
           "name": "Ceremonial Mallet",
           "quality": "RARE"
         },
+        "281588": {
+          "name": "Nature's Cull",
+          "quality": "RARE"
+        },
         "287007": {
           "name": "Stretched Footpads",
           "quality": "RARE"
@@ -55026,7 +55058,7 @@
       },
       "ilvl": 36,
       "last_explored": "Un'Goro Crater",
-      "last_login": 1797778955000,
+      "last_login": 1797800782000,
       "level": 58,
       "level_at": {
         "38": 1795221303,
@@ -55050,16 +55082,20 @@
         "58": 1797774911
       },
       "professions": {
-        "Cooking": 245,
+        "Cooking": 298,
         "First Aid": 34,
-        "Fishing": 185,
-        "Leatherworking": 217,
+        "Fishing": 225,
+        "Leatherworking": 230,
         "Skinning": 300
       },
       "race": "Windshaper Skyborne",
       "raids": {},
       "recipes": {
         "Cooking": [
+          {
+            "id": 10243,
+            "name": "Cooked Glossy Mightfish"
+          },
           {
             "id": 58469,
             "name": "Plain Ol' Paletusk"
@@ -55101,6 +55137,10 @@
             "name": "Herb Baked Egg"
           },
           {
+            "id": 10246,
+            "name": "Grilled Squid"
+          },
+          {
             "id": 4392,
             "name": "Rockscale Cod"
           },
@@ -55119,6 +55159,10 @@
           {
             "id": 2499,
             "name": "Barbecued Buzzard Wing"
+          },
+          {
+            "id": 10244,
+            "name": "Spotted Yellowtail"
           },
           {
             "id": 1536,
@@ -55153,12 +55197,28 @@
             "name": "Mithril Headed Trout"
           },
           {
+            "id": 8626,
+            "name": "Monster Omelet"
+          },
+          {
             "id": 1543,
             "name": "Crab Cake"
           },
           {
             "id": 13344,
             "name": "Smoked Sagefish"
+          },
+          {
+            "id": 10249,
+            "name": "Poached Sunscale Salmon"
+          },
+          {
+            "id": 10248,
+            "name": "Nightfin Soup"
+          },
+          {
+            "id": 11740,
+            "name": "Undermine Clam Chowder"
           },
           {
             "id": 58468,
@@ -55185,6 +55245,10 @@
             "name": "Twice-Spiced Raptor Slice"
           },
           {
+            "id": 10247,
+            "name": "Hot Smoked Bass"
+          },
+          {
             "id": 4355,
             "name": "Longjaw Mud Snapper"
           },
@@ -55207,6 +55271,10 @@
           {
             "id": 1537,
             "name": "Roasted Boar Meat"
+          },
+          {
+            "id": 10245,
+            "name": "Filet of Redgill"
           },
           {
             "id": 4569,
@@ -55515,6 +55583,10 @@
             "name": "Heavy Leather"
           },
           {
+            "id": 5697,
+            "name": "Tough Scorpid Helm"
+          },
+          {
             "id": 5679,
             "name": "Tough Scorpid Bracers"
           },
@@ -55693,9 +55765,9 @@
           "tier": 3
         },
         "Barkskin Burrow": {
-          "name": "Hostile",
-          "raw": -3200,
-          "tier": 1
+          "name": "Unfriendly",
+          "raw": -495,
+          "tier": 2
         },
         "Bloodsail Buccaneers": {
           "name": "Hated",
@@ -55786,18 +55858,18 @@
       "spec": "Feral Combat",
       "stats": {
         "critters": 75,
-        "deaths": 28,
-        "drinks": 70,
-        "flights": 322,
-        "food": 231,
+        "deaths": 29,
+        "drinks": 71,
+        "flights": 325,
+        "food": 240,
         "health_potions": 27,
-        "hearths": 78,
-        "killing_blows": 6359,
+        "hearths": 80,
+        "killing_blows": 6491,
         "mana_potions": 5,
-        "mobs": 11834,
-        "quests": 894
+        "mobs": 11950,
+        "quests": 903
       },
-      "xp": 49774
+      "xp": 129558
     },
     "eu:thorandir-unberogen": {
       "achievements": {
@@ -59626,32 +59698,25 @@
       "gear": {},
       "ilvl": null,
       "last_explored": "Durotar",
-      "last_login": 1797460319000,
-      "level": 18,
+      "last_login": 1797800903000,
+      "level": 19,
       "level_at": {
         "15": 1796521367,
         "16": 1797031784,
         "17": 1797374638,
-        "18": 1797460878
+        "18": 1797460878,
+        "19": 1797801282
       },
       "professions": {
         "Cooking": 1,
         "Fishing": 1,
         "Leatherworking": 40,
-        "Skinning": 135
+        "Skinning": 138
       },
       "race": "Windshaper Skyborne",
       "raids": {},
       "recipes": {
         "Cooking": [
-          {
-            "id": 1535,
-            "name": "Charred Wolf Meat"
-          },
-          {
-            "id": 1537,
-            "name": "Roasted Boar Meat"
-          },
           {
             "id": 4786,
             "name": "Herb Baked Egg"
@@ -59659,6 +59724,14 @@
           {
             "id": 52640,
             "name": "Basic Campfire"
+          },
+          {
+            "id": 1535,
+            "name": "Charred Wolf Meat"
+          },
+          {
+            "id": 1537,
+            "name": "Roasted Boar Meat"
           }
         ],
         "Fishing": [
@@ -59669,84 +59742,84 @@
         ],
         "Leatherworking": [
           {
-            "id": 1353,
-            "name": "Handstitched Leather Boots"
-          },
-          {
-            "id": 1355,
-            "name": "Handstitched Leather Pants"
-          },
-          {
-            "id": 1356,
-            "name": "Light Armor Kit"
-          },
-          {
-            "id": 1362,
-            "name": "Embossed Leather Vest"
-          },
-          {
-            "id": 1364,
-            "name": "Embossed Leather Cloak"
-          },
-          {
-            "id": 1708,
-            "name": "Light Leather"
-          },
-          {
-            "id": 2162,
-            "name": "Handstitched Leather Belt"
-          },
-          {
-            "id": 2164,
-            "name": "Embossed Leather Gloves"
-          },
-          {
             "id": 4987,
             "name": "Handstitched Leather Cloak"
           },
           {
-            "id": 4988,
-            "name": "Handstitched Leather Bracers"
-          },
-          {
-            "id": 4989,
-            "name": "Light Leather Quiver"
-          },
-          {
-            "id": 4990,
-            "name": "Small Leather Ammo Pouch"
-          },
-          {
-            "id": 2195,
-            "name": "Cured Light Hide"
-          },
-          {
-            "id": 3343,
-            "name": "Kodo Hide Bag"
-          },
-          {
-            "id": 4156,
-            "name": "Handstitched Leather Vest"
-          },
-          {
-            "id": 52647,
-            "name": "Camp Tent"
-          },
-          {
-            "id": 55204,
-            "name": "Moonglow Boots"
+            "id": 55207,
+            "name": "Black Whelp Slippers"
           },
           {
             "id": 55205,
             "name": "Murloc Scale Shoes"
           },
           {
+            "id": 1708,
+            "name": "Light Leather"
+          },
+          {
+            "id": 4989,
+            "name": "Light Leather Quiver"
+          },
+          {
+            "id": 52647,
+            "name": "Camp Tent"
+          },
+          {
+            "id": 2164,
+            "name": "Embossed Leather Gloves"
+          },
+          {
+            "id": 4156,
+            "name": "Handstitched Leather Vest"
+          },
+          {
+            "id": 3343,
+            "name": "Kodo Hide Bag"
+          },
+          {
+            "id": 1356,
+            "name": "Light Armor Kit"
+          },
+          {
             "id": 55206,
             "name": "Dark Leather Boots"
           },
           {
-            "id": 55207,
-            "name": "Black Whelp Slippers"
+            "id": 2162,
+            "name": "Handstitched Leather Belt"
+          },
+          {
+            "id": 1362,
+            "name": "Embossed Leather Vest"
+          },
+          {
+            "id": 4988,
+            "name": "Handstitched Leather Bracers"
+          },
+          {
+            "id": 2195,
+            "name": "Cured Light Hide"
+          },
+          {
+            "id": 55204,
+            "name": "Moonglow Boots"
+          },
+          {
+            "id": 4990,
+            "name": "Small Leather Ammo Pouch"
+          },
+          {
+            "id": 1355,
+            "name": "Handstitched Leather Pants"
+          },
+          {
+            "id": 1353,
+            "name": "Handstitched Leather Boots"
+          },
+          {
+            "id": 1364,
+            "name": "Embossed Leather Cloak"
           }
         ],
         "Skinning": [
@@ -59768,7 +59841,7 @@
         },
         "Darkspear Trolls": {
           "name": "Friendly",
-          "raw": 3087,
+          "raw": 3202,
           "tier": 4
         },
         "Earthen Ring": {
@@ -59793,7 +59866,7 @@
         },
         "Orgrimmar": {
           "name": "Friendly",
-          "raw": 3968,
+          "raw": 4346,
           "tier": 4
         },
         "Powderfuse": {
@@ -59808,12 +59881,12 @@
         },
         "Thunder Bluff": {
           "name": "Friendly",
-          "raw": 3918,
+          "raw": 4116,
           "tier": 4
         },
         "Undercity": {
           "name": "Neutral",
-          "raw": 1037,
+          "raw": 1152,
           "tier": 3
         },
         "Windshapers": {
@@ -59822,20 +59895,21 @@
           "tier": 4
         }
       },
-      "spec": "Marksmanship",
+      "spec": "Beast Mastery",
       "stats": {
         "critters": 3,
-        "deaths": 16,
-        "drinks": 8,
+        "deaths": 17,
+        "drinks": 9,
         "flights": 4,
-        "food": 22,
-        "health_potions": 4,
-        "hearths": 7,
-        "killing_blows": 921,
-        "mobs": 980,
-        "quests": 137
+        "food": 25,
+        "health_potions": 5,
+        "hearths": 8,
+        "killing_blows": 1025,
+        "mana_potions": 2,
+        "mobs": 1084,
+        "quests": 142
       },
-      "xp": 13424
+      "xp": 7480
     },
     "eu:zar-crass": {
       "achievements": {
@@ -64855,7 +64929,38 @@
     ]
   },
   "daily_digest": {
-    "items": {},
+    "items": {
+      "eu:haxor-andersguat": {
+        "c": {
+          "name": "Haxor",
+          "region": "eu",
+          "surname": "Andersguat"
+        },
+        "lines": [
+          "🟣 Neu angelegt: **[Handschützer der Seelenschmiede](https://www.wowhead.com/forever/de/item=226990)** (Hands)"
+        ],
+        "snap": {
+          "class": "Paladin",
+          "level": 60
+        }
+      },
+      "eu:thalia-mondrabe": {
+        "c": {
+          "name": "Thalia",
+          "region": "eu",
+          "surname": "Mondrabe"
+        },
+        "lines": [
+          "🛠️ **Angeln** auf 225",
+          "🛠️ **Lederverarbeitung** auf 225",
+          "🎖️ [Expert Leatherworker](https://www.wowhead.com/forever/de/achievement=62025)"
+        ],
+        "snap": {
+          "class": "Druid",
+          "level": 58
+        }
+      }
+    },
     "last": "2026-12-20"
   },
   "de_names": {
@@ -65580,6 +65685,12 @@
     "Death Speaker Robes": "Todessprecher-Roben",
     "Death Wish": "Todeswunsch",
     "Death's Clutch": "Todesklammer",
+    "Deathbone Chestplate": "Brustplatte des Totenwächters",
+    "Deathbone Gauntlets": "Stulpen des Totenwächters",
+    "Deathbone Girdle": "Gurt des Totenwächters",
+    "Deathbone Guardian": "Wächter der Totengebeine",
+    "Deathbone Legguards": "Beinschützer des Totenwächters",
+    "Deathbone Sabatons": "Sabatons des Totenwächters",
     "Deaths": "Tode",
     "Deaths from Vanndar Stormpike": "Tode durch Vanndar Sturmlanze",
     "Deaths from drowning": "Tode durch Ertrinken",
@@ -66506,6 +66617,7 @@
     "Intellect": "Intelligenz",
     "Intimidation": "Einschüchterung",
     "Intrepid Explorer's Chainmail": "Kettenhemd des furchtlosen Entdeckers",
+    "Intricately Runed Shield": "Umständlich runenverziertes Schild",
     "Inventor's Focal Sword": "Fokusschwert des Erfinders",
     "Inventor's League Ring": "Erfinderliga-Ring",
     "Iridium Chain of the Bandit": "Iridiumkette des Banditen",
@@ -66658,6 +66770,7 @@
     "Loamflake Bracers": "Lehmfarbene Armschienen",
     "Lofty Armguards of Agility": "Festliche Armschützer der Beweglichkeit",
     "Lofty Armguards of the Beast": "Festliche Armschützer der Bestie",
+    "Lofty Breastplate of the Defender": "Festliche Brustplatte des Verteidigers",
     "Loksey's Training Stick": "Lokseys Ausbildungsstecken",
     "Lone Wolf": "Einsamer Wolf",
     "Long Battle Bow": "Langer Kampfbogen",
@@ -66746,6 +66859,7 @@
     "Meadow Ring of Power": "Wiesenring der Macht",
     "Meadow Ring of the Boar": "Wiesenring des Ebers",
     "Meathook Slicer": "Fleischhakenschlitzer",
+    "Medallion of Grand Marshal Morris": "Medaillon von Großmarschall Morris",
     "Medicine Staff of Magic": "Medizinstab der Magie",
     "Medium Armor Kit": "Mittleres Rüstungsset",
     "Mekgineer Thermaplugg": "Robogenieur Thermadraht",
@@ -67102,7 +67216,7 @@
     "Raincaster Drape": "Regenzauberertuch",
     "Rainstrider Leggings": "Regenschreitergamaschen",
     "Rambling Boots": "Stromer-Stiefel",
-    "Ranged": "Distanz",
+    "Ranged": "Distanzwaffe",
     "Ranged Weapon Specialization": "Distanzwaffen-Spezialisierung",
     "Ranger Cloak of the Beast": "Waldläuferumhang der Bestie",
     "Ranger Wristguards of the Sorcerer": "Waldläuferhandgelenksschutz des Zauberers",
@@ -67495,6 +67609,8 @@
     "Shredding Attacks": "Schreddernde Angriffe",
     "Shroud of Domination": "Tuch der Herrschaft",
     "Signet of the Zhevra": "Siegel der Zhevras",
+    "Silence": "Stille",
+    "Silent Fang": "Stiller Fangzahn",
     "Silk Headband": "Seidenes Stirnband",
     "Silk Mantle of Gamn": "Seidenmantel von Gamn",
     "Silk Wizard Hat": "Hexerseidenhut",
@@ -67579,6 +67695,15 @@
     "Soul Link": "Seelenverbindung",
     "Soul Siphon": "Seelenentzug",
     "Soul Warding": "Seelenwehr",
+    "Soulforge Armor": "Rüstung der Seelenschmiede",
+    "Soulforge Boots": "Stiefel der Seelenschmiede",
+    "Soulforge Chest": "Brust der Seelenschmiede",
+    "Soulforge Handguards": "Handschützer der Seelenschmiede",
+    "Soulforge Helm": "Helm der Seelenschmiede",
+    "Soulforge Legs": "Beine der Seelenschmiede",
+    "Soulforge Shoulders": "Schultern der Seelenschmiede",
+    "Soulforge Waistguard": "Hüftschutz der Seelenschmiede",
+    "Soulforge Wristguards": "Handgelenksschützer der Seelenschmiede",
     "South Seas Shroud": "Schleier der südlichen Meere",
     "Southsea Head Bucket": "Südmeertopfhelm",
     "Southsea Mojo Boots": "Südmeermojostiefel",
@@ -70237,7 +70362,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1797799410,
+  "saved_at": 1797801284,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
