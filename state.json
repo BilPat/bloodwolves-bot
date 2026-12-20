@@ -54587,7 +54587,7 @@
       },
       "ilvl": 36,
       "last_explored": "Un'Goro Crater",
-      "last_login": 1797739822000,
+      "last_login": 1797742795000,
       "level": 57,
       "level_at": {
         "38": 1795221303,
@@ -54845,6 +54845,10 @@
           {
             "id": 4996,
             "name": "Nimble Leather Gloves"
+          },
+          {
+            "id": 55116,
+            "name": "Mender's Leather Shoulders"
           },
           {
             "id": 2185,
@@ -55274,9 +55278,9 @@
           "tier": 5
         },
         "Durotar Supply and Logistics": {
-          "name": "Neutral",
-          "raw": 2875,
-          "tier": 3
+          "name": "Friendly",
+          "raw": 6050,
+          "tier": 4
         },
         "Earthen Ring": {
           "name": "Neutral",
@@ -55339,14 +55343,14 @@
         "critters": 75,
         "deaths": 27,
         "drinks": 70,
-        "flights": 307,
+        "flights": 311,
         "food": 217,
         "health_potions": 27,
         "hearths": 76,
         "killing_blows": 6264,
         "mana_potions": 5,
         "mobs": 11738,
-        "quests": 858
+        "quests": 860
       },
       "xp": 78728
     },
@@ -61246,9 +61250,9 @@
       },
       "avatar": "https://render.worldofwarcraft.com/forever-us/character/6925/49/20858161-avatar.jpg",
       "best_item": {
-        "id": 275002,
+        "id": 9534,
         "ilvl": null,
-        "name": "War Handler's Gaze",
+        "name": "Engineer's Guild Headpiece",
         "quality": "RARE",
         "slot": "Head"
       },
@@ -61297,6 +61301,11 @@
           "boss": "Archaedas",
           "count": 2,
           "instance": "Uldaman"
+        },
+        "6143": {
+          "boss": "Princess Theradras",
+          "count": 1,
+          "instance": "Maraudon"
         },
         "63570": {
           "boss": "Edwin VanCleef",
@@ -61471,7 +61480,7 @@
       },
       "ilvl": 28,
       "last_explored": "Arathi Highlands",
-      "last_login": 1797654547000,
+      "last_login": 1797743302000,
       "level": 48,
       "level_at": {
         "26": 1794965196,
@@ -61498,11 +61507,11 @@
         "48": 1797597255
       },
       "professions": {
-        "Alchemy": 271,
+        "Alchemy": 276,
         "Cooking": 206,
         "First Aid": 260,
         "Fishing": 115,
-        "Herbalism": 292
+        "Herbalism": 300
       },
       "race": "Night Elf",
       "raids": {},
@@ -61974,7 +61983,7 @@
         },
         "Azeroth Commerce Authority": {
           "name": "Neutral",
-          "raw": 2075,
+          "raw": 2300,
           "tier": 3
         },
         "Bloodsail Buccaneers": {
@@ -61999,7 +62008,7 @@
         },
         "Darnassus": {
           "name": "Honored",
-          "raw": 18635,
+          "raw": 18710,
           "tier": 5
         },
         "Everlook": {
@@ -62019,12 +62028,12 @@
         },
         "Gnomeregan Exiles": {
           "name": "Honored",
-          "raw": 10266,
+          "raw": 10285,
           "tier": 5
         },
         "Ironforge": {
           "name": "Honored",
-          "raw": 11377,
+          "raw": 11396,
           "tier": 5
         },
         "Kirin Tor": {
@@ -62049,26 +62058,26 @@
         },
         "Stormwind": {
           "name": "Honored",
-          "raw": 15160,
+          "raw": 15178,
           "tier": 5
         }
       },
-      "spec": "Feral Combat",
+      "spec": "Restoration",
       "stats": {
-        "critters": 143,
+        "critters": 148,
         "deaths": 85,
-        "drinks": 216,
-        "flights": 139,
+        "drinks": 219,
+        "flights": 140,
         "food": 115,
         "health_potions": 97,
         "hearths": 58,
         "honorable_kills": 5,
-        "killing_blows": 2085,
+        "killing_blows": 2089,
         "mana_potions": 83,
-        "mobs": 7994,
-        "quests": 553
+        "mobs": 8320,
+        "quests": 557
       },
-      "xp": 29088
+      "xp": 104274
     },
     "us:steel-appeal": {
       "achievements": {
@@ -62139,6 +62148,11 @@
           "count": 2,
           "instance": "Uldaman"
         },
+        "6143": {
+          "boss": "Princess Theradras",
+          "count": 1,
+          "instance": "Maraudon"
+        },
         "63570": {
           "boss": "Edwin VanCleef",
           "count": 3,
@@ -62179,6 +62193,10 @@
         },
         "10763": {
           "name": "Icemetal Barbute",
+          "quality": "RARE"
+        },
+        "17744": {
+          "name": "Heart of Noxxion",
           "quality": "RARE"
         },
         "19509": {
@@ -62255,6 +62273,10 @@
         },
         "275006": {
           "name": "Krol'dok Warplate Helmet",
+          "quality": "RARE"
+        },
+        "275864": {
+          "name": "Putridus Wall",
           "quality": "RARE"
         },
         "276899": {
@@ -62372,8 +62394,8 @@
       },
       "ilvl": 29,
       "last_explored": "Wetlands",
-      "last_login": 1797734823000,
-      "level": 46,
+      "last_login": 1797742944000,
+      "level": 47,
       "level_at": {
         "31": 1794965196,
         "32": 1795061895,
@@ -62390,7 +62412,8 @@
         "43": 1796534103,
         "44": 1796568928,
         "45": 1796672319,
-        "46": 1796728515
+        "46": 1796728515,
+        "47": 1797743705
       },
       "professions": {
         "Blacksmithing": 185,
@@ -63101,19 +63124,19 @@
       },
       "spec": "Protection",
       "stats": {
-        "critters": 346,
+        "critters": 351,
         "deaths": 44,
         "drinks": 29,
-        "flights": 233,
-        "food": 290,
-        "health_potions": 59,
+        "flights": 234,
+        "food": 294,
+        "health_potions": 60,
         "hearths": 133,
         "honorable_kills": 5,
-        "killing_blows": 5694,
-        "mobs": 13137,
-        "quests": 480
+        "killing_blows": 5748,
+        "mobs": 13463,
+        "quests": 482
       },
-      "xp": 75421
+      "xp": 36377
     },
     "us:whizz-aard": {
       "achievements": {
@@ -63129,7 +63152,8 @@
         "776": "Explore Elwynn Forest",
         "780": "Explore Redridge Mountains",
         "841": "Explore Wetlands",
-        "844": "Explore Darkshore"
+        "844": "Explore Darkshore",
+        "855": "Explore Moonglade"
       },
       "avatar": "https://render.worldofwarcraft.com/forever-us/character/6931/151/7402647-avatar.jpg",
       "best_item": {
@@ -63190,6 +63214,11 @@
           "count": 4,
           "instance": "Uldaman"
         },
+        "6143": {
+          "boss": "Princess Theradras",
+          "count": 1,
+          "instance": "Maraudon"
+        },
         "63570": {
           "boss": "Edwin VanCleef",
           "count": 1,
@@ -63246,6 +63275,10 @@
         },
         "270036": {
           "name": "Magistrate's Pantaloons",
+          "quality": "RARE"
+        },
+        "270081": {
+          "name": "Purified Ring",
           "quality": "RARE"
         },
         "270099": {
@@ -63342,8 +63375,8 @@
         }
       },
       "ilvl": 25,
-      "last_explored": "Darkshore",
-      "last_login": 1797725979000,
+      "last_explored": "Moonglade",
+      "last_login": 1797743031000,
       "level": 47,
       "level_at": {
         "28": 1794965196,
@@ -63691,6 +63724,10 @@
             "name": "Enchant Bracer - Minor Spirit"
           },
           {
+            "id": 59890,
+            "name": "Enchant Boots - Speed"
+          },
+          {
             "id": 7657,
             "name": "Enchant Cloak - Greater Defense"
           },
@@ -63861,6 +63898,10 @@
           {
             "id": 56361,
             "name": "Faction Banner"
+          },
+          {
+            "id": 10404,
+            "name": "Runecloth Cloak"
           },
           {
             "id": 2367,
@@ -64242,6 +64283,11 @@
           "raw": 4531,
           "tier": 4
         },
+        "Cenarion Circle": {
+          "name": "Neutral",
+          "raw": 0,
+          "tier": 3
+        },
         "Darkmoon Faire": {
           "name": "Neutral",
           "raw": 50,
@@ -64249,7 +64295,7 @@
         },
         "Darnassus": {
           "name": "Honored",
-          "raw": 10951,
+          "raw": 10988,
           "tier": 5
         },
         "Everlook": {
@@ -64264,12 +64310,12 @@
         },
         "Gnomeregan Exiles": {
           "name": "Friendly",
-          "raw": 8818,
+          "raw": 8856,
           "tier": 4
         },
         "Ironforge": {
           "name": "Honored",
-          "raw": 12197,
+          "raw": 12235,
           "tier": 5
         },
         "Kirin Tor": {
@@ -64289,26 +64335,26 @@
         },
         "Stormwind": {
           "name": "Honored",
-          "raw": 18508,
+          "raw": 18658,
           "tier": 5
         }
       },
       "spec": "Fire",
       "stats": {
-        "critters": 166,
-        "deaths": 103,
-        "drinks": 2042,
-        "flights": 119,
-        "food": 324,
-        "health_potions": 64,
-        "hearths": 34,
+        "critters": 171,
+        "deaths": 105,
+        "drinks": 2114,
+        "flights": 122,
+        "food": 331,
+        "health_potions": 65,
+        "hearths": 36,
         "honorable_kills": 1,
-        "killing_blows": 3933,
+        "killing_blows": 4009,
         "mana_potions": 36,
-        "mobs": 9696,
-        "quests": 515
+        "mobs": 10022,
+        "quests": 518
       },
-      "xp": 12438
+      "xp": 90196
     }
   },
   "craft_board": {
@@ -64412,6 +64458,35 @@
           "level": 28
         }
       },
+      "us:pwanage-ownage": {
+        "c": {
+          "name": "pwanage",
+          "region": "us",
+          "surname": "ownage"
+        },
+        "lines": [
+          "🛠️ **Kräuterkunde** auf 300",
+          "🗝️ **[Maraudon](https://www.wowhead.com/forever/de/search?q=Maraudon)** zum ersten Mal abgeschlossen"
+        ],
+        "snap": {
+          "class": "Druid",
+          "level": 48
+        }
+      },
+      "us:steel-appeal": {
+        "c": {
+          "name": "steel",
+          "region": "us",
+          "surname": "appeal"
+        },
+        "lines": [
+          "🗝️ **[Maraudon](https://www.wowhead.com/forever/de/search?q=Maraudon)** zum ersten Mal abgeschlossen"
+        ],
+        "snap": {
+          "class": "Warrior",
+          "level": 47
+        }
+      },
       "us:whizz-aard": {
         "c": {
           "name": "whizz",
@@ -64422,7 +64497,9 @@
           "🗝️ **[Hügel von Razorfen](https://www.wowhead.com/forever/de/search?q=H%C3%BCgel%20von%20Razorfen)** zum ersten Mal abgeschlossen",
           "🎖️ [Erkundet Dunkelküste](https://www.wowhead.com/forever/de/achievement=844)",
           "🛠️ **Schneiderei** auf 225",
-          "🎖️ [Expert Tailor](https://www.wowhead.com/forever/de/achievement=62029)"
+          "🎖️ [Expert Tailor](https://www.wowhead.com/forever/de/achievement=62029)",
+          "🗝️ **[Maraudon](https://www.wowhead.com/forever/de/search?q=Maraudon)** zum ersten Mal abgeschlossen",
+          "🎖️ [Erkundet Mondlichtung](https://www.wowhead.com/forever/de/achievement=855)"
         ],
         "snap": {
           "class": "Mage",
@@ -64996,6 +65073,7 @@
     "Civinad Robes": "Civinad-Roben",
     "Clasped Belt": "Schnallengürtel",
     "Clay Ring of the Falcon": "Tonring des Falken",
+    "Cleansed Vilebranch Icon": "Gereinigte Ikone der Vilebranch",
     "Cleansed Vilebranch Medallion": "Gereinigtes Medaillon der Vilebranch",
     "Clear Crystal Rod": "Klare Kristallrute",
     "Clever Shapeshifter": "Gerissener Gestaltwandler",
@@ -66606,6 +66684,7 @@
     "Purified Ring": "Geläuterter Ring",
     "Purifying Power": "Reinigende Macht",
     "Pursuit of Justice": "Streben nach Gerechtigkeit",
+    "Putridus Wall": "Wand der Putridus",
     "Pyrestone Orb": "Pyrosteinkugel",
     "Pyrewood Signet Ring": "Siegelring von Pyrewood",
     "Pyroblast": "Pyroschlag",
@@ -69770,7 +69849,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1797741612,
+  "saved_at": 1797743706,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
