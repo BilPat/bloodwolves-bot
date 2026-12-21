@@ -35600,7 +35600,7 @@
         "First Aid": 80,
         "Fishing": 4,
         "Leatherworking": 156,
-        "Skinning": 251
+        "Skinning": 256
       },
       "race": "Troll",
       "raids": {},
@@ -35876,12 +35876,12 @@
         },
         "Bloodsail Buccaneers": {
           "name": "Hated",
-          "raw": -7275,
+          "raw": -7400,
           "tier": 0
         },
         "Booty Bay": {
           "name": "Neutral",
-          "raw": 2168,
+          "raw": 2193,
           "tier": 3
         },
         "Darkspear Trolls": {
@@ -35901,12 +35901,12 @@
         },
         "Everlook": {
           "name": "Neutral",
-          "raw": 2068,
+          "raw": 2080,
           "tier": 3
         },
         "Gadgetzan": {
           "name": "Neutral",
-          "raw": 2068,
+          "raw": 2080,
           "tier": 3
         },
         "Orgrimmar": {
@@ -35916,12 +35916,12 @@
         },
         "Powderfuse": {
           "name": "Neutral",
-          "raw": 2043,
+          "raw": 2055,
           "tier": 3
         },
         "Ratchet": {
           "name": "Friendly",
-          "raw": 3811,
+          "raw": 3823,
           "tier": 4
         },
         "Ravenholdt": {
@@ -35945,13 +35945,13 @@
         "critters": 164,
         "deaths": 23,
         "drinks": 1,
-        "flights": 145,
+        "flights": 146,
         "food": 21,
         "health_potions": 30,
-        "hearths": 45,
-        "killing_blows": 3529,
-        "mobs": 6933,
-        "quests": 290
+        "hearths": 46,
+        "killing_blows": 3559,
+        "mobs": 6960,
+        "quests": 291
       },
       "xp": 1109
     },
@@ -45839,7 +45839,7 @@
       },
       "ilvl": 15,
       "last_explored": "The Barrens",
-      "last_login": 1797810420000,
+      "last_login": 1797857738000,
       "level": 46,
       "level_at": {
         "15": 1794866470,
@@ -45877,7 +45877,7 @@
         "Cooking": 300,
         "First Aid": 46,
         "Fishing": 169,
-        "Mining": 146,
+        "Mining": 148,
         "Skinning": 290
       },
       "race": "Orc",
@@ -46158,16 +46158,16 @@
         "critters": 65,
         "deaths": 64,
         "drinks": 299,
-        "flights": 128,
+        "flights": 129,
         "food": 88,
         "health_potions": 57,
         "hearths": 21,
-        "killing_blows": 6335,
+        "killing_blows": 6361,
         "mana_potions": 13,
-        "mobs": 7330,
+        "mobs": 7362,
         "quests": 527
       },
-      "xp": 25261
+      "xp": 26769
     },
     "eu:palacetamol-sechshundert": {
       "achievements": {
@@ -56541,7 +56541,7 @@
       },
       "ilvl": null,
       "last_explored": "Mount Hyjal",
-      "last_login": 1797849874000,
+      "last_login": 1797858061000,
       "level": 58,
       "level_at": {
         "50": 1796663720,
@@ -56555,7 +56555,7 @@
         "58": 1797630975
       },
       "professions": {
-        "Cooking": 35,
+        "Cooking": 172,
         "First Aid": 60,
         "Fishing": 300,
         "Leatherworking": 300,
@@ -56565,6 +56565,10 @@
       "raids": {},
       "recipes": {
         "Cooking": [
+          {
+            "id": 56882,
+            "name": "Pincer Bites"
+          },
           {
             "id": 3927,
             "name": "Scorpid Surprise"
@@ -56586,8 +56590,28 @@
             "name": "Spiced Wolf Meat"
           },
           {
+            "id": 3964,
+            "name": "Boiled Clams"
+          },
+          {
             "id": 1535,
             "name": "Charred Wolf Meat"
+          },
+          {
+            "id": 13344,
+            "name": "Smoked Sagefish"
+          },
+          {
+            "id": 3933,
+            "name": "Lean Venison"
+          },
+          {
+            "id": 1538,
+            "name": "Coyote Steak"
+          },
+          {
+            "id": 3930,
+            "name": "Strider Stew"
           },
           {
             "id": 1537,
@@ -56736,6 +56760,10 @@
             "name": "Medium Leather"
           },
           {
+            "id": 4161,
+            "name": "Barbaric Leggings"
+          },
+          {
             "id": 5670,
             "name": "Nightscape Headband"
           },
@@ -56832,6 +56860,10 @@
             "name": "Dark Leather Boots"
           },
           {
+            "id": 2181,
+            "name": "Green Leather Armor"
+          },
+          {
             "id": 55068,
             "name": "Stalker's Mail Shoulders"
           },
@@ -56850,6 +56882,10 @@
           {
             "id": 5699,
             "name": "Wild Leather Cloak"
+          },
+          {
+            "id": 5054,
+            "name": "Green Whelp Bracers"
           },
           {
             "id": 2170,
@@ -57197,17 +57233,17 @@
         "critters": 39,
         "deaths": 243,
         "drinks": 469,
-        "flights": 373,
+        "flights": 378,
         "food": 395,
         "health_potions": 72,
-        "hearths": 46,
+        "hearths": 47,
         "honorable_kills": 2136,
-        "killing_blows": 9522,
+        "killing_blows": 9538,
         "mana_potions": 19,
-        "mobs": 12018,
-        "quests": 718
+        "mobs": 12030,
+        "quests": 719
       },
-      "xp": 12573
+      "xp": 12934
     },
     "eu:viego-heigari": {
       "achievements": {
@@ -65638,7 +65674,8 @@
           "surname": "Gepullt"
         },
         "lines": [
-          "🤝 **Wohlwollend** bei Frostwolfklan"
+          "🤝 **Wohlwollend** bei Frostwolfklan",
+          "🛠️ **Kochkunst** auf 150"
         ],
         "snap": {
           "class": "Hunter",
@@ -71142,7 +71179,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1797857782,
+  "saved_at": 1797858946,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
