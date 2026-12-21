@@ -60818,6 +60818,11 @@
           "count": 3,
           "instance": "Shadowfang Keep"
         },
+        "1093": {
+          "boss": "Scarlet Commander Mograine",
+          "count": 1,
+          "instance": "Scarlet Monastery"
+        },
         "6137": {
           "boss": "Aku'mai",
           "count": 1,
@@ -60837,6 +60842,11 @@
           "boss": "Lyn the Ignored",
           "count": 1,
           "instance": "City of Dalaran"
+        },
+        "6786": {
+          "boss": "High Inquisitor Whitemane",
+          "count": 1,
+          "instance": "Scarlet Monastery"
         }
       },
       "class": "Mage",
@@ -60894,7 +60904,7 @@
       },
       "ilvl": 27,
       "last_explored": "Thousand Needles",
-      "last_login": 1797788874000,
+      "last_login": 1797843634000,
       "level": 38,
       "level_at": {
         "21": 1794866470,
@@ -60996,17 +61006,17 @@
         },
         "Bloodsail Buccaneers": {
           "name": "Hated",
-          "raw": -10250,
+          "raw": -10750,
           "tier": 0
         },
         "Booty Bay": {
           "name": "Neutral",
-          "raw": 1947,
+          "raw": 2047,
           "tier": 3
         },
         "Darkspear Trolls": {
           "name": "Friendly",
-          "raw": 6261,
+          "raw": 6286,
           "tier": 4
         },
         "Durotar Supply and Logistics": {
@@ -61021,12 +61031,12 @@
         },
         "Everlook": {
           "name": "Neutral",
-          "raw": 1392,
+          "raw": 1442,
           "tier": 3
         },
         "Gadgetzan": {
           "name": "Neutral",
-          "raw": 1392,
+          "raw": 1442,
           "tier": 3
         },
         "Gelkis Clan Centaur": {
@@ -61041,45 +61051,45 @@
         },
         "Orgrimmar": {
           "name": "Friendly",
-          "raw": 6761,
+          "raw": 6861,
           "tier": 4
         },
         "Powderfuse": {
           "name": "Neutral",
-          "raw": 1392,
+          "raw": 1442,
           "tier": 3
         },
         "Ratchet": {
           "name": "Neutral",
-          "raw": 1730,
+          "raw": 1780,
           "tier": 3
         },
         "Thunder Bluff": {
           "name": "Friendly",
-          "raw": 5636,
+          "raw": 5661,
           "tier": 4
         },
         "Undercity": {
           "name": "Honored",
-          "raw": 15473,
+          "raw": 15498,
           "tier": 5
         }
       },
-      "spec": "Fire",
+      "spec": "Frost",
       "stats": {
-        "critters": 83,
+        "critters": 84,
         "deaths": 25,
-        "drinks": 1915,
-        "flights": 40,
-        "food": 686,
+        "drinks": 1953,
+        "flights": 41,
+        "food": 705,
         "health_potions": 23,
-        "hearths": 46,
-        "killing_blows": 2736,
+        "hearths": 47,
+        "killing_blows": 2798,
         "mana_potions": 26,
-        "mobs": 4528,
-        "quests": 284
+        "mobs": 4652,
+        "quests": 289
       },
-      "xp": 25241
+      "xp": 62654
     },
     "us:aeri-moonglow": {
       "achievements": {
@@ -65505,6 +65515,20 @@
           "level": 58
         }
       },
+      "eu:zulka-seelenfluch": {
+        "c": {
+          "name": "Zulka",
+          "region": "eu",
+          "surname": "Seelenfluch"
+        },
+        "lines": [
+          "🗝️ **[Scarlet Monastery: Cathedral](https://www.wowhead.com/forever/de/search?q=Scarlet%20Monastery%3A%20Cathedral)** zum ersten Mal abgeschlossen"
+        ],
+        "snap": {
+          "class": "Mage",
+          "level": 38
+        }
+      },
       "us:aeri-moonglow": {
         "c": {
           "name": "aeri",
@@ -65678,6 +65702,7 @@
     "Archmagister's Faceted Pendant": "Facettierter Anhänger des Erzmagisters",
     "Archmagister's Wisdom": "Weisheit des Erzmagisters",
     "Arctic Buckler": "Arktischer Rundschild",
+    "Arctic Reach": "Arktische Reichweite",
     "Argent Crusader": "Argentumkreuzfahrer",
     "Argent Dawn": "Argentumdämmerung",
     "Argent Dawn Commission": "Anstecknadel der Argentumdämmerung",
@@ -66762,6 +66787,7 @@
     "Frayed Robe": "Ausgefranste Robe",
     "Frenzy": "Raserei",
     "Friendly": "Freundlich",
+    "Frost Channeling": "Frost-Kanalisierung",
     "Frost Damage": "Frostschaden",
     "Frost Resistance": "Frostwiderstand",
     "Frost Warding": "Schutz des Frostes",
@@ -67130,6 +67156,7 @@
     "Improved Aspect of the Monkey": "Verbesserter Aspekt des Affen",
     "Improved Bane of Agony": "Verbessertes Omen der Pein",
     "Improved Berserker Rage": "Verbesserte Berserkerwut",
+    "Improved Blizzard": "Verbesserter Blizzard",
     "Improved Bloodrage": "Verbesserter Blutrausch",
     "Improved Channeling": "Verbesserte Kanalisierung",
     "Improved Charge": "Verbesserter Sturmangriff",
@@ -70977,7 +71004,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1797843337,
+  "saved_at": 1797844773,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
