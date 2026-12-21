@@ -43229,6 +43229,7 @@
         "61989": "Novice Hunter",
         "61994": "Novice Mage",
         "62018": "Journeyman Enchanter",
+        "62019": "Expert Enchanter",
         "62024": "Journeyman Leatherworker",
         "62025": "Expert Leatherworker",
         "62026": "Artisan Leatherworker",
@@ -43359,7 +43360,7 @@
       },
       "ilvl": null,
       "last_explored": "Mount Hyjal",
-      "last_login": 1797777223000,
+      "last_login": 1797828045000,
       "level": 60,
       "level_at": {
         "55": 1797204455,
@@ -44132,13 +44133,13 @@
       "reputations": {
         "Argent Dawn": {
           "name": "Neutral",
-          "raw": 742,
+          "raw": 772,
           "tier": 3
         },
         "Barkskin Burrow": {
-          "name": "Neutral",
-          "raw": 1832,
-          "tier": 3
+          "name": "Friendly",
+          "raw": 3770,
+          "tier": 4
         },
         "Bloodsail Buccaneers": {
           "name": "Hated",
@@ -44195,6 +44196,11 @@
           "raw": 8202,
           "tier": 4
         },
+        "Guardians of Hyjal": {
+          "name": "Neutral",
+          "raw": 153,
+          "tier": 3
+        },
         "Orgrimmar": {
           "name": "Honored",
           "raw": 17216,
@@ -44212,7 +44218,7 @@
         },
         "Ravasaur Trainers": {
           "name": "Neutral",
-          "raw": 51,
+          "raw": 102,
           "tier": 3
         },
         "The Defilers": {
@@ -44244,17 +44250,17 @@
       "spec": "Feral Combat",
       "stats": {
         "critters": 33,
-        "deaths": 186,
+        "deaths": 190,
         "drinks": 151,
-        "flights": 334,
-        "food": 126,
-        "health_potions": 41,
-        "hearths": 91,
+        "flights": 336,
+        "food": 135,
+        "health_potions": 42,
+        "hearths": 92,
         "honorable_kills": 78,
-        "killing_blows": 7875,
-        "mana_potions": 30,
-        "mobs": 11819,
-        "quests": 858
+        "killing_blows": 8055,
+        "mana_potions": 32,
+        "mobs": 12152,
+        "quests": 863
       },
       "xp": 0
     },
@@ -65420,6 +65426,20 @@
           "level": 59
         }
       },
+      "eu:muh-schu": {
+        "c": {
+          "name": "Muh",
+          "region": "eu",
+          "surname": "Schu"
+        },
+        "lines": [
+          "🎖️ [Expert Enchanter](https://www.wowhead.com/forever/de/achievement=62019)"
+        ],
+        "snap": {
+          "class": "Druid",
+          "level": 60
+        }
+      },
       "eu:thalia-mondrabe": {
         "c": {
           "name": "Thalia",
@@ -70920,7 +70940,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1797828137,
+  "saved_at": 1797828981,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
