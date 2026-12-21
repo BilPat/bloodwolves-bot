@@ -19918,6 +19918,7 @@
         "62014": "Artisan Alchemist",
         "62031": "Novice Spelunker",
         "62032": "Experienced Spelunker",
+        "768": "Explore Tirisfal Glades",
         "769": "Explore Silverpine Forest",
         "846": "Explore Thousand Needles",
         "855": "Explore Moonglade"
@@ -20099,8 +20100,8 @@
         }
       },
       "ilvl": null,
-      "last_explored": "Moonglade",
-      "last_login": 1797854829000,
+      "last_explored": "Tirisfal Glades",
+      "last_login": 1797861660000,
       "level": 54,
       "level_at": {
         "50": 1797161288,
@@ -20404,7 +20405,7 @@
       "reputations": {
         "Argent Dawn": {
           "name": "Neutral",
-          "raw": 1250,
+          "raw": 1440,
           "tier": 3
         },
         "Bloodsail Buccaneers": {
@@ -20429,7 +20430,7 @@
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 11051,
+          "raw": 11190,
           "tier": 5
         },
         "Durotar Supply and Logistics": {
@@ -20459,7 +20460,7 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 12665,
+          "raw": 12923,
           "tier": 5
         },
         "Powderfuse": {
@@ -20474,7 +20475,7 @@
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 11195,
+          "raw": 11333,
           "tier": 5
         },
         "Timbermaw Hold": {
@@ -20484,7 +20485,7 @@
         },
         "Undercity": {
           "name": "Revered",
-          "raw": 24342,
+          "raw": 24777,
           "tier": 6
         },
         "Windshapers": {
@@ -20496,19 +20497,19 @@
       "spec": "Protection",
       "stats": {
         "critters": 139,
-        "deaths": 141,
-        "drinks": 84,
-        "flights": 175,
-        "food": 117,
+        "deaths": 143,
+        "drinks": 86,
+        "flights": 178,
+        "food": 118,
         "health_potions": 99,
         "hearths": 71,
         "honorable_kills": 151,
-        "killing_blows": 4381,
+        "killing_blows": 4395,
         "mana_potions": 24,
-        "mobs": 10646,
-        "quests": 642
+        "mobs": 10662,
+        "quests": 660
       },
-      "xp": 101355
+      "xp": 167457
     },
     "eu:fred-feuersturm": {
       "achievements": {
@@ -65564,6 +65565,20 @@
           "level": 26
         }
       },
+      "eu:fludrig-klinischtot": {
+        "c": {
+          "name": "Fludrig",
+          "region": "eu",
+          "surname": "Klinischtot"
+        },
+        "lines": [
+          "🎖️ [Erkundet Tirisfal](https://www.wowhead.com/forever/de/achievement=768)"
+        ],
+        "snap": {
+          "class": "Paladin",
+          "level": 54
+        }
+      },
       "eu:gnom-brecher": {
         "c": {
           "name": "Gnom",
@@ -71215,7 +71230,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1797861394,
+  "saved_at": 1797862609,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
