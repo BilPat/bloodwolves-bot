@@ -40235,6 +40235,7 @@
         "61502": "Novice Druid",
         "61503": "Experienced Druid",
         "61504": "Master Druid",
+        "61994": "Novice Mage",
         "62024": "Journeyman Leatherworker",
         "62025": "Expert Leatherworker",
         "62026": "Artisan Leatherworker",
@@ -40267,6 +40268,11 @@
           "count": 1,
           "instance": "Ragefire Chasm"
         },
+        "6137": {
+          "boss": "Aku'mai",
+          "count": 1,
+          "instance": "Blackfathom Deeps"
+        },
         "63571": {
           "boss": "Rath'mael",
           "count": 3,
@@ -40277,12 +40283,20 @@
       "dungeons": {},
       "first_seen": 1797358979,
       "gear": {
+        "1155": {
+          "name": "Rod of the Sleepwalker",
+          "quality": "RARE"
+        },
         "251534": {
           "name": "Gnarled Necromancer's Staff",
           "quality": "RARE"
         },
         "271207": {
           "name": "Rotmender's Leggings",
+          "quality": "RARE"
+        },
+        "273840": {
+          "name": "Cursed Murloc Eye",
           "quality": "RARE"
         },
         "286979": {
@@ -40296,8 +40310,8 @@
       },
       "ilvl": null,
       "last_explored": "Deadwind Pass",
-      "last_login": 1797884297000,
-      "level": 24,
+      "last_login": 1797893592000,
+      "level": 25,
       "level_at": {
         "11": 1797358979,
         "12": 1797452207,
@@ -40309,14 +40323,15 @@
         "21": 1797746173,
         "22": 1797764183,
         "23": 1797771375,
-        "24": 1797785889
+        "24": 1797785889,
+        "25": 1797893738
       },
       "professions": {
         "Alchemy": 75,
         "Cooking": 39,
         "First Aid": 123,
         "Fishing": 20,
-        "Herbalism": 68
+        "Herbalism": 71
       },
       "race": "Undead",
       "raids": {},
@@ -40479,23 +40494,28 @@
           "tier": 3
         },
         "Darkspear Trolls": {
+          "name": "Friendly",
+          "raw": 3303,
+          "tier": 4
+        },
+        "Earthen Ring": {
           "name": "Neutral",
-          "raw": 2985,
+          "raw": 250,
           "tier": 3
         },
         "Orgrimmar": {
           "name": "Friendly",
-          "raw": 3116,
+          "raw": 3210,
           "tier": 4
         },
         "Thunder Bluff": {
           "name": "Neutral",
-          "raw": 1597,
+          "raw": 1747,
           "tier": 3
         },
         "Undercity": {
           "name": "Honored",
-          "raw": 12581,
+          "raw": 12675,
           "tier": 5
         }
       },
@@ -40503,17 +40523,17 @@
       "stats": {
         "critters": 11,
         "deaths": 10,
-        "drinks": 254,
-        "flights": 19,
-        "food": 127,
+        "drinks": 287,
+        "flights": 20,
+        "food": 140,
         "health_potions": 7,
         "hearths": 8,
-        "killing_blows": 1214,
-        "mana_potions": 4,
-        "mobs": 1696,
-        "quests": 136
+        "killing_blows": 1292,
+        "mana_potions": 6,
+        "mobs": 1918,
+        "quests": 143
       },
-      "xp": 6771
+      "xp": 1910
     },
     "eu:mamulo-sham%C3%A4sich": {
       "achievements": {
@@ -42921,7 +42941,9 @@
       "achievements": {
         "61499": "Novice Warrior",
         "61500": "Experienced Warrior",
+        "61501": "Master Warrior",
         "62015": "Journeyman Blacksmith",
+        "62356": "Explore Mount Hyjal",
         "63684": "Explore Shen'dralas",
         "728": "Explore Durotar",
         "750": "Explore The Barrens",
@@ -42933,11 +42955,11 @@
       },
       "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/152/12123288-avatar.jpg",
       "best_item": {
-        "id": 20521,
+        "id": 647,
         "ilvl": null,
-        "name": "Fury Visor",
-        "quality": "RARE",
-        "slot": "Head"
+        "name": "Destiny",
+        "quality": "EPIC",
+        "slot": "Main Hand"
       },
       "boss_kills": {
         "1092": {
@@ -42960,6 +42982,11 @@
           "count": 2,
           "instance": "Blackrock Depths"
         },
+        "1096": {
+          "boss": "General Drakkisath",
+          "count": 1,
+          "instance": "Upper Blackrock Spire"
+        },
         "15028": {
           "boss": "Mutanus the Devourer",
           "count": 1,
@@ -42969,6 +42996,11 @@
           "boss": "Darkmaster Gandling",
           "count": 2,
           "instance": "Scholomance"
+        },
+        "15031": {
+          "boss": "Baron Rivendare",
+          "count": 1,
+          "instance": "Stratholme"
         },
         "6137": {
           "boss": "Aku'mai",
@@ -43042,6 +43074,18 @@
           "name": "Drakefang Butcher",
           "quality": "RARE"
         },
+        "13373": {
+          "name": "Band of Flesh",
+          "quality": "RARE"
+        },
+        "13965": {
+          "name": "Blackhand's Breadth",
+          "quality": "RARE"
+        },
+        "16730": {
+          "name": "Breastplate of Valor",
+          "quality": "RARE"
+        },
         "16735": {
           "name": "Bracers of Valor",
           "quality": "RARE"
@@ -43078,6 +43122,10 @@
           "name": "Seal of Sylvanas",
           "quality": "RARE"
         },
+        "647": {
+          "name": "Destiny",
+          "quality": "EPIC"
+        },
         "9418": {
           "name": "Stoneslayer",
           "quality": "RARE"
@@ -43088,9 +43136,9 @@
         }
       },
       "ilvl": null,
-      "last_explored": "Un'Goro Crater",
-      "last_login": 1797810220000,
-      "level": 59,
+      "last_explored": "Mount Hyjal",
+      "last_login": 1797893153000,
+      "level": 60,
       "level_at": {
         "50": 1796768074,
         "51": 1796851009,
@@ -43100,13 +43148,14 @@
         "55": 1797545531,
         "57": 1797701115,
         "58": 1797783749,
-        "59": 1797811092
+        "59": 1797811092,
+        "60": 1797893738
       },
       "professions": {
         "Blacksmithing": 220,
         "Cooking": 5,
         "First Aid": 75,
-        "Mining": 293
+        "Mining": 300
       },
       "race": "Orc",
       "raids": {},
@@ -43595,8 +43644,13 @@
       "reputations": {
         "Argent Dawn": {
           "name": "Friendly",
-          "raw": 3865,
+          "raw": 6767,
           "tier": 4
+        },
+        "Barkskin Burrow": {
+          "name": "Hostile",
+          "raw": -3200,
+          "tier": 1
         },
         "Bloodsail Buccaneers": {
           "name": "Hated",
@@ -43615,7 +43669,7 @@
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 15181,
+          "raw": 15806,
           "tier": 5
         },
         "Earthen Ring": {
@@ -43645,7 +43699,7 @@
         },
         "Orgrimmar": {
           "name": "Revered",
-          "raw": 21912,
+          "raw": 22725,
           "tier": 6
         },
         "Powderfuse": {
@@ -43665,7 +43719,7 @@
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 14140,
+          "raw": 14840,
           "tier": 5
         },
         "Timbermaw Hold": {
@@ -43675,25 +43729,25 @@
         },
         "Undercity": {
           "name": "Honored",
-          "raw": 10685,
+          "raw": 11722,
           "tier": 5
         }
       },
       "spec": "Arms",
       "stats": {
-        "critters": 183,
-        "deaths": 76,
+        "critters": 187,
+        "deaths": 80,
         "drinks": 1,
-        "flights": 262,
-        "food": 582,
+        "flights": 281,
+        "food": 607,
         "health_potions": 54,
-        "hearths": 62,
+        "hearths": 65,
         "honorable_kills": 1,
-        "killing_blows": 6907,
-        "mobs": 12811,
-        "quests": 725
+        "killing_blows": 7347,
+        "mobs": 13849,
+        "quests": 766
       },
-      "xp": 19459
+      "xp": 0
     },
     "eu:muh-schu": {
       "achievements": {
@@ -65021,7 +65075,7 @@
       },
       "ilvl": 25,
       "last_explored": "Moonglade",
-      "last_login": 1797877514000,
+      "last_login": 1797893529000,
       "level": 48,
       "level_at": {
         "28": 1794965196,
@@ -65965,7 +66019,7 @@
         },
         "Darnassus": {
           "name": "Honored",
-          "raw": 10988,
+          "raw": 11038,
           "tier": 5
         },
         "Everlook": {
@@ -65980,12 +66034,12 @@
         },
         "Gnomeregan Exiles": {
           "name": "Friendly",
-          "raw": 8856,
+          "raw": 8906,
           "tier": 4
         },
         "Ironforge": {
           "name": "Honored",
-          "raw": 12235,
+          "raw": 12285,
           "tier": 5
         },
         "Kirin Tor": {
@@ -66005,26 +66059,26 @@
         },
         "Stormwind": {
           "name": "Honored",
-          "raw": 18658,
+          "raw": 18858,
           "tier": 5
         }
       },
       "spec": "Fire",
       "stats": {
         "critters": 171,
-        "deaths": 105,
-        "drinks": 2167,
-        "flights": 128,
-        "food": 337,
-        "health_potions": 65,
+        "deaths": 106,
+        "drinks": 2169,
+        "flights": 130,
+        "food": 338,
+        "health_potions": 66,
         "hearths": 40,
         "honorable_kills": 1,
         "killing_blows": 4224,
         "mana_potions": 38,
         "mobs": 10775,
-        "quests": 522
+        "quests": 525
       },
-      "xp": 31327
+      "xp": 35757
     }
   },
   "craft_board": {
@@ -66087,11 +66141,31 @@
           "surname": "Spell"
         },
         "lines": [
-          "🛠️ **Alchemie** auf 75"
+          "🛠️ **Alchemie** auf 75",
+          "🎖️ [Novice Mage](https://www.wowhead.com/forever/de/achievement=61994)"
         ],
         "snap": {
           "class": "Mage",
-          "level": 24
+          "level": 25
+        }
+      },
+      "eu:mosho-mosho": {
+        "c": {
+          "name": "Mosho",
+          "region": "eu",
+          "surname": "Mosho"
+        },
+        "lines": [
+          "🛠️ **Bergbau** auf 300",
+          "🗝️ **[Stratholme: Service Gate](https://www.wowhead.com/forever/de/search?q=Stratholme%3A%20Service%20Gate)** zum ersten Mal abgeschlossen",
+          "🗝️ **[Obere Schwarzfelsspitze](https://www.wowhead.com/forever/de/search?q=Obere%20Schwarzfelsspitze)** zum ersten Mal abgeschlossen",
+          "🎖️ [Master Warrior](https://www.wowhead.com/forever/de/achievement=61501)",
+          "🎖️ [Erkundet Mount Hyjal](https://www.wowhead.com/forever/de/achievement=62356)",
+          "🟣 Neu angelegt: **[Schicksal](https://www.wowhead.com/forever/de/item=647)** (Main Hand)"
+        ],
+        "snap": {
+          "class": "Warrior",
+          "level": 60
         }
       },
       "eu:ny-vo": {
@@ -66279,6 +66353,7 @@
     "Ballast Maul of Power": "Ballastschlägel der Macht",
     "Band of Allegiance": "Ring der Treue",
     "Band of Crimson Light": "Ring des purpurroten Lichts",
+    "Band of Flesh": "Band des Fleisches",
     "Band of Purification": "Band der Läuterung",
     "Band of the Better Half": "Band der besseren Hälfte",
     "Band of the Fist": "Band der Faust",
@@ -66916,6 +66991,7 @@
     "Desert Choker of the Hierophant": "Wüstenhalsschmuck des Hierophanten",
     "Desert Shoulders": "Wüsten-Schultern",
     "Desertwalker Cane": "Stock des Wüstenläufers",
+    "Destiny": "Schicksal",
     "Destruction": "Zerstörung",
     "Determined Band": "Entschlossenes Band",
     "Deterrence": "Abschreckung",
@@ -68549,6 +68625,7 @@
     "Rockgrip Gauntlets": "Felsengriffstulpen",
     "Rockslicer": "Steinschneider",
     "Rod of Molten Fire": "Rute des flüssigen Feuers",
+    "Rod of the Sleepwalker": "Rute des Schlafwandlers",
     "Rogue": "Schurke",
     "Roogug's Severed Head": "Roogugs abgetrennter Kopf",
     "Rotgrip Mantle": "Faulschnappers Mantel",
@@ -69672,7 +69749,8 @@
         "eu:kellki-h%C3%B6llenhorst",
         "eu:vlad-impalar",
         "eu:muh-schu",
-        "eu:haxor-andersguat"
+        "eu:haxor-andersguat",
+        "eu:mosho-mosho"
       ]
     }
   },
@@ -71588,7 +71666,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1797892887,
+  "saved_at": 1797893740,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
