@@ -370,10 +370,12 @@
       "achievements": {
         "61997": "Novice Paladin",
         "61998": "Experienced Paladin",
+        "61999": "Master Paladin",
         "62006": "Novice Shaman",
         "62012": "Journeyman Alchemist",
         "62015": "Journeyman Blacksmith",
         "62031": "Novice Spelunker",
+        "62356": "Explore Mount Hyjal",
         "760": "Explore Alterac Mountains",
         "768": "Explore Tirisfal Glades",
         "769": "Explore Silverpine Forest",
@@ -613,6 +615,10 @@
           "name": "Krol'dok Warplate Chest",
           "quality": "RARE"
         },
+        "275711": {
+          "name": "Chimaera Wing Cape",
+          "quality": "RARE"
+        },
         "276737": {
           "name": "Cloak of the Tidemistress",
           "quality": "RARE"
@@ -695,9 +701,9 @@
         }
       },
       "ilvl": 29,
-      "last_explored": "Alterac Mountains",
-      "last_login": 1797859982000,
-      "level": 58,
+      "last_explored": "Mount Hyjal",
+      "last_login": 1797893734000,
+      "level": 60,
       "level_at": {
         "26": 1794866470,
         "27": 1794957233,
@@ -729,12 +735,13 @@
         "55": 1797261600,
         "56": 1797374638,
         "57": 1797641313,
-        "58": 1797726747
+        "58": 1797726747,
+        "60": 1797894876
       },
       "professions": {
         "Blacksmithing": 200,
         "Cooking": 12,
-        "Mining": 297
+        "Mining": 300
       },
       "race": "Undead",
       "raids": {},
@@ -957,6 +964,10 @@
             "name": "Golden Rod"
           },
           {
+            "id": 5318,
+            "name": "Heavy Mithril Pants"
+          },
+          {
             "id": 1799,
             "name": "Heavy Weightstone"
           },
@@ -1154,7 +1165,7 @@
         },
         "Barkskin Burrow": {
           "name": "Unfriendly",
-          "raw": -1225,
+          "raw": -900,
           "tier": 2
         },
         "Bloodsail Buccaneers": {
@@ -1169,7 +1180,7 @@
         },
         "Booty Bay": {
           "name": "Friendly",
-          "raw": 7882,
+          "raw": 7933,
           "tier": 4
         },
         "Cenarion Circle": {
@@ -1179,7 +1190,7 @@
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 12163,
+          "raw": 12226,
           "tier": 5
         },
         "Durotar Supply and Logistics": {
@@ -1194,7 +1205,7 @@
         },
         "Everlook": {
           "name": "Friendly",
-          "raw": 6135,
+          "raw": 6235,
           "tier": 4
         },
         "Frostwolf Clan": {
@@ -1204,22 +1215,27 @@
         },
         "Gadgetzan": {
           "name": "Friendly",
-          "raw": 7680,
+          "raw": 7730,
           "tier": 4
+        },
+        "Guardians of Hyjal": {
+          "name": "Neutral",
+          "raw": 0,
+          "tier": 3
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 13867,
+          "raw": 13930,
           "tier": 5
         },
         "Powderfuse": {
           "name": "Friendly",
-          "raw": 7302,
+          "raw": 7353,
           "tier": 4
         },
         "Ratchet": {
           "name": "Friendly",
-          "raw": 6385,
+          "raw": 6435,
           "tier": 4
         },
         "Shen'dralar": {
@@ -1229,7 +1245,7 @@
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 10518,
+          "raw": 10731,
           "tier": 5
         },
         "Timbermaw Hold": {
@@ -1239,26 +1255,26 @@
         },
         "Undercity": {
           "name": "Revered",
-          "raw": 25341,
+          "raw": 25441,
           "tier": 6
         }
       },
       "spec": "Protection",
       "stats": {
-        "critters": 219,
-        "deaths": 72,
-        "drinks": 263,
-        "flights": 179,
-        "food": 19,
-        "health_potions": 31,
-        "hearths": 62,
+        "critters": 220,
+        "deaths": 74,
+        "drinks": 277,
+        "flights": 183,
+        "food": 26,
+        "health_potions": 33,
+        "hearths": 63,
         "honorable_kills": 21,
-        "killing_blows": 6548,
-        "mana_potions": 17,
-        "mobs": 14370,
-        "quests": 750
+        "killing_blows": 6746,
+        "mana_potions": 18,
+        "mobs": 14580,
+        "quests": 794
       },
-      "xp": 144439
+      "xp": 0
     },
     "eu:anna-graufuss": {
       "achievements": {
@@ -66090,6 +66106,23 @@
   },
   "daily_digest": {
     "items": {
+      "eu:alto-belli": {
+        "c": {
+          "name": "Alto",
+          "rank_name": "Gildenmitglied",
+          "region": "eu",
+          "surname": "Belli"
+        },
+        "lines": [
+          "🛠️ **Bergbau** auf 300",
+          "🎖️ [Master Paladin](https://www.wowhead.com/forever/de/achievement=61999)",
+          "🎖️ [Erkundet Mount Hyjal](https://www.wowhead.com/forever/de/achievement=62356)"
+        ],
+        "snap": {
+          "class": "Paladin",
+          "level": 60
+        }
+      },
       "eu:efrye-frostheal": {
         "c": {
           "name": "Efrye",
@@ -66752,6 +66785,7 @@
     "Chief Brigadier Leggings": "Oberbrigadiergamaschen",
     "Chief Ukorz Sandscalp": "Häuptling Ukorz Sandskalp",
     "Chief Ukorz Sandscalp kills (Zul'Farrak)": "Siege über Häuptling Ukorz Sandskalp (Zul'Farrak)",
+    "Chimaera Wing Cape": "Chimärenflügelumhang",
     "Choker of the High Shaman": "Halsschmuck des Hochschamanen",
     "Chol'aruk's Trophy Sword": "Chol'aruks Trophäenschwert",
     "Chromite Barbute": "Chromitbarbute",
@@ -69750,7 +69784,8 @@
         "eu:vlad-impalar",
         "eu:muh-schu",
         "eu:haxor-andersguat",
-        "eu:mosho-mosho"
+        "eu:mosho-mosho",
+        "eu:alto-belli"
       ]
     }
   },
@@ -71666,7 +71701,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1797893740,
+  "saved_at": 1797894878,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
