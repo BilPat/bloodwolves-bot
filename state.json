@@ -696,7 +696,7 @@
       },
       "ilvl": 29,
       "last_explored": "Alterac Mountains",
-      "last_login": 1797808689000,
+      "last_login": 1797859982000,
       "level": 58,
       "level_at": {
         "26": 1794866470,
@@ -1253,12 +1253,12 @@
         "health_potions": 31,
         "hearths": 62,
         "honorable_kills": 21,
-        "killing_blows": 6530,
+        "killing_blows": 6548,
         "mana_potions": 17,
-        "mobs": 14352,
-        "quests": 748
+        "mobs": 14370,
+        "quests": 750
       },
-      "xp": 131166
+      "xp": 144439
     },
     "eu:anna-graufuss": {
       "achievements": {
@@ -18783,11 +18783,11 @@
       },
       "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6855/20/196242708-avatar.jpg",
       "best_item": {
-        "id": 271205,
+        "id": 270032,
         "ilvl": null,
-        "name": "Abomination Bones",
+        "name": "Cultist's Armguards",
         "quality": "RARE",
-        "slot": "Chest"
+        "slot": "Wrist"
       },
       "boss_kills": {
         "1092": {
@@ -18819,6 +18819,16 @@
           "boss": "Rath'mael",
           "count": 5,
           "instance": "Ruins of Lordaeron"
+        },
+        "63572": {
+          "boss": "Shade of the Archmage",
+          "count": 1,
+          "instance": "City of Dalaran"
+        },
+        "63589": {
+          "boss": "Lyn the Ignored",
+          "count": 1,
+          "instance": "City of Dalaran"
         }
       },
       "class": "Warrior",
@@ -18853,6 +18863,10 @@
           "name": "Vilewalkers",
           "quality": "RARE"
         },
+        "273046": {
+          "name": "Guardian's Dualblade",
+          "quality": "RARE"
+        },
         "286981": {
           "name": "Death Bindings",
           "quality": "RARE"
@@ -18876,8 +18890,8 @@
       },
       "ilvl": null,
       "last_explored": "Moonglade",
-      "last_login": 1797812623000,
-      "level": 26,
+      "last_login": 1797859664000,
+      "level": 29,
       "level_at": {
         "12": 1797218738,
         "15": 1797290220,
@@ -18887,14 +18901,15 @@
         "22": 1797605783,
         "23": 1797640227,
         "24": 1797693161,
-        "26": 1797726747
+        "26": 1797726747,
+        "29": 1797860483
       },
       "professions": {
         "Blacksmithing": 80,
-        "Cooking": 150,
+        "Cooking": 162,
         "First Aid": 225,
         "Fishing": 4,
-        "Mining": 116
+        "Mining": 121
       },
       "race": "Undead",
       "raids": {},
@@ -19107,6 +19122,10 @@
             "name": "Tasty Lion Steak"
           },
           {
+            "id": 4359,
+            "name": "Bristle Whisker Catfish"
+          },
+          {
             "id": 3963,
             "name": "Goblin Deviled Clams"
           },
@@ -19214,9 +19233,14 @@
           "tier": 3
         },
         "Darkspear Trolls": {
-          "name": "Neutral",
-          "raw": 2967,
-          "tier": 3
+          "name": "Friendly",
+          "raw": 3417,
+          "tier": 4
+        },
+        "Durotar Supply and Logistics": {
+          "name": "Friendly",
+          "raw": 5000,
+          "tier": 4
         },
         "Earthen Ring": {
           "name": "Neutral",
@@ -19234,9 +19258,9 @@
           "tier": 3
         },
         "Orgrimmar": {
-          "name": "Neutral",
-          "raw": 2855,
-          "tier": 3
+          "name": "Friendly",
+          "raw": 3417,
+          "tier": 4
         },
         "Powderfuse": {
           "name": "Neutral",
@@ -19248,31 +19272,36 @@
           "raw": 600,
           "tier": 3
         },
+        "The Defilers": {
+          "name": "Neutral",
+          "raw": 0,
+          "tier": 3
+        },
         "Thunder Bluff": {
           "name": "Neutral",
-          "raw": 1705,
+          "raw": 2417,
           "tier": 3
         },
         "Undercity": {
           "name": "Honored",
-          "raw": 11380,
+          "raw": 12280,
           "tier": 5
         }
       },
-      "spec": "Fury",
+      "spec": "Arms",
       "stats": {
-        "critters": 35,
+        "critters": 36,
         "deaths": 2,
-        "flights": 13,
-        "food": 31,
-        "health_potions": 14,
-        "hearths": 9,
+        "flights": 25,
+        "food": 54,
+        "health_potions": 20,
+        "hearths": 10,
         "honorable_kills": 1,
-        "killing_blows": 1188,
-        "mobs": 3194,
-        "quests": 123
+        "killing_blows": 1377,
+        "mobs": 3700,
+        "quests": 141
       },
-      "xp": 24027
+      "xp": 6713
     },
     "eu:finn-graufuss": {
       "achievements": {
@@ -66947,6 +66976,7 @@
     "Forsaken Weapons": "Waffen der Verlassenen",
     "Fortified Belt of Nature Protection": "Befestigter Gürtel des Naturschutzes",
     "Fortified Belt of the Owl": "Befestigter Gürtel der Eule",
+    "Fortified Chain": "Befestigte Kette",
     "Fortified Cloak": "Befestigter Umhang",
     "Fortified Cloak of Agility": "Befestigter Umhang der Beweglichkeit",
     "Fortified Cloak of Nature Protection": "Befestigter Umhang des Naturschutzes",
@@ -67797,6 +67827,7 @@
     "Ogre Horn Ring": "Ogerhornring",
     "Oilskin Leggings": "Öltuchgamaschen",
     "Old Guard Retaliator": "Vergelter der alten Wache",
+    "Old Leather Belt": "Alter Ledergürtel",
     "Old Leather Jacket": "Alte Lederjacke",
     "One-Hand": "Einhändig",
     "Onyxia": "Onyxia",
@@ -67869,6 +67900,7 @@
     "Pendant of Myzrael": "Anhänger von Myzrael",
     "Permafrost": "Dauerfrost",
     "Personal Spellbook": "Persönliches Zauberbuch",
+    "Phalanx Boots of the Beast": "Phalanx-Stiefel der Bestie",
     "Phalanx Cloak of the Hierophant": "Phalanx-Umhang des Hierophanten",
     "Phantom Armor": "Phantom-Rüstung",
     "Phoenix Bindings": "Phönixbindungen",
@@ -67878,6 +67910,7 @@
     "Pierce Heart": "Herz durchstechen",
     "Piercing Howl": "Durchdringendes Heulen",
     "Pillager's Boots of the Tiger": "Plündererstiefel des Tigers",
+    "Pillager's Gloves of the Tiger": "Plündererhandschuhe des Tigers",
     "Pillager's Leggings of Strength": "Plünderergamaschen der Stärke",
     "Pinto Horse": "Schecke",
     "Pioneer Boots": "Pionierstiefel",
@@ -68061,6 +68094,7 @@
     "Regal Star of the Physician": "Königlicher Stern des Heilers",
     "Regent's Cloak": "Regentenumhang",
     "Reinforced Bow": "Verstärkter Bogen",
+    "Reinforced Chain Shoulderpads": "Verstärkte Kettenschulterpolster",
     "Reinforced Linen Cape": "Verstärktes Leinencape",
     "Reinforced Woolen Shoulders": "Verstärkte Wollschultern",
     "Relentless Chain": "Unerbittliche Kette",
@@ -68985,7 +69019,9 @@
     "White Kodo": "Weißer Kodo",
     "White Linen Robe": "Weiße Leinenrobe",
     "Whitemane's Chapeau": "Whitemanes Zylinder",
+    "Wicked Chain Chestpiece of Strength": "Tückischer Kettenbrustharnisch der Stärke",
     "Wicked Chain Cloak of the Monkey": "Tückischer Kettenumhang des Affen",
+    "Wicked Chain Shoulder Pads of the Beast": "Tückische Kettenschulterpolster der Bestie",
     "Wicked Chain Waistband of the Knight": "Tückischer Kettengürtelbund des Ritters",
     "Widow Blade of Strength": "Witwenklinge der Stärke",
     "Wild Growth": "Wildwuchs",
@@ -71179,7 +71215,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1797859646,
+  "saved_at": 1797860485,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
