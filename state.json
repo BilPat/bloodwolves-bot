@@ -16044,7 +16044,7 @@
         },
         "63571": {
           "boss": "Rath'mael",
-          "count": 1,
+          "count": 2,
           "instance": "Ruins of Lordaeron"
         }
       },
@@ -16079,8 +16079,8 @@
       },
       "ilvl": 3,
       "last_explored": "Blasted Lands",
-      "last_login": 1797810996000,
-      "level": 19,
+      "last_login": 1797848707000,
+      "level": 20,
       "level_at": {
         "10": 1795051505,
         "11": 1796788628,
@@ -16089,7 +16089,8 @@
         "15": 1796944736,
         "16": 1796949654,
         "17": 1797456488,
-        "19": 1797811092
+        "19": 1797811092,
+        "20": 1797848829
       },
       "professions": {
         "Alchemy": 150,
@@ -16380,15 +16381,15 @@
       "stats": {
         "critters": 3,
         "deaths": 7,
-        "drinks": 77,
+        "drinks": 82,
         "flights": 4,
-        "food": 57,
+        "food": 62,
         "hearths": 9,
-        "killing_blows": 584,
-        "mobs": 928,
+        "killing_blows": 638,
+        "mobs": 1073,
         "quests": 115
       },
-      "xp": 13906
+      "xp": 2424
     },
     "eu:ellena-lederriemen": {
       "achievements": {
@@ -17314,11 +17315,11 @@
       },
       "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6939/137/196122761-avatar.jpg",
       "best_item": {
-        "id": 253885,
+        "id": 253909,
         "ilvl": null,
-        "name": "Novice Arcanist's Sash",
+        "name": "Filigreed Pearly Gown",
         "quality": "RARE",
-        "slot": "Waist"
+        "slot": "Chest"
       },
       "boss_kills": {
         "15027": {
@@ -17338,11 +17339,15 @@
         "253885": {
           "name": "Novice Arcanist's Sash",
           "quality": "RARE"
+        },
+        "253909": {
+          "name": "Filigreed Pearly Gown",
+          "quality": "RARE"
         }
       },
       "ilvl": null,
       "last_explored": "Mulgore",
-      "last_login": 1797847567000,
+      "last_login": 1797848708000,
       "level": 15,
       "level_at": {
         "12": 1797681366,
@@ -17352,9 +17357,9 @@
       },
       "professions": {
         "Cooking": 1,
-        "Enchanting": 104,
+        "Enchanting": 105,
         "First Aid": 1,
-        "Tailoring": 106
+        "Tailoring": 113
       },
       "race": "Undead",
       "raids": {},
@@ -17593,6 +17598,10 @@
           {
             "id": 55367,
             "name": "Woolen Reagent Bag"
+          },
+          {
+            "id": 55453,
+            "name": "Filigreed Pearly Leggings"
           },
           {
             "id": 2371,
@@ -65683,6 +65692,7 @@
     "Arcane": "Arkan",
     "Arcane Blast": "Arkanschlag",
     "Arcane Concentration": "Arkane Konzentration",
+    "Arcane Damage": "Arkanschaden",
     "Arcane Geometry": "Arkane Geometrie",
     "Arcane Impact": "Arkaner Einschlag",
     "Arcane Instability": "Arkane Instabilität",
@@ -66702,6 +66712,7 @@
     "Fiery Blaze Enchantment": "Feuerverzauberung",
     "Fiery Slippers": "Feurige Pantoffeln",
     "Fighter Broadsword of the Elder": "Kämpferbreitschwert des Ältesten",
+    "Filigreed Pearly Gown": "Filigrane Perlenrobe",
     "Filigreed Shining Circlet": "Filigraner glänzender Reif",
     "Fine Leather Belt": "Feiner Ledergürtel",
     "Fine Leather Boots": "Feine Lederstiefel",
@@ -69022,7 +69033,8 @@
         "eu:klebrige-finger",
         "eu:f%C3%A9aral-seelentod",
         "eu:magy-spell",
-        "eu:finn-graufuss"
+        "eu:finn-graufuss",
+        "eu:efrye-frostmage"
       ],
       "30": [
         "eu:fred-feuersturm",
@@ -71019,7 +71031,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1797848199,
+  "saved_at": 1797848831,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
