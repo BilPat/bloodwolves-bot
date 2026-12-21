@@ -25107,7 +25107,7 @@
       },
       "ilvl": null,
       "last_explored": "Swamp of Sorrows",
-      "last_login": 1797794381000,
+      "last_login": 1797880698000,
       "level": 56,
       "level_at": {
         "50": 1797190045,
@@ -25236,6 +25236,10 @@
           {
             "id": 9938,
             "name": "Superior Mana Potion"
+          },
+          {
+            "id": 54678,
+            "name": "Potion of Beast Slaying"
           },
           {
             "id": 6008,
@@ -25478,6 +25482,10 @@
         ],
         "First Aid": [
           {
+            "id": 54192,
+            "name": "Lesser Healing Potion"
+          },
+          {
             "id": 1839,
             "name": "Heavy Linen Bandage"
           },
@@ -25488,6 +25496,10 @@
           {
             "id": 1838,
             "name": "Linen Bandage"
+          },
+          {
+            "id": 54191,
+            "name": "Minor Healing Potion"
           }
         ],
         "Fishing": [
@@ -25522,7 +25534,7 @@
       "reputations": {
         "Argent Dawn": {
           "name": "Neutral",
-          "raw": 1945,
+          "raw": 2295,
           "tier": 3
         },
         "Bloodsail Buccaneers": {
@@ -25547,7 +25559,7 @@
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 18097,
+          "raw": 18400,
           "tier": 5
         },
         "Durotar Supply and Logistics": {
@@ -25567,7 +25579,7 @@
         },
         "Frostwolf Clan": {
           "name": "Neutral",
-          "raw": 100,
+          "raw": 2939,
           "tier": 3
         },
         "Gadgetzan": {
@@ -25587,7 +25599,7 @@
         },
         "Orgrimmar": {
           "name": "Revered",
-          "raw": 23433,
+          "raw": 23811,
           "tier": 6
         },
         "Powderfuse": {
@@ -25607,7 +25619,7 @@
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 16630,
+          "raw": 17090,
           "tier": 5
         },
         "Timbermaw Hold": {
@@ -25617,7 +25629,7 @@
         },
         "Undercity": {
           "name": "Honored",
-          "raw": 15435,
+          "raw": 15962,
           "tier": 5
         },
         "Windshapers": {
@@ -25629,18 +25641,19 @@
       "spec": "Fire",
       "stats": {
         "critters": 87,
-        "deaths": 90,
-        "drinks": 2100,
-        "flights": 210,
-        "food": 290,
-        "health_potions": 88,
+        "deaths": 104,
+        "drinks": 2110,
+        "flights": 212,
+        "food": 291,
+        "health_potions": 89,
         "hearths": 91,
-        "killing_blows": 6080,
-        "mana_potions": 80,
-        "mobs": 10063,
-        "quests": 781
+        "honorable_kills": 167,
+        "killing_blows": 6119,
+        "mana_potions": 81,
+        "mobs": 10479,
+        "quests": 790
       },
-      "xp": 4542
+      "xp": 64407
     },
     "eu:gnom-brecher": {
       "achievements": {
@@ -35742,7 +35755,7 @@
       },
       "ilvl": 14,
       "last_explored": "The Barrens",
-      "last_login": 1797879546000,
+      "last_login": 1797880669000,
       "level": 40,
       "level_at": {
         "23": 1794866470,
@@ -36112,15 +36125,15 @@
         "critters": 164,
         "deaths": 23,
         "drinks": 1,
-        "flights": 148,
+        "flights": 149,
         "food": 22,
         "health_potions": 32,
         "hearths": 46,
-        "killing_blows": 3731,
-        "mobs": 7129,
+        "killing_blows": 3736,
+        "mobs": 7134,
         "quests": 304
       },
-      "xp": 38014
+      "xp": 39071
     },
     "eu:kulia-kohmen": {
       "achievements": {
@@ -59726,7 +59739,7 @@
       },
       "ilvl": null,
       "last_explored": "Un'Goro Crater",
-      "last_login": 1797788734000,
+      "last_login": 1797880583000,
       "level": 57,
       "level_at": {
         "51": 1797175784,
@@ -59782,6 +59795,10 @@
           {
             "id": 3964,
             "name": "Boiled Clams"
+          },
+          {
+            "id": 57033,
+            "name": "Iron Oven"
           },
           {
             "id": 1535,
@@ -60301,7 +60318,7 @@
         },
         "Booty Bay": {
           "name": "Friendly",
-          "raw": 8562,
+          "raw": 8612,
           "tier": 4
         },
         "Cenarion Circle": {
@@ -60316,7 +60333,7 @@
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 9400,
+          "raw": 9612,
           "tier": 5
         },
         "Durotar Supply and Logistics": {
@@ -60331,7 +60348,7 @@
         },
         "Everlook": {
           "name": "Friendly",
-          "raw": 7265,
+          "raw": 7365,
           "tier": 4
         },
         "Frostwolf Clan": {
@@ -60341,7 +60358,7 @@
         },
         "Gadgetzan": {
           "name": "Friendly",
-          "raw": 8922,
+          "raw": 8972,
           "tier": 4
         },
         "Gelkis Clan Centaur": {
@@ -60361,17 +60378,17 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 12968,
+          "raw": 13218,
           "tier": 5
         },
         "Powderfuse": {
           "name": "Friendly",
-          "raw": 8227,
+          "raw": 8277,
           "tier": 4
         },
         "Ratchet": {
           "name": "Friendly",
-          "raw": 8687,
+          "raw": 8737,
           "tier": 4
         },
         "Thorium Brotherhood": {
@@ -60381,7 +60398,7 @@
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 12752,
+          "raw": 13115,
           "tier": 5
         },
         "Timbermaw Hold": {
@@ -60390,9 +60407,9 @@
           "tier": 2
         },
         "Undercity": {
-          "name": "Friendly",
-          "raw": 8935,
-          "tier": 4
+          "name": "Honored",
+          "raw": 9072,
+          "tier": 5
         },
         "Windshapers": {
           "name": "Friendly",
@@ -60403,19 +60420,19 @@
       "spec": "Feral Combat",
       "stats": {
         "critters": 55,
-        "deaths": 34,
-        "drinks": 86,
-        "flights": 161,
-        "food": 409,
-        "health_potions": 68,
-        "hearths": 84,
+        "deaths": 35,
+        "drinks": 93,
+        "flights": 163,
+        "food": 421,
+        "health_potions": 69,
+        "hearths": 85,
         "honorable_kills": 1,
-        "killing_blows": 5266,
+        "killing_blows": 5355,
         "mana_potions": 8,
-        "mobs": 9761,
-        "quests": 642
+        "mobs": 9867,
+        "quests": 664
       },
-      "xp": 15746
+      "xp": 155608
     },
     "eu:yun-ary": {
       "achievements": {
@@ -66049,6 +66066,20 @@
           "level": 58
         }
       },
+      "eu:windl%C3%A4ufer-%C3%ADuno": {
+        "c": {
+          "name": "Windläufer",
+          "region": "eu",
+          "surname": "Íuno"
+        },
+        "lines": [
+          "🤝 **Wohlwollend** bei Unterstadt"
+        ],
+        "snap": {
+          "class": "Druid",
+          "level": 57
+        }
+      },
       "eu:zulka-seelenfluch": {
         "c": {
           "name": "Zulka",
@@ -71588,7 +71619,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1797880347,
+  "saved_at": 1797881160,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
