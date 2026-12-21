@@ -19094,6 +19094,11 @@
           "count": 2,
           "instance": "Blackfathom Deeps"
         },
+        "6139": {
+          "boss": "Charlga Razorflank",
+          "count": 1,
+          "instance": "Razorfen Kraul"
+        },
         "63570": {
           "boss": "Edwin VanCleef",
           "count": 2,
@@ -19151,6 +19156,10 @@
           "name": "Guardian's Dualblade",
           "quality": "RARE"
         },
+        "273049": {
+          "name": "Archmagister's Faceted Pendant",
+          "quality": "RARE"
+        },
         "286981": {
           "name": "Death Bindings",
           "quality": "RARE"
@@ -19171,6 +19180,14 @@
           "name": "Tusken Helm",
           "quality": "RARE"
         },
+        "6687": {
+          "name": "Corpsemaker",
+          "quality": "RARE"
+        },
+        "6742": {
+          "name": "Stonefist Girdle",
+          "quality": "RARE"
+        },
         "6905": {
           "name": "Reef Axe",
           "quality": "RARE"
@@ -19178,8 +19195,8 @@
       },
       "ilvl": null,
       "last_explored": "Moonglade",
-      "last_login": 1797886254000,
-      "level": 29,
+      "last_login": 1797897039000,
+      "level": 30,
       "level_at": {
         "12": 1797218738,
         "15": 1797290220,
@@ -19190,7 +19207,8 @@
         "23": 1797640227,
         "24": 1797693161,
         "26": 1797726747,
-        "29": 1797860483
+        "29": 1797860483,
+        "30": 1797897351
       },
       "professions": {
         "Blacksmithing": 80,
@@ -19517,12 +19535,12 @@
         },
         "Booty Bay": {
           "name": "Neutral",
-          "raw": 550,
+          "raw": 625,
           "tier": 3
         },
         "Darkspear Trolls": {
           "name": "Friendly",
-          "raw": 3417,
+          "raw": 3505,
           "tier": 4
         },
         "Durotar Supply and Logistics": {
@@ -19537,37 +19555,37 @@
         },
         "Everlook": {
           "name": "Neutral",
-          "raw": 550,
+          "raw": 625,
           "tier": 3
         },
         "Gadgetzan": {
           "name": "Neutral",
-          "raw": 550,
+          "raw": 625,
           "tier": 3
         },
         "Orgrimmar": {
           "name": "Friendly",
-          "raw": 3417,
+          "raw": 3505,
           "tier": 4
         },
         "Powderfuse": {
           "name": "Neutral",
-          "raw": 550,
+          "raw": 625,
           "tier": 3
         },
         "Ratchet": {
           "name": "Neutral",
-          "raw": 600,
+          "raw": 750,
           "tier": 3
         },
         "Thunder Bluff": {
           "name": "Neutral",
-          "raw": 2417,
+          "raw": 2692,
           "tier": 3
         },
         "Undercity": {
           "name": "Honored",
-          "raw": 12280,
+          "raw": 12442,
           "tier": 5
         }
       },
@@ -19575,16 +19593,16 @@
       "stats": {
         "critters": 36,
         "deaths": 2,
-        "flights": 25,
-        "food": 56,
-        "health_potions": 20,
-        "hearths": 10,
+        "flights": 30,
+        "food": 62,
+        "health_potions": 22,
+        "hearths": 11,
         "honorable_kills": 1,
-        "killing_blows": 1401,
-        "mobs": 3825,
-        "quests": 141
+        "killing_blows": 1441,
+        "mobs": 4031,
+        "quests": 149
       },
-      "xp": 15139
+      "xp": 6611
     },
     "eu:finn-graufuss": {
       "achievements": {
@@ -25958,12 +25976,16 @@
         "7718": {
           "name": "Herod's Shoulder",
           "quality": "RARE"
+        },
+        "7723": {
+          "name": "Mograine's Might",
+          "quality": "RARE"
         }
       },
       "ilvl": null,
       "last_explored": "Thousand Needles",
-      "last_login": 1797883829000,
-      "level": 38,
+      "last_login": 1797896715000,
+      "level": 39,
       "level_at": {
         "14": 1795904001,
         "15": 1795906481,
@@ -25988,14 +26010,15 @@
         "35": 1797328563,
         "36": 1797375398,
         "37": 1797495602,
-        "38": 1797806585
+        "38": 1797806585,
+        "39": 1797897351
       },
       "professions": {
-        "Blacksmithing": 160,
-        "Cooking": 172,
+        "Blacksmithing": 166,
+        "Cooking": 177,
         "First Aid": 93,
-        "Fishing": 169,
-        "Mining": 186
+        "Fishing": 171,
+        "Mining": 187
       },
       "race": "Undead",
       "raids": {},
@@ -26224,6 +26247,10 @@
           {
             "id": 52643,
             "name": "Lodestone"
+          },
+          {
+            "id": 5387,
+            "name": "Smelt Mithril"
           }
         ]
       },
@@ -26239,9 +26266,9 @@
           "tier": 0
         },
         "Booty Bay": {
-          "name": "Neutral",
-          "raw": 2997,
-          "tier": 3
+          "name": "Friendly",
+          "raw": 3172,
+          "tier": 4
         },
         "Darkmoon Faire": {
           "name": "Neutral",
@@ -26250,7 +26277,7 @@
         },
         "Darkspear Trolls": {
           "name": "Friendly",
-          "raw": 8476,
+          "raw": 8963,
           "tier": 4
         },
         "Durotar Supply and Logistics": {
@@ -26265,12 +26292,12 @@
         },
         "Everlook": {
           "name": "Neutral",
-          "raw": 2810,
+          "raw": 2960,
           "tier": 3
         },
         "Gadgetzan": {
           "name": "Neutral",
-          "raw": 2810,
+          "raw": 2960,
           "tier": 3
         },
         "Gelkis Clan Centaur": {
@@ -26285,46 +26312,46 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 10913,
+          "raw": 11363,
           "tier": 5
         },
         "Powderfuse": {
           "name": "Neutral",
-          "raw": 2810,
+          "raw": 2935,
           "tier": 3
         },
         "Ratchet": {
           "name": "Friendly",
-          "raw": 4907,
+          "raw": 5057,
           "tier": 4
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 10473,
+          "raw": 10661,
           "tier": 5
         },
         "Undercity": {
           "name": "Revered",
-          "raw": 21837,
+          "raw": 22025,
           "tier": 6
         }
       },
       "spec": "Retribution",
       "stats": {
-        "critters": 38,
-        "deaths": 26,
-        "drinks": 37,
-        "flights": 90,
-        "food": 61,
-        "health_potions": 22,
-        "hearths": 25,
+        "critters": 61,
+        "deaths": 29,
+        "drinks": 54,
+        "flights": 94,
+        "food": 74,
+        "health_potions": 29,
+        "hearths": 27,
         "honorable_kills": 1,
-        "killing_blows": 3109,
-        "mana_potions": 8,
-        "mobs": 5183,
-        "quests": 441
+        "killing_blows": 3187,
+        "mana_potions": 11,
+        "mobs": 5456,
+        "quests": 446
       },
-      "xp": 34219
+      "xp": 30613
     },
     "eu:h%C3%A4uptling-blutmacht": {
       "achievements": {
@@ -66183,6 +66210,20 @@
           "level": 19
         }
       },
+      "eu:f%C3%A9aral-seelentod": {
+        "c": {
+          "name": "Féaral",
+          "region": "eu",
+          "surname": "Seelentod"
+        },
+        "lines": [
+          "🗝️ **[Kral von Razorfen](https://www.wowhead.com/forever/de/search?q=Kral%20von%20Razorfen)** zum ersten Mal abgeschlossen"
+        ],
+        "snap": {
+          "class": "Warrior",
+          "level": 30
+        }
+      },
       "eu:kreuzaua-scoops": {
         "c": {
           "name": "Kreuzaua",
@@ -69228,6 +69269,7 @@
     "Thick Armor Kit": "Dickes Rüstungsset",
     "Thick Hide": "Dickes Fell",
     "Thick Ogre's Belt": "Dicker Ogergürtel",
+    "Thick Scale Legguards of the Tiger": "Dickschuppenbeinschützer des Tigers",
     "Thief's Blade": "Diebesklinge",
     "Thistlefur Gloves of the Owl": "Distelfellhandschuhe der Eule",
     "Thorbia's Gauntlets": "Thorbias' Stulpen",
@@ -69766,7 +69808,8 @@
         "eu:emrakul-aschenhaupt",
         "eu:aya-nazume",
         "eu:dokhan-eisenfaust",
-        "eu:shuich%C3%AE-akai"
+        "eu:shuich%C3%AE-akai",
+        "eu:f%C3%A9aral-seelentod"
       ],
       "40": [
         "eu:baumora-axiom",
@@ -70741,7 +70784,7 @@
       {
         "class": null,
         "guild": true,
-        "level": 59,
+        "level": 60,
         "name": "Alto",
         "rank": 2,
         "region": "eu",
@@ -71065,7 +71108,7 @@
       {
         "class": null,
         "guild": true,
-        "level": 56,
+        "level": 57,
         "name": "Fred",
         "rank": 6,
         "region": "eu",
@@ -71119,7 +71162,7 @@
       {
         "class": null,
         "guild": true,
-        "level": 23,
+        "level": 24,
         "name": "Mia",
         "rank": 2,
         "region": "eu",
@@ -71551,7 +71594,7 @@
       {
         "class": null,
         "guild": true,
-        "level": 18,
+        "level": 19,
         "name": "Af",
         "rank": 6,
         "region": "eu",
@@ -71560,7 +71603,7 @@
       {
         "class": null,
         "guild": true,
-        "level": 54,
+        "level": 55,
         "name": "Beast",
         "rank": 5,
         "region": "eu",
@@ -71605,7 +71648,7 @@
       {
         "class": null,
         "guild": true,
-        "level": 38,
+        "level": 39,
         "name": "Gnom",
         "rank": 5,
         "region": "eu",
@@ -71614,7 +71657,7 @@
       {
         "class": null,
         "guild": true,
-        "level": 19,
+        "level": 20,
         "name": "Yun",
         "rank": 6,
         "region": "eu",
@@ -71686,7 +71729,7 @@
       {
         "class": null,
         "guild": true,
-        "level": 24,
+        "level": 25,
         "name": "Magy",
         "rank": 6,
         "region": "eu",
@@ -71695,7 +71738,7 @@
       {
         "class": null,
         "guild": true,
-        "level": 29,
+        "level": 30,
         "name": "Féaral",
         "rank": 6,
         "region": "eu",
@@ -71722,7 +71765,7 @@
       {
         "class": null,
         "guild": true,
-        "level": 18,
+        "level": 19,
         "name": "Erna",
         "rank": 6,
         "region": "eu",
@@ -71733,7 +71776,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1797896432,
+  "saved_at": 1797897353,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
