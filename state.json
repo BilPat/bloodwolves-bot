@@ -16072,6 +16072,7 @@
         "62013": "Expert Alchemist",
         "62015": "Journeyman Blacksmith",
         "62018": "Journeyman Enchanter",
+        "62019": "Expert Enchanter",
         "62021": "Journeyman Engineer",
         "62024": "Journeyman Leatherworker",
         "62028": "Journeyman Tailor",
@@ -16134,7 +16135,7 @@
       },
       "ilvl": 3,
       "last_explored": "Blasted Lands",
-      "last_login": 1797877092000,
+      "last_login": 1797881258000,
       "level": 20,
       "level_at": {
         "10": 1795051505,
@@ -16150,7 +16151,7 @@
       "professions": {
         "Alchemy": 225,
         "Cooking": 7,
-        "Enchanting": 175,
+        "Enchanting": 225,
         "First Aid": 47,
         "Fishing": 1
       },
@@ -16327,12 +16328,32 @@
             "name": "Enchant Bracer - Lesser Intellect"
           },
           {
+            "id": 7661,
+            "name": "Enchant Bracer - Intellect"
+          },
+          {
+            "id": 7662,
+            "name": "Enchant Boots - Stamina"
+          },
+          {
+            "id": 7533,
+            "name": "Runed Truesilver Rod"
+          },
+          {
             "id": 4367,
             "name": "Enchant Weapon - Minor Striking"
           },
           {
             "id": 52649,
             "name": "Enchanted Lute"
+          },
+          {
+            "id": 7523,
+            "name": "Enchant Chest - Greater Intellect"
+          },
+          {
+            "id": 7669,
+            "name": "Enchant Boots - Minor Speed"
           },
           {
             "id": 7505,
@@ -16355,12 +16376,24 @@
             "name": "Enchant Cloak - Fire Resistance"
           },
           {
+            "id": 7668,
+            "name": "Enchant Gloves - Strength"
+          },
+          {
             "id": 4362,
             "name": "Enchant Cloak - Minor Protection"
           },
           {
+            "id": 7659,
+            "name": "Enchant Gloves - Agility"
+          },
+          {
             "id": 7503,
             "name": "Enchant Shield - Lesser Stamina"
+          },
+          {
+            "id": 7532,
+            "name": "Enchant Chest - Lesser Stats"
           },
           {
             "id": 7510,
@@ -16407,6 +16440,10 @@
             "name": "Runed Silver Rod"
           },
           {
+            "id": 13139,
+            "name": "Lesser Wizard Oil"
+          },
+          {
             "id": 7425,
             "name": "Enchant Bracer - Lesser Stamina"
           },
@@ -16447,12 +16484,28 @@
             "name": "Novice's Practice Wand"
           },
           {
+            "id": 7663,
+            "name": "Enchant Gloves - Advanced Mining"
+          },
+          {
             "id": 4364,
             "name": "Enchant Bracer - Minor Agility"
           },
           {
+            "id": 7658,
+            "name": "Enchant Cloak - Resistance"
+          },
+          {
+            "id": 7529,
+            "name": "Enchant Weapon - Striking"
+          },
+          {
             "id": 4291,
             "name": "Runed Copper Rod"
+          },
+          {
+            "id": 7521,
+            "name": "Enchant Shield - Spirit"
           },
           {
             "id": 4301,
@@ -16461,6 +16514,14 @@
           {
             "id": 4402,
             "name": "Enchant Boots - Minor Stamina"
+          },
+          {
+            "id": 7665,
+            "name": "Enchant Chest - Superior Stamina"
+          },
+          {
+            "id": 7657,
+            "name": "Enchant Cloak - Greater Defense"
           },
           {
             "id": 4352,
@@ -16491,12 +16552,24 @@
             "name": "Runed Golden Rod"
           },
           {
+            "id": 7522,
+            "name": "Enchant Bracer - Strength"
+          },
+          {
             "id": 8001,
             "name": "Lesser Mystic Wand"
           },
           {
             "id": 7316,
             "name": "Disenchant"
+          },
+          {
+            "id": 7499,
+            "name": "Enchant Gloves - Fishing"
+          },
+          {
+            "id": 7531,
+            "name": "Enchant Gloves - Skinning"
           },
           {
             "id": 7506,
@@ -16509,6 +16582,10 @@
           {
             "id": 4293,
             "name": "Enchant Bracer - Minor Deflect"
+          },
+          {
+            "id": 7530,
+            "name": "Enchant 2H Weapon - Impact"
           }
         ],
         "First Aid": [
@@ -16591,7 +16668,7 @@
         "drinks": 82,
         "flights": 5,
         "food": 62,
-        "hearths": 11,
+        "hearths": 12,
         "killing_blows": 639,
         "mobs": 1074,
         "quests": 115
@@ -20236,7 +20313,7 @@
       },
       "ilvl": null,
       "last_explored": "Tirisfal Glades",
-      "last_login": 1797876445000,
+      "last_login": 1797881399000,
       "level": 55,
       "level_at": {
         "50": 1797161288,
@@ -20635,17 +20712,17 @@
         "critters": 139,
         "deaths": 143,
         "drinks": 88,
-        "flights": 182,
+        "flights": 183,
         "food": 121,
         "health_potions": 99,
         "hearths": 71,
         "honorable_kills": 151,
-        "killing_blows": 4414,
-        "mana_potions": 25,
-        "mobs": 10681,
-        "quests": 663
+        "killing_blows": 4425,
+        "mana_potions": 26,
+        "mobs": 10692,
+        "quests": 664
       },
-      "xp": 12907
+      "xp": 19864
     },
     "eu:fred-feuersturm": {
       "achievements": {
@@ -44662,6 +44739,11 @@
           "count": 1,
           "instance": "Blackfathom Deeps"
         },
+        "6139": {
+          "boss": "Charlga Razorflank",
+          "count": 1,
+          "instance": "Razorfen Kraul"
+        },
         "63571": {
           "boss": "Rath'mael",
           "count": 1,
@@ -44714,6 +44796,10 @@
           "name": "Fallenroot Longbow",
           "quality": "RARE"
         },
+        "274159": {
+          "name": "Thorncursed Grips",
+          "quality": "RARE"
+        },
         "5254": {
           "name": "Rugged Spaulders",
           "quality": "RARE"
@@ -44721,11 +44807,15 @@
         "6414": {
           "name": "Seal of Sylvanas",
           "quality": "RARE"
+        },
+        "6693": {
+          "name": "Agamaggan's Clutch",
+          "quality": "RARE"
         }
       },
       "ilvl": null,
       "last_explored": "Moonglade",
-      "last_login": 1797755605000,
+      "last_login": 1797881937000,
       "level": 34,
       "level_at": {
         "31": 1797537386,
@@ -44944,7 +45034,7 @@
         },
         "Booty Bay": {
           "name": "Neutral",
-          "raw": 2267,
+          "raw": 2429,
           "tier": 3
         },
         "Darkspear Trolls": {
@@ -44959,12 +45049,12 @@
         },
         "Everlook": {
           "name": "Neutral",
-          "raw": 2192,
+          "raw": 2354,
           "tier": 3
         },
         "Gadgetzan": {
           "name": "Neutral",
-          "raw": 2192,
+          "raw": 2354,
           "tier": 3
         },
         "Orgrimmar": {
@@ -44974,12 +45064,12 @@
         },
         "Powderfuse": {
           "name": "Neutral",
-          "raw": 2192,
+          "raw": 2354,
           "tier": 3
         },
         "Ratchet": {
           "name": "Friendly",
-          "raw": 3809,
+          "raw": 4134,
           "tier": 4
         },
         "Thunder Bluff": {
@@ -44998,16 +45088,16 @@
         "critters": 33,
         "deaths": 14,
         "drinks": 40,
-        "flights": 90,
+        "flights": 92,
         "food": 30,
         "health_potions": 11,
         "hearths": 26,
-        "killing_blows": 2222,
+        "killing_blows": 2282,
         "mana_potions": 3,
-        "mobs": 2939,
-        "quests": 266
+        "mobs": 3143,
+        "quests": 269
       },
-      "xp": 7607
+      "xp": 31866
     },
     "eu:ny-vo": {
       "achievements": {
@@ -62077,7 +62167,7 @@
       },
       "ilvl": 23,
       "last_explored": "Duskwood",
-      "last_login": 1797871505000,
+      "last_login": 1797881316000,
       "level": 37,
       "level_at": {
         "18": 1795149590,
@@ -65869,7 +65959,9 @@
         "lines": [
           "🎖️ [Erkundet Verwüstete Lande](https://www.wowhead.com/forever/de/achievement=766)",
           "🛠️ **Alchemie** auf 225",
-          "🎖️ [Expert Alchemist](https://www.wowhead.com/forever/de/achievement=62013)"
+          "🎖️ [Expert Alchemist](https://www.wowhead.com/forever/de/achievement=62013)",
+          "🛠️ **Verzauberkunst** auf 225",
+          "🎖️ [Expert Enchanter](https://www.wowhead.com/forever/de/achievement=62019)"
         ],
         "snap": {
           "class": "Mage",
@@ -66018,6 +66110,20 @@
         "snap": {
           "class": "Druid",
           "level": 60
+        }
+      },
+      "eu:nero-dirt": {
+        "c": {
+          "name": "Nero",
+          "region": "eu",
+          "surname": "Dirt"
+        },
+        "lines": [
+          "🗝️ **[Kral von Razorfen](https://www.wowhead.com/forever/de/search?q=Kral%20von%20Razorfen)** zum ersten Mal abgeschlossen"
+        ],
+        "snap": {
+          "class": "Hunter",
+          "level": 34
         }
       },
       "eu:sloth-pride": {
@@ -71619,7 +71725,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1797881160,
+  "saved_at": 1797882087,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
