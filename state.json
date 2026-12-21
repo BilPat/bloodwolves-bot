@@ -14779,6 +14779,7 @@
       "achievements": {
         "62000": "Novice Priest",
         "62012": "Journeyman Alchemist",
+        "62013": "Expert Alchemist",
         "62015": "Journeyman Blacksmith",
         "62018": "Journeyman Enchanter",
         "62021": "Journeyman Engineer",
@@ -14933,7 +14934,7 @@
       },
       "ilvl": 25,
       "last_explored": "Blasted Lands",
-      "last_login": 1797863879000,
+      "last_login": 1797874554000,
       "level": 44,
       "level_at": {
         "22": 1794866470,
@@ -16015,10 +16016,10 @@
         "critters": 57,
         "deaths": 260,
         "drinks": 436,
-        "flights": 283,
-        "food": 461,
+        "flights": 284,
+        "food": 466,
         "health_potions": 16,
-        "hearths": 177,
+        "hearths": 178,
         "killing_blows": 2845,
         "mana_potions": 101,
         "mobs": 6597,
@@ -65717,6 +65718,21 @@
           "level": 46
         }
       },
+      "eu:efrye-frostheal": {
+        "c": {
+          "name": "Efrye",
+          "rank_name": "Gildenmitglied",
+          "region": "eu",
+          "surname": "Frostheal"
+        },
+        "lines": [
+          "🎖️ [Expert Alchemist](https://www.wowhead.com/forever/de/achievement=62013)"
+        ],
+        "snap": {
+          "class": "Priest",
+          "level": 44
+        }
+      },
       "eu:efrye-frostmage": {
         "c": {
           "name": "Efrye",
@@ -68274,7 +68290,7 @@
     "Raincaster Drape": "Regenzauberertuch",
     "Rainstrider Leggings": "Regenschreitergamaschen",
     "Rambling Boots": "Stromer-Stiefel",
-    "Ranged": "Distanzwaffe",
+    "Ranged": "Distanz",
     "Ranged Weapon Specialization": "Distanzwaffen-Spezialisierung",
     "Ranger Cloak of the Beast": "Waldläuferumhang der Bestie",
     "Ranger Wristguards of the Sorcerer": "Waldläuferhandgelenksschutz des Zauberers",
@@ -71449,7 +71465,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1797874051,
+  "saved_at": 1797874825,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
