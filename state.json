@@ -35729,11 +35729,11 @@
       },
       "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6937/94/19603806-avatar.jpg",
       "best_item": {
-        "id": 252512,
+        "id": 10824,
         "ilvl": null,
-        "name": "Brawler's Leather Helm",
+        "name": "Amberglow Talisman",
         "quality": "RARE",
-        "slot": "Head"
+        "slot": "Neck"
       },
       "boss_kills": {
         "1092": {
@@ -35903,7 +35903,7 @@
       },
       "ilvl": 14,
       "last_explored": "The Barrens",
-      "last_login": 1797885396000,
+      "last_login": 1797891795000,
       "level": 40,
       "level_at": {
         "23": 1794866470,
@@ -35927,7 +35927,7 @@
         "Cooking": 150,
         "First Aid": 80,
         "Fishing": 4,
-        "Leatherworking": 156,
+        "Leatherworking": 196,
         "Skinning": 269
       },
       "race": "Troll",
@@ -36041,6 +36041,10 @@
         ],
         "Leatherworking": [
           {
+            "id": 55157,
+            "name": "Mystic Heavy Armor Kit"
+          },
+          {
             "id": 55142,
             "name": "Prowler's Leather Belt"
           },
@@ -36051,6 +36055,10 @@
           {
             "id": 2185,
             "name": "Green Leather Bracers"
+          },
+          {
+            "id": 5666,
+            "name": "Cured Thick Hide"
           },
           {
             "id": 55154,
@@ -36067,6 +36075,10 @@
           {
             "id": 11756,
             "name": "Medium Leather"
+          },
+          {
+            "id": 5670,
+            "name": "Nightscape Headband"
           },
           {
             "id": 55141,
@@ -36089,12 +36101,24 @@
             "name": "Embossed Leather Gloves"
           },
           {
+            "id": 5053,
+            "name": "Dusky Bracers"
+          },
+          {
             "id": 4156,
             "name": "Handstitched Leather Vest"
           },
           {
+            "id": 11758,
+            "name": "Thick Leather"
+          },
+          {
             "id": 4420,
             "name": "Deviate Scale Cloak"
+          },
+          {
+            "id": 5669,
+            "name": "Nightscape Tunic"
           },
           {
             "id": 1356,
@@ -36177,6 +36201,10 @@
             "name": "Handstitched Leather Boots"
           },
           {
+            "id": 4165,
+            "name": "Guardian Gloves"
+          },
+          {
             "id": 5050,
             "name": "Dusky Leather Armor"
           },
@@ -36214,7 +36242,7 @@
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 13647,
+          "raw": 13860,
           "tier": 5
         },
         "Durotar Supply and Logistics": {
@@ -36239,7 +36267,7 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 15653,
+          "raw": 15753,
           "tier": 5
         },
         "Powderfuse": {
@@ -36259,12 +36287,12 @@
         },
         "Thunder Bluff": {
           "name": "Friendly",
-          "raw": 8585,
+          "raw": 8647,
           "tier": 4
         },
         "Undercity": {
           "name": "Friendly",
-          "raw": 8090,
+          "raw": 8152,
           "tier": 4
         }
       },
@@ -36273,15 +36301,15 @@
         "critters": 164,
         "deaths": 24,
         "drinks": 1,
-        "flights": 149,
+        "flights": 152,
         "food": 22,
         "health_potions": 32,
-        "hearths": 46,
+        "hearths": 47,
         "killing_blows": 3794,
         "mobs": 7190,
-        "quests": 310
+        "quests": 313
       },
-      "xp": 65738
+      "xp": 68158
     },
     "eu:kulia-kohmen": {
       "achievements": {
@@ -66021,6 +66049,20 @@
           "level": 19
         }
       },
+      "eu:kreuzaua-scoops": {
+        "c": {
+          "name": "Kreuzaua",
+          "region": "eu",
+          "surname": "Scoops"
+        },
+        "lines": [
+          "Neues Reittier: **[Türkisfarbener Raptor](https://www.wowhead.com/forever/de/search?q=T%C3%BCrkisfarbener%20Raptor)**"
+        ],
+        "snap": {
+          "class": "Rogue",
+          "level": 40
+        }
+      },
       "eu:magy-spell": {
         "c": {
           "name": "Magy",
@@ -69948,7 +69990,9 @@
       }
     },
     "eu:kreuzaua-scoops": {
-      "mounts": {}
+      "mounts": {
+        "36": "Turquoise Raptor"
+      }
     },
     "eu:kulia-kohmen": {
       "mounts": {
@@ -71510,7 +71554,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1797891306,
+  "saved_at": 1797892062,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
