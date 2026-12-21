@@ -18584,30 +18584,53 @@
       },
       "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6945/27/196593691-avatar.jpg",
       "best_item": {
-        "id": 9788,
+        "id": 271209,
         "ilvl": null,
-        "name": "Raider's Belt of the Gorilla",
-        "quality": "UNCOMMON",
-        "slot": "Waist"
+        "name": "Bonerust Leggings",
+        "quality": "RARE",
+        "slot": "Legs"
       },
       "boss_kills": {
         "15027": {
           "boss": "Bazzalan",
           "count": 1,
           "instance": "Ragefire Chasm"
+        },
+        "63571": {
+          "boss": "Rath'mael",
+          "count": 1,
+          "instance": "Ruins of Lordaeron"
         }
       },
       "class": "Paladin",
       "dungeons": {},
       "first_seen": 1797811092,
-      "gear": {},
+      "gear": {
+        "271209": {
+          "name": "Bonerust Leggings",
+          "quality": "RARE"
+        },
+        "271211": {
+          "name": "Vilewalkers",
+          "quality": "RARE"
+        },
+        "271216": {
+          "name": "Scepter of the Abandoned",
+          "quality": "RARE"
+        },
+        "286981": {
+          "name": "Death Bindings",
+          "quality": "RARE"
+        }
+      },
       "ilvl": null,
       "last_explored": null,
-      "last_login": 1797885015000,
-      "level": 18,
+      "last_login": 1797890324000,
+      "level": 19,
       "level_at": {
         "17": 1797811092,
-        "18": 1797885674
+        "18": 1797885674,
+        "19": 1797891304
       },
       "professions": {
         "Cooking": 62,
@@ -18728,7 +18751,7 @@
         },
         "Darkspear Trolls": {
           "name": "Neutral",
-          "raw": 2661,
+          "raw": 2705,
           "tier": 3
         },
         "Everlook": {
@@ -18743,7 +18766,7 @@
         },
         "Orgrimmar": {
           "name": "Neutral",
-          "raw": 2661,
+          "raw": 2705,
           "tier": 3
         },
         "Powderfuse": {
@@ -18758,12 +18781,12 @@
         },
         "Thunder Bluff": {
           "name": "Neutral",
-          "raw": 1498,
+          "raw": 1542,
           "tier": 3
         },
         "Undercity": {
           "name": "Honored",
-          "raw": 11267,
+          "raw": 11592,
           "tier": 5
         }
       },
@@ -18772,14 +18795,14 @@
         "deaths": 8,
         "drinks": 17,
         "flights": 5,
-        "food": 33,
+        "food": 35,
         "health_potions": 9,
         "hearths": 6,
-        "killing_blows": 678,
-        "mobs": 811,
-        "quests": 117
+        "killing_blows": 711,
+        "mobs": 954,
+        "quests": 126
       },
-      "xp": 635
+      "xp": 12549
     },
     "eu:erna-sturmtanz": {
       "achievements": {
@@ -53542,7 +53565,7 @@
       },
       "ilvl": null,
       "last_explored": "Mulgore",
-      "last_login": 1797884893000,
+      "last_login": 1797890997000,
       "level": 60,
       "level_at": {
         "57": 1795968947,
@@ -53660,6 +53683,10 @@
           {
             "id": 1820,
             "name": "Elixir of Lesser Defense"
+          },
+          {
+            "id": 6004,
+            "name": "Goblin Rocket Fuel"
           },
           {
             "id": 2907,
@@ -65986,11 +66013,12 @@
           "surname": "Destruktiv"
         },
         "lines": [
-          "🛠️ **Bergbau** auf 75"
+          "🛠️ **Bergbau** auf 75",
+          "🔵 Erstes blaues Item: **[Knochenrostgamaschen](https://www.wowhead.com/forever/de/item=271209)** (Legs)"
         ],
         "snap": {
           "class": "Paladin",
-          "level": 18
+          "level": 19
         }
       },
       "eu:magy-spell": {
@@ -66499,6 +66527,7 @@
     "Cadet Cloak": "Kadettenumhang",
     "Cadet Leggings": "Kadettengamaschen",
     "Cadet Leggings of Strength": "Kadettengamaschen der Stärke",
+    "Cadet Vest of Magic": "Kadettenweste der Magie",
     "Cadet's Bow": "Kadettenbogen",
     "Calico Cloak": "Kattunumhang",
     "Calico Gloves": "Kattunhandschuhe",
@@ -68468,6 +68497,7 @@
     "Royal Mallet of the Sorcerer": "Königlicher Schlaghammer des Zauberers",
     "Ruga's Bulwark": "Rugas Bollwerk",
     "Rugged Armor Kit": "Unverwüstliches Rüstungsset",
+    "Rugged Mail Gloves": "Unverwüstliche Panzerhandschuhe",
     "Rugged Mail Vest": "Unverwüstliche Panzerweste",
     "Rugged Spaulders": "Unverwüstliche Schiftung",
     "Rugged Trapper's Shirt": "Unverwüstliches Fallenstellerhemd",
@@ -71480,7 +71510,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1797890197,
+  "saved_at": 1797891306,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
