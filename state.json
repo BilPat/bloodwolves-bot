@@ -4169,6 +4169,7 @@
         "728": "Explore Durotar",
         "773": "Explore The Hinterlands",
         "774": "Explore Searing Gorge",
+        "775": "Explore Burning Steppes",
         "782": "Explore Swamp of Sorrows",
         "844": "Explore Darkshore",
         "846": "Explore Thousand Needles",
@@ -4379,9 +4380,9 @@
         }
       },
       "ilvl": null,
-      "last_explored": "Searing Gorge",
-      "last_login": 1797787826000,
-      "level": 56,
+      "last_explored": "Burning Steppes",
+      "last_login": 1797880242000,
+      "level": 57,
       "level_at": {
         "44": 1796577188,
         "46": 1796586002,
@@ -4394,7 +4395,8 @@
         "53": 1797356585,
         "54": 1797539216,
         "55": 1797630094,
-        "56": 1797779664
+        "56": 1797779664,
+        "57": 1797880345
       },
       "professions": {
         "Cooking": 244,
@@ -5050,7 +5052,7 @@
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 15730,
+          "raw": 16005,
           "tier": 5
         },
         "Durotar Supply and Logistics": {
@@ -5059,9 +5061,9 @@
           "tier": 3
         },
         "Earthen Ring": {
-          "name": "Neutral",
-          "raw": 2200,
-          "tier": 3
+          "name": "Friendly",
+          "raw": 3000,
+          "tier": 4
         },
         "Everlook": {
           "name": "Friendly",
@@ -5089,9 +5091,9 @@
           "tier": 0
         },
         "Orgrimmar": {
-          "name": "Honored",
-          "raw": 20965,
-          "tier": 5
+          "name": "Revered",
+          "raw": 21652,
+          "tier": 6
         },
         "Powderfuse": {
           "name": "Friendly",
@@ -5110,7 +5112,7 @@
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 13800,
+          "raw": 14187,
           "tier": 5
         },
         "Timbermaw Hold": {
@@ -5120,31 +5122,36 @@
         },
         "Undercity": {
           "name": "Honored",
-          "raw": 9837,
+          "raw": 10412,
           "tier": 5
         },
         "Warsong Outriders": {
           "name": "Neutral",
           "raw": 255,
           "tier": 3
+        },
+        "Windshapers": {
+          "name": "Neutral",
+          "raw": 0,
+          "tier": 3
         }
       },
       "spec": "Enhancement",
       "stats": {
         "critters": 174,
-        "deaths": 45,
-        "drinks": 290,
-        "flights": 169,
-        "food": 252,
-        "health_potions": 34,
+        "deaths": 49,
+        "drinks": 310,
+        "flights": 174,
+        "food": 268,
+        "health_potions": 36,
         "hearths": 18,
         "honorable_kills": 53,
-        "killing_blows": 5270,
-        "mana_potions": 6,
-        "mobs": 10032,
-        "quests": 752
+        "killing_blows": 5460,
+        "mana_potions": 8,
+        "mobs": 10689,
+        "quests": 766
       },
-      "xp": 85720
+      "xp": 101508
     },
     "eu:barbariana-hunter": {
       "achievements": {
@@ -6938,6 +6945,10 @@
           "name": "Lil Timmy's Peashooter",
           "quality": "RARE"
         },
+        "13146": {
+          "name": "Shell Launcher Shotgun",
+          "quality": "RARE"
+        },
         "15444": {
           "name": "Staff of Orgrimmar",
           "quality": "RARE"
@@ -6950,12 +6961,20 @@
           "name": "Verdant Keeper's Aim",
           "quality": "RARE"
         },
+        "18320": {
+          "name": "Demondash Spaulders",
+          "quality": "RARE"
+        },
         "19159": {
           "name": "Woven Ivy Necklace",
           "quality": "RARE"
         },
         "270032": {
           "name": "Cultist's Armguards",
+          "quality": "RARE"
+        },
+        "270125": {
+          "name": "Satyrhide Armbands",
           "quality": "RARE"
         },
         "273033": {
@@ -7029,8 +7048,8 @@
       },
       "ilvl": null,
       "last_explored": "Un'Goro Crater",
-      "last_login": 1797796543000,
-      "level": 53,
+      "last_login": 1797880267000,
+      "level": 54,
       "level_at": {
         "21": 1795806742,
         "24": 1795818303,
@@ -7062,7 +7081,8 @@
         "50": 1797376617,
         "51": 1797508523,
         "52": 1797605783,
-        "53": 1797783749
+        "53": 1797783749,
+        "54": 1797880345
       },
       "professions": {
         "Cooking": 289,
@@ -7151,6 +7171,10 @@
             "name": "Boiled Clams"
           },
           {
+            "id": 12304,
+            "name": "Runn Tum Tuber Surprise"
+          },
+          {
             "id": 10251,
             "name": "Mightfish Steak"
           },
@@ -7169,6 +7193,10 @@
           {
             "id": 11873,
             "name": "Mithril Headed Trout"
+          },
+          {
+            "id": 8626,
+            "name": "Monster Omelet"
           },
           {
             "id": 1543,
@@ -7490,7 +7518,7 @@
         },
         "Bloodsail Buccaneers": {
           "name": "Hated",
-          "raw": -13025,
+          "raw": -13775,
           "tier": 0
         },
         "Bolder'ok Clan": {
@@ -7500,7 +7528,7 @@
         },
         "Booty Bay": {
           "name": "Friendly",
-          "raw": 5973,
+          "raw": 6223,
           "tier": 4
         },
         "Cenarion Circle": {
@@ -7520,7 +7548,7 @@
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 12998,
+          "raw": 13251,
           "tier": 5
         },
         "Earthen Ring": {
@@ -7530,33 +7558,38 @@
         },
         "Everlook": {
           "name": "Friendly",
-          "raw": 5218,
+          "raw": 5443,
           "tier": 4
         },
         "Frostwolf Clan": {
           "name": "Neutral",
-          "raw": 1583,
+          "raw": 2729,
           "tier": 3
         },
         "Gadgetzan": {
           "name": "Friendly",
-          "raw": 6658,
+          "raw": 6833,
           "tier": 4
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 17866,
+          "raw": 18351,
           "tier": 5
         },
         "Powderfuse": {
           "name": "Friendly",
-          "raw": 6158,
+          "raw": 6333,
           "tier": 4
         },
         "Ratchet": {
           "name": "Friendly",
-          "raw": 6426,
+          "raw": 6651,
           "tier": 4
+        },
+        "Shen'dralar": {
+          "name": "Neutral",
+          "raw": 0,
+          "tier": 3
         },
         "The Defilers": {
           "name": "Neutral",
@@ -7570,12 +7603,17 @@
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 10628,
+          "raw": 10881,
           "tier": 5
+        },
+        "Timbermaw Hold": {
+          "name": "Hostile",
+          "raw": -3370,
+          "tier": 1
         },
         "Undercity": {
           "name": "Friendly",
-          "raw": 7853,
+          "raw": 8181,
           "tier": 4
         },
         "Warsong Outriders": {
@@ -7586,20 +7624,20 @@
       },
       "spec": "Beast Mastery",
       "stats": {
-        "critters": 111,
-        "deaths": 82,
-        "drinks": 747,
-        "flights": 100,
-        "food": 442,
+        "critters": 119,
+        "deaths": 89,
+        "drinks": 778,
+        "flights": 111,
+        "food": 457,
         "health_potions": 39,
-        "hearths": 41,
-        "honorable_kills": 679,
-        "killing_blows": 6146,
-        "mana_potions": 32,
-        "mobs": 10147,
-        "quests": 526
+        "hearths": 44,
+        "honorable_kills": 722,
+        "killing_blows": 6336,
+        "mana_potions": 34,
+        "mobs": 10614,
+        "quests": 558
       },
-      "xp": 79373
+      "xp": 138112
     },
     "eu:blck-jck": {
       "achievements": {
@@ -21810,7 +21848,7 @@
       },
       "ilvl": null,
       "last_explored": "Felwood",
-      "last_login": 1797785770000,
+      "last_login": 1797879762000,
       "level": 56,
       "level_at": {
         "50": 1797161288,
@@ -22094,18 +22132,18 @@
       },
       "spec": "Protection",
       "stats": {
-        "critters": 100,
+        "critters": 102,
         "deaths": 51,
-        "flights": 145,
+        "flights": 146,
         "food": 51,
-        "health_potions": 43,
+        "health_potions": 44,
         "hearths": 61,
         "honorable_kills": 1,
-        "killing_blows": 5303,
-        "mobs": 9070,
-        "quests": 685
+        "killing_blows": 5382,
+        "mobs": 9151,
+        "quests": 696
       },
-      "xp": 22391
+      "xp": 99232
     },
     "eu:freya-graufuss": {
       "achievements": {
@@ -35704,7 +35742,7 @@
       },
       "ilvl": 14,
       "last_explored": "The Barrens",
-      "last_login": 1797859522000,
+      "last_login": 1797879546000,
       "level": 40,
       "level_at": {
         "23": 1794866470,
@@ -35729,7 +35767,7 @@
         "First Aid": 80,
         "Fishing": 4,
         "Leatherworking": 156,
-        "Skinning": 256
+        "Skinning": 261
       },
       "race": "Troll",
       "raids": {},
@@ -36005,17 +36043,17 @@
         },
         "Bloodsail Buccaneers": {
           "name": "Hated",
-          "raw": -7400,
+          "raw": -8650,
           "tier": 0
         },
         "Booty Bay": {
           "name": "Neutral",
-          "raw": 2193,
+          "raw": 2463,
           "tier": 3
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 13397,
+          "raw": 13622,
           "tier": 5
         },
         "Durotar Supply and Logistics": {
@@ -36030,27 +36068,27 @@
         },
         "Everlook": {
           "name": "Neutral",
-          "raw": 2080,
+          "raw": 2215,
           "tier": 3
         },
         "Gadgetzan": {
           "name": "Neutral",
-          "raw": 2080,
+          "raw": 2215,
           "tier": 3
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 15403,
+          "raw": 15553,
           "tier": 5
         },
         "Powderfuse": {
           "name": "Neutral",
-          "raw": 2055,
+          "raw": 2190,
           "tier": 3
         },
         "Ratchet": {
           "name": "Friendly",
-          "raw": 3823,
+          "raw": 3958,
           "tier": 4
         },
         "Ravenholdt": {
@@ -36060,12 +36098,12 @@
         },
         "Thunder Bluff": {
           "name": "Friendly",
-          "raw": 8485,
+          "raw": 8560,
           "tier": 4
         },
         "Undercity": {
           "name": "Friendly",
-          "raw": 7990,
+          "raw": 8065,
           "tier": 4
         }
       },
@@ -36074,15 +36112,15 @@
         "critters": 164,
         "deaths": 23,
         "drinks": 1,
-        "flights": 146,
-        "food": 21,
-        "health_potions": 30,
+        "flights": 148,
+        "food": 22,
+        "health_potions": 32,
         "hearths": 46,
-        "killing_blows": 3559,
-        "mobs": 6960,
-        "quests": 291
+        "killing_blows": 3731,
+        "mobs": 7129,
+        "quests": 304
       },
-      "xp": 3244
+      "xp": 38014
     },
     "eu:kulia-kohmen": {
       "achievements": {
@@ -65759,6 +65797,21 @@
   },
   "daily_digest": {
     "items": {
+      "eu:ayahuas-ca": {
+        "c": {
+          "name": "Ayahuas",
+          "region": "eu",
+          "surname": "Ca"
+        },
+        "lines": [
+          "🤝 **Respektvoll** bei Orgrimmar",
+          "🎖️ [Erkundet Brennende Steppe](https://www.wowhead.com/forever/de/achievement=775)"
+        ],
+        "snap": {
+          "class": "Shaman",
+          "level": 57
+        }
+      },
       "eu:blck-jck": {
         "c": {
           "name": "Blck",
@@ -66851,6 +66904,7 @@
     "Demolition Hammer": "Demolierhammer",
     "Demon Band": "Dämonenband",
     "Demonbane": "Dämonenbann",
+    "Demondash Spaulders": "Dämonensprintschiftung",
     "Demonic Aegis": "Dämonische Ägide",
     "Demonic Brand": "Dämonisches Brandmal",
     "Demonic Embrace": "Dämonische Umarmung",
@@ -67233,6 +67287,7 @@
     "Flameseer Mantle": "Flammensehermantel",
     "Flameslash Crescent": "Flammenschlitzersichel",
     "Flamestrike": "Flammenstoß",
+    "Flaming Shell": "Flammende Patrone",
     "Flanged Mace": "Gebördelter Streitkolben",
     "Flash Pellet": "Blitzkügelchen",
     "Flash of Steel": "Blitzender Stahl",
@@ -68204,6 +68259,7 @@
     "Pearl-clasped Cloak": "Perlenschnallenumhang",
     "Penance": "Sühne",
     "Pendant of Myzrael": "Anhänger von Myzrael",
+    "Perceive": "Wahrnehmen",
     "Permafrost": "Dauerfrost",
     "Personal Spellbook": "Persönliches Zauberbuch",
     "Phalanx Boots of the Beast": "Phalanx-Stiefel der Bestie",
@@ -68257,6 +68313,7 @@
     "Premier Scaled Leggings": "Erstklassige Schuppengamaschen",
     "Premier Scaled Sabatons": "Erstklassige Schuppensabatons",
     "Premier Scaled Shoulders": "Erstklassige Schuppenschultern",
+    "Premo's Poise-Demanding Uniform": "Premos haltungswahrende Uniform",
     "Presence of Mind": "Geistesgegenwart",
     "Pridelord Gloves": "Rudellord-Handschuhe",
     "Priest": "Priester",
@@ -68447,6 +68504,7 @@
     "Rezlak's Spare Knife": "Rezlaks Ersatzmesser",
     "Ribbed Breastplate": "Rippenbrustplatte",
     "Rich Purple Silk Shirt": "Dunkellilanes Seidenhemd",
+    "Righteous Cloak of the Beast": "Rechtschaffener Umhang der Bestie",
     "Rigid Belt of Intellect": "Starrer Gürtel der Intelligenz",
     "Rigid Belt of Shadow Protection": "Starrer Gürtel des Schattenschutzes",
     "Rigid Gloves of Agility": "Starre Handschuhe der Beweglichkeit",
@@ -68572,6 +68630,7 @@
     "Sanguine Sandals": "Blutbadsandalen",
     "Satchel of Potions": "Tränketasche",
     "Satyr's Touch": "Berührung der Satyrn",
+    "Satyrhide Armbands": "Satyrfellarmschienen",
     "Satyrskin Cloak": "Satyrnhaut-Umhang",
     "Savage Axe": "Wilde Axt",
     "Savage Fury": "Ungezähmte Wut",
@@ -68709,6 +68768,7 @@
     "Sharpened Letter Opener": "Geschärfter Brieföffner",
     "Shatter": "Zertrümmern",
     "Shawarmageddon": "Schawarmageddon",
+    "Shell Launcher Shotgun": "Kugelspeiende Schrotflinte",
     "Shen'dorei Skyseer's Belt": "Gürtel des Shen'dorei-Himmelsdeuters",
     "Shen'dorei Skyseer's Boots": "Stiefel des Shen'dorei-Himmelsdeuters",
     "Shen'dorei Skyseer's Cloak": "Umhang des Shen'dorei-Himmelsdeuters",
@@ -71528,7 +71588,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1797879346,
+  "saved_at": 1797880347,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
