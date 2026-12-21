@@ -35903,7 +35903,7 @@
       },
       "ilvl": 14,
       "last_explored": "The Barrens",
-      "last_login": 1797891795000,
+      "last_login": 1797892303000,
       "level": 40,
       "level_at": {
         "23": 1794866470,
@@ -45263,7 +45263,7 @@
         },
         "1096": {
           "boss": "General Drakkisath",
-          "count": 8,
+          "count": 9,
           "instance": "Upper Blackrock Spire"
         },
         "1098": {
@@ -45280,6 +45280,11 @@
           "boss": "Darkmaster Gandling",
           "count": 5,
           "instance": "Scholomance"
+        },
+        "15031": {
+          "boss": "Baron Rivendare",
+          "count": 1,
+          "instance": "Stratholme"
         },
         "6139": {
           "boss": "Charlga Razorflank",
@@ -45371,6 +45376,10 @@
           "name": "Beaststalker's Bindings",
           "quality": "RARE"
         },
+        "18686": {
+          "name": "Bone Golem Shoulders",
+          "quality": "RARE"
+        },
         "19159": {
           "name": "Woven Ivy Necklace",
           "quality": "RARE"
@@ -45410,7 +45419,7 @@
       },
       "ilvl": null,
       "last_explored": "Silithus",
-      "last_login": 1797809389000,
+      "last_login": 1797892509000,
       "level": 60,
       "level_at": {
         "60": 1796768074
@@ -45419,7 +45428,7 @@
         "Cooking": 6,
         "First Aid": 300,
         "Fishing": 4,
-        "Leatherworking": 289,
+        "Leatherworking": 293,
         "Skinning": 300
       },
       "race": "Troll",
@@ -45705,6 +45714,10 @@
             "name": "Fletcher's Gloves"
           },
           {
+            "id": 10798,
+            "name": "Devilsaur Leggings"
+          },
+          {
             "id": 12196,
             "name": "Rugged Leather"
           },
@@ -45957,6 +45970,10 @@
             "name": "Murloc Scale Belt"
           },
           {
+            "id": 10809,
+            "name": "Frostsaber Tunic"
+          },
+          {
             "id": 1360,
             "name": "Fine Leather Cloak"
           },
@@ -46054,9 +46071,9 @@
       },
       "reputations": {
         "Argent Dawn": {
-          "name": "Friendly",
-          "raw": 7265,
-          "tier": 4
+          "name": "Honored",
+          "raw": 9887,
+          "tier": 5
         },
         "Barkskin Burrow": {
           "name": "Unfriendly",
@@ -46075,7 +46092,7 @@
         },
         "Booty Bay": {
           "name": "Friendly",
-          "raw": 8150,
+          "raw": 8350,
           "tier": 4
         },
         "Cenarion Circle": {
@@ -46085,7 +46102,7 @@
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 17465,
+          "raw": 17502,
           "tier": 5
         },
         "Durotar Supply and Logistics": {
@@ -46100,27 +46117,27 @@
         },
         "Everlook": {
           "name": "Friendly",
-          "raw": 7841,
+          "raw": 8041,
           "tier": 4
         },
         "Gadgetzan": {
           "name": "Honored",
-          "raw": 9168,
+          "raw": 9368,
           "tier": 5
         },
         "Orgrimmar": {
           "name": "Revered",
-          "raw": 22247,
+          "raw": 22285,
           "tier": 6
         },
         "Powderfuse": {
           "name": "Friendly",
-          "raw": 8179,
+          "raw": 8379,
           "tier": 4
         },
         "Ratchet": {
           "name": "Honored",
-          "raw": 9559,
+          "raw": 9759,
           "tier": 5
         },
         "Thorium Brotherhood": {
@@ -46130,7 +46147,7 @@
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 14265,
+          "raw": 14302,
           "tier": 5
         },
         "Timbermaw Hold": {
@@ -46140,24 +46157,24 @@
         },
         "Undercity": {
           "name": "Honored",
-          "raw": 11971,
+          "raw": 12121,
           "tier": 5
         }
       },
       "spec": "Beast Mastery",
       "stats": {
-        "critters": 354,
-        "deaths": 88,
-        "drinks": 597,
-        "flights": 256,
+        "critters": 358,
+        "deaths": 89,
+        "drinks": 635,
+        "flights": 260,
         "food": 43,
         "health_potions": 70,
-        "hearths": 63,
+        "hearths": 64,
         "honorable_kills": 1,
-        "killing_blows": 9949,
+        "killing_blows": 10126,
         "mana_potions": 15,
-        "mobs": 20424,
-        "quests": 806
+        "mobs": 21272,
+        "quests": 815
       },
       "xp": 0
     },
@@ -66076,6 +66093,21 @@
           "class": "Mage",
           "level": 24
         }
+      },
+      "eu:ny-vo": {
+        "c": {
+          "name": "Ny",
+          "region": "eu",
+          "surname": "Vo"
+        },
+        "lines": [
+          "🗝️ **[Stratholme: Service Gate](https://www.wowhead.com/forever/de/search?q=Stratholme%3A%20Service%20Gate)** zum ersten Mal abgeschlossen",
+          "🤝 **Wohlwollend** bei Argentumdämmerung"
+        ],
+        "snap": {
+          "class": "Hunter",
+          "level": 60
+        }
       }
     },
     "last": "2026-12-21"
@@ -66467,6 +66499,7 @@
     "Boar Hunter's Cape": "Eberjägercape",
     "Boar Signet": "Ebersiegel",
     "Bolder'ok Clan": "Klan der Bolder'ok",
+    "Bone Golem Shoulders": "Knochige Golemschultern",
     "Bone Knuckles": "Knochenschlagring",
     "Bonebinder's Signet": "Siegelring des Knochenbinders",
     "Boneclenched Gauntlets": "Knochengriffstulpen",
@@ -67505,6 +67538,7 @@
     "Harpy Skinner": "Harpyienkürschner",
     "Hated": "Hasserfüllt",
     "Hawk Eye": "Falkenauge",
+    "Hawkeye Bow of the Bandit": "Falkenauges Bogen des Banditen",
     "Hawkeye's Cloak": "Falkenauges Umhang",
     "Hawkeye's Cord": "Falkenauges Kordel",
     "Hawkeye's Epaulets": "Falkenauges Schulterklappen",
@@ -71554,7 +71588,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1797892062,
+  "saved_at": 1797892887,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
