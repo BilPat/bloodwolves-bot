@@ -8,13 +8,15 @@
         "62024": "Journeyman Leatherworker",
         "62025": "Expert Leatherworker",
         "62356": "Explore Mount Hyjal",
+        "684": "Conqueror of the Lair",
         "728": "Explore Durotar",
         "750": "Explore The Barrens",
         "765": "Explore Badlands",
         "774": "Explore Searing Gorge",
         "846": "Explore Thousand Needles",
         "847": "Explore Stonetalon Mountains",
-        "855": "Explore Moonglade"
+        "855": "Explore Moonglade",
+        "856": "Explore Silithus"
       },
       "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6939/231/131184615-avatar.jpg",
       "best_item": {
@@ -25,14 +27,9 @@
         "slot": "Main Hand"
       },
       "boss_kills": {
-        "15027": {
-          "boss": "Bazzalan",
-          "count": 4,
-          "instance": "Ragefire Chasm"
-        },
         "63571": {
           "boss": "Rath'mael",
-          "count": 1,
+          "count": 2,
           "instance": "Ruins of Lordaeron"
         }
       },
@@ -46,62 +43,47 @@
         }
       },
       "ilvl": null,
-      "last_explored": "Badlands",
-      "last_login": 1796769807000,
-      "level": 18,
+      "last_explored": "Silithus",
+      "last_login": 1797895509000,
+      "level": 19,
       "level_at": {
         "17": 1796768074,
-        "18": 1796770509
+        "18": 1796770509,
+        "19": 1797895654
       },
       "professions": {
         "Alchemy": 17,
         "Cooking": 29,
         "First Aid": 81,
         "Fishing": 1,
-        "Herbalism": 49
+        "Herbalism": 50
       },
       "race": "Tauren",
       "raids": {},
       "recipes": {
         "Alchemy": [
           {
-            "id": 1832,
-            "name": "Minor Troll's Blood Elixir"
-          },
-          {
-            "id": 1378,
-            "name": "Elixir of Minor Strength"
+            "id": 54210,
+            "name": "Minor Arcane Elixir"
           },
           {
             "id": 4178,
             "name": "Elixir of Minor Defense"
           },
           {
-            "id": 54210,
-            "name": "Minor Arcane Elixir"
+            "id": 1378,
+            "name": "Elixir of Minor Strength"
           },
           {
             "id": 54211,
             "name": "Elixir of Minor Force"
+          },
+          {
+            "id": 1832,
+            "name": "Minor Troll's Blood Elixir"
           }
         ],
         "Cooking": [
-          {
-            "id": 1535,
-            "name": "Charred Wolf Meat"
-          },
-          {
-            "id": 1536,
-            "name": "Spiced Wolf Meat"
-          },
-          {
-            "id": 1537,
-            "name": "Roasted Boar Meat"
-          },
-          {
-            "id": 4353,
-            "name": "Brilliant Smallfish"
-          },
           {
             "id": 4786,
             "name": "Herb Baked Egg"
@@ -109,12 +91,28 @@
           {
             "id": 52640,
             "name": "Basic Campfire"
+          },
+          {
+            "id": 1536,
+            "name": "Spiced Wolf Meat"
+          },
+          {
+            "id": 4353,
+            "name": "Brilliant Smallfish"
+          },
+          {
+            "id": 1535,
+            "name": "Charred Wolf Meat"
+          },
+          {
+            "id": 1537,
+            "name": "Roasted Boar Meat"
           }
         ],
         "First Aid": [
           {
-            "id": 1838,
-            "name": "Linen Bandage"
+            "id": 54192,
+            "name": "Lesser Healing Potion"
           },
           {
             "id": 1839,
@@ -125,12 +123,12 @@
             "name": "First Aid Kit"
           },
           {
-            "id": 54191,
-            "name": "Minor Healing Potion"
+            "id": 1838,
+            "name": "Linen Bandage"
           },
           {
-            "id": 54192,
-            "name": "Lesser Healing Potion"
+            "id": 54191,
+            "name": "Minor Healing Potion"
           }
         ],
         "Fishing": [
@@ -141,7 +139,7 @@
         ],
         "Herbalism": [
           {
-            "id": 54114,
+            "id": 56960,
             "name": "Herbalism"
           },
           {
@@ -149,7 +147,7 @@
             "name": "Incense Candle"
           },
           {
-            "id": 56960,
+            "id": 54114,
             "name": "Herbalism"
           }
         ]
@@ -188,11 +186,11 @@
         "food": 3,
         "health_potions": 5,
         "hearths": 2,
-        "killing_blows": 527,
-        "mobs": 1109,
+        "killing_blows": 528,
+        "mobs": 1274,
         "quests": 87
       },
-      "xp": 12305
+      "xp": 11859
     },
     "eu:aldric-crowood": {
       "achievements": {},
@@ -6909,7 +6907,7 @@
         },
         "6144": {
           "boss": "Shade of Eranikus",
-          "count": 1,
+          "count": 2,
           "instance": "Sunken Temple"
         },
         "63571": {
@@ -7069,8 +7067,8 @@
       },
       "ilvl": null,
       "last_explored": "Un'Goro Crater",
-      "last_login": 1797880267000,
-      "level": 54,
+      "last_login": 1797895333000,
+      "level": 55,
       "level_at": {
         "21": 1795806742,
         "24": 1795818303,
@@ -7103,7 +7101,8 @@
         "51": 1797508523,
         "52": 1797605783,
         "53": 1797783749,
-        "54": 1797880345
+        "54": 1797880345,
+        "55": 1797895654
       },
       "professions": {
         "Cooking": 289,
@@ -7549,7 +7548,7 @@
         },
         "Booty Bay": {
           "name": "Friendly",
-          "raw": 6223,
+          "raw": 6273,
           "tier": 4
         },
         "Cenarion Circle": {
@@ -7579,7 +7578,7 @@
         },
         "Everlook": {
           "name": "Friendly",
-          "raw": 5443,
+          "raw": 5543,
           "tier": 4
         },
         "Frostwolf Clan": {
@@ -7589,7 +7588,7 @@
         },
         "Gadgetzan": {
           "name": "Friendly",
-          "raw": 6833,
+          "raw": 6883,
           "tier": 4
         },
         "Orgrimmar": {
@@ -7599,18 +7598,13 @@
         },
         "Powderfuse": {
           "name": "Friendly",
-          "raw": 6333,
+          "raw": 6383,
           "tier": 4
         },
         "Ratchet": {
           "name": "Friendly",
-          "raw": 6651,
+          "raw": 6701,
           "tier": 4
-        },
-        "Shen'dralar": {
-          "name": "Neutral",
-          "raw": 0,
-          "tier": 3
         },
         "The Defilers": {
           "name": "Neutral",
@@ -7629,7 +7623,7 @@
         },
         "Timbermaw Hold": {
           "name": "Hostile",
-          "raw": -3370,
+          "raw": -3225,
           "tier": 1
         },
         "Undercity": {
@@ -7645,20 +7639,20 @@
       },
       "spec": "Beast Mastery",
       "stats": {
-        "critters": 119,
+        "critters": 145,
         "deaths": 89,
-        "drinks": 778,
-        "flights": 111,
-        "food": 457,
+        "drinks": 822,
+        "flights": 113,
+        "food": 466,
         "health_potions": 39,
-        "hearths": 44,
+        "hearths": 46,
         "honorable_kills": 722,
-        "killing_blows": 6336,
-        "mana_potions": 34,
-        "mobs": 10614,
-        "quests": 558
+        "killing_blows": 6576,
+        "mana_potions": 35,
+        "mobs": 11199,
+        "quests": 561
       },
-      "xp": 138112
+      "xp": 51126
     },
     "eu:blck-jck": {
       "achievements": {
@@ -35919,7 +35913,7 @@
       },
       "ilvl": 14,
       "last_explored": "The Barrens",
-      "last_login": 1797892303000,
+      "last_login": 1797894920000,
       "level": 40,
       "level_at": {
         "23": 1794866470,
@@ -35941,7 +35935,7 @@
       },
       "professions": {
         "Cooking": 150,
-        "First Aid": 80,
+        "First Aid": 150,
         "Fishing": 4,
         "Leatherworking": 196,
         "Skinning": 269
@@ -36025,8 +36019,16 @@
             "name": "Lesser Healing Potion"
           },
           {
+            "id": 1841,
+            "name": "Heavy Wool Bandage"
+          },
+          {
             "id": 1839,
             "name": "Heavy Linen Bandage"
+          },
+          {
+            "id": 54193,
+            "name": "Healing Potion"
           },
           {
             "id": 4417,
@@ -36317,10 +36319,10 @@
         "critters": 164,
         "deaths": 24,
         "drinks": 1,
-        "flights": 152,
+        "flights": 154,
         "food": 22,
         "health_potions": 32,
-        "hearths": 47,
+        "hearths": 48,
         "killing_blows": 3794,
         "mobs": 7190,
         "quests": 313
@@ -57049,7 +57051,7 @@
       },
       "ilvl": null,
       "last_explored": "Mount Hyjal",
-      "last_login": 1797882414000,
+      "last_login": 1797895331000,
       "level": 58,
       "level_at": {
         "50": 1796663720,
@@ -57796,19 +57798,19 @@
       "spec": "Beast Mastery",
       "stats": {
         "critters": 39,
-        "deaths": 244,
-        "drinks": 476,
+        "deaths": 246,
+        "drinks": 480,
         "flights": 384,
-        "food": 404,
+        "food": 407,
         "health_potions": 72,
-        "hearths": 48,
+        "hearths": 49,
         "honorable_kills": 2136,
-        "killing_blows": 9606,
+        "killing_blows": 9634,
         "mana_potions": 19,
-        "mobs": 12103,
-        "quests": 729
+        "mobs": 12131,
+        "quests": 736
       },
-      "xp": 78243
+      "xp": 124918
     },
     "eu:viego-heigari": {
       "achievements": {
@@ -62969,7 +62971,7 @@
         },
         "6143": {
           "boss": "Princess Theradras",
-          "count": 1,
+          "count": 3,
           "instance": "Maraudon"
         },
         "63570": {
@@ -63024,6 +63026,10 @@
         },
         "17728": {
           "name": "Albino Crocscale Boots",
+          "quality": "RARE"
+        },
+        "17748": {
+          "name": "Vinerot Sandals",
           "quality": "RARE"
         },
         "18083": {
@@ -63149,7 +63155,7 @@
       },
       "ilvl": 28,
       "last_explored": "Arathi Highlands",
-      "last_login": 1797859038000,
+      "last_login": 1797895261000,
       "level": 49,
       "level_at": {
         "26": 1794965196,
@@ -63254,6 +63260,10 @@
           {
             "id": 6009,
             "name": "Arcane Elixir"
+          },
+          {
+            "id": 11316,
+            "name": "Limited Invulnerability Potion"
           },
           {
             "id": 1933,
@@ -63742,6 +63752,11 @@
           "raw": 2407,
           "tier": 3
         },
+        "Shen'dralar": {
+          "name": "Neutral",
+          "raw": 0,
+          "tier": 3
+        },
         "Stormwind": {
           "name": "Honored",
           "raw": 15178,
@@ -63750,20 +63765,20 @@
       },
       "spec": "Restoration",
       "stats": {
-        "critters": 167,
-        "deaths": 85,
-        "drinks": 229,
-        "flights": 151,
-        "food": 115,
+        "critters": 182,
+        "deaths": 86,
+        "drinks": 240,
+        "flights": 153,
+        "food": 116,
         "health_potions": 97,
-        "hearths": 63,
+        "hearths": 65,
         "honorable_kills": 5,
-        "killing_blows": 2116,
-        "mana_potions": 83,
-        "mobs": 9030,
-        "quests": 564
+        "killing_blows": 2136,
+        "mana_potions": 84,
+        "mobs": 10030,
+        "quests": 567
       },
-      "xp": 34603
+      "xp": 135704
     },
     "us:steel-appeal": {
       "achievements": {
@@ -66106,6 +66121,21 @@
   },
   "daily_digest": {
     "items": {
+      "eu:af-fa": {
+        "c": {
+          "name": "Af",
+          "region": "eu",
+          "surname": "Fa"
+        },
+        "lines": [
+          "🎖️ [Conqueror of the Lair](https://www.wowhead.com/forever/de/achievement=684)",
+          "🎖️ [Erkundet Silithus](https://www.wowhead.com/forever/de/achievement=856)"
+        ],
+        "snap": {
+          "class": "Shaman",
+          "level": 19
+        }
+      },
       "eu:alto-belli": {
         "c": {
           "name": "Alto",
@@ -66160,7 +66190,8 @@
           "surname": "Scoops"
         },
         "lines": [
-          "Neues Reittier: **[Türkisfarbener Raptor](https://www.wowhead.com/forever/de/search?q=T%C3%BCrkisfarbener%20Raptor)**"
+          "Neues Reittier: **[Türkisfarbener Raptor](https://www.wowhead.com/forever/de/search?q=T%C3%BCrkisfarbener%20Raptor)**",
+          "🛠️ **Erste Hilfe** auf 150"
         ],
         "snap": {
           "class": "Rogue",
@@ -69402,6 +69433,7 @@
     "Vilewalkers": "Übelgänger",
     "Vindication": "Rechtschaffene Schwächung",
     "Vine Pruner's Cloak": "Umhang des Rebenschneiders",
+    "Vinerot Sandals": "Weinrankensandalen",
     "Violet Raptor": "Violetter Raptor",
     "Violet Sash": "Violette Schärpe",
     "Violet Scale Armor": "Violette Schuppenrüstung",
@@ -71701,7 +71733,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1797894878,
+  "saved_at": 1797895656,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
