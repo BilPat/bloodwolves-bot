@@ -14934,7 +14934,7 @@
       },
       "ilvl": 25,
       "last_explored": "Blasted Lands",
-      "last_login": 1797874554000,
+      "last_login": 1797875905000,
       "level": 44,
       "level_at": {
         "22": 1794866470,
@@ -16096,7 +16096,7 @@
       },
       "ilvl": 3,
       "last_explored": "Blasted Lands",
-      "last_login": 1797865236000,
+      "last_login": 1797875864000,
       "level": 20,
       "level_at": {
         "10": 1795051505,
@@ -16112,7 +16112,7 @@
       "professions": {
         "Alchemy": 225,
         "Cooking": 7,
-        "Enchanting": 150,
+        "Enchanting": 175,
         "First Aid": 47,
         "Fishing": 1
       },
@@ -16297,6 +16297,10 @@
             "name": "Enchanted Lute"
           },
           {
+            "id": 7505,
+            "name": "Enchant Boots - Lesser Agility"
+          },
+          {
             "id": 13138,
             "name": "Minor Mana Oil"
           },
@@ -16311,6 +16315,10 @@
           {
             "id": 4362,
             "name": "Enchant Cloak - Minor Protection"
+          },
+          {
+            "id": 7503,
+            "name": "Enchant Shield - Lesser Stamina"
           },
           {
             "id": 4401,
@@ -16417,12 +16425,24 @@
             "name": "Greater Magic Wand"
           },
           {
+            "id": 7504,
+            "name": "Enchant Cloak - Defense"
+          },
+          {
             "id": 7502,
             "name": "Runed Golden Rod"
           },
           {
+            "id": 8001,
+            "name": "Lesser Mystic Wand"
+          },
+          {
             "id": 7316,
             "name": "Disenchant"
+          },
+          {
+            "id": 7506,
+            "name": "Enchant Chest - Greater Stamina"
           },
           {
             "id": 7426,
@@ -16513,7 +16533,7 @@
         "drinks": 82,
         "flights": 5,
         "food": 62,
-        "hearths": 10,
+        "hearths": 11,
         "killing_blows": 639,
         "mobs": 1074,
         "quests": 115
@@ -20158,13 +20178,14 @@
       },
       "ilvl": null,
       "last_explored": "Tirisfal Glades",
-      "last_login": 1797861660000,
-      "level": 54,
+      "last_login": 1797876445000,
+      "level": 55,
       "level_at": {
         "50": 1797161288,
         "51": 1797183681,
         "53": 1797462741,
-        "54": 1797853279
+        "54": 1797853279,
+        "55": 1797877037
       },
       "professions": {
         "Alchemy": 300,
@@ -20477,7 +20498,7 @@
         },
         "Booty Bay": {
           "name": "Friendly",
-          "raw": 4201,
+          "raw": 4226,
           "tier": 4
         },
         "Cenarion Circle": {
@@ -20502,7 +20523,7 @@
         },
         "Everlook": {
           "name": "Friendly",
-          "raw": 3593,
+          "raw": 3643,
           "tier": 4
         },
         "Frostwolf Clan": {
@@ -20512,7 +20533,7 @@
         },
         "Gadgetzan": {
           "name": "Friendly",
-          "raw": 3766,
+          "raw": 3791,
           "tier": 4
         },
         "Orgrimmar": {
@@ -20522,12 +20543,12 @@
         },
         "Powderfuse": {
           "name": "Friendly",
-          "raw": 4568,
+          "raw": 4593,
           "tier": 4
         },
         "Ratchet": {
           "name": "Friendly",
-          "raw": 4232,
+          "raw": 4257,
           "tier": 4
         },
         "Thunder Bluff": {
@@ -20537,7 +20558,7 @@
         },
         "Timbermaw Hold": {
           "name": "Hostile",
-          "raw": -3525,
+          "raw": -3600,
           "tier": 1
         },
         "Undercity": {
@@ -20555,18 +20576,18 @@
       "stats": {
         "critters": 139,
         "deaths": 143,
-        "drinks": 86,
-        "flights": 178,
-        "food": 118,
+        "drinks": 88,
+        "flights": 182,
+        "food": 121,
         "health_potions": 99,
         "hearths": 71,
         "honorable_kills": 151,
-        "killing_blows": 4395,
-        "mana_potions": 24,
-        "mobs": 10662,
-        "quests": 660
+        "killing_blows": 4414,
+        "mana_potions": 25,
+        "mobs": 10681,
+        "quests": 663
       },
-      "xp": 167457
+      "xp": 12907
     },
     "eu:fred-feuersturm": {
       "achievements": {
@@ -61605,7 +61626,7 @@
       },
       "ilvl": 31,
       "last_explored": "Redridge Mountains",
-      "last_login": 1797832088000,
+      "last_login": 1797876006000,
       "level": 47,
       "level_at": {
         "29": 1795218860,
@@ -61799,6 +61820,16 @@
           "raw": 12492,
           "tier": 5
         },
+        "The League of Arathor": {
+          "name": "Neutral",
+          "raw": 280,
+          "tier": 3
+        },
+        "Theramore Expeditionary Force": {
+          "name": "Neutral",
+          "raw": 0,
+          "tier": 3
+        },
         "Wildhammer Clan": {
           "name": "Neutral",
           "raw": 0,
@@ -61807,18 +61838,18 @@
       },
       "spec": "Feral Combat",
       "stats": {
-        "critters": 83,
-        "deaths": 85,
+        "critters": 84,
+        "deaths": 90,
         "drinks": 32,
         "flights": 117,
         "food": 55,
         "health_potions": 56,
         "hearths": 60,
-        "honorable_kills": 3,
-        "killing_blows": 4177,
+        "honorable_kills": 44,
+        "killing_blows": 4190,
         "mana_potions": 5,
-        "mobs": 7659,
-        "quests": 552
+        "mobs": 7675,
+        "quests": 553
       },
       "xp": 101144
     },
@@ -71465,7 +71496,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1797875799,
+  "saved_at": 1797877038,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
