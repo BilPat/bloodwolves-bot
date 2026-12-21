@@ -62111,6 +62111,7 @@
         "62012": "Journeyman Alchemist",
         "62013": "Expert Alchemist",
         "62031": "Novice Spelunker",
+        "62032": "Experienced Spelunker",
         "761": "Explore Arathi Highlands",
         "780": "Explore Redridge Mountains",
         "841": "Explore Wetlands",
@@ -62120,9 +62121,9 @@
       },
       "avatar": "https://render.worldofwarcraft.com/forever-us/character/6925/49/20858161-avatar.jpg",
       "best_item": {
-        "id": 275002,
+        "id": 9534,
         "ilvl": null,
-        "name": "War Handler's Gaze",
+        "name": "Engineer's Guild Headpiece",
         "quality": "RARE",
         "slot": "Head"
       },
@@ -62139,7 +62140,7 @@
         },
         "1094": {
           "boss": "Chief Ukorz Sandscalp",
-          "count": 2,
+          "count": 3,
           "instance": "Zul'Farrak"
         },
         "15028": {
@@ -62151,6 +62152,11 @@
           "boss": "Bazil Thredd",
           "count": 2,
           "instance": "Stormwind Stockade"
+        },
+        "6137": {
+          "boss": "Aku'mai",
+          "count": 1,
+          "instance": "Blackfathom Deeps"
         },
         "6139": {
           "boss": "Charlga Razorflank",
@@ -62169,7 +62175,7 @@
         },
         "6142": {
           "boss": "Archaedas",
-          "count": 2,
+          "count": 3,
           "instance": "Uldaman"
         },
         "6143": {
@@ -62354,7 +62360,7 @@
       },
       "ilvl": 28,
       "last_explored": "Arathi Highlands",
-      "last_login": 1797802150000,
+      "last_login": 1797822417000,
       "level": 49,
       "level_at": {
         "26": 1794965196,
@@ -62382,7 +62388,7 @@
         "49": 1797802987
       },
       "professions": {
-        "Alchemy": 277,
+        "Alchemy": 293,
         "Cooking": 206,
         "First Aid": 260,
         "Fishing": 115,
@@ -62441,6 +62447,10 @@
             "name": "Draught of Detect Demon"
           },
           {
+            "id": 54548,
+            "name": "Greater Mageblood Elixir"
+          },
+          {
             "id": 54670,
             "name": "Greater Mender's Potion"
           },
@@ -62471,6 +62481,10 @@
           {
             "id": 1820,
             "name": "Elixir of Lesser Defense"
+          },
+          {
+            "id": 6015,
+            "name": "Elixir of Greater Strength"
           },
           {
             "id": 6000,
@@ -62871,12 +62885,12 @@
         },
         "Bloodsail Buccaneers": {
           "name": "Hated",
-          "raw": -15175,
+          "raw": -15425,
           "tier": 0
         },
         "Booty Bay": {
           "name": "Friendly",
-          "raw": 3260,
+          "raw": 3280,
           "tier": 4
         },
         "Brotherhood of the Horse": {
@@ -62896,12 +62910,12 @@
         },
         "Everlook": {
           "name": "Neutral",
-          "raw": 2247,
+          "raw": 2257,
           "tier": 3
         },
         "Gadgetzan": {
           "name": "Neutral",
-          "raw": 2682,
+          "raw": 2692,
           "tier": 3
         },
         "Gelkis Clan Centaur": {
@@ -62931,12 +62945,12 @@
         },
         "Powderfuse": {
           "name": "Neutral",
-          "raw": 2197,
+          "raw": 2207,
           "tier": 3
         },
         "Ratchet": {
           "name": "Neutral",
-          "raw": 2397,
+          "raw": 2407,
           "tier": 3
         },
         "Stormwind": {
@@ -62945,22 +62959,22 @@
           "tier": 5
         }
       },
-      "spec": "Feral Combat",
+      "spec": "Restoration",
       "stats": {
-        "critters": 148,
+        "critters": 167,
         "deaths": 85,
-        "drinks": 219,
-        "flights": 144,
+        "drinks": 229,
+        "flights": 151,
         "food": 115,
         "health_potions": 97,
-        "hearths": 59,
+        "hearths": 63,
         "honorable_kills": 5,
-        "killing_blows": 2089,
+        "killing_blows": 2116,
         "mana_potions": 83,
-        "mobs": 8320,
+        "mobs": 9030,
         "quests": 564
       },
-      "xp": 3888
+      "xp": 34603
     },
     "us:steel-appeal": {
       "achievements": {
@@ -62995,6 +63009,11 @@
           "boss": "Scarlet Commander Mograine",
           "count": 3,
           "instance": "Scarlet Monastery"
+        },
+        "1094": {
+          "boss": "Chief Ukorz Sandscalp",
+          "count": 1,
+          "instance": "Zul'Farrak"
         },
         "15028": {
           "boss": "Mutanus the Devourer",
@@ -63150,6 +63169,10 @@
           "name": "Waterlogged Burial Shroud",
           "quality": "RARE"
         },
+        "274643": {
+          "name": "Gutcutter Hatchet",
+          "quality": "RARE"
+        },
         "275000": {
           "name": "Zarmok's Plated Signet",
           "quality": "RARE"
@@ -63270,6 +63293,10 @@
           "name": "Electrocutioner Leg",
           "quality": "RARE"
         },
+        "9476": {
+          "name": "Big Bad Pauldrons",
+          "quality": "RARE"
+        },
         "9538": {
           "name": "Talvash's Gold Ring",
           "quality": "RARE"
@@ -63277,11 +63304,15 @@
         "9625": {
           "name": "Dual Reinforced Leggings",
           "quality": "RARE"
+        },
+        "9641": {
+          "name": "Lifeblood Amulet",
+          "quality": "RARE"
         }
       },
       "ilvl": 29,
       "last_explored": "Wetlands",
-      "last_login": 1797818465000,
+      "last_login": 1797822834000,
       "level": 47,
       "level_at": {
         "31": 1794965196,
@@ -63305,7 +63336,7 @@
       "professions": {
         "Blacksmithing": 185,
         "Cooking": 300,
-        "First Aid": 267,
+        "First Aid": 270,
         "Fishing": 236,
         "Mining": 258
       },
@@ -64015,15 +64046,15 @@
         "deaths": 44,
         "drinks": 29,
         "flights": 238,
-        "food": 295,
+        "food": 296,
         "health_potions": 61,
-        "hearths": 135,
+        "hearths": 136,
         "honorable_kills": 5,
-        "killing_blows": 5856,
-        "mobs": 13858,
+        "killing_blows": 5916,
+        "mobs": 14134,
         "quests": 482
       },
-      "xp": 64459
+      "xp": 104250
     },
     "us:whizz-aard": {
       "achievements": {
@@ -65407,11 +65438,27 @@
           "surname": "ownage"
         },
         "lines": [
-          "🤝 **Wohlwollend** bei Handelskommission von Azeroth"
+          "🤝 **Wohlwollend** bei Handelskommission von Azeroth",
+          "🗝️ **[Blackfathom-Tiefe](https://www.wowhead.com/forever/de/search?q=Blackfathom-Tiefe)** zum ersten Mal abgeschlossen",
+          "🎖️ [Experienced Spelunker](https://www.wowhead.com/forever/de/achievement=62032)"
         ],
         "snap": {
           "class": "Druid",
           "level": 49
+        }
+      },
+      "us:steel-appeal": {
+        "c": {
+          "name": "steel",
+          "region": "us",
+          "surname": "appeal"
+        },
+        "lines": [
+          "🗝️ **[Zul'Farrak](https://www.wowhead.com/forever/de/search?q=Zul%27Farrak)** zum ersten Mal abgeschlossen"
+        ],
+        "snap": {
+          "class": "Warrior",
+          "level": 47
         }
       }
     },
@@ -67193,6 +67240,7 @@
     "Lethal Attacks": "Tödliche Angriffe",
     "Lethality": "Tödlichkeit",
     "Library Walkers": "Bibliotheksläufer",
+    "Lifeblood Amulet": "Lebensblutamulett",
     "Lifeforce": "Lebenskraft",
     "Lifeforce Dirk": "Langdolch der Lebenskraft",
     "Light Armor Kit": "Leichtes Rüstungsset",
@@ -70835,7 +70883,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1797821733,
+  "saved_at": 1797823151,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
