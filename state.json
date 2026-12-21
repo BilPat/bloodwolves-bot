@@ -16020,6 +16020,7 @@
       "achievements": {
         "62000": "Novice Priest",
         "62012": "Journeyman Alchemist",
+        "62013": "Expert Alchemist",
         "62015": "Journeyman Blacksmith",
         "62018": "Journeyman Enchanter",
         "62021": "Journeyman Engineer",
@@ -16084,7 +16085,7 @@
       },
       "ilvl": 3,
       "last_explored": "Blasted Lands",
-      "last_login": 1797863833000,
+      "last_login": 1797865236000,
       "level": 20,
       "level_at": {
         "10": 1795051505,
@@ -16098,7 +16099,7 @@
         "20": 1797848829
       },
       "professions": {
-        "Alchemy": 185,
+        "Alchemy": 225,
         "Cooking": 7,
         "Enchanting": 150,
         "First Aid": 47,
@@ -16108,6 +16109,14 @@
       "raids": {},
       "recipes": {
         "Alchemy": [
+          {
+            "id": 5998,
+            "name": "Elixir of Defense"
+          },
+          {
+            "id": 12322,
+            "name": "Draught of Greater Water Breathing"
+          },
           {
             "id": 1931,
             "name": "Lesser Invisibility Potion"
@@ -16137,6 +16146,10 @@
             "name": "Minor Arcane Elixir"
           },
           {
+            "id": 1933,
+            "name": "Elixir of Lesser Fortitude"
+          },
+          {
             "id": 4178,
             "name": "Elixir of Minor Defense"
           },
@@ -16153,12 +16166,24 @@
             "name": "Minor Discolored Healing Potion"
           },
           {
+            "id": 6000,
+            "name": "Greater Mana Potion"
+          },
+          {
             "id": 1378,
             "name": "Elixir of Minor Strength"
           },
           {
+            "id": 54455,
+            "name": "Viridian Dye"
+          },
+          {
             "id": 4395,
             "name": "Swim Speed Potion"
+          },
+          {
+            "id": 5999,
+            "name": "Oil of Immolation"
           },
           {
             "id": 54211,
@@ -16181,6 +16206,10 @@
             "name": "Blackmouth Oil"
           },
           {
+            "id": 5997,
+            "name": "Elixir of Agility"
+          },
+          {
             "id": 1935,
             "name": "Mana Potion"
           },
@@ -16195,6 +16224,10 @@
           {
             "id": 1832,
             "name": "Minor Troll's Blood Elixir"
+          },
+          {
+            "id": 6848,
+            "name": "Catseye Draught"
           },
           {
             "id": 4394,
@@ -60209,7 +60242,7 @@
       "gear": {},
       "ilvl": null,
       "last_explored": "Durotar",
-      "last_login": 1797800903000,
+      "last_login": 1797865299000,
       "level": 19,
       "level_at": {
         "15": 1796521367,
@@ -60352,8 +60385,13 @@
         },
         "Darkspear Trolls": {
           "name": "Friendly",
-          "raw": 3202,
+          "raw": 3267,
           "tier": 4
+        },
+        "Durotar Supply and Logistics": {
+          "name": "Neutral",
+          "raw": 0,
+          "tier": 3
         },
         "Earthen Ring": {
           "name": "Neutral",
@@ -60377,7 +60415,7 @@
         },
         "Orgrimmar": {
           "name": "Friendly",
-          "raw": 4346,
+          "raw": 4523,
           "tier": 4
         },
         "Powderfuse": {
@@ -60392,12 +60430,12 @@
         },
         "Thunder Bluff": {
           "name": "Friendly",
-          "raw": 4116,
+          "raw": 4207,
           "tier": 4
         },
         "Undercity": {
           "name": "Neutral",
-          "raw": 1152,
+          "raw": 1273,
           "tier": 3
         },
         "Windshapers": {
@@ -60409,18 +60447,18 @@
       "spec": "Beast Mastery",
       "stats": {
         "critters": 3,
-        "deaths": 17,
+        "deaths": 18,
         "drinks": 9,
-        "flights": 4,
-        "food": 25,
+        "flights": 5,
+        "food": 26,
         "health_potions": 5,
-        "hearths": 8,
-        "killing_blows": 1025,
+        "hearths": 9,
+        "killing_blows": 1131,
         "mana_potions": 2,
-        "mobs": 1084,
-        "quests": 142
+        "mobs": 1186,
+        "quests": 146
       },
-      "xp": 7480
+      "xp": 14463
     },
     "eu:zar-crass": {
       "achievements": {
@@ -65562,11 +65600,13 @@
           "surname": "Frostmage"
         },
         "lines": [
-          "🎖️ [Erkundet Verwüstete Lande](https://www.wowhead.com/forever/de/achievement=766)"
+          "🎖️ [Erkundet Verwüstete Lande](https://www.wowhead.com/forever/de/achievement=766)",
+          "🛠️ **Alchemie** auf 225",
+          "🎖️ [Expert Alchemist](https://www.wowhead.com/forever/de/achievement=62013)"
         ],
         "snap": {
           "class": "Mage",
-          "level": 19
+          "level": 20
         }
       },
       "eu:f%C3%A9aral-seelentod": {
@@ -67662,6 +67702,7 @@
     "Lunar Leggings of the Sorcerer": "Lunargamaschen des Zauberers",
     "Lupine Buckler of Spirit": "Werwolf-Rundschild der Willenskraft",
     "Lupine Cord of Frost Protection": "Werwolf-Kordel des Frostschutzes",
+    "Lupine Cord of the Falcon": "Werwolf-Kordel des Falken",
     "Lupine Cord of the Monkey": "Werwolf-Kordel des Affen",
     "Lupine Leggings of Nature Protection": "Werwolf-Gamaschen des Naturschutzes",
     "Lupine Leggings of the Monkey": "Werwolf-Gamaschen des Affen",
@@ -71262,7 +71303,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1797864938,
+  "saved_at": 1797866075,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
