@@ -3464,8 +3464,8 @@
       },
       "ilvl": null,
       "last_explored": "Thousand Needles",
-      "last_login": 1797869337000,
-      "level": 36,
+      "last_login": 1797873906000,
+      "level": 37,
       "level_at": {
         "30": 1796252188,
         "31": 1796341425,
@@ -3473,7 +3473,8 @@
         "33": 1796611310,
         "34": 1796757246,
         "35": 1796860593,
-        "36": 1797099653
+        "36": 1797099653,
+        "37": 1797874049
       },
       "professions": {
         "Alchemy": 79,
@@ -3689,18 +3690,18 @@
       "stats": {
         "critters": 12,
         "deaths": 129,
-        "drinks": 390,
+        "drinks": 400,
         "flights": 162,
-        "food": 271,
+        "food": 280,
         "health_potions": 18,
         "hearths": 59,
         "honorable_kills": 1,
-        "killing_blows": 2424,
+        "killing_blows": 2447,
         "mana_potions": 6,
-        "mobs": 4638,
-        "quests": 318
+        "mobs": 4676,
+        "quests": 320
       },
-      "xp": 68138
+      "xp": 14642
     },
     "eu:aya-nazume": {
       "achievements": {
@@ -43547,7 +43548,7 @@
       },
       "ilvl": null,
       "last_explored": "Mount Hyjal",
-      "last_login": 1797869295000,
+      "last_login": 1797873173000,
       "level": 60,
       "level_at": {
         "55": 1797204455,
@@ -56658,7 +56659,7 @@
       },
       "ilvl": null,
       "last_explored": "Mount Hyjal",
-      "last_login": 1797858061000,
+      "last_login": 1797873869000,
       "level": 58,
       "level_at": {
         "50": 1796663720,
@@ -56672,7 +56673,7 @@
         "58": 1797630975
       },
       "professions": {
-        "Cooking": 172,
+        "Cooking": 300,
         "First Aid": 60,
         "Fishing": 300,
         "Leatherworking": 300,
@@ -56682,6 +56683,18 @@
       "raids": {},
       "recipes": {
         "Cooking": [
+          {
+            "id": 12236,
+            "name": "Tender Wolf Steak"
+          },
+          {
+            "id": 4391,
+            "name": "Rainbow Fin Albacore"
+          },
+          {
+            "id": 1545,
+            "name": "Dry Pork Ribs"
+          },
           {
             "id": 56882,
             "name": "Pincer Bites"
@@ -56699,12 +56712,20 @@
             "name": "Herb Baked Egg"
           },
           {
+            "id": 4392,
+            "name": "Rockscale Cod"
+          },
+          {
             "id": 52640,
             "name": "Basic Campfire"
           },
           {
             "id": 1536,
             "name": "Spiced Wolf Meat"
+          },
+          {
+            "id": 4353,
+            "name": "Brilliant Smallfish"
           },
           {
             "id": 3964,
@@ -56715,6 +56736,14 @@
             "name": "Charred Wolf Meat"
           },
           {
+            "id": 11873,
+            "name": "Mithril Headed Trout"
+          },
+          {
+            "id": 1543,
+            "name": "Crab Cake"
+          },
+          {
             "id": 13344,
             "name": "Smoked Sagefish"
           },
@@ -56723,8 +56752,28 @@
             "name": "Lean Venison"
           },
           {
+            "id": 1902,
+            "name": "Hot Lion Chops"
+          },
+          {
             "id": 1538,
             "name": "Coyote Steak"
+          },
+          {
+            "id": 54506,
+            "name": "Clam Linguine"
+          },
+          {
+            "id": 4359,
+            "name": "Bristle Whisker Catfish"
+          },
+          {
+            "id": 3963,
+            "name": "Goblin Deviled Clams"
+          },
+          {
+            "id": 4355,
+            "name": "Longjaw Mud Snapper"
           },
           {
             "id": 3930,
@@ -56733,6 +56782,10 @@
           {
             "id": 1537,
             "name": "Roasted Boar Meat"
+          },
+          {
+            "id": 10245,
+            "name": "Filet of Redgill"
           }
         ],
         "First Aid": [
@@ -57266,7 +57319,7 @@
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 16043,
+          "raw": 16068,
           "tier": 5
         },
         "Durotar Supply and Logistics": {
@@ -57306,7 +57359,7 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 20191,
+          "raw": 20216,
           "tier": 5
         },
         "Powderfuse": {
@@ -57326,7 +57379,7 @@
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 12585,
+          "raw": 12610,
           "tier": 5
         },
         "Timbermaw Hold": {
@@ -57336,7 +57389,7 @@
         },
         "Undercity": {
           "name": "Friendly",
-          "raw": 7818,
+          "raw": 7918,
           "tier": 4
         },
         "Warsong Outriders": {
@@ -57350,17 +57403,17 @@
         "critters": 39,
         "deaths": 243,
         "drinks": 469,
-        "flights": 378,
+        "flights": 383,
         "food": 395,
         "health_potions": 72,
-        "hearths": 47,
+        "hearths": 48,
         "honorable_kills": 2136,
-        "killing_blows": 9538,
+        "killing_blows": 9564,
         "mana_potions": 19,
-        "mobs": 12030,
-        "quests": 719
+        "mobs": 12056,
+        "quests": 722
       },
-      "xp": 12934
+      "xp": 16349
     },
     "eu:viego-heigari": {
       "achievements": {
@@ -65863,7 +65916,8 @@
         },
         "lines": [
           "🤝 **Wohlwollend** bei Frostwolfklan",
-          "🛠️ **Kochkunst** auf 150"
+          "🛠️ **Kochkunst** auf 150",
+          "🛠️ **Kochkunst** auf 300"
         ],
         "snap": {
           "class": "Hunter",
@@ -71395,7 +71449,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1797873293,
+  "saved_at": 1797874051,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
