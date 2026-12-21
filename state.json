@@ -7609,6 +7609,7 @@
         "736": "Explore Mulgore",
         "760": "Explore Alterac Mountains",
         "761": "Explore Arathi Highlands",
+        "768": "Explore Tirisfal Glades",
         "769": "Explore Silverpine Forest",
         "772": "Explore Hillsbrad Foothills",
         "846": "Explore Thousand Needles"
@@ -7659,7 +7660,7 @@
         },
         "6142": {
           "boss": "Archaedas",
-          "count": 1,
+          "count": 3,
           "instance": "Uldaman"
         },
         "63570": {
@@ -7771,12 +7772,16 @@
         "9407": {
           "name": "Stoneweaver Leggings",
           "quality": "RARE"
+        },
+        "9415": {
+          "name": "Grimlok's Tribal Vestments",
+          "quality": "RARE"
         }
       },
       "ilvl": 27,
-      "last_explored": "Thousand Needles",
-      "last_login": 1797765704000,
-      "level": 45,
+      "last_explored": "Tirisfal Glades",
+      "last_login": 1797820362000,
+      "level": 46,
       "level_at": {
         "25": 1794884198,
         "26": 1794959691,
@@ -7794,7 +7799,8 @@
         "41": 1796524881,
         "42": 1796603891,
         "43": 1796771678,
-        "45": 1797735388
+        "45": 1797735388,
+        "46": 1797820928
       },
       "professions": {
         "Cooking": 150,
@@ -8377,17 +8383,17 @@
         },
         "Bloodsail Buccaneers": {
           "name": "Hated",
-          "raw": -19925,
+          "raw": -21800,
           "tier": 0
         },
         "Booty Bay": {
           "name": "Friendly",
-          "raw": 4397,
+          "raw": 4822,
           "tier": 4
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 9842,
+          "raw": 10346,
           "tier": 5
         },
         "Durotar Supply and Logistics": {
@@ -8401,57 +8407,57 @@
           "tier": 3
         },
         "Everlook": {
-          "name": "Neutral",
-          "raw": 2872,
-          "tier": 3
+          "name": "Friendly",
+          "raw": 3109,
+          "tier": 4
         },
         "Gadgetzan": {
-          "name": "Neutral",
-          "raw": 2884,
-          "tier": 3
+          "name": "Friendly",
+          "raw": 3122,
+          "tier": 4
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 10500,
+          "raw": 10977,
           "tier": 5
         },
         "Powderfuse": {
-          "name": "Neutral",
-          "raw": 2822,
-          "tier": 3
+          "name": "Friendly",
+          "raw": 3059,
+          "tier": 4
         },
         "Ratchet": {
           "name": "Friendly",
-          "raw": 3431,
+          "raw": 3669,
           "tier": 4
         },
         "Thunder Bluff": {
-          "name": "Friendly",
-          "raw": 8838,
-          "tier": 4
+          "name": "Honored",
+          "raw": 9035,
+          "tier": 5
         },
         "Undercity": {
           "name": "Revered",
-          "raw": 21120,
+          "raw": 21316,
           "tier": 6
         }
       },
       "spec": "Holy",
       "stats": {
         "critters": 148,
-        "deaths": 124,
-        "drinks": 194,
-        "flights": 80,
-        "food": 131,
-        "health_potions": 34,
-        "hearths": 64,
+        "deaths": 126,
+        "drinks": 207,
+        "flights": 84,
+        "food": 136,
+        "health_potions": 35,
+        "hearths": 67,
         "honorable_kills": 7,
-        "killing_blows": 2862,
-        "mana_potions": 36,
-        "mobs": 9208,
-        "quests": 415
+        "killing_blows": 2991,
+        "mana_potions": 37,
+        "mobs": 9889,
+        "quests": 434
       },
-      "xp": 68840
+      "xp": 45405
     },
     "eu:bloodkaiser-nachtj%C3%A4ger": {
       "achievements": {
@@ -65247,6 +65253,21 @@
   },
   "daily_digest": {
     "items": {
+      "eu:blck-jck": {
+        "c": {
+          "name": "Blck",
+          "region": "eu",
+          "surname": "Jck"
+        },
+        "lines": [
+          "🤝 **Wohlwollend** bei Donnerfels",
+          "🎖️ [Erkundet Tirisfal](https://www.wowhead.com/forever/de/achievement=768)"
+        ],
+        "snap": {
+          "class": "Priest",
+          "level": 46
+        }
+      },
       "eu:efrye-frostmage": {
         "c": {
           "name": "Efrye",
@@ -70814,7 +70835,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1797820382,
+  "saved_at": 1797820930,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
