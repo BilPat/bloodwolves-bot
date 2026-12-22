@@ -3827,7 +3827,7 @@
       },
       "ilvl": null,
       "last_explored": "The Barrens",
-      "last_login": 1797960481000,
+      "last_login": 1797981687000,
       "level": 35,
       "level_at": {
         "10": 1796318366,
@@ -3859,7 +3859,7 @@
         "Cooking": 150,
         "First Aid": 89,
         "Fishing": 1,
-        "Herbalism": 202
+        "Herbalism": 204
       },
       "race": "Troll",
       "raids": {},
@@ -4130,13 +4130,13 @@
       "reputations": {
         "Bloodsail Buccaneers": {
           "name": "Hated",
-          "raw": -7375,
+          "raw": -8875,
           "tier": 0
         },
         "Booty Bay": {
-          "name": "Neutral",
-          "raw": 2696,
-          "tier": 3
+          "name": "Friendly",
+          "raw": 3041,
+          "tier": 4
         },
         "Darkmoon Faire": {
           "name": "Neutral",
@@ -4145,13 +4145,13 @@
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 13078,
+          "raw": 13278,
           "tier": 5
         },
         "Durotar Supply and Logistics": {
-          "name": "Neutral",
-          "raw": 2000,
-          "tier": 3
+          "name": "Friendly",
+          "raw": 5000,
+          "tier": 4
         },
         "Earthen Ring": {
           "name": "Neutral",
@@ -4160,12 +4160,12 @@
         },
         "Everlook": {
           "name": "Neutral",
-          "raw": 2608,
+          "raw": 2781,
           "tier": 3
         },
         "Gadgetzan": {
           "name": "Neutral",
-          "raw": 2608,
+          "raw": 2781,
           "tier": 3
         },
         "Gelkis Clan Centaur": {
@@ -4180,45 +4180,45 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 15647,
+          "raw": 15697,
           "tier": 5
         },
         "Powderfuse": {
           "name": "Neutral",
-          "raw": 2608,
+          "raw": 2781,
           "tier": 3
         },
         "Ratchet": {
           "name": "Friendly",
-          "raw": 5029,
+          "raw": 5202,
           "tier": 4
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 10733,
+          "raw": 10783,
           "tier": 5
         },
         "Undercity": {
           "name": "Friendly",
-          "raw": 7636,
+          "raw": 7686,
           "tier": 4
         }
       },
       "spec": "Affliction",
       "stats": {
         "critters": 43,
-        "deaths": 74,
-        "drinks": 23,
-        "flights": 90,
-        "food": 55,
+        "deaths": 77,
+        "drinks": 26,
+        "flights": 96,
+        "food": 63,
         "health_potions": 30,
-        "hearths": 54,
-        "killing_blows": 2993,
-        "mana_potions": 34,
-        "mobs": 5187,
-        "quests": 338
+        "hearths": 56,
+        "killing_blows": 3127,
+        "mana_potions": 42,
+        "mobs": 5321,
+        "quests": 348
       },
-      "xp": 4554
+      "xp": 56532
     },
     "eu:ayahuas-ca": {
       "achievements": {
@@ -50796,6 +50796,8 @@
         "728": "Explore Durotar",
         "736": "Explore Mulgore",
         "750": "Explore The Barrens",
+        "760": "Explore Alterac Mountains",
+        "761": "Explore Arathi Highlands",
         "769": "Explore Silverpine Forest",
         "846": "Explore Thousand Needles",
         "847": "Explore Stonetalon Mountains"
@@ -50833,6 +50835,11 @@
           "boss": "Charlga Razorflank",
           "count": 1,
           "instance": "Razorfen Kraul"
+        },
+        "6140": {
+          "boss": "Mekgineer Thermaplugg",
+          "count": 1,
+          "instance": "Gnomeregan"
         },
         "63571": {
           "boss": "Rath'mael",
@@ -50887,6 +50894,10 @@
           "name": "Refractory Scaleguards",
           "quality": "RARE"
         },
+        "274068": {
+          "name": "Thermaplugg Medal of Honor",
+          "quality": "RARE"
+        },
         "274291": {
           "name": "Polished Skullcap",
           "quality": "RARE"
@@ -50922,12 +50933,20 @@
         "7002": {
           "name": "Arctic Buckler",
           "quality": "RARE"
+        },
+        "9588": {
+          "name": "Nogg's Gold Ring",
+          "quality": "RARE"
+        },
+        "9625": {
+          "name": "Dual Reinforced Leggings",
+          "quality": "RARE"
         }
       },
       "ilvl": null,
-      "last_explored": "Silverpine Forest",
-      "last_login": 1797877680000,
-      "level": 41,
+      "last_explored": "Alterac Mountains",
+      "last_login": 1797981481000,
+      "level": 42,
       "level_at": {
         "34": 1796649522,
         "35": 1796672319,
@@ -50936,14 +50955,15 @@
         "38": 1797100600,
         "39": 1797339005,
         "40": 1797537386,
-        "41": 1797614082
+        "41": 1797614082,
+        "42": 1797981944
       },
       "professions": {
-        "Blacksmithing": 180,
+        "Blacksmithing": 183,
         "Cooking": 114,
         "First Aid": 194,
         "Fishing": 28,
-        "Mining": 225
+        "Mining": 228
       },
       "race": "Tauren",
       "raids": {},
@@ -51476,12 +51496,12 @@
         },
         "Booty Bay": {
           "name": "Friendly",
-          "raw": 3768,
+          "raw": 3868,
           "tier": 4
         },
         "Darkspear Trolls": {
           "name": "Friendly",
-          "raw": 8841,
+          "raw": 8891,
           "tier": 4
         },
         "Durotar Supply and Logistics": {
@@ -51496,37 +51516,37 @@
         },
         "Everlook": {
           "name": "Friendly",
-          "raw": 3248,
+          "raw": 3348,
           "tier": 4
         },
         "Gadgetzan": {
           "name": "Friendly",
-          "raw": 3261,
+          "raw": 3361,
           "tier": 4
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 11426,
+          "raw": 11626,
           "tier": 5
         },
         "Powderfuse": {
           "name": "Friendly",
-          "raw": 3223,
+          "raw": 3323,
           "tier": 4
         },
         "Ratchet": {
           "name": "Friendly",
-          "raw": 5264,
+          "raw": 5364,
           "tier": 4
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 16953,
+          "raw": 17003,
           "tier": 5
         },
         "Undercity": {
           "name": "Friendly",
-          "raw": 6968,
+          "raw": 7018,
           "tier": 4
         }
       },
@@ -51535,15 +51555,15 @@
         "critters": 66,
         "deaths": 41,
         "drinks": 1,
-        "flights": 107,
-        "food": 107,
-        "health_potions": 66,
-        "hearths": 55,
-        "killing_blows": 4601,
-        "mobs": 6936,
-        "quests": 394
+        "flights": 111,
+        "food": 114,
+        "health_potions": 70,
+        "hearths": 57,
+        "killing_blows": 4796,
+        "mobs": 7308,
+        "quests": 409
       },
-      "xp": 57726
+      "xp": 42174
     },
     "eu:rausmit-deviechers": {
       "achievements": {
@@ -58396,7 +58416,7 @@
       },
       "ilvl": null,
       "last_explored": "Mount Hyjal",
-      "last_login": 1797975404000,
+      "last_login": 1797981485000,
       "level": 59,
       "level_at": {
         "50": 1796663720,
@@ -59042,7 +59062,7 @@
         },
         "Booty Bay": {
           "name": "Friendly",
-          "raw": 8912,
+          "raw": 8987,
           "tier": 4
         },
         "Cenarion Circle": {
@@ -59072,7 +59092,7 @@
         },
         "Everlook": {
           "name": "Friendly",
-          "raw": 7509,
+          "raw": 7659,
           "tier": 4
         },
         "Frostwolf Clan": {
@@ -59082,7 +59102,7 @@
         },
         "Gadgetzan": {
           "name": "Friendly",
-          "raw": 8464,
+          "raw": 8539,
           "tier": 4
         },
         "Gelkis Clan Centaur": {
@@ -59102,12 +59122,12 @@
         },
         "Powderfuse": {
           "name": "Friendly",
-          "raw": 8442,
+          "raw": 8517,
           "tier": 4
         },
         "Ratchet": {
           "name": "Honored",
-          "raw": 9828,
+          "raw": 9903,
           "tier": 5
         },
         "The Defilers": {
@@ -59141,17 +59161,17 @@
         "critters": 39,
         "deaths": 247,
         "drinks": 491,
-        "flights": 390,
+        "flights": 391,
         "food": 411,
         "health_potions": 75,
         "hearths": 49,
         "honorable_kills": 2136,
-        "killing_blows": 9842,
+        "killing_blows": 9887,
         "mana_potions": 19,
-        "mobs": 12373,
-        "quests": 749
+        "mobs": 12418,
+        "quests": 751
       },
-      "xp": 44067
+      "xp": 66126
     },
     "eu:viego-heigari": {
       "achievements": {
@@ -67577,6 +67597,22 @@
           "level": 60
         }
       },
+      "eu:rammsie-durchdiewand": {
+        "c": {
+          "name": "Rammsie",
+          "region": "eu",
+          "surname": "Durchdiewand"
+        },
+        "lines": [
+          "🗝️ **[Gnomeregan](https://www.wowhead.com/forever/de/search?q=Gnomeregan)** zum ersten Mal abgeschlossen",
+          "🎖️ [Erkundet Alteracgebirge](https://www.wowhead.com/forever/de/achievement=760)",
+          "🎖️ [Erkundet Arathihochland](https://www.wowhead.com/forever/de/achievement=761)"
+        ],
+        "snap": {
+          "class": "Warrior",
+          "level": 42
+        }
+      },
       "eu:sainex-stampfhuf": {
         "c": {
           "name": "Sainex",
@@ -70617,6 +70653,7 @@
     "Thendal Survivalist's Shirt": "Hemd des Überlebenskünstlers von Thendal",
     "Thendal Warrior's Shirt": "Hemd des Kriegers von Thendal",
     "Theramore Expeditionary Force": "Expeditionskorps von Theramore",
+    "Thermaplugg Medal of Honor": "Thermapluggs Ehrenmedaille",
     "Thermaplugg's Central Core": "Thermapluggs Zentralkern",
     "Thick Armor Kit": "Dickes Rüstungsset",
     "Thick Hide": "Dickes Fell",
@@ -73147,7 +73184,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1797981227,
+  "saved_at": 1797981946,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
