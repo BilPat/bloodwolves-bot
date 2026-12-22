@@ -12780,7 +12780,7 @@
       },
       "ilvl": null,
       "last_explored": "Hillsbrad Foothills",
-      "last_login": 1797937456000,
+      "last_login": 1797967499000,
       "level": 38,
       "level_at": {
         "23": 1796381696,
@@ -12801,10 +12801,10 @@
         "38": 1797871262
       },
       "professions": {
-        "Cooking": 205,
+        "Cooking": 220,
         "First Aid": 138,
         "Fishing": 182,
-        "Leatherworking": 157,
+        "Leatherworking": 172,
         "Skinning": 258
       },
       "race": "Troll",
@@ -13034,6 +13034,10 @@
             "name": "Nimble Leather Gloves"
           },
           {
+            "id": 2185,
+            "name": "Green Leather Bracers"
+          },
+          {
             "id": 5047,
             "name": "Heavy Quiver"
           },
@@ -13162,6 +13166,10 @@
             "name": "Toughened Leather Gloves"
           },
           {
+            "id": 4163,
+            "name": "Barbaric Shoulders"
+          },
+          {
             "id": 11757,
             "name": "Heavy Leather"
           },
@@ -13258,6 +13266,10 @@
             "name": "Light Leather Bracers"
           },
           {
+            "id": 5052,
+            "name": "Frost Leather Cloak"
+          },
+          {
             "id": 1364,
             "name": "Embossed Leather Cloak"
           },
@@ -13272,6 +13284,10 @@
           {
             "id": 55149,
             "name": "Wisdom's Leather Helm"
+          },
+          {
+            "id": 5050,
+            "name": "Dusky Leather Armor"
           },
           {
             "id": 2171,
@@ -13320,7 +13336,7 @@
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 13812,
+          "raw": 13831,
           "tier": 5
         },
         "Durotar Supply and Logistics": {
@@ -13345,7 +13361,7 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 16338,
+          "raw": 16357,
           "tier": 5
         },
         "Powderfuse": {
@@ -13360,12 +13376,12 @@
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 12265,
+          "raw": 12340,
           "tier": 5
         },
         "Undercity": {
           "name": "Honored",
-          "raw": 11303,
+          "raw": 11322,
           "tier": 5
         }
       },
@@ -13374,15 +13390,15 @@
         "critters": 70,
         "deaths": 20,
         "drinks": 8,
-        "flights": 160,
+        "flights": 165,
         "food": 66,
         "health_potions": 1,
-        "hearths": 29,
-        "killing_blows": 3097,
-        "mobs": 5513,
-        "quests": 404
+        "hearths": 30,
+        "killing_blows": 3099,
+        "mobs": 5515,
+        "quests": 408
       },
-      "xp": 58956
+      "xp": 61050
     },
     "eu:dokhan-eisenfaust": {
       "achievements": {
@@ -18754,18 +18770,19 @@
       },
       "ilvl": null,
       "last_explored": null,
-      "last_login": 1797890324000,
-      "level": 19,
+      "last_login": 1797967165000,
+      "level": 20,
       "level_at": {
         "17": 1797811092,
         "18": 1797885674,
-        "19": 1797891304
+        "19": 1797891304,
+        "20": 1797967595
       },
       "professions": {
         "Cooking": 62,
         "First Aid": 43,
-        "Mining": 75,
-        "Skinning": 109
+        "Mining": 77,
+        "Skinning": 113
       },
       "race": "Undead",
       "raids": {},
@@ -18844,16 +18861,28 @@
         ],
         "Mining": [
           {
+            "id": 1599,
+            "name": "Smelt Silver"
+          },
+          {
             "id": 3324,
             "name": "Smelt Copper"
           },
           {
-            "id": 52643,
-            "name": "Lodestone"
+            "id": 1570,
+            "name": "Mining"
           },
           {
-            "id": 1569,
-            "name": "Mining"
+            "id": 1600,
+            "name": "Smelt Bronze"
+          },
+          {
+            "id": 1848,
+            "name": "Smelt Tin"
+          },
+          {
+            "id": 52643,
+            "name": "Lodestone"
           }
         ],
         "Skinning": [
@@ -18880,7 +18909,7 @@
         },
         "Darkspear Trolls": {
           "name": "Neutral",
-          "raw": 2705,
+          "raw": 2742,
           "tier": 3
         },
         "Everlook": {
@@ -18895,7 +18924,7 @@
         },
         "Orgrimmar": {
           "name": "Neutral",
-          "raw": 2705,
+          "raw": 2742,
           "tier": 3
         },
         "Powderfuse": {
@@ -18910,28 +18939,28 @@
         },
         "Thunder Bluff": {
           "name": "Neutral",
-          "raw": 1542,
+          "raw": 1580,
           "tier": 3
         },
         "Undercity": {
           "name": "Honored",
-          "raw": 11592,
+          "raw": 11892,
           "tier": 5
         }
       },
       "spec": "Retribution",
       "stats": {
-        "deaths": 8,
-        "drinks": 17,
-        "flights": 5,
-        "food": 35,
-        "health_potions": 9,
+        "deaths": 11,
+        "drinks": 23,
+        "flights": 6,
+        "food": 39,
+        "health_potions": 14,
         "hearths": 6,
-        "killing_blows": 711,
-        "mobs": 954,
-        "quests": 126
+        "killing_blows": 779,
+        "mobs": 1054,
+        "quests": 130
       },
-      "xp": 12549
+      "xp": 2551
     },
     "eu:erna-sturmtanz": {
       "achievements": {
@@ -60354,6 +60383,7 @@
         "61503": "Experienced Druid",
         "62024": "Journeyman Leatherworker",
         "62025": "Expert Leatherworker",
+        "62026": "Artisan Leatherworker",
         "728": "Explore Durotar",
         "854": "Explore Un'Goro Crater",
         "855": "Explore Moonglade"
@@ -60460,8 +60490,8 @@
       },
       "ilvl": null,
       "last_explored": "Un'Goro Crater",
-      "last_login": 1797880583000,
-      "level": 57,
+      "last_login": 1797967038000,
+      "level": 58,
       "level_at": {
         "51": 1797175784,
         "52": 1797276497,
@@ -60469,12 +60499,13 @@
         "54": 1797450073,
         "55": 1797614805,
         "56": 1797769877,
-        "57": 1797787112
+        "57": 1797787112,
+        "58": 1797967595
       },
       "professions": {
         "Cooking": 300,
         "First Aid": 147,
-        "Leatherworking": 275,
+        "Leatherworking": 300,
         "Skinning": 300
       },
       "race": "Windshaper Skyborne",
@@ -60774,6 +60805,10 @@
             "name": "Thick Leather"
           },
           {
+            "id": 55077,
+            "name": "Living Crown"
+          },
+          {
             "id": 5669,
             "name": "Nightscape Tunic"
           },
@@ -60890,6 +60925,10 @@
             "name": "Nightscape Pants"
           },
           {
+            "id": 10804,
+            "name": "Heavy Scorpid Shoulders"
+          },
+          {
             "id": 55109,
             "name": "Blue Suede Shoes"
           },
@@ -60900,6 +60939,10 @@
           {
             "id": 1369,
             "name": "Gray Leather Boots"
+          },
+          {
+            "id": 55078,
+            "name": "Blue Suede Hat"
           },
           {
             "id": 1363,
@@ -61027,6 +61070,11 @@
           "raw": 415,
           "tier": 3
         },
+        "Barkskin Burrow": {
+          "name": "Hostile",
+          "raw": -3185,
+          "tier": 1
+        },
         "Bloodsail Buccaneers": {
           "name": "Hated",
           "raw": -19450,
@@ -61140,20 +61188,20 @@
       },
       "spec": "Feral Combat",
       "stats": {
-        "critters": 55,
-        "deaths": 35,
-        "drinks": 93,
-        "flights": 163,
-        "food": 421,
+        "critters": 56,
+        "deaths": 36,
+        "drinks": 104,
+        "flights": 165,
+        "food": 431,
         "health_potions": 69,
-        "hearths": 85,
+        "hearths": 87,
         "honorable_kills": 1,
-        "killing_blows": 5355,
+        "killing_blows": 5444,
         "mana_potions": 8,
-        "mobs": 9867,
-        "quests": 664
+        "mobs": 9957,
+        "quests": 691
       },
-      "xp": 155608
+      "xp": 106598
     },
     "eu:yun-ary": {
       "achievements": {
@@ -66923,6 +66971,21 @@
           "level": 60
         }
       },
+      "eu:windl%C3%A4ufer-%C3%ADuno": {
+        "c": {
+          "name": "Windläufer",
+          "region": "eu",
+          "surname": "Íuno"
+        },
+        "lines": [
+          "🛠️ **Lederverarbeitung** auf 300",
+          "🎖️ [Artisan Leatherworker](https://www.wowhead.com/forever/de/achievement=62026)"
+        ],
+        "snap": {
+          "class": "Druid",
+          "level": 58
+        }
+      },
       "us:pwanage-ownage": {
         "c": {
           "name": "pwanage",
@@ -69235,6 +69298,7 @@
     "Quagmire Galoshes": "Morastgaloschen",
     "Quartz Ring of Agility": "Quarzring der Beweglichkeit",
     "Quartz Ring of Frost Protection": "Quarzring des Frostschutzes",
+    "Quartz Ring of Power": "Quarzring der Macht",
     "Quests abandoned": "Quests abgebrochen",
     "Quests completed": "Quests abgeschlossen",
     "Quickblade's Dagger": "Dolch der Schnellklinge",
@@ -69260,6 +69324,7 @@
     "Ragged Leather Vest": "Struppige Lederweste",
     "Raging Berserker's Helm": "Helm des tobenden Berserkers",
     "Raider Shortsword of Magic": "Räuberkurzschwert der Magie",
+    "Raider's Belt of Magic": "Räuber-Gürtel der Magie",
     "Raider's Belt of the Gorilla": "Räuber-Gürtel des Gorillas",
     "Raider's Chestpiece of the Gorilla": "Räuber-Brustharnisch des Gorillas",
     "Raider's Gauntlets of the Bear": "Räuber-Stulpen des Bären",
@@ -70464,7 +70529,8 @@
         "eu:magy-spell",
         "eu:finn-graufuss",
         "eu:efrye-frostmage",
-        "eu:yun-ary"
+        "eu:yun-ary",
+        "eu:erna-destruktiv"
       ],
       "30": [
         "eu:fred-feuersturm",
@@ -72466,7 +72532,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1797966771,
+  "saved_at": 1797967597,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
