@@ -63035,9 +63035,9 @@
       },
       "avatar": "https://render.worldofwarcraft.com/forever-us/character/6925/49/20858161-avatar.jpg",
       "best_item": {
-        "id": 9534,
+        "id": 275002,
         "ilvl": null,
-        "name": "Engineer's Guild Headpiece",
+        "name": "War Handler's Gaze",
         "quality": "RARE",
         "slot": "Head"
       },
@@ -63116,6 +63116,11 @@
           "boss": "Durgen Dirgehammer",
           "count": 1,
           "instance": "Hall of Thanes"
+        },
+        "63575": {
+          "boss": "Blazeroar",
+          "count": 1,
+          "instance": "Alcaz Prison"
         },
         "6786": {
           "boss": "High Inquisitor Whitemane",
@@ -63278,8 +63283,8 @@
       },
       "ilvl": 28,
       "last_explored": "Arathi Highlands",
-      "last_login": 1797895261000,
-      "level": 49,
+      "last_login": 1797907844000,
+      "level": 50,
       "level_at": {
         "26": 1794965196,
         "27": 1795005720,
@@ -63303,7 +63308,8 @@
         "46": 1797003172,
         "47": 1797135632,
         "48": 1797597255,
-        "49": 1797802987
+        "49": 1797802987,
+        "50": 1797908170
       },
       "professions": {
         "Alchemy": 297,
@@ -63827,7 +63833,7 @@
         },
         "Darnassus": {
           "name": "Honored",
-          "raw": 18710,
+          "raw": 18916,
           "tier": 5
         },
         "Everlook": {
@@ -63847,17 +63853,17 @@
         },
         "Gnomeregan Exiles": {
           "name": "Honored",
-          "raw": 10285,
+          "raw": 10491,
           "tier": 5
         },
         "Ironforge": {
           "name": "Honored",
-          "raw": 11396,
+          "raw": 11677,
           "tier": 5
         },
         "Kirin Tor": {
           "name": "Friendly",
-          "raw": 3608,
+          "raw": 3908,
           "tier": 4
         },
         "Magram Clan Centaur": {
@@ -63875,33 +63881,28 @@
           "raw": 2407,
           "tier": 3
         },
-        "Shen'dralar": {
-          "name": "Neutral",
-          "raw": 0,
-          "tier": 3
-        },
         "Stormwind": {
           "name": "Honored",
-          "raw": 15178,
+          "raw": 15928,
           "tier": 5
         }
       },
-      "spec": "Restoration",
+      "spec": "Feral Combat",
       "stats": {
         "critters": 182,
-        "deaths": 86,
+        "deaths": 87,
         "drinks": 240,
-        "flights": 153,
+        "flights": 158,
         "food": 116,
-        "health_potions": 97,
-        "hearths": 65,
+        "health_potions": 98,
+        "hearths": 66,
         "honorable_kills": 5,
         "killing_blows": 2136,
         "mana_potions": 84,
-        "mobs": 10030,
-        "quests": 567
+        "mobs": 10131,
+        "quests": 576
       },
-      "xp": 135704
+      "xp": 80976
     },
     "us:steel-appeal": {
       "achievements": {
@@ -66442,6 +66443,20 @@
           "class": "Shaman",
           "level": 25
         }
+      },
+      "us:pwanage-ownage": {
+        "c": {
+          "name": "pwanage",
+          "region": "us",
+          "surname": "ownage"
+        },
+        "lines": [
+          "⚔️ Erster Kill: **[Blazeroar](https://www.wowhead.com/forever/de/search?q=Blazeroar)** (Alcaz Prison)"
+        ],
+        "snap": {
+          "class": "Druid",
+          "level": 50
+        }
       }
     },
     "last": "2026-12-21"
@@ -68748,7 +68763,7 @@
     "Raincaster Drape": "Regenzauberertuch",
     "Rainstrider Leggings": "Regenschreitergamaschen",
     "Rambling Boots": "Stromer-Stiefel",
-    "Ranged": "Distanz",
+    "Ranged": "Distanzwaffe",
     "Ranged Weapon Specialization": "Distanzwaffen-Spezialisierung",
     "Ranger Cloak of the Beast": "Waldläuferumhang der Bestie",
     "Ranger Wristguards of the Sorcerer": "Waldläuferhandgelenksschutz des Zauberers",
@@ -70013,7 +70028,8 @@
         "eu:garret-aschwind",
         "eu:ayahuas-ca",
         "eu:fred-feuersturm",
-        "eu:beast-eye"
+        "eu:beast-eye",
+        "us:pwanage-ownage"
       ],
       "60": [
         "eu:krakmor-ci%C3%B3rdan",
@@ -71941,7 +71957,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1797907272,
+  "saved_at": 1797908171,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
