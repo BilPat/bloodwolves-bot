@@ -53322,11 +53322,11 @@
       },
       "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6949/148/196085908-avatar.jpg",
       "best_item": {
-        "id": 270043,
+        "id": 4197,
         "ilvl": null,
-        "name": "Dreamer's Chestguard",
+        "name": "Berylline Pads",
         "quality": "RARE",
-        "slot": "Chest"
+        "slot": "Shoulders"
       },
       "boss_kills": {
         "1092": {
@@ -53349,10 +53349,25 @@
           "count": 1,
           "instance": "Blackfathom Deeps"
         },
+        "6139": {
+          "boss": "Charlga Razorflank",
+          "count": 1,
+          "instance": "Razorfen Kraul"
+        },
         "63571": {
           "boss": "Rath'mael",
           "count": 1,
           "instance": "Ruins of Lordaeron"
+        },
+        "63572": {
+          "boss": "Shade of the Archmage",
+          "count": 1,
+          "instance": "City of Dalaran"
+        },
+        "63589": {
+          "boss": "Lyn the Ignored",
+          "count": 1,
+          "instance": "City of Dalaran"
         }
       },
       "class": "Shaman",
@@ -53371,8 +53386,20 @@
           "name": "Heavehammer",
           "quality": "RARE"
         },
+        "273054": {
+          "name": "Cartilage Shapers",
+          "quality": "RARE"
+        },
         "273841": {
           "name": "Twilight Maul",
+          "quality": "RARE"
+        },
+        "279844": {
+          "name": "Striking Staff",
+          "quality": "RARE"
+        },
+        "4197": {
+          "name": "Berylline Pads",
           "quality": "RARE"
         },
         "6392": {
@@ -53390,18 +53417,19 @@
       },
       "ilvl": null,
       "last_explored": "Shen'dralas",
-      "last_login": 1797871736000,
-      "level": 30,
+      "last_login": 1797909689000,
+      "level": 32,
       "level_at": {
         "27": 1797739013,
         "28": 1797740782,
-        "30": 1797872116
+        "30": 1797872116,
+        "32": 1797910178
       },
       "professions": {
         "Cooking": 25,
         "First Aid": 150,
-        "Leatherworking": 130,
-        "Skinning": 196
+        "Leatherworking": 133,
+        "Skinning": 211
       },
       "race": "Windshaper Skyborne",
       "raids": {},
@@ -53579,12 +53607,12 @@
         },
         "Booty Bay": {
           "name": "Neutral",
-          "raw": 1282,
+          "raw": 1357,
           "tier": 3
         },
         "Darkspear Trolls": {
           "name": "Friendly",
-          "raw": 4940,
+          "raw": 5046,
           "tier": 4
         },
         "Earthen Ring": {
@@ -53594,12 +53622,12 @@
         },
         "Everlook": {
           "name": "Neutral",
-          "raw": 1282,
+          "raw": 1357,
           "tier": 3
         },
         "Gadgetzan": {
           "name": "Neutral",
-          "raw": 1282,
+          "raw": 1357,
           "tier": 3
         },
         "Nightclaw Druids": {
@@ -53609,27 +53637,27 @@
         },
         "Orgrimmar": {
           "name": "Friendly",
-          "raw": 5952,
+          "raw": 6058,
           "tier": 4
         },
         "Powderfuse": {
           "name": "Neutral",
-          "raw": 1282,
+          "raw": 1357,
           "tier": 3
         },
         "Ratchet": {
           "name": "Neutral",
-          "raw": 2065,
+          "raw": 2215,
           "tier": 3
         },
         "Thunder Bluff": {
           "name": "Friendly",
-          "raw": 7541,
+          "raw": 7797,
           "tier": 4
         },
         "Undercity": {
           "name": "Friendly",
-          "raw": 6290,
+          "raw": 6565,
           "tier": 4
         },
         "Windshapers": {
@@ -53643,16 +53671,16 @@
         "critters": 34,
         "deaths": 23,
         "drinks": 18,
-        "flights": 37,
+        "flights": 42,
         "food": 20,
-        "health_potions": 7,
-        "hearths": 16,
-        "killing_blows": 1479,
+        "health_potions": 10,
+        "hearths": 18,
+        "killing_blows": 1651,
         "mana_potions": 6,
-        "mobs": 2259,
-        "quests": 240
+        "mobs": 2645,
+        "quests": 252
       },
-      "xp": 41825
+      "xp": 46959
     },
     "eu:sloth-pride": {
       "achievements": {
@@ -66444,6 +66472,22 @@
           "level": 25
         }
       },
+      "eu:shuich%C3%AE-akai": {
+        "c": {
+          "name": "Shuichî",
+          "region": "eu",
+          "surname": "Akai"
+        },
+        "lines": [
+          "⚔️ Erster Kill: **[Lyn der Ignorierte](https://www.wowhead.com/forever/de/search?q=Lyn%20der%20Ignorierte)** (City of Dalaran)",
+          "⚔️ Erster Kill: **[den Schemen des Erzmagiers](https://www.wowhead.com/forever/de/search?q=den%20Schemen%20des%20Erzmagiers)** (City of Dalaran)",
+          "🗝️ **[Kral von Razorfen](https://www.wowhead.com/forever/de/search?q=Kral%20von%20Razorfen)** zum ersten Mal abgeschlossen"
+        ],
+        "snap": {
+          "class": "Shaman",
+          "level": 32
+        }
+      },
       "us:pwanage-ownage": {
         "c": {
           "name": "pwanage",
@@ -67089,6 +67133,7 @@
     "Conjurer's Robe of the Prophet": "Herbeizauberer-Robe des Propheten",
     "Conjurer's Shoes of the Owl": "Herbeizauberer-Schuhe der Eule",
     "Consecrated Ground": "Geweihter Boden",
+    "Construct Cloak": "Konstruktumhang",
     "Consumables": "Verbrauchsgüter",
     "Continent with the most Honorable Kills": "Kontinent mit den meisten ehrenhaften Siegen",
     "Continent with the most Killing Blows": "Kontinent mit den meisten Todesstößen",
@@ -71957,7 +72002,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1797909494,
+  "saved_at": 1797910180,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
