@@ -19285,12 +19285,16 @@
         "6905": {
           "name": "Reef Axe",
           "quality": "RARE"
+        },
+        "6975": {
+          "name": "Whirlwind Axe",
+          "quality": "RARE"
         }
       },
       "ilvl": null,
       "last_explored": "Moonglade",
-      "last_login": 1797897039000,
-      "level": 30,
+      "last_login": 1797943390000,
+      "level": 31,
       "level_at": {
         "12": 1797218738,
         "15": 1797290220,
@@ -19302,14 +19306,15 @@
         "24": 1797693161,
         "26": 1797726747,
         "29": 1797860483,
-        "30": 1797897351
+        "30": 1797897351,
+        "31": 1797943403
       },
       "professions": {
         "Blacksmithing": 80,
-        "Cooking": 162,
+        "Cooking": 225,
         "First Aid": 225,
         "Fishing": 4,
-        "Mining": 121
+        "Mining": 122
       },
       "race": "Undead",
       "raids": {},
@@ -19478,6 +19483,14 @@
             "name": "Slitherskin Mackerel"
           },
           {
+            "id": 11997,
+            "name": "Spider Sausage"
+          },
+          {
+            "id": 1904,
+            "name": "Soothing Turtle Bisque"
+          },
+          {
             "id": 4786,
             "name": "Herb Baked Egg"
           },
@@ -19504,6 +19517,10 @@
           {
             "id": 1535,
             "name": "Charred Wolf Meat"
+          },
+          {
+            "id": 11873,
+            "name": "Mithril Headed Trout"
           },
           {
             "id": 1543,
@@ -19632,9 +19649,14 @@
           "raw": 625,
           "tier": 3
         },
+        "Darkspear Raiders": {
+          "name": "Neutral",
+          "raw": 0,
+          "tier": 3
+        },
         "Darkspear Trolls": {
           "name": "Friendly",
-          "raw": 3505,
+          "raw": 3573,
           "tier": 4
         },
         "Durotar Supply and Logistics": {
@@ -19659,7 +19681,7 @@
         },
         "Orgrimmar": {
           "name": "Friendly",
-          "raw": 3505,
+          "raw": 3592,
           "tier": 4
         },
         "Powderfuse": {
@@ -19674,29 +19696,29 @@
         },
         "Thunder Bluff": {
           "name": "Neutral",
-          "raw": 2692,
+          "raw": 2761,
           "tier": 3
         },
         "Undercity": {
           "name": "Honored",
-          "raw": 12442,
+          "raw": 12698,
           "tier": 5
         }
       },
       "spec": "Arms",
       "stats": {
-        "critters": 36,
+        "critters": 37,
         "deaths": 2,
-        "flights": 30,
-        "food": 62,
-        "health_potions": 22,
-        "hearths": 11,
+        "flights": 33,
+        "food": 70,
+        "health_potions": 24,
+        "hearths": 14,
         "honorable_kills": 1,
-        "killing_blows": 1441,
-        "mobs": 4031,
-        "quests": 149
+        "killing_blows": 1523,
+        "mobs": 4246,
+        "quests": 156
       },
-      "xp": 6611
+      "xp": 6042
     },
     "eu:finn-graufuss": {
       "achievements": {
@@ -26078,7 +26100,7 @@
       },
       "ilvl": null,
       "last_explored": "Thousand Needles",
-      "last_login": 1797926474000,
+      "last_login": 1797942303000,
       "level": 39,
       "level_at": {
         "14": 1795904001,
@@ -45192,7 +45214,7 @@
       },
       "ilvl": null,
       "last_explored": "Moonglade",
-      "last_login": 1797928908000,
+      "last_login": 1797942227000,
       "level": 34,
       "level_at": {
         "31": 1797537386,
@@ -45474,7 +45496,7 @@
         "critters": 33,
         "deaths": 14,
         "drinks": 40,
-        "flights": 94,
+        "flights": 95,
         "food": 30,
         "health_potions": 11,
         "hearths": 27,
@@ -46516,7 +46538,7 @@
       },
       "ilvl": 15,
       "last_explored": "The Barrens",
-      "last_login": 1797902819000,
+      "last_login": 1797942744000,
       "level": 46,
       "level_at": {
         "15": 1794866470,
@@ -46555,7 +46577,7 @@
         "First Aid": 46,
         "Fishing": 169,
         "Mining": 148,
-        "Skinning": 291
+        "Skinning": 292
       },
       "race": "Orc",
       "raids": {},
@@ -46761,7 +46783,7 @@
         },
         "Booty Bay": {
           "name": "Friendly",
-          "raw": 6657,
+          "raw": 6707,
           "tier": 4
         },
         "Darkmoon Faire": {
@@ -46771,7 +46793,7 @@
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 13705,
+          "raw": 13742,
           "tier": 5
         },
         "Durotar Supply and Logistics": {
@@ -46786,12 +46808,12 @@
         },
         "Everlook": {
           "name": "Friendly",
-          "raw": 5676,
+          "raw": 5726,
           "tier": 4
         },
         "Gadgetzan": {
           "name": "Friendly",
-          "raw": 6556,
+          "raw": 6606,
           "tier": 4
         },
         "Gelkis Clan Centaur": {
@@ -46806,27 +46828,27 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 19058,
+          "raw": 19296,
           "tier": 5
         },
         "Powderfuse": {
           "name": "Friendly",
-          "raw": 6811,
+          "raw": 6861,
           "tier": 4
         },
         "Ratchet": {
           "name": "Friendly",
-          "raw": 8257,
+          "raw": 8357,
           "tier": 4
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 12343,
+          "raw": 12493,
           "tier": 5
         },
         "Undercity": {
           "name": "Friendly",
-          "raw": 8010,
+          "raw": 8047,
           "tier": 4
         }
       },
@@ -46834,17 +46856,17 @@
       "stats": {
         "critters": 66,
         "deaths": 64,
-        "drinks": 303,
+        "drinks": 304,
         "flights": 131,
         "food": 91,
         "health_potions": 57,
         "hearths": 21,
-        "killing_blows": 6444,
+        "killing_blows": 6493,
         "mana_potions": 13,
-        "mobs": 7469,
-        "quests": 529
+        "mobs": 7527,
+        "quests": 534
       },
-      "xp": 46033
+      "xp": 85608
     },
     "eu:palacetamol-sechshundert": {
       "achievements": {
@@ -66512,11 +66534,12 @@
           "surname": "Seelentod"
         },
         "lines": [
-          "🗝️ **[Kral von Razorfen](https://www.wowhead.com/forever/de/search?q=Kral%20von%20Razorfen)** zum ersten Mal abgeschlossen"
+          "🗝️ **[Kral von Razorfen](https://www.wowhead.com/forever/de/search?q=Kral%20von%20Razorfen)** zum ersten Mal abgeschlossen",
+          "🛠️ **Kochkunst** auf 225"
         ],
         "snap": {
           "class": "Warrior",
-          "level": 30
+          "level": 31
         }
       },
       "eu:korgrim-h%C3%B6llenzorn": {
@@ -72194,7 +72217,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1797942024,
+  "saved_at": 1797943404,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
