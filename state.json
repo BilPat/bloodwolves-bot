@@ -46641,7 +46641,7 @@
         },
         "63571": {
           "boss": "Rath'mael",
-          "count": 3,
+          "count": 8,
           "instance": "Ruins of Lordaeron"
         }
       },
@@ -46672,7 +46672,7 @@
       },
       "ilvl": 15,
       "last_explored": "The Barrens",
-      "last_login": 1797942744000,
+      "last_login": 1797973702000,
       "level": 46,
       "level_at": {
         "15": 1794866470,
@@ -46989,15 +46989,15 @@
       "spec": "Enhancement",
       "stats": {
         "critters": 66,
-        "deaths": 64,
+        "deaths": 66,
         "drinks": 304,
         "flights": 131,
         "food": 91,
         "health_potions": 57,
         "hearths": 21,
-        "killing_blows": 6493,
+        "killing_blows": 6523,
         "mana_potions": 13,
-        "mobs": 7527,
+        "mobs": 7557,
         "quests": 534
       },
       "xp": 85608
@@ -63391,6 +63391,7 @@
         "841": "Explore Wetlands",
         "842": "Explore Teldrassil",
         "844": "Explore Darkshore",
+        "854": "Explore Un'Goro Crater",
         "855": "Explore Moonglade"
       },
       "avatar": "https://render.worldofwarcraft.com/forever-us/character/6925/49/20858161-avatar.jpg",
@@ -63642,9 +63643,9 @@
         }
       },
       "ilvl": 28,
-      "last_explored": "Arathi Highlands",
-      "last_login": 1797962486000,
-      "level": 50,
+      "last_explored": "Un'Goro Crater",
+      "last_login": 1797973328000,
+      "level": 51,
       "level_at": {
         "26": 1794965196,
         "27": 1795005720,
@@ -63669,7 +63670,8 @@
         "47": 1797135632,
         "48": 1797597255,
         "49": 1797802987,
-        "50": 1797908170
+        "50": 1797908170,
+        "51": 1797973946
       },
       "professions": {
         "Alchemy": 297,
@@ -64250,19 +64252,19 @@
       "spec": "Feral Combat",
       "stats": {
         "critters": 182,
-        "deaths": 87,
-        "drinks": 240,
+        "deaths": 89,
+        "drinks": 247,
         "flights": 164,
-        "food": 116,
-        "health_potions": 99,
+        "food": 118,
+        "health_potions": 102,
         "hearths": 67,
         "honorable_kills": 5,
-        "killing_blows": 2170,
-        "mana_potions": 84,
-        "mobs": 10150,
-        "quests": 589
+        "killing_blows": 2261,
+        "mana_potions": 85,
+        "mobs": 10252,
+        "quests": 597
       },
-      "xp": 128207
+      "xp": 50806
     },
     "us:steel-appeal": {
       "achievements": {
@@ -66625,7 +66627,22 @@
     ]
   },
   "daily_digest": {
-    "items": {},
+    "items": {
+      "us:pwanage-ownage": {
+        "c": {
+          "name": "pwanage",
+          "region": "us",
+          "surname": "ownage"
+        },
+        "lines": [
+          "🎖️ [Erkundet Krater von Un'Goro](https://www.wowhead.com/forever/de/achievement=854)"
+        ],
+        "snap": {
+          "class": "Druid",
+          "level": 51
+        }
+      }
+    },
     "last": "2026-12-22"
   },
   "de_names": {
@@ -72144,7 +72161,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1797972928,
+  "saved_at": 1797973947,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
