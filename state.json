@@ -18770,19 +18770,20 @@
       },
       "ilvl": null,
       "last_explored": null,
-      "last_login": 1797967165000,
-      "level": 20,
+      "last_login": 1797977726000,
+      "level": 21,
       "level_at": {
         "17": 1797811092,
         "18": 1797885674,
         "19": 1797891304,
-        "20": 1797967595
+        "20": 1797967595,
+        "21": 1797978397
       },
       "professions": {
-        "Cooking": 62,
+        "Cooking": 72,
         "First Aid": 43,
-        "Mining": 77,
-        "Skinning": 113
+        "Mining": 87,
+        "Skinning": 126
       },
       "race": "Undead",
       "raids": {},
@@ -18847,6 +18848,10 @@
         ],
         "First Aid": [
           {
+            "id": 1839,
+            "name": "Heavy Linen Bandage"
+          },
+          {
             "id": 52641,
             "name": "First Aid Kit"
           },
@@ -18908,9 +18913,9 @@
           "tier": 3
         },
         "Darkspear Trolls": {
-          "name": "Neutral",
-          "raw": 2742,
-          "tier": 3
+          "name": "Friendly",
+          "raw": 3148,
+          "tier": 4
         },
         "Everlook": {
           "name": "Neutral",
@@ -18923,9 +18928,9 @@
           "tier": 3
         },
         "Orgrimmar": {
-          "name": "Neutral",
-          "raw": 2742,
-          "tier": 3
+          "name": "Friendly",
+          "raw": 3148,
+          "tier": 4
         },
         "Powderfuse": {
           "name": "Neutral",
@@ -18939,28 +18944,28 @@
         },
         "Thunder Bluff": {
           "name": "Neutral",
-          "raw": 1580,
+          "raw": 1986,
           "tier": 3
         },
         "Undercity": {
           "name": "Honored",
-          "raw": 11892,
+          "raw": 13517,
           "tier": 5
         }
       },
       "spec": "Retribution",
       "stats": {
-        "deaths": 11,
+        "deaths": 14,
         "drinks": 23,
-        "flights": 6,
-        "food": 39,
-        "health_potions": 14,
-        "hearths": 6,
-        "killing_blows": 779,
-        "mobs": 1054,
-        "quests": 130
+        "flights": 8,
+        "food": 51,
+        "health_potions": 21,
+        "hearths": 7,
+        "killing_blows": 935,
+        "mobs": 1257,
+        "quests": 150
       },
-      "xp": 2551
+      "xp": 17461
     },
     "eu:erna-sturmtanz": {
       "achievements": {
@@ -67226,6 +67231,7 @@
     "Brute Hammer": "Schlägerhammer",
     "Buccaneer's Bracers": "Bukanier-Armschienen",
     "Buccaneer's Bracers of Frozen Wrath": "Bukanier-Armschienen des frostigen Zorns",
+    "Buccaneer's Cape of the Eagle": "Bukanier-Cape des Adlers",
     "Buccaneer's Gloves of the Owl": "Bukanier-Handschuhe der Eule",
     "Buccaneer's Gloves of the Sorcerer": "Bukanier-Handschuhe des Zauberers",
     "Buckled Boots": "Schnallenstiefel",
@@ -72275,7 +72281,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1797977709,
+  "saved_at": 1797978399,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
