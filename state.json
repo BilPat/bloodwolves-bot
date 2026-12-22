@@ -14874,6 +14874,7 @@
     "eu:efrye-frostheal": {
       "achievements": {
         "62000": "Novice Priest",
+        "62001": "Experienced Priest",
         "62012": "Journeyman Alchemist",
         "62013": "Expert Alchemist",
         "62015": "Journeyman Blacksmith",
@@ -14885,6 +14886,7 @@
         "62029": "Expert Tailor",
         "62030": "Artisan Tailor",
         "728": "Explore Durotar",
+        "765": "Explore Badlands",
         "766": "Explore Blasted Lands",
         "768": "Explore Tirisfal Glades",
         "772": "Explore Hillsbrad Foothills",
@@ -15031,9 +15033,9 @@
         }
       },
       "ilvl": 25,
-      "last_explored": "Tanaris",
-      "last_login": 1797903250000,
-      "level": 44,
+      "last_explored": "Badlands",
+      "last_login": 1797938263000,
+      "level": 45,
       "level_at": {
         "22": 1794866470,
         "23": 1794945303,
@@ -15054,7 +15056,8 @@
         "41": 1797465318,
         "42": 1797509836,
         "43": 1797625531,
-        "44": 1797801282
+        "44": 1797801282,
+        "45": 1797940590
       },
       "professions": {
         "Cooking": 300,
@@ -16076,7 +16079,7 @@
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 9303,
+          "raw": 9485,
           "tier": 5
         },
         "Durotar Supply and Logistics": {
@@ -16101,7 +16104,7 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 11561,
+          "raw": 11911,
           "tier": 5
         },
         "Powderfuse": {
@@ -16116,12 +16119,12 @@
         },
         "Thunder Bluff": {
           "name": "Friendly",
-          "raw": 5260,
+          "raw": 5366,
           "tier": 4
         },
         "Undercity": {
           "name": "Honored",
-          "raw": 14355,
+          "raw": 14461,
           "tier": 5
         }
       },
@@ -16129,17 +16132,17 @@
       "stats": {
         "critters": 57,
         "deaths": 262,
-        "drinks": 458,
-        "flights": 291,
-        "food": 478,
+        "drinks": 474,
+        "flights": 294,
+        "food": 489,
         "health_potions": 16,
         "hearths": 181,
-        "killing_blows": 2926,
+        "killing_blows": 3048,
         "mana_potions": 102,
-        "mobs": 6733,
-        "quests": 452
+        "mobs": 6874,
+        "quests": 459
       },
-      "xp": 70104
+      "xp": 1993
     },
     "eu:efrye-frostmage": {
       "achievements": {
@@ -34474,7 +34477,7 @@
       },
       "ilvl": null,
       "last_explored": "Thousand Needles",
-      "last_login": 1797899532000,
+      "last_login": 1797938630000,
       "level": 55,
       "level_at": {
         "50": 1796768074,
@@ -34793,9 +34796,9 @@
           "tier": 5
         },
         "Durotar Supply and Logistics": {
-          "name": "Neutral",
-          "raw": 2275,
-          "tier": 3
+          "name": "Friendly",
+          "raw": 5275,
+          "tier": 4
         },
         "Earthen Ring": {
           "name": "Neutral",
@@ -34849,7 +34852,7 @@
         },
         "Timbermaw Hold": {
           "name": "Unfriendly",
-          "raw": -2785,
+          "raw": -2730,
           "tier": 2
         },
         "Undercity": {
@@ -34860,20 +34863,20 @@
       },
       "spec": "Protection",
       "stats": {
-        "critters": 203,
+        "critters": 204,
         "deaths": 70,
         "drinks": 2,
-        "flights": 183,
+        "flights": 187,
         "food": 161,
         "health_potions": 98,
         "hearths": 52,
         "honorable_kills": 1,
-        "killing_blows": 3935,
+        "killing_blows": 3946,
         "mana_potions": 3,
-        "mobs": 9374,
-        "quests": 621
+        "mobs": 9385,
+        "quests": 624
       },
-      "xp": 160133
+      "xp": 170692
     },
     "eu:krakmor-ci%C3%B3rdan": {
       "achievements": {
@@ -41809,7 +41812,7 @@
       },
       "ilvl": 6,
       "last_explored": "Moonglade",
-      "last_login": 1797906724000,
+      "last_login": 1797940425000,
       "level": 26,
       "level_at": {
         "15": 1794866470,
@@ -42046,47 +42049,47 @@
         },
         "Booty Bay": {
           "name": "Neutral",
-          "raw": 1635,
+          "raw": 1729,
           "tier": 3
         },
         "Darkspear Trolls": {
           "name": "Friendly",
-          "raw": 4646,
+          "raw": 4731,
           "tier": 4
         },
         "Everlook": {
           "name": "Neutral",
-          "raw": 1635,
+          "raw": 1729,
           "tier": 3
         },
         "Gadgetzan": {
           "name": "Neutral",
-          "raw": 1635,
+          "raw": 1729,
           "tier": 3
         },
         "Orgrimmar": {
           "name": "Friendly",
-          "raw": 6828,
+          "raw": 6913,
           "tier": 4
         },
         "Powderfuse": {
           "name": "Neutral",
-          "raw": 1635,
+          "raw": 1729,
           "tier": 3
         },
         "Ratchet": {
           "name": "Neutral",
-          "raw": 2770,
+          "raw": 2959,
           "tier": 3
         },
         "Thunder Bluff": {
           "name": "Friendly",
-          "raw": 3753,
+          "raw": 3838,
           "tier": 4
         },
         "Undercity": {
           "name": "Honored",
-          "raw": 15605,
+          "raw": 15690,
           "tier": 5
         }
       },
@@ -42095,16 +42098,16 @@
         "critters": 2,
         "deaths": 4,
         "drinks": 6,
-        "flights": 26,
+        "flights": 27,
         "food": 16,
         "health_potions": 41,
         "hearths": 10,
-        "killing_blows": 1570,
+        "killing_blows": 1590,
         "mana_potions": 2,
-        "mobs": 1814,
-        "quests": 214
+        "mobs": 1837,
+        "quests": 216
       },
-      "xp": 87
+      "xp": 1357
     },
     "eu:milly-silverwood": {
       "achievements": {
@@ -66445,11 +66448,13 @@
         },
         "lines": [
           "🎖️ [Expert Enchanter](https://www.wowhead.com/forever/de/achievement=62019)",
-          "🎖️ [Erkundet Tanaris](https://www.wowhead.com/forever/de/achievement=851)"
+          "🎖️ [Erkundet Tanaris](https://www.wowhead.com/forever/de/achievement=851)",
+          "🎖️ [Erkundet Ödland](https://www.wowhead.com/forever/de/achievement=765)",
+          "🎖️ [Experienced Priest](https://www.wowhead.com/forever/de/achievement=62001)"
         ],
         "snap": {
           "class": "Priest",
-          "level": 44
+          "level": 45
         }
       },
       "eu:efrye-frostmage": {
@@ -72185,7 +72190,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1797938051,
+  "saved_at": 1797940591,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
