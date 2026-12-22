@@ -17700,17 +17700,18 @@
       },
       "ilvl": null,
       "last_explored": "Mulgore",
-      "last_login": 1797921286000,
-      "level": 15,
+      "last_login": 1797924256000,
+      "level": 16,
       "level_at": {
         "12": 1797681366,
         "13": 1797686722,
         "14": 1797714778,
-        "15": 1797794834
+        "15": 1797794834,
+        "16": 1797924477
       },
       "professions": {
         "Cooking": 1,
-        "Enchanting": 105,
+        "Enchanting": 121,
         "First Aid": 1,
         "Tailoring": 113
       },
@@ -17859,6 +17860,10 @@
           {
             "id": 2383,
             "name": "Soft-soled Linen Boots"
+          },
+          {
+            "id": 55429,
+            "name": "Pearly Boots"
           },
           {
             "id": 6576,
@@ -18030,7 +18035,7 @@
         },
         "Darkspear Trolls": {
           "name": "Neutral",
-          "raw": 2381,
+          "raw": 2515,
           "tier": 3
         },
         "Durotar Supply and Logistics": {
@@ -18040,31 +18045,32 @@
         },
         "Orgrimmar": {
           "name": "Neutral",
-          "raw": 2718,
+          "raw": 2852,
           "tier": 3
         },
         "Thunder Bluff": {
           "name": "Neutral",
-          "raw": 993,
+          "raw": 1127,
           "tier": 3
         },
         "Undercity": {
-          "name": "Friendly",
-          "raw": 8685,
-          "tier": 4
+          "name": "Honored",
+          "raw": 9320,
+          "tier": 5
         }
       },
       "spec": "Arcane",
       "stats": {
         "deaths": 2,
-        "drinks": 2,
-        "flights": 1,
-        "hearths": 7,
-        "killing_blows": 425,
-        "mobs": 536,
-        "quests": 81
+        "drinks": 3,
+        "flights": 2,
+        "health_potions": 1,
+        "hearths": 8,
+        "killing_blows": 525,
+        "mobs": 636,
+        "quests": 92
       },
-      "xp": 6019
+      "xp": 6261
     },
     "eu:emrakul-aschenhaupt": {
       "achievements": {
@@ -51694,7 +51700,7 @@
       },
       "ilvl": null,
       "last_explored": "Thousand Needles",
-      "last_login": 1797900746000,
+      "last_login": 1797924144000,
       "level": 39,
       "level_at": {
         "28": 1797442789,
@@ -52012,11 +52018,6 @@
           "name": "Friendly",
           "raw": 5101,
           "tier": 4
-        },
-        "The Defilers": {
-          "name": "Neutral",
-          "raw": 0,
-          "tier": 3
         },
         "Thunder Bluff": {
           "name": "Honored",
@@ -66364,6 +66365,20 @@
           "level": 20
         }
       },
+      "eu:elyra-totenblick": {
+        "c": {
+          "name": "Elyra",
+          "region": "eu",
+          "surname": "Totenblick"
+        },
+        "lines": [
+          "🤝 **Wohlwollend** bei Unterstadt"
+        ],
+        "snap": {
+          "class": "Mage",
+          "level": 16
+        }
+      },
       "eu:erna-destruktiv": {
         "c": {
           "name": "Erna",
@@ -68837,7 +68852,7 @@
     "Raincaster Drape": "Regenzauberertuch",
     "Rainstrider Leggings": "Regenschreitergamaschen",
     "Rambling Boots": "Stromer-Stiefel",
-    "Ranged": "Distanz",
+    "Ranged": "Distanzwaffe",
     "Ranged Weapon Specialization": "Distanzwaffen-Spezialisierung",
     "Ranger Cloak of the Beast": "Waldläuferumhang der Bestie",
     "Ranger Wristguards of the Sorcerer": "Waldläuferhandgelenksschutz des Zauberers",
@@ -72031,7 +72046,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1797923731,
+  "saved_at": 1797924478,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
