@@ -3200,8 +3200,8 @@
       },
       "ilvl": 22,
       "last_explored": "Thousand Needles",
-      "last_login": 1797952938000,
-      "level": 33,
+      "last_login": 1797958899000,
+      "level": 34,
       "level_at": {
         "23": 1794866470,
         "24": 1794940852,
@@ -3212,13 +3212,14 @@
         "30": 1795969535,
         "31": 1797008235,
         "32": 1797193134,
-        "33": 1797452207
+        "33": 1797452207,
+        "34": 1797960420
       },
       "professions": {
         "Alchemy": 165,
         "Cooking": 1,
         "Fishing": 18,
-        "Herbalism": 140
+        "Herbalism": 143
       },
       "race": "Orc",
       "raids": {},
@@ -3349,7 +3350,7 @@
         },
         "Darkspear Trolls": {
           "name": "Friendly",
-          "raw": 8516,
+          "raw": 8522,
           "tier": 4
         },
         "Earthen Ring": {
@@ -3369,7 +3370,7 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 10778,
+          "raw": 10803,
           "tier": 5
         },
         "Powderfuse": {
@@ -3384,12 +3385,12 @@
         },
         "Thunder Bluff": {
           "name": "Friendly",
-          "raw": 8600,
+          "raw": 8606,
           "tier": 4
         },
         "Undercity": {
           "name": "Friendly",
-          "raw": 7360,
+          "raw": 7366,
           "tier": 4
         }
       },
@@ -3397,17 +3398,17 @@
       "stats": {
         "critters": 37,
         "deaths": 33,
-        "drinks": 45,
-        "flights": 67,
-        "food": 17,
+        "drinks": 47,
+        "flights": 68,
+        "food": 19,
         "health_potions": 12,
         "hearths": 31,
-        "killing_blows": 1793,
+        "killing_blows": 1822,
         "mana_potions": 35,
-        "mobs": 3284,
-        "quests": 219
+        "mobs": 3313,
+        "quests": 223
       },
-      "xp": 52302
+      "xp": 9386
     },
     "eu:at-ze": {
       "achievements": {
@@ -21998,6 +21999,7 @@
         "62012": "Journeyman Alchemist",
         "62013": "Expert Alchemist",
         "62014": "Artisan Alchemist",
+        "62356": "Explore Mount Hyjal",
         "728": "Explore Durotar",
         "846": "Explore Thousand Needles",
         "853": "Explore Felwood",
@@ -22138,6 +22140,10 @@
           "name": "Ogre Horn Ring",
           "quality": "RARE"
         },
+        "281587": {
+          "name": "Greatflank Flayer",
+          "quality": "RARE"
+        },
         "287002": {
           "name": "Risen Sentry's Links",
           "quality": "RARE"
@@ -22160,8 +22166,8 @@
         }
       },
       "ilvl": null,
-      "last_explored": "Felwood",
-      "last_login": 1797888454000,
+      "last_explored": "Mount Hyjal",
+      "last_login": 1797959301000,
       "level": 57,
       "level_at": {
         "50": 1797161288,
@@ -22289,6 +22295,10 @@
             "name": "Silk Bandage"
           },
           {
+            "id": 54196,
+            "name": "Major Healing Potion"
+          },
+          {
             "id": 54192,
             "name": "Lesser Healing Potion"
           },
@@ -22365,12 +22375,12 @@
       "reputations": {
         "Argent Dawn": {
           "name": "Neutral",
-          "raw": 400,
+          "raw": 500,
           "tier": 3
         },
         "Barkskin Burrow": {
           "name": "Unfriendly",
-          "raw": -2540,
+          "raw": -740,
           "tier": 2
         },
         "Bloodsail Buccaneers": {
@@ -22453,16 +22463,16 @@
       "stats": {
         "critters": 104,
         "deaths": 52,
-        "flights": 146,
+        "flights": 148,
         "food": 53,
-        "health_potions": 47,
+        "health_potions": 48,
         "hearths": 62,
         "honorable_kills": 1,
-        "killing_blows": 5446,
-        "mobs": 9216,
-        "quests": 713
+        "killing_blows": 5556,
+        "mobs": 9334,
+        "quests": 745
       },
-      "xp": 2508
+      "xp": 171239
     },
     "eu:freya-graufuss": {
       "achievements": {
@@ -61893,7 +61903,7 @@
         },
         "1093": {
           "boss": "Scarlet Commander Mograine",
-          "count": 6,
+          "count": 7,
           "instance": "Scarlet Monastery"
         },
         "6137": {
@@ -61918,7 +61928,7 @@
         },
         "6786": {
           "boss": "High Inquisitor Whitemane",
-          "count": 6,
+          "count": 7,
           "instance": "Scarlet Monastery"
         }
       },
@@ -61985,7 +61995,7 @@
       },
       "ilvl": 27,
       "last_explored": "Thousand Needles",
-      "last_login": 1797934880000,
+      "last_login": 1797959078000,
       "level": 39,
       "level_at": {
         "21": 1794866470,
@@ -62159,19 +62169,19 @@
       },
       "spec": "Frost",
       "stats": {
-        "critters": 91,
+        "critters": 92,
         "deaths": 25,
-        "drinks": 2063,
+        "drinks": 2077,
         "flights": 42,
-        "food": 743,
+        "food": 746,
         "health_potions": 23,
         "hearths": 48,
-        "killing_blows": 2924,
+        "killing_blows": 2940,
         "mana_potions": 26,
-        "mobs": 5125,
+        "mobs": 5191,
         "quests": 290
       },
-      "xp": 52688
+      "xp": 63435
     },
     "us:aeri-moonglow": {
       "achievements": {
@@ -66631,6 +66641,20 @@
           "level": 55
         }
       },
+      "eu:fred-haudrauf": {
+        "c": {
+          "name": "Fred",
+          "region": "eu",
+          "surname": "Haudrauf"
+        },
+        "lines": [
+          "🎖️ [Erkundet Mount Hyjal](https://www.wowhead.com/forever/de/achievement=62356)"
+        ],
+        "snap": {
+          "class": "Warrior",
+          "level": 57
+        }
+      },
       "eu:korgrim-h%C3%B6llenzorn": {
         "c": {
           "name": "Korgrim",
@@ -70422,8 +70446,8 @@
     }
   },
   "group_board": {
-    "last": "2026-12-21",
-    "message_id": "1584620184927215808"
+    "last": "2026-12-22",
+    "message_id": "1584985631300522105"
   },
   "officer_board": {
     "message_ids": [
@@ -72333,7 +72357,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1797958587,
+  "saved_at": 1797960422,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
