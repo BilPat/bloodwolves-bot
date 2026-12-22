@@ -40617,8 +40617,8 @@
       },
       "ilvl": null,
       "last_explored": "Deadwind Pass",
-      "last_login": 1797905919000,
-      "level": 25,
+      "last_login": 1797974895000,
+      "level": 27,
       "level_at": {
         "11": 1797358979,
         "12": 1797452207,
@@ -40631,14 +40631,15 @@
         "22": 1797764183,
         "23": 1797771375,
         "24": 1797785889,
-        "25": 1797893738
+        "25": 1797893738,
+        "27": 1797976497
       },
       "professions": {
         "Alchemy": 75,
-        "Cooking": 39,
+        "Cooking": 75,
         "First Aid": 129,
         "Fishing": 20,
-        "Herbalism": 71
+        "Herbalism": 73
       },
       "race": "Undead",
       "raids": {},
@@ -40707,6 +40708,10 @@
             "name": "Spiced Wolf Meat"
           },
           {
+            "id": 3964,
+            "name": "Boiled Clams"
+          },
+          {
             "id": 8616,
             "name": "Crispy Bat Wing"
           },
@@ -40717,6 +40722,14 @@
           {
             "id": 11976,
             "name": "Egg Nog"
+          },
+          {
+            "id": 1543,
+            "name": "Crab Cake"
+          },
+          {
+            "id": 1538,
+            "name": "Coyote Steak"
           },
           {
             "id": 1537,
@@ -40797,12 +40810,17 @@
       "reputations": {
         "Argent Dawn": {
           "name": "Neutral",
-          "raw": 800,
+          "raw": 1000,
+          "tier": 3
+        },
+        "Booty Bay": {
+          "name": "Neutral",
+          "raw": 550,
           "tier": 3
         },
         "Darkspear Trolls": {
           "name": "Friendly",
-          "raw": 3753,
+          "raw": 4360,
           "tier": 4
         },
         "Earthen Ring": {
@@ -40810,37 +40828,57 @@
           "raw": 550,
           "tier": 3
         },
+        "Everlook": {
+          "name": "Neutral",
+          "raw": 550,
+          "tier": 3
+        },
+        "Gadgetzan": {
+          "name": "Neutral",
+          "raw": 550,
+          "tier": 3
+        },
         "Orgrimmar": {
           "name": "Friendly",
-          "raw": 3322,
+          "raw": 3872,
           "tier": 4
+        },
+        "Powderfuse": {
+          "name": "Neutral",
+          "raw": 550,
+          "tier": 3
+        },
+        "Ratchet": {
+          "name": "Neutral",
+          "raw": 600,
+          "tier": 3
         },
         "Thunder Bluff": {
           "name": "Neutral",
-          "raw": 1860,
+          "raw": 2966,
           "tier": 3
         },
         "Undercity": {
           "name": "Honored",
-          "raw": 12787,
+          "raw": 13393,
           "tier": 5
         }
       },
       "spec": "Frost",
       "stats": {
         "critters": 11,
-        "deaths": 10,
-        "drinks": 288,
-        "flights": 21,
-        "food": 140,
-        "health_potions": 7,
-        "hearths": 9,
-        "killing_blows": 1292,
-        "mana_potions": 6,
-        "mobs": 1918,
-        "quests": 146
+        "deaths": 11,
+        "drinks": 398,
+        "flights": 32,
+        "food": 230,
+        "health_potions": 14,
+        "hearths": 14,
+        "killing_blows": 1547,
+        "mana_potions": 8,
+        "mobs": 2185,
+        "quests": 163
       },
-      "xp": 22010
+      "xp": 32605
     },
     "eu:mamulo-sham%C3%A4sich": {
       "achievements": {
@@ -43339,7 +43377,7 @@
         },
         "1096": {
           "boss": "General Drakkisath",
-          "count": 1,
+          "count": 3,
           "instance": "Upper Blackrock Spire"
         },
         "15028": {
@@ -43492,7 +43530,7 @@
       },
       "ilvl": null,
       "last_explored": "Mount Hyjal",
-      "last_login": 1797955629000,
+      "last_login": 1797975357000,
       "level": 60,
       "level_at": {
         "50": 1796768074,
@@ -44095,17 +44133,17 @@
       },
       "spec": "Arms",
       "stats": {
-        "critters": 187,
+        "critters": 198,
         "deaths": 80,
         "drinks": 1,
-        "flights": 286,
+        "flights": 288,
         "food": 607,
         "health_potions": 54,
-        "hearths": 66,
+        "hearths": 67,
         "honorable_kills": 1,
-        "killing_blows": 7400,
-        "mobs": 13903,
-        "quests": 768
+        "killing_blows": 7496,
+        "mobs": 14337,
+        "quests": 769
       },
       "xp": 0
     },
@@ -45661,11 +45699,11 @@
       },
       "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6939/173/2805933-avatar.jpg",
       "best_item": {
-        "id": 226883,
+        "id": 272397,
         "ilvl": null,
-        "name": "Beastmaster's Gauntlets",
+        "name": "Ranger's Belt",
         "quality": "EPIC",
-        "slot": "Hands"
+        "slot": "Waist"
       },
       "boss_kills": {
         "1092": {
@@ -45690,7 +45728,7 @@
         },
         "1096": {
           "boss": "General Drakkisath",
-          "count": 9,
+          "count": 12,
           "instance": "Upper Blackrock Spire"
         },
         "1098": {
@@ -45767,6 +45805,10 @@
           "name": "Riphook",
           "quality": "RARE"
         },
+        "12927": {
+          "name": "Truestrike Shoulders",
+          "quality": "RARE"
+        },
         "12963": {
           "name": "Blademaster Leggings",
           "quality": "RARE"
@@ -45827,6 +45869,10 @@
           "name": "Beastmaster's Belt",
           "quality": "RARE"
         },
+        "272397": {
+          "name": "Ranger's Belt",
+          "quality": "EPIC"
+        },
         "272414": {
           "name": "Howler's Furs",
           "quality": "RARE"
@@ -45846,16 +45892,16 @@
       },
       "ilvl": null,
       "last_explored": "Silithus",
-      "last_login": 1797892509000,
+      "last_login": 1797975173000,
       "level": 60,
       "level_at": {
         "60": 1796768074
       },
       "professions": {
-        "Cooking": 6,
+        "Cooking": 9,
         "First Aid": 300,
-        "Fishing": 4,
-        "Leatherworking": 293,
+        "Fishing": 30,
+        "Leatherworking": 295,
         "Skinning": 300
       },
       "race": "Troll",
@@ -46590,18 +46636,18 @@
       },
       "spec": "Beast Mastery",
       "stats": {
-        "critters": 358,
+        "critters": 373,
         "deaths": 89,
-        "drinks": 635,
-        "flights": 260,
+        "drinks": 654,
+        "flights": 264,
         "food": 43,
         "health_potions": 70,
-        "hearths": 64,
+        "hearths": 65,
         "honorable_kills": 1,
-        "killing_blows": 10126,
+        "killing_blows": 10205,
         "mana_potions": 15,
-        "mobs": 21272,
-        "quests": 815
+        "mobs": 21875,
+        "quests": 812
       },
       "xp": 0
     },
@@ -57516,8 +57562,8 @@
       },
       "ilvl": null,
       "last_explored": "Mount Hyjal",
-      "last_login": 1797958371000,
-      "level": 58,
+      "last_login": 1797975404000,
+      "level": 59,
       "level_at": {
         "50": 1796663720,
         "51": 1796727297,
@@ -57527,7 +57573,8 @@
         "55": 1797341626,
         "56": 1797460878,
         "57": 1797549165,
-        "58": 1797630975
+        "58": 1797630975,
+        "59": 1797976497
       },
       "professions": {
         "Cooking": 300,
@@ -58145,9 +58192,9 @@
           "tier": 3
         },
         "Barkskin Burrow": {
-          "name": "Unfriendly",
-          "raw": -300,
-          "tier": 2
+          "name": "Neutral",
+          "raw": 1780,
+          "tier": 3
         },
         "Bloodsail Buccaneers": {
           "name": "Hated",
@@ -58259,18 +58306,18 @@
       "stats": {
         "critters": 39,
         "deaths": 247,
-        "drinks": 483,
-        "flights": 385,
-        "food": 409,
-        "health_potions": 73,
+        "drinks": 491,
+        "flights": 390,
+        "food": 411,
+        "health_potions": 75,
         "hearths": 49,
         "honorable_kills": 2136,
-        "killing_blows": 9704,
+        "killing_blows": 9842,
         "mana_potions": 19,
-        "mobs": 12250,
-        "quests": 741
+        "mobs": 12373,
+        "quests": 749
       },
-      "xp": 183348
+      "xp": 44067
     },
     "eu:viego-heigari": {
       "achievements": {
@@ -66637,6 +66684,34 @@
   },
   "daily_digest": {
     "items": {
+      "eu:magy-spell": {
+        "c": {
+          "name": "Magy",
+          "region": "eu",
+          "surname": "Spell"
+        },
+        "lines": [
+          "🛠️ **Kochkunst** auf 75"
+        ],
+        "snap": {
+          "class": "Mage",
+          "level": 27
+        }
+      },
+      "eu:ny-vo": {
+        "c": {
+          "name": "Ny",
+          "region": "eu",
+          "surname": "Vo"
+        },
+        "lines": [
+          "🟣 Neu angelegt: **[Gürtel des Waldläufers](https://www.wowhead.com/forever/de/item=272397)** (Waist)"
+        ],
+        "snap": {
+          "class": "Hunter",
+          "level": 60
+        }
+      },
       "us:pwanage-ownage": {
         "c": {
           "name": "pwanage",
@@ -68979,6 +69054,7 @@
     "Ranged Weapon Specialization": "Distanzwaffen-Spezialisierung",
     "Ranger Cloak of the Beast": "Waldläuferumhang der Bestie",
     "Ranger Wristguards of the Sorcerer": "Waldläuferhandgelenksschutz des Zauberers",
+    "Ranger's Belt": "Gürtel des Waldläufers",
     "Rapid Killing": "Schneller Tod",
     "Rapid Recuperation": "Rasche Erholung",
     "Raptor Hide Cloak": "Raptorbalgumhang",
@@ -69770,6 +69846,7 @@
     "Trueshot Aura": "Aura des Volltreffers",
     "Truesilver Breastplate": "Echtsilberbrustplatte",
     "Truesilver Gauntlets": "Echtsilberstulpen",
+    "Truestrike Shoulders": "Schultern der Treffsicherheit",
     "Truthseeker's Bow": "Bogen des Wahrheitssuchers",
     "Tundra Boots": "Tundra-Stiefel",
     "Tundra Necklace of Intellect": "Tundrahalskette der Intelligenz",
@@ -72170,7 +72247,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1797974775,
+  "saved_at": 1797976498,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
