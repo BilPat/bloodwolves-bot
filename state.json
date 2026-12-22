@@ -41690,6 +41690,7 @@
       "achievements": {
         "61502": "Novice Druid",
         "61989": "Novice Hunter",
+        "61997": "Novice Paladin",
         "62000": "Novice Priest",
         "62006": "Novice Shaman",
         "62012": "Journeyman Alchemist",
@@ -41718,8 +41719,8 @@
       },
       "ilvl": 6,
       "last_explored": "Moonglade",
-      "last_login": 1797853842000,
-      "level": 23,
+      "last_login": 1797906380000,
+      "level": 26,
       "level_at": {
         "15": 1794866470,
         "17": 1795380922,
@@ -41727,14 +41728,15 @@
         "20": 1797355077,
         "21": 1797370231,
         "22": 1797383806,
-        "23": 1797854147
+        "23": 1797854147,
+        "26": 1797906745
       },
       "professions": {
         "Cooking": 90,
-        "Engineering": 75,
+        "Engineering": 110,
         "First Aid": 123,
         "Fishing": 102,
-        "Mining": 79
+        "Mining": 102
       },
       "race": "Undead",
       "raids": {},
@@ -41807,8 +41809,32 @@
             "name": "Rough Dynamite"
           },
           {
+            "id": 2426,
+            "name": "Crafted Heavy Shot"
+          },
+          {
+            "id": 2421,
+            "name": "Crude Scope"
+          },
+          {
             "id": 2419,
             "name": "Copper Tube"
+          },
+          {
+            "id": 2431,
+            "name": "Deadly Blunderbuss"
+          },
+          {
+            "id": 2427,
+            "name": "Coarse Dynamite"
+          },
+          {
+            "id": 2428,
+            "name": "Target Dummy"
+          },
+          {
+            "id": 2423,
+            "name": "Copper Modulator"
           },
           {
             "id": 2420,
@@ -41817,6 +41843,10 @@
           {
             "id": 2418,
             "name": "Rough Copper Bomb"
+          },
+          {
+            "id": 2425,
+            "name": "Coarse Blasting Powder"
           },
           {
             "id": 2413,
@@ -41893,12 +41923,24 @@
         ],
         "Mining": [
           {
+            "id": 1599,
+            "name": "Smelt Silver"
+          },
+          {
             "id": 3324,
             "name": "Smelt Copper"
           },
           {
             "id": 1570,
             "name": "Mining"
+          },
+          {
+            "id": 1600,
+            "name": "Smelt Bronze"
+          },
+          {
+            "id": 1848,
+            "name": "Smelt Tin"
           },
           {
             "id": 52643,
@@ -41919,7 +41961,7 @@
         },
         "Darkspear Trolls": {
           "name": "Friendly",
-          "raw": 4133,
+          "raw": 4646,
           "tier": 4
         },
         "Everlook": {
@@ -41934,7 +41976,7 @@
         },
         "Orgrimmar": {
           "name": "Friendly",
-          "raw": 5960,
+          "raw": 6828,
           "tier": 4
         },
         "Powderfuse": {
@@ -41948,29 +41990,31 @@
           "tier": 3
         },
         "Thunder Bluff": {
-          "name": "Neutral",
-          "raw": 2810,
-          "tier": 3
+          "name": "Friendly",
+          "raw": 3753,
+          "tier": 4
         },
         "Undercity": {
           "name": "Honored",
-          "raw": 14342,
+          "raw": 15605,
           "tier": 5
         }
       },
       "spec": "Protection",
       "stats": {
-        "deaths": 3,
+        "critters": 2,
+        "deaths": 4,
         "drinks": 6,
-        "flights": 19,
-        "food": 14,
-        "health_potions": 33,
-        "hearths": 8,
-        "killing_blows": 1282,
-        "mobs": 1497,
-        "quests": 188
+        "flights": 26,
+        "food": 16,
+        "health_potions": 41,
+        "hearths": 10,
+        "killing_blows": 1570,
+        "mana_potions": 2,
+        "mobs": 1814,
+        "quests": 214
       },
-      "xp": 12279
+      "xp": 87
     },
     "eu:milly-silverwood": {
       "achievements": {
@@ -66332,6 +66376,21 @@
           "level": 25
         }
       },
+      "eu:mia-graufuss": {
+        "c": {
+          "name": "Mia",
+          "rank_name": "Gildenmitglied",
+          "region": "eu",
+          "surname": "Graufuss"
+        },
+        "lines": [
+          "🎖️ [Novice Paladin](https://www.wowhead.com/forever/de/achievement=61997)"
+        ],
+        "snap": {
+          "class": "Paladin",
+          "level": 26
+        }
+      },
       "eu:mosho-mosho": {
         "c": {
           "name": "Mosho",
@@ -68684,7 +68743,7 @@
     "Raincaster Drape": "Regenzauberertuch",
     "Rainstrider Leggings": "Regenschreitergamaschen",
     "Rambling Boots": "Stromer-Stiefel",
-    "Ranged": "Distanz",
+    "Ranged": "Distanzwaffe",
     "Ranged Weapon Specialization": "Distanzwaffen-Spezialisierung",
     "Ranger Cloak of the Beast": "Waldläuferumhang der Bestie",
     "Ranger Wristguards of the Sorcerer": "Waldläuferhandgelenksschutz des Zauberers",
@@ -71876,7 +71935,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1797906015,
+  "saved_at": 1797906746,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
