@@ -6850,7 +6850,8 @@
         "774": "Explore Searing Gorge",
         "780": "Explore Redridge Mountains",
         "846": "Explore Thousand Needles",
-        "854": "Explore Un'Goro Crater"
+        "854": "Explore Un'Goro Crater",
+        "855": "Explore Moonglade"
       },
       "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6947/165/133032357-avatar.jpg",
       "best_item": {
@@ -7074,9 +7075,9 @@
         }
       },
       "ilvl": null,
-      "last_explored": "Un'Goro Crater",
-      "last_login": 1797925146000,
-      "level": 55,
+      "last_explored": "Moonglade",
+      "last_login": 1797955396000,
+      "level": 56,
       "level_at": {
         "21": 1795806742,
         "24": 1795818303,
@@ -7110,7 +7111,8 @@
         "52": 1797605783,
         "53": 1797783749,
         "54": 1797880345,
-        "55": 1797895654
+        "55": 1797895654,
+        "56": 1797956174
       },
       "professions": {
         "Cooking": 289,
@@ -7556,12 +7558,12 @@
         },
         "Booty Bay": {
           "name": "Friendly",
-          "raw": 6273,
+          "raw": 6485,
           "tier": 4
         },
         "Cenarion Circle": {
           "name": "Neutral",
-          "raw": 150,
+          "raw": 300,
           "tier": 3
         },
         "Darkmoon Faire": {
@@ -7576,7 +7578,7 @@
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 13251,
+          "raw": 13278,
           "tier": 5
         },
         "Earthen Ring": {
@@ -7586,32 +7588,32 @@
         },
         "Everlook": {
           "name": "Friendly",
-          "raw": 5543,
+          "raw": 5918,
           "tier": 4
         },
         "Frostwolf Clan": {
-          "name": "Neutral",
-          "raw": 2729,
-          "tier": 3
+          "name": "Friendly",
+          "raw": 4570,
+          "tier": 4
         },
         "Gadgetzan": {
           "name": "Friendly",
-          "raw": 6883,
+          "raw": 7095,
           "tier": 4
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 18351,
+          "raw": 18461,
           "tier": 5
         },
         "Powderfuse": {
           "name": "Friendly",
-          "raw": 6383,
+          "raw": 6595,
           "tier": 4
         },
         "Ratchet": {
           "name": "Friendly",
-          "raw": 6701,
+          "raw": 6913,
           "tier": 4
         },
         "The Defilers": {
@@ -7626,17 +7628,17 @@
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 10881,
+          "raw": 10908,
           "tier": 5
         },
         "Timbermaw Hold": {
-          "name": "Hostile",
-          "raw": -3225,
-          "tier": 1
+          "name": "Unfriendly",
+          "raw": -2500,
+          "tier": 2
         },
         "Undercity": {
           "name": "Friendly",
-          "raw": 8181,
+          "raw": 8208,
           "tier": 4
         },
         "Warsong Outriders": {
@@ -7649,18 +7651,18 @@
       "stats": {
         "critters": 145,
         "deaths": 89,
-        "drinks": 822,
-        "flights": 116,
-        "food": 466,
+        "drinks": 835,
+        "flights": 120,
+        "food": 471,
         "health_potions": 39,
-        "hearths": 46,
-        "honorable_kills": 722,
-        "killing_blows": 6576,
-        "mana_potions": 35,
-        "mobs": 11199,
-        "quests": 564
+        "hearths": 47,
+        "honorable_kills": 815,
+        "killing_blows": 6680,
+        "mana_potions": 36,
+        "mobs": 11510,
+        "quests": 577
       },
-      "xp": 88126
+      "xp": 12531
     },
     "eu:blck-jck": {
       "achievements": {
@@ -43388,7 +43390,7 @@
       },
       "ilvl": null,
       "last_explored": "Mount Hyjal",
-      "last_login": 1797943859000,
+      "last_login": 1797955629000,
       "level": 60,
       "level_at": {
         "50": 1796768074,
@@ -43994,13 +43996,13 @@
         "critters": 187,
         "deaths": 80,
         "drinks": 1,
-        "flights": 283,
+        "flights": 286,
         "food": 607,
         "health_potions": 54,
-        "hearths": 65,
+        "hearths": 66,
         "honorable_kills": 1,
-        "killing_blows": 7347,
-        "mobs": 13849,
+        "killing_blows": 7400,
+        "mobs": 13903,
         "quests": 768
       },
       "xp": 0
@@ -51714,6 +51716,11 @@
           "count": 1,
           "instance": "Shadowfang Keep"
         },
+        "1093": {
+          "boss": "Scarlet Commander Mograine",
+          "count": 1,
+          "instance": "Scarlet Monastery"
+        },
         "15027": {
           "boss": "Bazzalan",
           "count": 2,
@@ -51753,6 +51760,11 @@
           "boss": "Lyn the Ignored",
           "count": 1,
           "instance": "City of Dalaran"
+        },
+        "6786": {
+          "boss": "High Inquisitor Whitemane",
+          "count": 1,
+          "instance": "Scarlet Monastery"
         }
       },
       "class": "Druid",
@@ -51834,7 +51846,7 @@
       },
       "ilvl": null,
       "last_explored": "Thousand Needles",
-      "last_login": 1797951364000,
+      "last_login": 1797955524000,
       "level": 40,
       "level_at": {
         "28": 1797442789,
@@ -52116,7 +52128,7 @@
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 14557,
+          "raw": 14607,
           "tier": 5
         },
         "Durotar Supply and Logistics": {
@@ -52141,7 +52153,7 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 18046,
+          "raw": 18096,
           "tier": 5
         },
         "Powderfuse": {
@@ -52156,12 +52168,12 @@
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 19531,
+          "raw": 19581,
           "tier": 5
         },
         "Undercity": {
           "name": "Friendly",
-          "raw": 8668,
+          "raw": 8868,
           "tier": 4
         }
       },
@@ -52170,16 +52182,16 @@
         "critters": 81,
         "deaths": 13,
         "drinks": 27,
-        "flights": 89,
+        "flights": 90,
         "food": 28,
         "health_potions": 18,
         "hearths": 46,
-        "killing_blows": 3362,
+        "killing_blows": 3380,
         "mana_potions": 2,
-        "mobs": 5540,
-        "quests": 462
+        "mobs": 5613,
+        "quests": 463
       },
-      "xp": 64296
+      "xp": 85499
     },
     "eu:satarion-zed": {
       "achievements": {
@@ -66505,6 +66517,20 @@
           "level": 60
         }
       },
+      "eu:beast-eye": {
+        "c": {
+          "name": "Beast",
+          "region": "eu",
+          "surname": "Eye"
+        },
+        "lines": [
+          "🎖️ [Erkundet Mondlichtung](https://www.wowhead.com/forever/de/achievement=855)"
+        ],
+        "snap": {
+          "class": "Hunter",
+          "level": 56
+        }
+      },
       "eu:efrye-frostheal": {
         "c": {
           "name": "Efrye",
@@ -66703,6 +66729,20 @@
         "snap": {
           "class": "Shaman",
           "level": 25
+        }
+      },
+      "eu:sainex-stampfhuf": {
+        "c": {
+          "name": "Sainex",
+          "region": "eu",
+          "surname": "Stampfhuf"
+        },
+        "lines": [
+          "🗝️ **[Scarlet Monastery: Cathedral](https://www.wowhead.com/forever/de/search?q=Scarlet%20Monastery%3A%20Cathedral)** zum ersten Mal abgeschlossen"
+        ],
+        "snap": {
+          "class": "Druid",
+          "level": 40
         }
       },
       "eu:shuich%C3%AE-akai": {
@@ -69946,6 +69986,7 @@
     "Verek's Leash": "Vereks Leine",
     "Verek's Loyal Wraps": "Vereks treue Wickel",
     "Vest of Elements": "Weste der Elemente",
+    "Vest of the Den Watcher": "Weste des Höhlenbehüters",
     "Vestments of the Devout": "Gewänder des Gläubigen",
     "Veteran Adventurer's Belt": "Gürtel des erfahrenen Abenteurers",
     "Veteran Adventurer's Boots": "Stiefel des erfahrenen Abenteurers",
@@ -72281,7 +72322,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1797954981,
+  "saved_at": 1797956176,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
