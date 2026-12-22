@@ -377,6 +377,7 @@
         "760": "Explore Alterac Mountains",
         "768": "Explore Tirisfal Glades",
         "769": "Explore Silverpine Forest",
+        "770": "Explore Western Plaguelands",
         "846": "Explore Thousand Needles",
         "854": "Explore Un'Goro Crater"
       },
@@ -408,6 +409,16 @@
           "boss": "Mutanus the Devourer",
           "count": 2,
           "instance": "Wailing Caverns"
+        },
+        "15030": {
+          "boss": "Darkmaster Gandling",
+          "count": 1,
+          "instance": "Scholomance"
+        },
+        "15031": {
+          "boss": "Baron Rivendare",
+          "count": 1,
+          "instance": "Stratholme"
         },
         "6137": {
           "boss": "Aku'mai",
@@ -521,9 +532,25 @@
           "name": "Enormous Ogre Belt",
           "quality": "RARE"
         },
+        "13397": {
+          "name": "Stoneskin Gargoyle Cape",
+          "quality": "RARE"
+        },
         "14549": {
           "name": "Boots of Avoidance",
           "quality": "EPIC"
+        },
+        "14622": {
+          "name": "Deathbone Gauntlets",
+          "quality": "RARE"
+        },
+        "16723": {
+          "name": "Lightforge Belt",
+          "quality": "RARE"
+        },
+        "16731": {
+          "name": "Helm of Valor",
+          "quality": "RARE"
         },
         "16886": {
           "name": "Outlaw Sabre",
@@ -699,8 +726,8 @@
         }
       },
       "ilvl": 29,
-      "last_explored": "Mount Hyjal",
-      "last_login": 1797953893000,
+      "last_explored": "Western Plaguelands",
+      "last_login": 1797980357000,
       "level": 60,
       "level_at": {
         "26": 1794866470,
@@ -1158,7 +1185,7 @@
       "reputations": {
         "Argent Dawn": {
           "name": "Friendly",
-          "raw": 4053,
+          "raw": 7969,
           "tier": 4
         },
         "Barkskin Burrow": {
@@ -1188,7 +1215,7 @@
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 12572,
+          "raw": 12672,
           "tier": 5
         },
         "Durotar Supply and Logistics": {
@@ -1218,7 +1245,7 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 14088,
+          "raw": 14338,
           "tier": 5
         },
         "Powderfuse": {
@@ -1238,7 +1265,7 @@
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 11115,
+          "raw": 11215,
           "tier": 5
         },
         "Timbermaw Hold": {
@@ -1248,24 +1275,24 @@
         },
         "Undercity": {
           "name": "Revered",
-          "raw": 25663,
+          "raw": 25913,
           "tier": 6
         }
       },
       "spec": "Protection",
       "stats": {
-        "critters": 221,
-        "deaths": 75,
-        "drinks": 277,
-        "flights": 189,
-        "food": 26,
+        "critters": 247,
+        "deaths": 81,
+        "drinks": 310,
+        "flights": 192,
+        "food": 30,
         "health_potions": 33,
-        "hearths": 65,
+        "hearths": 67,
         "honorable_kills": 21,
-        "killing_blows": 6768,
-        "mana_potions": 18,
-        "mobs": 14603,
-        "quests": 810
+        "killing_blows": 6906,
+        "mana_potions": 21,
+        "mobs": 15516,
+        "quests": 817
       },
       "xp": 0
     },
@@ -42786,7 +42813,7 @@
         },
         "1093": {
           "boss": "Scarlet Commander Mograine",
-          "count": 1,
+          "count": 2,
           "instance": "Scarlet Monastery"
         },
         "15028": {
@@ -42806,7 +42833,7 @@
         },
         "6786": {
           "boss": "High Inquisitor Whitemane",
-          "count": 1,
+          "count": 2,
           "instance": "Scarlet Monastery"
         }
       },
@@ -42816,6 +42843,10 @@
       "gear": {
         "10329": {
           "name": "Scarlet Belt",
+          "quality": "RARE"
+        },
+        "10711": {
+          "name": "Dragon's Blood Necklace",
           "quality": "RARE"
         },
         "14145": {
@@ -42828,6 +42859,10 @@
         },
         "16978": {
           "name": "Warsong Gauntlets",
+          "quality": "RARE"
+        },
+        "19509": {
+          "name": "Dusty Mail Boots",
           "quality": "RARE"
         },
         "271205": {
@@ -42874,6 +42909,10 @@
           "name": "Brutal Hauberk",
           "quality": "RARE"
         },
+        "7718": {
+          "name": "Herod's Shoulder",
+          "quality": "RARE"
+        },
         "7747": {
           "name": "Vile Protector",
           "quality": "RARE"
@@ -42881,8 +42920,8 @@
       },
       "ilvl": 17,
       "last_explored": null,
-      "last_login": 1797804733000,
-      "level": 38,
+      "last_login": 1797980264000,
+      "level": 39,
       "level_at": {
         "20": 1794866470,
         "21": 1794938124,
@@ -42900,14 +42939,15 @@
         "35": 1797099653,
         "36": 1797118878,
         "37": 1797608488,
-        "38": 1797630094
+        "38": 1797630094,
+        "39": 1797981226
       },
       "professions": {
-        "Blacksmithing": 90,
+        "Blacksmithing": 120,
         "Cooking": 225,
         "First Aid": 230,
         "Fishing": 25,
-        "Mining": 161
+        "Mining": 165
       },
       "race": "Tauren",
       "raids": {},
@@ -42950,6 +42990,10 @@
             "name": "Glowing Copper Boots"
           },
           {
+            "id": 1865,
+            "name": "Silvered Bronze Gauntlets"
+          },
+          {
             "id": 54693,
             "name": "Strange Copper Boots"
           },
@@ -42962,6 +43006,10 @@
             "name": "Runed Copper Bracers"
           },
           {
+            "id": 1864,
+            "name": "Silvered Bronze Boots"
+          },
+          {
             "id": 1652,
             "name": "Copper Shortsword"
           },
@@ -42970,8 +43018,16 @@
             "name": "Thick War Axe"
           },
           {
+            "id": 1642,
+            "name": "Patterned Bronze Bracers"
+          },
+          {
             "id": 1640,
             "name": "Rough Bronze Cuirass"
+          },
+          {
+            "id": 5341,
+            "name": "Bronze Battle Axe"
           },
           {
             "id": 1651,
@@ -42990,6 +43046,10 @@
             "name": "Runed Copper Belt"
           },
           {
+            "id": 5340,
+            "name": "Bronze Greatsword"
+          },
+          {
             "id": 6636,
             "name": "Rough Copper Vest"
           },
@@ -42998,12 +43058,32 @@
             "name": "Copper Bracers"
           },
           {
+            "id": 1853,
+            "name": "Heavy Bronze Mace"
+          },
+          {
             "id": 3972,
             "name": "Pearl-handled Dagger"
           },
           {
             "id": 1650,
             "name": "Bronze Axe"
+          },
+          {
+            "id": 5339,
+            "name": "Bronze Warhammer"
+          },
+          {
+            "id": 1799,
+            "name": "Heavy Weightstone"
+          },
+          {
+            "id": 1645,
+            "name": "Shining Silver Breastplate"
+          },
+          {
+            "id": 1644,
+            "name": "Heavy Sharpening Stone"
           },
           {
             "id": 1800,
@@ -43038,6 +43118,10 @@
             "name": "Rough Sharpening Stone"
           },
           {
+            "id": 1868,
+            "name": "Heavy Grinding Stone"
+          },
+          {
             "id": 1849,
             "name": "Heavy Copper Broadsword"
           },
@@ -43056,6 +43140,10 @@
           {
             "id": 1859,
             "name": "Runed Copper Pants"
+          },
+          {
+            "id": 1653,
+            "name": "Bronze Shortsword"
           },
           {
             "id": 4910,
@@ -43234,6 +43322,10 @@
             "name": "Smelt Copper"
           },
           {
+            "id": 1846,
+            "name": "Smelt Gold"
+          },
+          {
             "id": 1847,
             "name": "Smelt Iron"
           },
@@ -43278,7 +43370,7 @@
         },
         "Darkspear Trolls": {
           "name": "Friendly",
-          "raw": 6658,
+          "raw": 6838,
           "tier": 4
         },
         "Durotar Supply and Logistics": {
@@ -43303,7 +43395,7 @@
         },
         "Orgrimmar": {
           "name": "Friendly",
-          "raw": 8448,
+          "raw": 8628,
           "tier": 4
         },
         "Powderfuse": {
@@ -43318,28 +43410,28 @@
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 12935,
+          "raw": 13040,
           "tier": 5
         },
         "Undercity": {
           "name": "Friendly",
-          "raw": 6402,
+          "raw": 6972,
           "tier": 4
         }
       },
       "spec": "Protection",
       "stats": {
-        "critters": 79,
+        "critters": 81,
         "deaths": 60,
-        "flights": 100,
+        "flights": 102,
         "food": 76,
-        "health_potions": 68,
+        "health_potions": 69,
         "hearths": 40,
-        "killing_blows": 2486,
-        "mobs": 4214,
-        "quests": 324
+        "killing_blows": 2581,
+        "mobs": 4509,
+        "quests": 331
       },
-      "xp": 77376
+      "xp": 62349
     },
     "eu:mosho-mosho": {
       "achievements": {
@@ -46033,6 +46125,11 @@
           "count": 1,
           "instance": "Razorfen Kraul"
         },
+        "6140": {
+          "boss": "Mekgineer Thermaplugg",
+          "count": 1,
+          "instance": "Gnomeregan"
+        },
         "63571": {
           "boss": "Rath'mael",
           "count": 1,
@@ -46085,6 +46182,10 @@
           "name": "Fallenroot Longbow",
           "quality": "RARE"
         },
+        "274042": {
+          "name": "Skullduggery Belt",
+          "quality": "RARE"
+        },
         "274084": {
           "name": "Quilboar Blaster",
           "quality": "RARE"
@@ -46104,22 +46205,31 @@
         "6693": {
           "name": "Agamaggan's Clutch",
           "quality": "RARE"
+        },
+        "9588": {
+          "name": "Nogg's Gold Ring",
+          "quality": "RARE"
+        },
+        "9624": {
+          "name": "Triprunner Dungarees",
+          "quality": "RARE"
         }
       },
       "ilvl": null,
       "last_explored": "Moonglade",
-      "last_login": 1797942227000,
-      "level": 34,
+      "last_login": 1797980353000,
+      "level": 35,
       "level_at": {
         "31": 1797537386,
         "32": 1797615598,
         "33": 1797635501,
-        "34": 1797755250
+        "34": 1797755250,
+        "35": 1797981226
       },
       "professions": {
         "Cooking": 40,
         "Engineering": 117,
-        "First Aid": 140,
+        "First Aid": 142,
         "Mining": 106
       },
       "race": "Tauren",
@@ -46326,17 +46436,17 @@
         },
         "Bloodsail Buccaneers": {
           "name": "Hated",
-          "raw": -7250,
+          "raw": -7375,
           "tier": 0
         },
         "Booty Bay": {
           "name": "Neutral",
-          "raw": 2429,
+          "raw": 2467,
           "tier": 3
         },
         "Darkspear Trolls": {
           "name": "Friendly",
-          "raw": 6906,
+          "raw": 6956,
           "tier": 4
         },
         "Durotar Supply and Logistics": {
@@ -46351,37 +46461,37 @@
         },
         "Everlook": {
           "name": "Neutral",
-          "raw": 2354,
+          "raw": 2379,
           "tier": 3
         },
         "Gadgetzan": {
           "name": "Neutral",
-          "raw": 2354,
+          "raw": 2379,
           "tier": 3
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 9257,
+          "raw": 9457,
           "tier": 5
         },
         "Powderfuse": {
           "name": "Neutral",
-          "raw": 2354,
+          "raw": 2379,
           "tier": 3
         },
         "Ratchet": {
           "name": "Friendly",
-          "raw": 4134,
+          "raw": 4171,
           "tier": 4
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 14693,
+          "raw": 14743,
           "tier": 5
         },
         "Undercity": {
           "name": "Friendly",
-          "raw": 5550,
+          "raw": 5600,
           "tier": 4
         }
       },
@@ -46393,13 +46503,13 @@
         "flights": 95,
         "food": 30,
         "health_potions": 11,
-        "hearths": 27,
-        "killing_blows": 2285,
+        "hearths": 28,
+        "killing_blows": 2337,
         "mana_potions": 3,
-        "mobs": 3143,
-        "quests": 273
+        "mobs": 3394,
+        "quests": 282
       },
-      "xp": 53878
+      "xp": 32934
     },
     "eu:ny-vo": {
       "achievements": {
@@ -67408,6 +67518,23 @@
   },
   "daily_digest": {
     "items": {
+      "eu:alto-belli": {
+        "c": {
+          "name": "Alto",
+          "rank_name": "Gildenmitglied",
+          "region": "eu",
+          "surname": "Belli"
+        },
+        "lines": [
+          "🗝️ **[Scholomance](https://www.wowhead.com/forever/de/search?q=Scholomance)** zum ersten Mal abgeschlossen",
+          "🗝️ **[Stratholme: Service Gate](https://www.wowhead.com/forever/de/search?q=Stratholme%3A%20Service%20Gate)** zum ersten Mal abgeschlossen",
+          "🎖️ [Erkundet Westliche Pestländer](https://www.wowhead.com/forever/de/achievement=770)"
+        ],
+        "snap": {
+          "class": "Paladin",
+          "level": 60
+        }
+      },
       "eu:magy-spell": {
         "c": {
           "name": "Magy",
@@ -67420,6 +67547,20 @@
         "snap": {
           "class": "Mage",
           "level": 27
+        }
+      },
+      "eu:nero-dirt": {
+        "c": {
+          "name": "Nero",
+          "region": "eu",
+          "surname": "Dirt"
+        },
+        "lines": [
+          "🗝️ **[Gnomeregan](https://www.wowhead.com/forever/de/search?q=Gnomeregan)** zum ersten Mal abgeschlossen"
+        ],
+        "snap": {
+          "class": "Hunter",
+          "level": 35
         }
       },
       "eu:ny-vo": {
@@ -70223,6 +70364,7 @@
     "Skull Ring": "Schädelring",
     "Skullance Shield": "Schild der leeren Augen",
     "Skullbreaker": "Schädelbrecher",
+    "Skullduggery Belt": "Gürtel der Betrügereien",
     "Skullflame Shield": "Schädelflammenschild",
     "Skullthumper": "Schädelbrecher",
     "Skum's Bucket": "Skums Eimer",
@@ -70366,6 +70508,7 @@
     "Stonecloth Bindings": "Steinstoffbindungen",
     "Stonefist Girdle": "Steinfaustgurt",
     "Stonemason Trousers": "Steinmetz-Beinkleider",
+    "Stoneskin Gargoyle Cape": "Steinhautgargoylecape",
     "Stoneslayer": "Steintöter",
     "Stoneweaver Leggings": "Gamaschen des Steinwebers",
     "Stonewood Hammer": "Steinholzhammer",
@@ -73004,7 +73147,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1797980197,
+  "saved_at": 1797981227,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
