@@ -20341,9 +20341,9 @@
       },
       "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6841/192/11117760-avatar.jpg",
       "best_item": {
-        "id": 22223,
+        "id": 11746,
         "ilvl": null,
-        "name": "Foreman's Head Protector",
+        "name": "Golem Skull Helm",
         "quality": "RARE",
         "slot": "Head"
       },
@@ -20362,6 +20362,11 @@
           "boss": "Chief Ukorz Sandscalp",
           "count": 3,
           "instance": "Zul'Farrak"
+        },
+        "1095": {
+          "boss": "Emperor Dagran Thaurissan",
+          "count": 1,
+          "instance": "Blackrock Depths"
         },
         "15028": {
           "boss": "Mutanus the Devourer",
@@ -20462,8 +20467,16 @@
           "name": "Emberscale Cape",
           "quality": "RARE"
         },
+        "11746": {
+          "name": "Golem Skull Helm",
+          "quality": "RARE"
+        },
         "11755": {
           "name": "Verek's Collar",
+          "quality": "RARE"
+        },
+        "11802": {
+          "name": "Lavacrest Leggings",
           "quality": "RARE"
         },
         "19121": {
@@ -20472,6 +20485,10 @@
         },
         "22223": {
           "name": "Foreman's Head Protector",
+          "quality": "RARE"
+        },
+        "270121": {
+          "name": "Private Rocknot's Spare Bracers",
           "quality": "RARE"
         },
         "274648": {
@@ -20517,7 +20534,7 @@
       },
       "ilvl": null,
       "last_explored": "Tirisfal Glades",
-      "last_login": 1797888080000,
+      "last_login": 1797945880000,
       "level": 55,
       "level_at": {
         "50": 1797161288,
@@ -20656,6 +20673,10 @@
           {
             "id": 6011,
             "name": "Elixir of Greater Intellect"
+          },
+          {
+            "id": 9946,
+            "name": "Transmute: Fire to Earth"
           },
           {
             "id": 4393,
@@ -20822,7 +20843,7 @@
       "reputations": {
         "Argent Dawn": {
           "name": "Neutral",
-          "raw": 1440,
+          "raw": 1450,
           "tier": 3
         },
         "Bloodsail Buccaneers": {
@@ -20890,6 +20911,11 @@
           "raw": 4307,
           "tier": 4
         },
+        "Thorium Brotherhood": {
+          "name": "Neutral",
+          "raw": 0,
+          "tier": 3
+        },
         "Thunder Bluff": {
           "name": "Honored",
           "raw": 11371,
@@ -20914,19 +20940,19 @@
       "spec": "Protection",
       "stats": {
         "critters": 139,
-        "deaths": 143,
-        "drinks": 88,
-        "flights": 186,
+        "deaths": 150,
+        "drinks": 93,
+        "flights": 187,
         "food": 121,
         "health_potions": 99,
-        "hearths": 72,
+        "hearths": 73,
         "honorable_kills": 151,
-        "killing_blows": 4425,
-        "mana_potions": 26,
-        "mobs": 10692,
-        "quests": 668
+        "killing_blows": 4668,
+        "mana_potions": 29,
+        "mobs": 11558,
+        "quests": 673
       },
-      "xp": 34914
+      "xp": 132279
     },
     "eu:fred-feuersturm": {
       "achievements": {
@@ -66546,6 +66572,20 @@
           "level": 31
         }
       },
+      "eu:fludrig-klinischtot": {
+        "c": {
+          "name": "Fludrig",
+          "region": "eu",
+          "surname": "Klinischtot"
+        },
+        "lines": [
+          "🗝️ **[Schwarzfelstiefen](https://www.wowhead.com/forever/de/search?q=Schwarzfelstiefen)** zum ersten Mal abgeschlossen"
+        ],
+        "snap": {
+          "class": "Paladin",
+          "level": 55
+        }
+      },
       "eu:korgrim-h%C3%B6llenzorn": {
         "c": {
           "name": "Korgrim",
@@ -68032,6 +68072,7 @@
     "Golden Scale Bracers": "Goldene Schuppenarmschienen",
     "Golden Scale Shoulders": "Goldene Schuppenschultern",
     "Golem Shard Leggings": "Golemsplitter-Gamaschen",
+    "Golem Skull Helm": "Golemschädel-Helm",
     "Golem War Cloak": "Kriegsumhang des Golems",
     "Golemsight Long Gun": "Langgewehr der Golemsicht",
     "Gore Drinker": "Blutgier",
@@ -68948,6 +68989,7 @@
     "Prismcharm": "Prisma-Talisman",
     "Prismstone": "Prismastein",
     "Pristine Orcish Dagger": "Makelloser Orcdolch",
+    "Private Rocknot's Spare Bracers": "Ersatzarmschienen des Gefreiten Rocknot",
     "Privateer Musket": "Freibeutermuskete",
     "Proc Self Heal 22": "Proc Selbstheilen 22",
     "Profane Ritual Robes": "Roben des profanen Rituals",
@@ -72222,7 +72264,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1797945394,
+  "saved_at": 1797946085,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
