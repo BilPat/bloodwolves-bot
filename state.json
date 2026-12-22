@@ -6859,9 +6859,9 @@
       },
       "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6947/165/133032357-avatar.jpg",
       "best_item": {
-        "id": 11124,
+        "id": 270117,
         "ilvl": null,
-        "name": "Helm of Exile",
+        "name": "Shapeshifter's Helm",
         "quality": "RARE",
         "slot": "Head"
       },
@@ -6989,8 +6989,20 @@
           "name": "Woven Ivy Necklace",
           "quality": "RARE"
         },
+        "19991": {
+          "name": "Devilsaur Eye",
+          "quality": "RARE"
+        },
+        "19992": {
+          "name": "Devilsaur Tooth",
+          "quality": "RARE"
+        },
         "270032": {
           "name": "Cultist's Armguards",
+          "quality": "RARE"
+        },
+        "270117": {
+          "name": "Shapeshifter's Helm",
           "quality": "RARE"
         },
         "270125": {
@@ -7068,7 +7080,7 @@
       },
       "ilvl": null,
       "last_explored": "Un'Goro Crater",
-      "last_login": 1797895333000,
+      "last_login": 1797925146000,
       "level": 55,
       "level_at": {
         "21": 1795806742,
@@ -7643,7 +7655,7 @@
         "critters": 145,
         "deaths": 89,
         "drinks": 822,
-        "flights": 113,
+        "flights": 116,
         "food": 466,
         "health_potions": 39,
         "hearths": 46,
@@ -7651,9 +7663,9 @@
         "killing_blows": 6576,
         "mana_potions": 35,
         "mobs": 11199,
-        "quests": 561
+        "quests": 564
       },
-      "xp": 51126
+      "xp": 88126
     },
     "eu:blck-jck": {
       "achievements": {
@@ -65060,9 +65072,9 @@
       },
       "avatar": "https://render.worldofwarcraft.com/forever-us/character/6931/151/7402647-avatar.jpg",
       "best_item": {
-        "id": 7673,
+        "id": 279833,
         "ilvl": null,
-        "name": "Talvash's Enhancing Necklace",
+        "name": "Courier's Clasp",
         "quality": "RARE",
         "slot": "Neck"
       },
@@ -65141,6 +65153,11 @@
           "boss": "Durgen Dirgehammer",
           "count": 2,
           "instance": "Hall of Thanes"
+        },
+        "63575": {
+          "boss": "Blazeroar",
+          "count": 1,
+          "instance": "Alcaz Prison"
         },
         "6786": {
           "boss": "High Inquisitor Whitemane",
@@ -65224,8 +65241,16 @@
           "name": "Shadowlight Athame",
           "quality": "RARE"
         },
+        "276735": {
+          "name": "Tidesong Wand",
+          "quality": "RARE"
+        },
         "276898": {
           "name": "Salve and Salvation",
+          "quality": "RARE"
+        },
+        "279833": {
+          "name": "Courier's Clasp",
           "quality": "RARE"
         },
         "279850": {
@@ -65287,7 +65312,7 @@
       },
       "ilvl": 25,
       "last_explored": "Moonglade",
-      "last_login": 1797893529000,
+      "last_login": 1797924340000,
       "level": 48,
       "level_at": {
         "28": 1794965196,
@@ -65315,7 +65340,7 @@
         "Cooking": 66,
         "Enchanting": 300,
         "First Aid": 82,
-        "Tailoring": 255
+        "Tailoring": 265
       },
       "race": "Human",
       "raids": {},
@@ -65514,6 +65539,10 @@
           {
             "id": 7496,
             "name": "Enchant Chest - Intellect"
+          },
+          {
+            "id": 51804,
+            "name": "Enchant 2H Weapon - Spellblasting"
           },
           {
             "id": 7507,
@@ -66096,6 +66125,10 @@
             "name": "Simple Kilt"
           },
           {
+            "id": 10435,
+            "name": "Runecloth Shoulders"
+          },
+          {
             "id": 6581,
             "name": "Black Mageweave Leggings"
           },
@@ -66231,7 +66264,7 @@
         },
         "Darnassus": {
           "name": "Honored",
-          "raw": 11038,
+          "raw": 11207,
           "tier": 5
         },
         "Everlook": {
@@ -66245,18 +66278,18 @@
           "tier": 4
         },
         "Gnomeregan Exiles": {
-          "name": "Friendly",
-          "raw": 8906,
-          "tier": 4
+          "name": "Honored",
+          "raw": 9075,
+          "tier": 5
         },
         "Ironforge": {
           "name": "Honored",
-          "raw": 12285,
+          "raw": 12528,
           "tier": 5
         },
         "Kirin Tor": {
           "name": "Friendly",
-          "raw": 4415,
+          "raw": 4715,
           "tier": 4
         },
         "Powderfuse": {
@@ -66271,26 +66304,26 @@
         },
         "Stormwind": {
           "name": "Honored",
-          "raw": 18858,
+          "raw": 19458,
           "tier": 5
         }
       },
       "spec": "Fire",
       "stats": {
         "critters": 171,
-        "deaths": 106,
-        "drinks": 2169,
-        "flights": 130,
-        "food": 338,
+        "deaths": 107,
+        "drinks": 2199,
+        "flights": 134,
+        "food": 342,
         "health_potions": 66,
         "hearths": 40,
         "honorable_kills": 1,
-        "killing_blows": 4224,
-        "mana_potions": 38,
-        "mobs": 10775,
-        "quests": 525
+        "killing_blows": 4245,
+        "mana_potions": 41,
+        "mobs": 10859,
+        "quests": 531
       },
-      "xp": 35757
+      "xp": 100793
     }
   },
   "craft_board": {
@@ -66543,6 +66576,21 @@
         "snap": {
           "class": "Druid",
           "level": 50
+        }
+      },
+      "us:whizz-aard": {
+        "c": {
+          "name": "whizz",
+          "region": "us",
+          "surname": "aard"
+        },
+        "lines": [
+          "⚔️ Erster Kill: **[Blazeroar](https://www.wowhead.com/forever/de/search?q=Blazeroar)** (Alcaz Prison)",
+          "🤝 **Wohlwollend** bei Gnomeregangnome"
+        ],
+        "snap": {
+          "class": "Mage",
+          "level": 48
         }
       }
     },
@@ -67364,6 +67412,9 @@
     "Deterrence": "Abschreckung",
     "Deviate Scale Belt": "Deviatschuppengürtel",
     "Deviate Scale Gloves": "Deviatschuppenhandschuhe",
+    "Devilsaur Eye": "Auge eines Teufelssauriers",
+    "Devilsaur Glare": "Blick des Teufelssauriers",
+    "Devilsaur Tooth": "Zahn eines Teufelssauriers",
     "Devout Belt": "Gürtel des Gläubigen",
     "Devout Bracers": "Armschienen des Gläubigen",
     "Devout Crown": "Krone des Gläubigen",
@@ -68852,7 +68903,7 @@
     "Raincaster Drape": "Regenzauberertuch",
     "Rainstrider Leggings": "Regenschreitergamaschen",
     "Rambling Boots": "Stromer-Stiefel",
-    "Ranged": "Distanzwaffe",
+    "Ranged": "Distanz",
     "Ranged Weapon Specialization": "Distanzwaffen-Spezialisierung",
     "Ranger Cloak of the Beast": "Waldläuferumhang der Bestie",
     "Ranger Wristguards of the Sorcerer": "Waldläuferhandgelenksschutz des Zauberers",
@@ -69564,6 +69615,7 @@
     "Tidal Focus": "Gezeitenfokus",
     "Tidal Mastery": "Gezeitenbeherrschung",
     "Tidebringer's Claw": "Klaue des Gezeitenbringers",
+    "Tidesong Wand": "Zauberstab des Gezeitenlieds",
     "Tiger Band": "Tigerband",
     "Tiger Hide Boots": "Tigerbalg-Stiefel",
     "Tiger Hunter Gloves": "Tigerjäger-Handschuhe",
@@ -72046,7 +72098,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1797924478,
+  "saved_at": 1797925230,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
