@@ -27468,11 +27468,11 @@
       },
       "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6945/174/13081774-avatar.jpg",
       "best_item": {
-        "id": 226990,
+        "id": 19325,
         "ilvl": null,
-        "name": "Soulforge Handguards",
+        "name": "Don Julio's Band",
         "quality": "EPIC",
-        "slot": "Hands"
+        "slot": "Ring 1"
       },
       "boss_kills": {
         "1092": {
@@ -27502,8 +27502,13 @@
         },
         "15030": {
           "boss": "Darkmaster Gandling",
-          "count": 8,
+          "count": 9,
           "instance": "Scholomance"
+        },
+        "15031": {
+          "boss": "Baron Rivendare",
+          "count": 1,
+          "instance": "Stratholme"
         },
         "6139": {
           "boss": "Charlga Razorflank",
@@ -27604,6 +27609,10 @@
           "name": "Lightforge Belt",
           "quality": "RARE"
         },
+        "16725": {
+          "name": "Lightforge Boots",
+          "quality": "RARE"
+        },
         "17705": {
           "name": "Thrash Blade",
           "quality": "RARE"
@@ -27656,6 +27665,10 @@
           "name": "Soulforge Handguards",
           "quality": "EPIC"
         },
+        "272435": {
+          "name": "Libram of Law",
+          "quality": "RARE"
+        },
         "273025": {
           "name": "Raptorclaw Greaves",
           "quality": "RARE"
@@ -27695,7 +27708,7 @@
       },
       "ilvl": null,
       "last_explored": "Tirisfal Glades",
-      "last_login": 1798052238000,
+      "last_login": 1798069010000,
       "level": 60,
       "level_at": {
         "52": 1796577188,
@@ -27709,7 +27722,7 @@
         "60": 1797635501
       },
       "professions": {
-        "Blacksmithing": 235,
+        "Blacksmithing": 250,
         "Cooking": 221,
         "First Aid": 300,
         "Fishing": 202,
@@ -27856,6 +27869,10 @@
             "name": "Dense Grinding Stone"
           },
           {
+            "id": 9161,
+            "name": "Thorium Bracers"
+          },
+          {
             "id": 11183,
             "name": "Silver Skeleton Key"
           },
@@ -27914,6 +27931,18 @@
           {
             "id": 54760,
             "name": "Warder's Boots"
+          },
+          {
+            "id": 54764,
+            "name": "Sentinel's Gloves"
+          },
+          {
+            "id": 54766,
+            "name": "Prefect's Gloves"
+          },
+          {
+            "id": 54799,
+            "name": "Blessed Plate Boots"
           },
           {
             "id": 54212,
@@ -28128,6 +28157,10 @@
             "name": "Lodestone"
           },
           {
+            "id": 58875,
+            "name": "Smelt Heavy Thorium"
+          },
+          {
             "id": 59104,
             "name": "Smelt Azerothium"
           }
@@ -28136,7 +28169,7 @@
       "reputations": {
         "Argent Dawn": {
           "name": "Honored",
-          "raw": 12625,
+          "raw": 15616,
           "tier": 5
         },
         "Bloodsail Buccaneers": {
@@ -28245,20 +28278,20 @@
           "tier": 3
         }
       },
-      "spec": "Protection",
+      "spec": "Retribution",
       "stats": {
-        "critters": 261,
+        "critters": 278,
         "deaths": 203,
-        "drinks": 392,
-        "flights": 266,
-        "food": 174,
+        "drinks": 396,
+        "flights": 270,
+        "food": 176,
         "health_potions": 87,
-        "hearths": 65,
+        "hearths": 67,
         "honorable_kills": 1209,
-        "killing_blows": 8010,
+        "killing_blows": 8167,
         "mana_potions": 45,
-        "mobs": 15612,
-        "quests": 845
+        "mobs": 16294,
+        "quests": 854
       },
       "xp": 0
     },
@@ -58126,6 +58159,14 @@
           "name": "Ogre Horn Ring",
           "quality": "RARE"
         },
+        "275708": {
+          "name": "Ghansurok Hide Tunic",
+          "quality": "RARE"
+        },
+        "275736": {
+          "name": "Horn of Ve'han",
+          "quality": "RARE"
+        },
         "279844": {
           "name": "Striking Staff",
           "quality": "RARE"
@@ -58197,7 +58238,7 @@
       },
       "ilvl": 36,
       "last_explored": "Mount Hyjal",
-      "last_login": 1798031868000,
+      "last_login": 1798068709000,
       "level": 60,
       "level_at": {
         "38": 1795221303,
@@ -58394,6 +58435,10 @@
             "name": "Basic Campfire"
           },
           {
+            "id": 54497,
+            "name": "Swiftstrike Steak"
+          },
+          {
             "id": 54502,
             "name": "Twice-Spiced Raptor Slice"
           },
@@ -58434,7 +58479,7 @@
         ],
         "Fishing": [
           {
-            "id": 4346,
+            "id": 10242,
             "name": "Fishing"
           },
           {
@@ -58927,12 +58972,12 @@
         },
         "Cenarion Circle": {
           "name": "Friendly",
-          "raw": 3070,
+          "raw": 4006,
           "tier": 4
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 12350,
+          "raw": 12500,
           "tier": 5
         },
         "Durotar Supply and Logistics": {
@@ -58955,6 +59000,11 @@
           "raw": 10187,
           "tier": 5
         },
+        "Guardians of Hyjal": {
+          "name": "Neutral",
+          "raw": 650,
+          "tier": 3
+        },
         "Nightclaw Druids": {
           "name": "Friendly",
           "raw": 5300,
@@ -58962,7 +59012,7 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 15552,
+          "raw": 15627,
           "tier": 5
         },
         "Powderfuse": {
@@ -58977,7 +59027,7 @@
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 15708,
+          "raw": 15933,
           "tier": 5
         },
         "Timbermaw Hold": {
@@ -58987,7 +59037,7 @@
         },
         "Undercity": {
           "name": "Honored",
-          "raw": 11943,
+          "raw": 12018,
           "tier": 5
         },
         "Windshapers": {
@@ -59000,15 +59050,15 @@
       "stats": {
         "critters": 79,
         "deaths": 30,
-        "drinks": 74,
-        "flights": 334,
-        "food": 270,
+        "drinks": 76,
+        "flights": 344,
+        "food": 277,
         "health_potions": 29,
-        "hearths": 83,
-        "killing_blows": 6652,
-        "mana_potions": 5,
-        "mobs": 12193,
-        "quests": 954
+        "hearths": 86,
+        "killing_blows": 6835,
+        "mana_potions": 6,
+        "mobs": 12555,
+        "quests": 988
       },
       "xp": 0
     },
@@ -68594,6 +68644,20 @@
           "level": 58
         }
       },
+      "eu:haxor-andersguat": {
+        "c": {
+          "name": "Haxor",
+          "region": "eu",
+          "surname": "Andersguat"
+        },
+        "lines": [
+          "🗝️ **[Stratholme: Service Gate](https://www.wowhead.com/forever/de/search?q=Stratholme%3A%20Service%20Gate)** zum ersten Mal abgeschlossen"
+        ],
+        "snap": {
+          "class": "Paladin",
+          "level": 60
+        }
+      },
       "eu:magy-spell": {
         "c": {
           "name": "Magy",
@@ -69956,6 +70020,7 @@
     "General Drakkisath kills (Upper Blackrock Spire)": "Siege über General Drakkisath (Obere Schwarzfelsspitze)",
     "Geomancer's Cap of Intellect": "Geomantenkappe der Intelligenz",
     "Ghamoo-ra's Bind": "Ghamoo-ras Bindung",
+    "Ghansurok Hide Tunic": "Ledertunika von Ghansurok",
     "Ghastly Trousers": "Garstige Beinkleider",
     "Ghostly Bracers": "Geisterhafte Armschienen",
     "Ghostly Mantle": "Geisterhafter Mantel",
@@ -70433,6 +70498,7 @@
     "Journeyman's Vest": "Gesellenweste",
     "Jouster's Chestplate": "Tjoster-Brustplatte",
     "Jouster's Greaves": "Tjoster-Schienbeinschützer",
+    "Judgement Increased Damage": "Erhöhter Schaden: 'Richturteil'",
     "Juggernaut Leggings": "Kampfschiff-Gamaschen",
     "Jumanza Grips": "Jumanza Handschutz",
     "Jungle Boots": "Dschungel-Stiefel",
@@ -70508,6 +70574,8 @@
     "Lesser Wizard Oil": "Geringes Zauberöl",
     "Lethal Attacks": "Tödliche Angriffe",
     "Lethality": "Tödlichkeit",
+    "Libram": "Buchband",
+    "Libram of Law": "Buchband des Gesetzes",
     "Library Walkers": "Bibliotheksläufer",
     "Lichbane": "Lichbann",
     "Lifeblood Amulet": "Lebensblutamulett",
@@ -74266,7 +74334,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1798068438,
+  "saved_at": 1798069288,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
