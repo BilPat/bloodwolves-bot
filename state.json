@@ -7087,6 +7087,14 @@
           "name": "Bloodsport Band",
           "quality": "RARE"
         },
+        "280062": {
+          "name": "Cloak of the Fleshborer",
+          "quality": "RARE"
+        },
+        "280067": {
+          "name": "Blackmaw Chain Belt",
+          "quality": "RARE"
+        },
         "4253": {
           "name": "Toughened Leather Gloves",
           "quality": "RARE"
@@ -7126,7 +7134,7 @@
       },
       "ilvl": null,
       "last_explored": "Moonglade",
-      "last_login": 1797965429000,
+      "last_login": 1798036550000,
       "level": 56,
       "level_at": {
         "21": 1795806742,
@@ -7175,20 +7183,60 @@
       "recipes": {
         "Cooking": [
           {
-            "id": 58469,
-            "name": "Plain Ol' Paletusk"
+            "id": 8618,
+            "name": "Roast Raptor"
           },
           {
-            "id": 11977,
-            "name": "Gingerbread Cookie"
+            "id": 8619,
+            "name": "Hot Wolf Ribs"
           },
           {
             "id": 12236,
             "name": "Tender Wolf Steak"
           },
           {
-            "id": 4391,
-            "name": "Rainbow Fin Albacore"
+            "id": 12304,
+            "name": "Runn Tum Tuber Surprise"
+          },
+          {
+            "id": 1875,
+            "name": "Curiously Tasty Omelet"
+          },
+          {
+            "id": 1902,
+            "name": "Hot Lion Chops"
+          },
+          {
+            "id": 1904,
+            "name": "Soothing Turtle Bisque"
+          },
+          {
+            "id": 11873,
+            "name": "Mithril Headed Trout"
+          },
+          {
+            "id": 13344,
+            "name": "Smoked Sagefish"
+          },
+          {
+            "id": 1535,
+            "name": "Charred Wolf Meat"
+          },
+          {
+            "id": 1536,
+            "name": "Spiced Wolf Meat"
+          },
+          {
+            "id": 1537,
+            "name": "Roasted Boar Meat"
+          },
+          {
+            "id": 1538,
+            "name": "Coyote Steak"
+          },
+          {
+            "id": 1543,
+            "name": "Crab Cake"
           },
           {
             "id": 1545,
@@ -7199,60 +7247,32 @@
             "name": "Scorpid Surprise"
           },
           {
+            "id": 11976,
+            "name": "Egg Nog"
+          },
+          {
+            "id": 11977,
+            "name": "Gingerbread Cookie"
+          },
+          {
             "id": 11997,
             "name": "Spider Sausage"
-          },
-          {
-            "id": 1904,
-            "name": "Soothing Turtle Bisque"
-          },
-          {
-            "id": 4786,
-            "name": "Herb Baked Egg"
-          },
-          {
-            "id": 4392,
-            "name": "Rockscale Cod"
-          },
-          {
-            "id": 3931,
-            "name": "Dig Rat Stew"
-          },
-          {
-            "id": 52640,
-            "name": "Basic Campfire"
           },
           {
             "id": 8620,
             "name": "Jungle Stew"
           },
           {
-            "id": 8619,
-            "name": "Hot Wolf Ribs"
-          },
-          {
-            "id": 1536,
-            "name": "Spiced Wolf Meat"
-          },
-          {
-            "id": 8618,
-            "name": "Roast Raptor"
-          },
-          {
             "id": 13375,
             "name": "Sagefish Delight"
           },
           {
-            "id": 1875,
-            "name": "Curiously Tasty Omelet"
+            "id": 3931,
+            "name": "Dig Rat Stew"
           },
           {
-            "id": 3964,
-            "name": "Boiled Clams"
-          },
-          {
-            "id": 12304,
-            "name": "Runn Tum Tuber Surprise"
+            "id": 10250,
+            "name": "Lobster Stew"
           },
           {
             "id": 10251,
@@ -7263,32 +7283,48 @@
             "name": "Baked Salmon"
           },
           {
-            "id": 1535,
-            "name": "Charred Wolf Meat"
-          },
-          {
-            "id": 11976,
-            "name": "Egg Nog"
-          },
-          {
-            "id": 11873,
-            "name": "Mithril Headed Trout"
-          },
-          {
             "id": 8626,
             "name": "Monster Omelet"
           },
           {
-            "id": 1543,
-            "name": "Crab Cake"
+            "id": 4355,
+            "name": "Longjaw Mud Snapper"
           },
           {
-            "id": 13344,
-            "name": "Smoked Sagefish"
+            "id": 4359,
+            "name": "Bristle Whisker Catfish"
           },
           {
-            "id": 1902,
-            "name": "Hot Lion Chops"
+            "id": 4391,
+            "name": "Rainbow Fin Albacore"
+          },
+          {
+            "id": 4392,
+            "name": "Rockscale Cod"
+          },
+          {
+            "id": 3963,
+            "name": "Goblin Deviled Clams"
+          },
+          {
+            "id": 3964,
+            "name": "Boiled Clams"
+          },
+          {
+            "id": 4786,
+            "name": "Herb Baked Egg"
+          },
+          {
+            "id": 4204,
+            "name": "Giant Clam Scorcho"
+          },
+          {
+            "id": 52640,
+            "name": "Basic Campfire"
+          },
+          {
+            "id": 54504,
+            "name": "Tasty Raptor Bites"
           },
           {
             "id": 54475,
@@ -7299,90 +7335,102 @@
             "name": "Briny Seafood Stew"
           },
           {
-            "id": 1538,
-            "name": "Coyote Steak"
-          },
-          {
-            "id": 4359,
-            "name": "Bristle Whisker Catfish"
-          },
-          {
-            "id": 3963,
-            "name": "Goblin Deviled Clams"
-          },
-          {
-            "id": 4355,
-            "name": "Longjaw Mud Snapper"
-          },
-          {
-            "id": 10250,
-            "name": "Lobster Stew"
-          },
-          {
-            "id": 4204,
-            "name": "Giant Clam Scorcho"
-          },
-          {
-            "id": 54504,
-            "name": "Tasty Raptor Bites"
-          },
-          {
-            "id": 1537,
-            "name": "Roasted Boar Meat"
+            "id": 58469,
+            "name": "Plain Ol' Paletusk"
           }
         ],
         "Enchanting": [
           {
-            "id": 7500,
-            "name": "Enchant Bracer - Lesser Intellect"
+            "id": 4402,
+            "name": "Enchant Boots - Minor Stamina"
           },
           {
-            "id": 4367,
-            "name": "Enchant Weapon - Minor Striking"
+            "id": 4404,
+            "name": "Enchant Boots - Minor Agility"
           },
           {
-            "id": 52649,
-            "name": "Enchanted Lute"
+            "id": 7522,
+            "name": "Enchant Bracer - Strength"
           },
           {
             "id": 7523,
             "name": "Enchant Chest - Greater Intellect"
           },
           {
-            "id": 13138,
-            "name": "Minor Mana Oil"
-          },
-          {
             "id": 7422,
             "name": "Enchant Shield - Lesser Spirit"
+          },
+          {
+            "id": 7425,
+            "name": "Enchant Bracer - Lesser Stamina"
+          },
+          {
+            "id": 7437,
+            "name": "Enchant 2H Weapon - Lesser Impact"
+          },
+          {
+            "id": 7457,
+            "name": "Enchant Chest - Lesser Absorption"
+          },
+          {
+            "id": 7496,
+            "name": "Enchant Chest - Intellect"
+          },
+          {
+            "id": 7499,
+            "name": "Enchant Gloves - Fishing"
+          },
+          {
+            "id": 7500,
+            "name": "Enchant Bracer - Lesser Intellect"
+          },
+          {
+            "id": 7501,
+            "name": "Enchant Chest - Minor Stats"
+          },
+          {
+            "id": 7502,
+            "name": "Runed Golden Rod"
+          },
+          {
+            "id": 7508,
+            "name": "Enchant Boots - Lesser Stamina"
+          },
+          {
+            "id": 7426,
+            "name": "Enchant Weapon - Lesser Striking"
           },
           {
             "id": 7999,
             "name": "Lesser Magic Wand"
           },
           {
-            "id": 7357,
-            "name": "Enchant 2H Weapon - Lesser Spirit"
-          },
-          {
-            "id": 4362,
-            "name": "Enchant Cloak - Minor Protection"
-          },
-          {
-            "id": 4401,
-            "name": "Enchant Cloak - Lesser Fire Resistance"
-          },
-          {
-            "id": 4399,
-            "name": "Enchant Chest - Stamina"
+            "id": 8000,
+            "name": "Greater Magic Wand"
           },
           {
             "id": 13137,
             "name": "Minor Wizard Oil"
           },
           {
-            "id": 4290,
-            "name": "Enchant Chest - Inferior Stamina"
+            "id": 13138,
+            "name": "Minor Mana Oil"
+          },
+          {
+            "id": 4352,
+            "name": "Enchant Chest - Lesser Stamina"
+          },
+          {
+            "id": 4362,
+            "name": "Enchant Cloak - Minor Protection"
+          },
+          {
+            "id": 4364,
+            "name": "Enchant Bracer - Minor Agility"
+          },
+          {
+            "id": 4367,
+            "name": "Enchant Weapon - Minor Striking"
           },
           {
             "id": 4368,
@@ -7393,124 +7441,84 @@
             "name": "Enchant 2H Weapon - Lesser Intellect"
           },
           {
-            "id": 7496,
-            "name": "Enchant Chest - Intellect"
-          },
-          {
             "id": 4370,
             "name": "Runed Silver Rod"
           },
           {
-            "id": 7425,
-            "name": "Enchant Bracer - Lesser Stamina"
+            "id": 4399,
+            "name": "Enchant Chest - Stamina"
           },
           {
-            "id": 4289,
-            "name": "Enchant Bracer - Inferior Stamina"
-          },
-          {
-            "id": 7508,
-            "name": "Enchant Boots - Lesser Stamina"
-          },
-          {
-            "id": 4404,
-            "name": "Enchant Boots - Minor Agility"
-          },
-          {
-            "id": 7377,
-            "name": "Enchant Cloak - Lesser Protection"
-          },
-          {
-            "id": 7457,
-            "name": "Enchant Chest - Lesser Absorption"
-          },
-          {
-            "id": 4300,
-            "name": "Enchant Cloak - Minor Resistance"
-          },
-          {
-            "id": 54213,
-            "name": "Dust to Motes"
-          },
-          {
-            "id": 7501,
-            "name": "Enchant Chest - Minor Stats"
-          },
-          {
-            "id": 4292,
-            "name": "Enchant Chest - Minor Absorption"
-          },
-          {
-            "id": 54214,
-            "name": "Novice's Practice Wand"
-          },
-          {
-            "id": 4364,
-            "name": "Enchant Bracer - Minor Agility"
-          },
-          {
-            "id": 4291,
-            "name": "Runed Copper Rod"
+            "id": 4401,
+            "name": "Enchant Cloak - Lesser Fire Resistance"
           },
           {
             "id": 7456,
             "name": "Enchant Bracer - Lesser Strength"
           },
           {
-            "id": 4301,
-            "name": "Enchant Bracer - Minor Stamina"
-          },
-          {
-            "id": 4402,
-            "name": "Enchant Boots - Minor Stamina"
-          },
-          {
-            "id": 4352,
-            "name": "Enchant Chest - Lesser Stamina"
-          },
-          {
-            "id": 4297,
-            "name": "Enchant Chest - Minor Intellect"
-          },
-          {
-            "id": 7437,
-            "name": "Enchant 2H Weapon - Lesser Impact"
-          },
-          {
-            "id": 7376,
-            "name": "Enchant Cloak - Minor Agility"
+            "id": 7316,
+            "name": "Disenchant"
           },
           {
             "id": 7356,
             "name": "Enchant Shield - Minor Stamina"
           },
           {
-            "id": 8000,
-            "name": "Greater Magic Wand"
+            "id": 7357,
+            "name": "Enchant 2H Weapon - Lesser Spirit"
           },
           {
-            "id": 7502,
-            "name": "Runed Golden Rod"
+            "id": 7376,
+            "name": "Enchant Cloak - Minor Agility"
           },
           {
-            "id": 7522,
-            "name": "Enchant Bracer - Strength"
+            "id": 7377,
+            "name": "Enchant Cloak - Lesser Protection"
           },
           {
-            "id": 7316,
-            "name": "Disenchant"
+            "id": 4289,
+            "name": "Enchant Bracer - Inferior Stamina"
           },
           {
-            "id": 7499,
-            "name": "Enchant Gloves - Fishing"
+            "id": 4290,
+            "name": "Enchant Chest - Inferior Stamina"
           },
           {
-            "id": 7426,
-            "name": "Enchant Weapon - Lesser Striking"
+            "id": 4291,
+            "name": "Runed Copper Rod"
+          },
+          {
+            "id": 4292,
+            "name": "Enchant Chest - Minor Absorption"
           },
           {
             "id": 4293,
             "name": "Enchant Bracer - Minor Deflect"
+          },
+          {
+            "id": 4297,
+            "name": "Enchant Chest - Minor Intellect"
+          },
+          {
+            "id": 4300,
+            "name": "Enchant Cloak - Minor Resistance"
+          },
+          {
+            "id": 4301,
+            "name": "Enchant Bracer - Minor Stamina"
+          },
+          {
+            "id": 52649,
+            "name": "Enchanted Lute"
+          },
+          {
+            "id": 54213,
+            "name": "Dust to Motes"
+          },
+          {
+            "id": 54214,
+            "name": "Novice's Practice Wand"
           }
         ],
         "First Aid": [
@@ -7519,52 +7527,52 @@
             "name": "Silk Bandage"
           },
           {
-            "id": 54192,
-            "name": "Lesser Healing Potion"
-          },
-          {
-            "id": 1841,
-            "name": "Heavy Wool Bandage"
-          },
-          {
-            "id": 1839,
-            "name": "Heavy Linen Bandage"
-          },
-          {
-            "id": 5767,
-            "name": "Mageweave Bandage"
-          },
-          {
-            "id": 54193,
-            "name": "Healing Potion"
+            "id": 4415,
+            "name": "Heavy Silk Bandage"
           },
           {
             "id": 4417,
             "name": "Anti-Venom"
           },
           {
-            "id": 55743,
-            "name": "Woolen Tourniquet"
+            "id": 1838,
+            "name": "Linen Bandage"
+          },
+          {
+            "id": 1839,
+            "name": "Heavy Linen Bandage"
           },
           {
             "id": 1840,
             "name": "Wool Bandage"
           },
           {
-            "id": 52641,
-            "name": "First Aid Kit"
+            "id": 1841,
+            "name": "Heavy Wool Bandage"
           },
           {
-            "id": 1838,
-            "name": "Linen Bandage"
+            "id": 5767,
+            "name": "Mageweave Bandage"
+          },
+          {
+            "id": 52641,
+            "name": "First Aid Kit"
           },
           {
             "id": 54191,
             "name": "Minor Healing Potion"
           },
           {
-            "id": 4415,
-            "name": "Heavy Silk Bandage"
+            "id": 54192,
+            "name": "Lesser Healing Potion"
+          },
+          {
+            "id": 54193,
+            "name": "Healing Potion"
+          },
+          {
+            "id": 55743,
+            "name": "Woolen Tourniquet"
           },
           {
             "id": 55747,
@@ -7572,10 +7580,6 @@
           }
         ],
         "Herbalism": [
-          {
-            "id": 52642,
-            "name": "Incense Candle"
-          },
           {
             "id": 6216,
             "name": "Herbalism"
@@ -7587,13 +7591,17 @@
           {
             "id": 54117,
             "name": "Herbalism"
+          },
+          {
+            "id": 52642,
+            "name": "Incense Candle"
           }
         ]
       },
       "reputations": {
         "Argent Dawn": {
           "name": "Neutral",
-          "raw": 400,
+          "raw": 705,
           "tier": 3
         },
         "Bloodsail Buccaneers": {
@@ -7608,7 +7616,7 @@
         },
         "Booty Bay": {
           "name": "Friendly",
-          "raw": 6485,
+          "raw": 6510,
           "tier": 4
         },
         "Cenarion Circle": {
@@ -7628,7 +7636,7 @@
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 13278,
+          "raw": 13368,
           "tier": 5
         },
         "Earthen Ring": {
@@ -7638,7 +7646,7 @@
         },
         "Everlook": {
           "name": "Friendly",
-          "raw": 5918,
+          "raw": 5968,
           "tier": 4
         },
         "Frostwolf Clan": {
@@ -7648,22 +7656,22 @@
         },
         "Gadgetzan": {
           "name": "Friendly",
-          "raw": 7095,
+          "raw": 7120,
           "tier": 4
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 18461,
+          "raw": 18551,
           "tier": 5
         },
         "Powderfuse": {
           "name": "Friendly",
-          "raw": 6595,
+          "raw": 6620,
           "tier": 4
         },
         "Ratchet": {
           "name": "Friendly",
-          "raw": 6913,
+          "raw": 6938,
           "tier": 4
         },
         "The Defilers": {
@@ -7678,17 +7686,17 @@
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 10908,
+          "raw": 11111,
           "tier": 5
         },
         "Timbermaw Hold": {
           "name": "Unfriendly",
-          "raw": -2500,
+          "raw": -827,
           "tier": 2
         },
         "Undercity": {
           "name": "Friendly",
-          "raw": 8208,
+          "raw": 8456,
           "tier": 4
         },
         "Warsong Outriders": {
@@ -7700,19 +7708,19 @@
       "spec": "Beast Mastery",
       "stats": {
         "critters": 145,
-        "deaths": 97,
-        "drinks": 836,
-        "flights": 120,
-        "food": 471,
-        "health_potions": 39,
-        "hearths": 48,
+        "deaths": 99,
+        "drinks": 874,
+        "flights": 123,
+        "food": 479,
+        "health_potions": 40,
+        "hearths": 49,
         "honorable_kills": 926,
-        "killing_blows": 6688,
-        "mana_potions": 36,
-        "mobs": 11999,
-        "quests": 577
+        "killing_blows": 6799,
+        "mana_potions": 37,
+        "mobs": 12347,
+        "quests": 586
       },
-      "xp": 17338
+      "xp": 108404
     },
     "eu:blck-jck": {
       "achievements": {
@@ -68176,6 +68184,7 @@
     "Blackened Defias Leggings": "Geschwärzte Gamaschen der Defias",
     "Blackfathom Deeps": "Blackfathom-Tiefe",
     "Blackhand's Breadth": "Blackhands Breite",
+    "Blackmaw Chain Belt": "Schwarzschlundkettengürtel",
     "Blackrock Depths": "Schwarzfelstiefen",
     "Blacksmithing Plans learned": "Erlernte Schmiedepläne",
     "Blackstone Ring": "Schwarzsteinring",
@@ -68454,6 +68463,7 @@
     "Clever Shapeshifter": "Gerissener Gestaltwandler",
     "Clink Shield": "Klink-Schild",
     "Cloak of the Cult": "Umhang des Kults",
+    "Cloak of the Fleshborer": "Umhang des Fleischbohrers",
     "Cloak of the Tidemistress": "Umhang der Gezeitenherrin",
     "Cloaked Hood": "Kapuzenmantel",
     "Clobrok's Block Rock": "Clobroks Brockenfels",
@@ -73413,7 +73423,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1798036077,
+  "saved_at": 1798036838,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
