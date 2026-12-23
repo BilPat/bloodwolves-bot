@@ -22256,11 +22256,11 @@
       },
       "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6947/164/13645220-avatar.jpg",
       "best_item": {
-        "id": 20521,
+        "id": 2246,
         "ilvl": null,
-        "name": "Fury Visor",
-        "quality": "RARE",
-        "slot": "Head"
+        "name": "Myrmidon's Signet",
+        "quality": "EPIC",
+        "slot": "Ring 1"
       },
       "boss_kills": {
         "1092": {
@@ -22282,6 +22282,11 @@
           "boss": "Mutanus the Devourer",
           "count": 1,
           "instance": "Wailing Caverns"
+        },
+        "15031": {
+          "boss": "Baron Rivendare",
+          "count": 1,
+          "instance": "Stratholme"
         },
         "6137": {
           "boss": "Aku'mai",
@@ -22336,6 +22341,18 @@
           "name": "Crest of Supremacy",
           "quality": "RARE"
         },
+        "13377": {
+          "name": "Miniature Cannon Balls",
+          "quality": "RARE"
+        },
+        "13380": {
+          "name": "Willey's Portable Howitzer",
+          "quality": "RARE"
+        },
+        "13397": {
+          "name": "Stoneskin Gargoyle Cape",
+          "quality": "RARE"
+        },
         "16735": {
           "name": "Bracers of Valor",
           "quality": "RARE"
@@ -22375,6 +22392,10 @@
         "20521": {
           "name": "Fury Visor",
           "quality": "RARE"
+        },
+        "2246": {
+          "name": "Myrmidon's Signet",
+          "quality": "EPIC"
         },
         "274643": {
           "name": "Gutcutter Hatchet",
@@ -22427,7 +22448,7 @@
       },
       "ilvl": null,
       "last_explored": "Mount Hyjal",
-      "last_login": 1798064348000,
+      "last_login": 1798069766000,
       "level": 59,
       "level_at": {
         "50": 1797161288,
@@ -22637,7 +22658,7 @@
       "reputations": {
         "Argent Dawn": {
           "name": "Neutral",
-          "raw": 1281,
+          "raw": 2351,
           "tier": 3
         },
         "Barkskin Burrow": {
@@ -22734,17 +22755,17 @@
       "spec": "Protection",
       "stats": {
         "critters": 104,
-        "deaths": 56,
+        "deaths": 57,
         "flights": 153,
-        "food": 59,
+        "food": 60,
         "health_potions": 55,
-        "hearths": 65,
+        "hearths": 66,
         "honorable_kills": 1,
-        "killing_blows": 5707,
-        "mobs": 9833,
-        "quests": 791
+        "killing_blows": 5746,
+        "mobs": 10113,
+        "quests": 792
       },
-      "xp": 47841
+      "xp": 86635
     },
     "eu:freya-graufuss": {
       "achievements": {
@@ -67320,11 +67341,11 @@
       },
       "avatar": "https://render.worldofwarcraft.com/forever-us/character/6931/151/7402647-avatar.jpg",
       "best_item": {
-        "id": 279833,
+        "id": 17715,
         "ilvl": null,
-        "name": "Courier's Clasp",
+        "name": "Eye of Theradras",
         "quality": "RARE",
-        "slot": "Neck"
+        "slot": "Head"
       },
       "boss_kills": {
         "1092": {
@@ -67379,7 +67400,7 @@
         },
         "6143": {
           "boss": "Princess Theradras",
-          "count": 3,
+          "count": 4,
           "instance": "Maraudon"
         },
         "63570": {
@@ -67427,6 +67448,10 @@
         },
         "1156": {
           "name": "Lavishly Jeweled Ring",
+          "quality": "RARE"
+        },
+        "17715": {
+          "name": "Eye of Theradras",
           "quality": "RARE"
         },
         "18083": {
@@ -67560,7 +67585,7 @@
       },
       "ilvl": 25,
       "last_explored": "Moonglade",
-      "last_login": 1798044874000,
+      "last_login": 1798069623000,
       "level": 49,
       "level_at": {
         "28": 1794965196,
@@ -67589,7 +67614,7 @@
         "Cooking": 66,
         "Enchanting": 300,
         "First Aid": 82,
-        "Tailoring": 270
+        "Tailoring": 280
       },
       "race": "Human",
       "raids": {},
@@ -67960,6 +67985,10 @@
           {
             "id": 52649,
             "name": "Enchanted Lute"
+          },
+          {
+            "id": 51803,
+            "name": "Enchant Off-Hand - Wisdom"
           },
           {
             "id": 51804,
@@ -68559,20 +68588,20 @@
       },
       "spec": "Fire",
       "stats": {
-        "critters": 180,
-        "deaths": 112,
-        "drinks": 2313,
-        "flights": 137,
-        "food": 385,
-        "health_potions": 66,
-        "hearths": 41,
+        "critters": 184,
+        "deaths": 115,
+        "drinks": 2381,
+        "flights": 141,
+        "food": 411,
+        "health_potions": 73,
+        "hearths": 43,
         "honorable_kills": 1,
-        "killing_blows": 4491,
+        "killing_blows": 4611,
         "mana_potions": 41,
-        "mobs": 11785,
-        "quests": 534
+        "mobs": 12184,
+        "quests": 536
       },
-      "xp": 58034
+      "xp": 115029
     }
   },
   "craft_board": {
@@ -68626,6 +68655,21 @@
         "snap": {
           "class": "Paladin",
           "level": 23
+        }
+      },
+      "eu:fred-haudrauf": {
+        "c": {
+          "name": "Fred",
+          "region": "eu",
+          "surname": "Haudrauf"
+        },
+        "lines": [
+          "🗝️ **[Stratholme: Service Gate](https://www.wowhead.com/forever/de/search?q=Stratholme%3A%20Service%20Gate)** zum ersten Mal abgeschlossen",
+          "🟣 Neu angelegt: **[Myrmidonensignet](https://www.wowhead.com/forever/de/item=2246)** (Ring 1)"
+        ],
+        "snap": {
+          "class": "Warrior",
+          "level": 59
         }
       },
       "eu:gertruda-heckmeck": {
@@ -69807,6 +69851,7 @@
     "Eye for an Eye": "Auge um Auge",
     "Eye of Flame": "Flammenauge",
     "Eye of Influence": "Auge des Einflusses",
+    "Eye of Theradras": "Auge von Theradras",
     "Eye of the Storm": "Auge des Sturms",
     "Eyepoker": "Augenschüreisen",
     "Ezra's Seal of Authenticity": "Ezras Echtheitssiegel",
@@ -70733,6 +70778,7 @@
     "Mindfulness": "Achtsamkeit",
     "Mindtap": "Gedankenzapfen",
     "Mindtap Talisman": "Talisman des Gedankenzapfens",
+    "Miniature Cannon Balls": "Miniaturkanonenkugeln",
     "Mining Skill": "Bergbaufertigkeit",
     "Minor Mana Oil": "Schwaches Manaöl",
     "Minor Wizard Oil": "Schwaches Zauberöl",
@@ -70775,6 +70821,7 @@
     "Mutinous Cuffs": "Meuterermanschetten",
     "Myrmidon's Defender": "Myrmidonenverteidiger",
     "Myrmidon's Gauntlets": "Myrmidonenstulpen",
+    "Myrmidon's Signet": "Myrmidonensignet",
     "Mystic Heavy Armor Kit": "Mystisches schweres Rüstungsset",
     "Mystic Medium Armor Kit": "Mystisches mittleres Rüstungsset",
     "Mystic Rugged Armor Kit": "Mystisches unverwüstliches Rüstungsset",
@@ -72120,6 +72167,7 @@
     "Wildhunter Cloak": "Wildjäger-Umhang",
     "Wildkeeper Leggings": "Wildhüter-Gamaschen",
     "Will of the Martyr": "Wille des Märtyrers",
+    "Willey's Portable Howitzer": "Willeys tragbare Haubitze",
     "Willow Belt of Intellect": "Weidengürtel der Intelligenz",
     "Willow Boots of Stamina": "Weidenstiefel der Ausdauer",
     "Willow Bracers of Intellect": "Weidenarmschienen der Intelligenz",
@@ -74334,7 +74382,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1798069288,
+  "saved_at": 1798070128,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
