@@ -20,16 +20,16 @@
       },
       "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6939/231/131184615-avatar.jpg",
       "best_item": {
-        "id": 15443,
+        "id": 286980,
         "ilvl": null,
-        "name": "Kris of Orgrimmar",
+        "name": "Rotmender's Sash",
         "quality": "RARE",
-        "slot": "Main Hand"
+        "slot": "Waist"
       },
       "boss_kills": {
         "63571": {
           "boss": "Rath'mael",
-          "count": 2,
+          "count": 3,
           "instance": "Ruins of Lordaeron"
         }
       },
@@ -40,16 +40,21 @@
         "15443": {
           "name": "Kris of Orgrimmar",
           "quality": "RARE"
+        },
+        "286980": {
+          "name": "Rotmender's Sash",
+          "quality": "RARE"
         }
       },
       "ilvl": null,
       "last_explored": "Silithus",
-      "last_login": 1797895509000,
-      "level": 19,
+      "last_login": 1798025077000,
+      "level": 20,
       "level_at": {
         "17": 1796768074,
         "18": 1796770509,
-        "19": 1797895654
+        "19": 1797895654,
+        "20": 1798025153
       },
       "professions": {
         "Alchemy": 17,
@@ -63,27 +68,43 @@
       "recipes": {
         "Alchemy": [
           {
-            "id": 54210,
-            "name": "Minor Arcane Elixir"
-          },
-          {
-            "id": 4178,
-            "name": "Elixir of Minor Defense"
+            "id": 1832,
+            "name": "Minor Troll's Blood Elixir"
           },
           {
             "id": 1378,
             "name": "Elixir of Minor Strength"
           },
           {
-            "id": 54211,
-            "name": "Elixir of Minor Force"
+            "id": 4178,
+            "name": "Elixir of Minor Defense"
           },
           {
-            "id": 1832,
-            "name": "Minor Troll's Blood Elixir"
+            "id": 54210,
+            "name": "Minor Arcane Elixir"
+          },
+          {
+            "id": 54211,
+            "name": "Elixir of Minor Force"
           }
         ],
         "Cooking": [
+          {
+            "id": 1535,
+            "name": "Charred Wolf Meat"
+          },
+          {
+            "id": 1536,
+            "name": "Spiced Wolf Meat"
+          },
+          {
+            "id": 1537,
+            "name": "Roasted Boar Meat"
+          },
+          {
+            "id": 4353,
+            "name": "Brilliant Smallfish"
+          },
           {
             "id": 4786,
             "name": "Herb Baked Egg"
@@ -91,28 +112,12 @@
           {
             "id": 52640,
             "name": "Basic Campfire"
-          },
-          {
-            "id": 1536,
-            "name": "Spiced Wolf Meat"
-          },
-          {
-            "id": 4353,
-            "name": "Brilliant Smallfish"
-          },
-          {
-            "id": 1535,
-            "name": "Charred Wolf Meat"
-          },
-          {
-            "id": 1537,
-            "name": "Roasted Boar Meat"
           }
         ],
         "First Aid": [
           {
-            "id": 54192,
-            "name": "Lesser Healing Potion"
+            "id": 1838,
+            "name": "Linen Bandage"
           },
           {
             "id": 1839,
@@ -123,12 +128,12 @@
             "name": "First Aid Kit"
           },
           {
-            "id": 1838,
-            "name": "Linen Bandage"
-          },
-          {
             "id": 54191,
             "name": "Minor Healing Potion"
+          },
+          {
+            "id": 54192,
+            "name": "Lesser Healing Potion"
           }
         ],
         "Fishing": [
@@ -139,7 +144,7 @@
         ],
         "Herbalism": [
           {
-            "id": 56960,
+            "id": 54114,
             "name": "Herbalism"
           },
           {
@@ -147,7 +152,7 @@
             "name": "Incense Candle"
           },
           {
-            "id": 54114,
+            "id": 56960,
             "name": "Herbalism"
           }
         ]
@@ -185,12 +190,12 @@
         "flights": 1,
         "food": 3,
         "health_potions": 5,
-        "hearths": 2,
-        "killing_blows": 528,
-        "mobs": 1274,
+        "hearths": 3,
+        "killing_blows": 529,
+        "mobs": 1402,
         "quests": 87
       },
-      "xp": 11859
+      "xp": 3300
     },
     "eu:aldric-crowood": {
       "achievements": {},
@@ -52867,8 +52872,8 @@
       },
       "ilvl": null,
       "last_explored": "Arathi Highlands",
-      "last_login": 1797979668000,
-      "level": 41,
+      "last_login": 1798023654000,
+      "level": 42,
       "level_at": {
         "28": 1797442789,
         "31": 1797469082,
@@ -52880,54 +52885,55 @@
         "38": 1797869771,
         "39": 1797901170,
         "40": 1797938049,
-        "41": 1797977708
+        "41": 1797977708,
+        "42": 1798025153
       },
       "professions": {
         "Cooking": 169,
         "First Aid": 211,
-        "Fishing": 207,
+        "Fishing": 209,
         "Leatherworking": 165,
-        "Skinning": 259
+        "Skinning": 263
       },
       "race": "Tauren",
       "raids": {},
       "recipes": {
         "Cooking": [
           {
-            "id": 4786,
-            "name": "Herb Baked Egg"
+            "id": 1535,
+            "name": "Charred Wolf Meat"
+          },
+          {
+            "id": 1537,
+            "name": "Roasted Boar Meat"
           },
           {
             "id": 3931,
             "name": "Dig Rat Stew"
           },
           {
-            "id": 52640,
-            "name": "Basic Campfire"
-          },
-          {
             "id": 4353,
             "name": "Brilliant Smallfish"
-          },
-          {
-            "id": 1535,
-            "name": "Charred Wolf Meat"
-          },
-          {
-            "id": 4359,
-            "name": "Bristle Whisker Catfish"
-          },
-          {
-            "id": 54502,
-            "name": "Twice-Spiced Raptor Slice"
           },
           {
             "id": 4355,
             "name": "Longjaw Mud Snapper"
           },
           {
-            "id": 1537,
-            "name": "Roasted Boar Meat"
+            "id": 4359,
+            "name": "Bristle Whisker Catfish"
+          },
+          {
+            "id": 4786,
+            "name": "Herb Baked Egg"
+          },
+          {
+            "id": 52640,
+            "name": "Basic Campfire"
+          },
+          {
+            "id": 54502,
+            "name": "Twice-Spiced Raptor Slice"
           }
         ],
         "First Aid": [
@@ -52936,183 +52942,187 @@
             "name": "Silk Bandage"
           },
           {
-            "id": 54192,
-            "name": "Lesser Healing Potion"
-          },
-          {
-            "id": 1841,
-            "name": "Heavy Wool Bandage"
-          },
-          {
-            "id": 1839,
-            "name": "Heavy Linen Bandage"
-          },
-          {
-            "id": 5767,
-            "name": "Mageweave Bandage"
-          },
-          {
-            "id": 1840,
-            "name": "Wool Bandage"
-          },
-          {
-            "id": 52641,
-            "name": "First Aid Kit"
+            "id": 4415,
+            "name": "Heavy Silk Bandage"
           },
           {
             "id": 1838,
             "name": "Linen Bandage"
           },
           {
-            "id": 4415,
-            "name": "Heavy Silk Bandage"
+            "id": 1839,
+            "name": "Heavy Linen Bandage"
+          },
+          {
+            "id": 1840,
+            "name": "Wool Bandage"
+          },
+          {
+            "id": 1841,
+            "name": "Heavy Wool Bandage"
+          },
+          {
+            "id": 5767,
+            "name": "Mageweave Bandage"
+          },
+          {
+            "id": 52641,
+            "name": "First Aid Kit"
+          },
+          {
+            "id": 54192,
+            "name": "Lesser Healing Potion"
           }
         ],
         "Fishing": [
           {
-            "id": 52639,
-            "name": "Fish Bowl"
-          },
-          {
             "id": 4346,
             "name": "Fishing"
+          },
+          {
+            "id": 52639,
+            "name": "Fish Bowl"
           }
         ],
         "Leatherworking": [
           {
-            "id": 55197,
-            "name": "Brawler's Leather Armor"
-          },
-          {
-            "id": 4987,
-            "name": "Handstitched Leather Cloak"
-          },
-          {
-            "id": 1708,
-            "name": "Light Leather"
-          },
-          {
-            "id": 1370,
-            "name": "Dark Leather Cloak"
-          },
-          {
-            "id": 11756,
-            "name": "Medium Leather"
-          },
-          {
-            "id": 55192,
-            "name": "Wisdom's Leather Armor"
-          },
-          {
-            "id": 52647,
-            "name": "Camp Tent"
-          },
-          {
-            "id": 2164,
-            "name": "Embossed Leather Gloves"
-          },
-          {
-            "id": 4156,
-            "name": "Handstitched Leather Vest"
-          },
-          {
-            "id": 3343,
-            "name": "Kodo Hide Bag"
-          },
-          {
-            "id": 58812,
-            "name": "Light Leather Reagent Bag"
-          },
-          {
-            "id": 55176,
-            "name": "Brawler's Leather Pants"
-          },
-          {
-            "id": 1356,
-            "name": "Light Armor Kit"
-          },
-          {
-            "id": 2170,
-            "name": "Fine Leather Tunic"
-          },
-          {
-            "id": 2162,
-            "name": "Handstitched Leather Belt"
-          },
-          {
-            "id": 1362,
-            "name": "Embossed Leather Vest"
-          },
-          {
-            "id": 2196,
-            "name": "Cured Medium Hide"
-          },
-          {
-            "id": 55171,
-            "name": "Wisdom's Leather Pants"
-          },
-          {
-            "id": 4163,
-            "name": "Barbaric Shoulders"
-          },
-          {
-            "id": 11757,
-            "name": "Heavy Leather"
-          },
-          {
-            "id": 2177,
-            "name": "Hillman's Shoulders"
-          },
-          {
-            "id": 2175,
-            "name": "Dark Leather Belt"
-          },
-          {
-            "id": 4988,
-            "name": "Handstitched Leather Bracers"
-          },
-          {
-            "id": 2195,
-            "name": "Cured Light Hide"
-          },
-          {
-            "id": 1359,
-            "name": "Fine Leather Boots"
-          },
-          {
-            "id": 2172,
-            "name": "Fine Leather Belt"
-          },
-          {
-            "id": 1367,
-            "name": "Medium Armor Kit"
-          },
-          {
-            "id": 2199,
-            "name": "Heavy Armor Kit"
-          },
-          {
-            "id": 2197,
-            "name": "Cured Heavy Hide"
-          },
-          {
             "id": 4419,
             "name": "Deviate Scale Belt"
-          },
-          {
-            "id": 1355,
-            "name": "Handstitched Leather Pants"
           },
           {
             "id": 1353,
             "name": "Handstitched Leather Boots"
           },
           {
+            "id": 1355,
+            "name": "Handstitched Leather Pants"
+          },
+          {
+            "id": 1356,
+            "name": "Light Armor Kit"
+          },
+          {
+            "id": 1359,
+            "name": "Fine Leather Boots"
+          },
+          {
+            "id": 1362,
+            "name": "Embossed Leather Vest"
+          },
+          {
             "id": 1364,
             "name": "Embossed Leather Cloak"
+          },
+          {
+            "id": 1367,
+            "name": "Medium Armor Kit"
+          },
+          {
+            "id": 1370,
+            "name": "Dark Leather Cloak"
+          },
+          {
+            "id": 1708,
+            "name": "Light Leather"
+          },
+          {
+            "id": 2162,
+            "name": "Handstitched Leather Belt"
+          },
+          {
+            "id": 2164,
+            "name": "Embossed Leather Gloves"
+          },
+          {
+            "id": 2170,
+            "name": "Fine Leather Tunic"
+          },
+          {
+            "id": 4987,
+            "name": "Handstitched Leather Cloak"
+          },
+          {
+            "id": 4988,
+            "name": "Handstitched Leather Bracers"
+          },
+          {
+            "id": 2172,
+            "name": "Fine Leather Belt"
+          },
+          {
+            "id": 2175,
+            "name": "Dark Leather Belt"
+          },
+          {
+            "id": 2177,
+            "name": "Hillman's Shoulders"
+          },
+          {
+            "id": 2195,
+            "name": "Cured Light Hide"
+          },
+          {
+            "id": 2196,
+            "name": "Cured Medium Hide"
+          },
+          {
+            "id": 2197,
+            "name": "Cured Heavy Hide"
+          },
+          {
+            "id": 2199,
+            "name": "Heavy Armor Kit"
+          },
+          {
+            "id": 3343,
+            "name": "Kodo Hide Bag"
+          },
+          {
+            "id": 11756,
+            "name": "Medium Leather"
+          },
+          {
+            "id": 11757,
+            "name": "Heavy Leather"
+          },
+          {
+            "id": 4156,
+            "name": "Handstitched Leather Vest"
+          },
+          {
+            "id": 4163,
+            "name": "Barbaric Shoulders"
+          },
+          {
+            "id": 52647,
+            "name": "Camp Tent"
+          },
+          {
+            "id": 55171,
+            "name": "Wisdom's Leather Pants"
+          },
+          {
+            "id": 55176,
+            "name": "Brawler's Leather Pants"
+          },
+          {
+            "id": 55192,
+            "name": "Wisdom's Leather Armor"
+          },
+          {
+            "id": 55197,
+            "name": "Brawler's Leather Armor"
+          },
+          {
+            "id": 58812,
+            "name": "Light Leather Reagent Bag"
           }
         ],
         "Skinning": [
+          {
+            "id": 5746,
+            "name": "Skinning"
+          },
           {
             "id": 52644,
             "name": "Camp Chair"
@@ -53120,10 +53130,6 @@
           {
             "id": 57017,
             "name": "Field Guide"
-          },
-          {
-            "id": 5746,
-            "name": "Skinning"
           }
         ]
       },
@@ -53140,7 +53146,7 @@
         },
         "Booty Bay": {
           "name": "Friendly",
-          "raw": 3032,
+          "raw": 3144,
           "tier": 4
         },
         "Cenarion Circle": {
@@ -53164,14 +53170,14 @@
           "tier": 3
         },
         "Everlook": {
-          "name": "Neutral",
-          "raw": 2944,
-          "tier": 3
+          "name": "Friendly",
+          "raw": 3057,
+          "tier": 4
         },
         "Gadgetzan": {
-          "name": "Neutral",
-          "raw": 2957,
-          "tier": 3
+          "name": "Friendly",
+          "raw": 3069,
+          "tier": 4
         },
         "Orgrimmar": {
           "name": "Honored",
@@ -53179,13 +53185,13 @@
           "tier": 5
         },
         "Powderfuse": {
-          "name": "Neutral",
-          "raw": 2894,
-          "tier": 3
+          "name": "Friendly",
+          "raw": 3119,
+          "tier": 4
         },
         "Ratchet": {
           "name": "Friendly",
-          "raw": 5439,
+          "raw": 5551,
           "tier": 4
         },
         "Thunder Bluff": {
@@ -53207,13 +53213,13 @@
         "flights": 94,
         "food": 30,
         "health_potions": 19,
-        "hearths": 47,
-        "killing_blows": 3499,
+        "hearths": 48,
+        "killing_blows": 3650,
         "mana_potions": 3,
-        "mobs": 5883,
-        "quests": 480
+        "mobs": 6034,
+        "quests": 492
       },
-      "xp": 60668
+      "xp": 23603
     },
     "eu:satarion-zed": {
       "achievements": {
@@ -71250,7 +71256,8 @@
         "eu:finn-graufuss",
         "eu:efrye-frostmage",
         "eu:yun-ary",
-        "eu:erna-destruktiv"
+        "eu:erna-destruktiv",
+        "eu:af-fa"
       ],
       "30": [
         "eu:fred-feuersturm",
@@ -72366,7 +72373,7 @@
       {
         "class": null,
         "guild": true,
-        "level": 48,
+        "level": 49,
         "name": "Blck",
         "rank": 5,
         "region": "eu",
@@ -72636,7 +72643,7 @@
       {
         "class": null,
         "guild": true,
-        "level": 39,
+        "level": 40,
         "name": "Mimisiku",
         "rank": 5,
         "region": "eu",
@@ -72645,7 +72652,7 @@
       {
         "class": null,
         "guild": true,
-        "level": 26,
+        "level": 27,
         "name": "Mia",
         "rank": 2,
         "region": "eu",
@@ -73023,7 +73030,7 @@
       {
         "class": null,
         "guild": true,
-        "level": 20,
+        "level": 21,
         "name": "Efrye",
         "rank": 2,
         "region": "eu",
@@ -73046,6 +73053,15 @@
         "rank": 6,
         "region": "eu",
         "surname": "Crass"
+      },
+      {
+        "class": null,
+        "guild": true,
+        "level": 44,
+        "name": "Naivius",
+        "rank": 6,
+        "region": "eu",
+        "surname": "Gramgammel"
       },
       {
         "class": null,
@@ -73203,7 +73219,7 @@
       {
         "class": null,
         "guild": true,
-        "level": 41,
+        "level": 42,
         "name": "Sainex",
         "rank": 6,
         "region": "eu",
@@ -73221,7 +73237,7 @@
       {
         "class": null,
         "guild": true,
-        "level": 32,
+        "level": 33,
         "name": "Shuichî",
         "rank": 6,
         "region": "eu",
@@ -73253,22 +73269,13 @@
         "rank": 6,
         "region": "eu",
         "surname": "Destruktiv"
-      },
-      {
-        "class": null,
-        "guild": true,
-        "level": 43,
-        "name": "Naivius",
-        "rank": 6,
-        "region": "eu",
-        "surname": "Gramgammel"
       }
     ],
     "message_ids": [
       "1572047649069207714"
     ]
   },
-  "saved_at": 1798023319,
+  "saved_at": 1798025155,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
