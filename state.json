@@ -40732,6 +40732,7 @@
         "61504": "Master Druid",
         "61994": "Novice Mage",
         "62012": "Journeyman Alchemist",
+        "62013": "Expert Alchemist",
         "62024": "Journeyman Leatherworker",
         "62025": "Expert Leatherworker",
         "62026": "Artisan Leatherworker",
@@ -40806,8 +40807,8 @@
       },
       "ilvl": null,
       "last_explored": "Deadwind Pass",
-      "last_login": 1798046340000,
-      "level": 28,
+      "last_login": 1798062531000,
+      "level": 29,
       "level_at": {
         "11": 1797358979,
         "12": 1797452207,
@@ -40822,19 +40823,24 @@
         "24": 1797785889,
         "25": 1797893738,
         "27": 1797976497,
-        "28": 1798044924
+        "28": 1798044924,
+        "29": 1798062913
       },
       "professions": {
-        "Alchemy": 167,
+        "Alchemy": 225,
         "Cooking": 75,
         "First Aid": 129,
         "Fishing": 21,
-        "Herbalism": 73
+        "Herbalism": 104
       },
       "race": "Undead",
       "raids": {},
       "recipes": {
         "Alchemy": [
+          {
+            "id": 12322,
+            "name": "Draught of Greater Water Breathing"
+          },
           {
             "id": 1814,
             "name": "Elixir of Wisdom"
@@ -40860,6 +40866,10 @@
             "name": "Lesser Invisibility Potion"
           },
           {
+            "id": 1933,
+            "name": "Elixir of Lesser Fortitude"
+          },
+          {
             "id": 1935,
             "name": "Mana Potion"
           },
@@ -40878,6 +40888,26 @@
           {
             "id": 1382,
             "name": "Elixir of Minor Fortitude"
+          },
+          {
+            "id": 5997,
+            "name": "Elixir of Agility"
+          },
+          {
+            "id": 5998,
+            "name": "Elixir of Defense"
+          },
+          {
+            "id": 5999,
+            "name": "Oil of Immolation"
+          },
+          {
+            "id": 6000,
+            "name": "Greater Mana Potion"
+          },
+          {
+            "id": 6848,
+            "name": "Catseye Draught"
           },
           {
             "id": 4393,
@@ -40918,6 +40948,10 @@
           {
             "id": 54454,
             "name": "Magenta Dye"
+          },
+          {
+            "id": 54455,
+            "name": "Viridian Dye"
           },
           {
             "id": 54456,
@@ -41062,7 +41096,12 @@
         },
         "Darkspear Trolls": {
           "name": "Friendly",
-          "raw": 4497,
+          "raw": 4566,
+          "tier": 4
+        },
+        "Durotar Supply and Logistics": {
+          "name": "Friendly",
+          "raw": 5175,
           "tier": 4
         },
         "Earthen Ring": {
@@ -41082,7 +41121,7 @@
         },
         "Orgrimmar": {
           "name": "Friendly",
-          "raw": 4010,
+          "raw": 4078,
           "tier": 4
         },
         "Powderfuse": {
@@ -41097,12 +41136,12 @@
         },
         "Thunder Bluff": {
           "name": "Friendly",
-          "raw": 3216,
+          "raw": 3303,
           "tier": 4
         },
         "Undercity": {
           "name": "Honored",
-          "raw": 13831,
+          "raw": 14087,
           "tier": 5
         }
       },
@@ -41110,17 +41149,17 @@
       "stats": {
         "critters": 11,
         "deaths": 11,
-        "drinks": 424,
-        "flights": 33,
-        "food": 251,
-        "health_potions": 14,
-        "hearths": 14,
-        "killing_blows": 1598,
+        "drinks": 471,
+        "flights": 42,
+        "food": 299,
+        "health_potions": 19,
+        "hearths": 16,
+        "killing_blows": 1694,
         "mana_potions": 10,
-        "mobs": 2237,
-        "quests": 168
+        "mobs": 2334,
+        "quests": 176
       },
-      "xp": 17236
+      "xp": 8969
     },
     "eu:mamulo-sham%C3%A4sich": {
       "achievements": {
@@ -68028,6 +68067,22 @@
           "level": 22
         }
       },
+      "eu:magy-spell": {
+        "c": {
+          "name": "Magy",
+          "region": "eu",
+          "surname": "Spell"
+        },
+        "lines": [
+          "🛠️ **Alchemie** auf 225",
+          "🛠️ **Kräuterkunde** auf 75",
+          "🎖️ [Expert Alchemist](https://www.wowhead.com/forever/de/achievement=62013)"
+        ],
+        "snap": {
+          "class": "Mage",
+          "level": 29
+        }
+      },
       "eu:upsi-gepullt": {
         "c": {
           "name": "Upsi",
@@ -69572,6 +69627,7 @@
     "Hidden Shirt": "Verstecktes Hemd",
     "Hidden Shoulder": "Versteckte Schulter",
     "Hidden Tabard": "Versteckter Wappenrock",
+    "High Apothecary Cloak": "Hochapotheker-Umhang",
     "High Inquisitor Whitemane": "Flammenwirker Koegler",
     "High Inquisitor Whitemane kills (Scarlet Monastery)": "Siege über Flammenwirker Koegler (Scharlachrote Hallen)",
     "High Order": "Der Hohe Orden",
@@ -73608,7 +73664,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1798062078,
+  "saved_at": 1798062914,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
