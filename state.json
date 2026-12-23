@@ -40660,6 +40660,7 @@
         "61503": "Experienced Druid",
         "61504": "Master Druid",
         "61994": "Novice Mage",
+        "62012": "Journeyman Alchemist",
         "62024": "Journeyman Leatherworker",
         "62025": "Expert Leatherworker",
         "62026": "Artisan Leatherworker",
@@ -40734,7 +40735,7 @@
       },
       "ilvl": null,
       "last_explored": "Deadwind Pass",
-      "last_login": 1798044888000,
+      "last_login": 1798046340000,
       "level": 28,
       "level_at": {
         "11": 1797358979,
@@ -40753,7 +40754,7 @@
         "28": 1798044924
       },
       "professions": {
-        "Alchemy": 75,
+        "Alchemy": 167,
         "Cooking": 75,
         "First Aid": 129,
         "Fishing": 21,
@@ -40764,8 +40765,32 @@
       "recipes": {
         "Alchemy": [
           {
+            "id": 1814,
+            "name": "Elixir of Wisdom"
+          },
+          {
+            "id": 1816,
+            "name": "Lesser Mana Potion"
+          },
+          {
+            "id": 1819,
+            "name": "Lesser Troll's Blood Elixir"
+          },
+          {
+            "id": 1820,
+            "name": "Elixir of Lesser Defense"
+          },
+          {
             "id": 1832,
             "name": "Minor Troll's Blood Elixir"
+          },
+          {
+            "id": 1931,
+            "name": "Lesser Invisibility Potion"
+          },
+          {
+            "id": 1935,
+            "name": "Mana Potion"
           },
           {
             "id": 1378,
@@ -40784,8 +40809,32 @@
             "name": "Elixir of Minor Fortitude"
           },
           {
+            "id": 4393,
+            "name": "Blackmouth Oil"
+          },
+          {
+            "id": 4394,
+            "name": "Fire Oil"
+          },
+          {
+            "id": 4395,
+            "name": "Swim Speed Potion"
+          },
+          {
+            "id": 4396,
+            "name": "Elixir of Fire Power"
+          },
+          {
+            "id": 4176,
+            "name": "Draught of Water Breathing"
+          },
+          {
             "id": 4178,
             "name": "Elixir of Minor Defense"
+          },
+          {
+            "id": 4213,
+            "name": "Shadow Protection Potion"
           },
           {
             "id": 52646,
@@ -40794,6 +40843,10 @@
           {
             "id": 54453,
             "name": "Cerulean Dye"
+          },
+          {
+            "id": 54454,
+            "name": "Magenta Dye"
           },
           {
             "id": 54456,
@@ -67923,11 +67976,13 @@
           "surname": "Spell"
         },
         "lines": [
-          "🛠️ **Kochkunst** auf 75"
+          "🛠️ **Kochkunst** auf 75",
+          "🛠️ **Alchemie** auf 150",
+          "🎖️ [Journeyman Alchemist](https://www.wowhead.com/forever/de/achievement=62012)"
         ],
         "snap": {
           "class": "Mage",
-          "level": 27
+          "level": 28
         }
       },
       "eu:maniac-menacepuppy": {
@@ -73669,7 +73724,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1798046026,
+  "saved_at": 1798046773,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
