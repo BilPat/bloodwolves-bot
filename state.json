@@ -54067,8 +54067,10 @@
     },
     "eu:shiela-bee": {
       "achievements": {
+        "61499": "Novice Warrior",
         "62000": "Novice Priest",
-        "728": "Explore Durotar"
+        "728": "Explore Durotar",
+        "847": "Explore Stonetalon Mountains"
       },
       "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6939/19/51993363-avatar.jpg",
       "best_item": {
@@ -54103,18 +54105,18 @@
         }
       },
       "ilvl": null,
-      "last_explored": "Durotar",
-      "last_login": 1796314010000,
+      "last_explored": "Stonetalon Mountains",
+      "last_login": 1798014026000,
       "level": 25,
       "level_at": {
         "25": 1795983333
       },
       "professions": {
         "Cooking": 97,
-        "Enchanting": 40,
-        "First Aid": 58,
+        "Enchanting": 43,
+        "First Aid": 71,
         "Fishing": 47,
-        "Tailoring": 88
+        "Tailoring": 99
       },
       "race": "Troll",
       "raids": {},
@@ -54389,6 +54391,10 @@
             "name": "Red Linen Bag"
           },
           {
+            "id": 4020,
+            "name": "Red Woolen Bag"
+          },
+          {
             "id": 4708,
             "name": "Simple Dress"
           },
@@ -54498,7 +54504,7 @@
         "flights": 43,
         "food": 132,
         "health_potions": 22,
-        "hearths": 16,
+        "hearths": 17,
         "killing_blows": 1337,
         "mana_potions": 13,
         "mobs": 1890,
@@ -67663,6 +67669,21 @@
           "level": 41
         }
       },
+      "eu:shiela-bee": {
+        "c": {
+          "name": "Shiela",
+          "region": "eu",
+          "surname": "Bee"
+        },
+        "lines": [
+          "🎖️ [Erkundet Steinkrallengebirge](https://www.wowhead.com/forever/de/achievement=847)",
+          "🎖️ [Novice Warrior](https://www.wowhead.com/forever/de/achievement=61499)"
+        ],
+        "snap": {
+          "class": "Priest",
+          "level": 25
+        }
+      },
       "eu:shuich%C3%AE-akai": {
         "c": {
           "name": "Shuichî",
@@ -73237,7 +73258,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1798013947,
+  "saved_at": 1798014665,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
