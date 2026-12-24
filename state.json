@@ -64273,6 +64273,7 @@
         "61502": "Novice Druid",
         "61503": "Experienced Druid",
         "61989": "Novice Hunter",
+        "62000": "Novice Priest",
         "62024": "Journeyman Leatherworker",
         "62028": "Journeyman Tailor",
         "62031": "Novice Spelunker",
@@ -64445,7 +64446,7 @@
       },
       "ilvl": 31,
       "last_explored": "Redridge Mountains",
-      "last_login": 1797888552000,
+      "last_login": 1798093359000,
       "level": 47,
       "level_at": {
         "29": 1795218860,
@@ -64470,13 +64471,29 @@
       },
       "professions": {
         "Cooking": 29,
-        "Herbalism": 285,
+        "Herbalism": 290,
         "Skinning": 266
       },
       "race": "High Order Skyborne",
       "raids": {},
       "recipes": {
         "Cooking": [
+          {
+            "id": 1535,
+            "name": "Charred Wolf Meat"
+          },
+          {
+            "id": 1536,
+            "name": "Spiced Wolf Meat"
+          },
+          {
+            "id": 1537,
+            "name": "Roasted Boar Meat"
+          },
+          {
+            "id": 4353,
+            "name": "Brilliant Smallfish"
+          },
           {
             "id": 4354,
             "name": "Slitherskin Mackerel"
@@ -64490,35 +64507,15 @@
             "name": "Basic Campfire"
           },
           {
-            "id": 1536,
-            "name": "Spiced Wolf Meat"
-          },
-          {
-            "id": 56881,
-            "name": "Skywall Souffle"
-          },
-          {
-            "id": 4353,
-            "name": "Brilliant Smallfish"
-          },
-          {
-            "id": 1535,
-            "name": "Charred Wolf Meat"
-          },
-          {
             "id": 54504,
             "name": "Tasty Raptor Bites"
           },
           {
-            "id": 1537,
-            "name": "Roasted Boar Meat"
+            "id": 56881,
+            "name": "Skywall Souffle"
           }
         ],
         "Herbalism": [
-          {
-            "id": 52642,
-            "name": "Incense Candle"
-          },
           {
             "id": 6216,
             "name": "Herbalism"
@@ -64530,16 +64527,20 @@
           {
             "id": 54117,
             "name": "Herbalism"
+          },
+          {
+            "id": 52642,
+            "name": "Incense Candle"
           }
         ],
         "Skinning": [
           {
-            "id": 52644,
-            "name": "Camp Chair"
-          },
-          {
             "id": 5746,
             "name": "Skinning"
+          },
+          {
+            "id": 52644,
+            "name": "Camp Chair"
           }
         ]
       },
@@ -64634,6 +64635,11 @@
           "raw": 2193,
           "tier": 3
         },
+        "Shen'dralar": {
+          "name": "Neutral",
+          "raw": 0,
+          "tier": 3
+        },
         "Stormwind": {
           "name": "Honored",
           "raw": 12492,
@@ -64653,19 +64659,19 @@
       "spec": "Feral Combat",
       "stats": {
         "critters": 84,
-        "deaths": 91,
-        "drinks": 32,
-        "flights": 119,
+        "deaths": 92,
+        "drinks": 33,
+        "flights": 121,
         "food": 55,
-        "health_potions": 56,
+        "health_potions": 59,
         "hearths": 61,
         "honorable_kills": 44,
-        "killing_blows": 4192,
-        "mana_potions": 5,
-        "mobs": 7677,
-        "quests": 554
+        "killing_blows": 4226,
+        "mana_potions": 6,
+        "mobs": 7715,
+        "quests": 557
       },
-      "xp": 106919
+      "xp": 124565
     },
     "us:devil-latterday": {
       "achievements": {
@@ -68933,6 +68939,20 @@
         "snap": {
           "class": "Paladin",
           "level": 60
+        }
+      },
+      "us:aeri-moonglow": {
+        "c": {
+          "name": "aeri",
+          "region": "us",
+          "surname": "moonglow"
+        },
+        "lines": [
+          "🎖️ [Novice Priest](https://www.wowhead.com/forever/de/achievement=62000)"
+        ],
+        "snap": {
+          "class": "Druid",
+          "level": 47
         }
       }
     },
@@ -74564,7 +74584,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1798093397,
+  "saved_at": 1798094719,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
