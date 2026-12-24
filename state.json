@@ -16362,17 +16362,27 @@
       },
       "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6947/42/91759402-avatar.jpg",
       "best_item": {
-        "id": 286978,
+        "id": 273457,
         "ilvl": null,
-        "name": "Rotmender's Garb",
+        "name": "Sorcerer Collar",
         "quality": "RARE",
-        "slot": "Chest"
+        "slot": "Neck"
       },
       "boss_kills": {
+        "1092": {
+          "boss": "Archmage Arugal",
+          "count": 1,
+          "instance": "Shadowfang Keep"
+        },
         "15027": {
           "boss": "Bazzalan",
           "count": 1,
           "instance": "Ragefire Chasm"
+        },
+        "63570": {
+          "boss": "Edwin VanCleef",
+          "count": 1,
+          "instance": "Deadmines"
         },
         "63571": {
           "boss": "Rath'mael",
@@ -16396,6 +16406,10 @@
           "name": "Rotmender's Treads",
           "quality": "RARE"
         },
+        "273457": {
+          "name": "Sorcerer Collar",
+          "quality": "RARE"
+        },
         "286978": {
           "name": "Rotmender's Garb",
           "quality": "RARE"
@@ -16407,12 +16421,16 @@
         "286980": {
           "name": "Rotmender's Sash",
           "quality": "RARE"
+        },
+        "6414": {
+          "name": "Seal of Sylvanas",
+          "quality": "RARE"
         }
       },
       "ilvl": 3,
       "last_explored": "Moonglade",
-      "last_login": 1798027289000,
-      "level": 22,
+      "last_login": 1798079869000,
+      "level": 24,
       "level_at": {
         "10": 1795051505,
         "11": 1796788628,
@@ -16423,7 +16441,8 @@
         "17": 1797456488,
         "19": 1797811092,
         "20": 1797848829,
-        "22": 1798028380
+        "22": 1798028380,
+        "24": 1798080102
       },
       "professions": {
         "Alchemy": 225,
@@ -16906,64 +16925,65 @@
         },
         "Booty Bay": {
           "name": "Neutral",
-          "raw": 600,
+          "raw": 1040,
           "tier": 3
         },
         "Darkspear Trolls": {
           "name": "Friendly",
-          "raw": 3693,
+          "raw": 3942,
           "tier": 4
         },
         "Everlook": {
           "name": "Neutral",
-          "raw": 600,
+          "raw": 1040,
           "tier": 3
         },
         "Gadgetzan": {
           "name": "Neutral",
-          "raw": 600,
+          "raw": 1040,
           "tier": 3
         },
         "Orgrimmar": {
           "name": "Friendly",
-          "raw": 4593,
+          "raw": 4936,
           "tier": 4
         },
         "Powderfuse": {
           "name": "Neutral",
-          "raw": 600,
+          "raw": 1040,
           "tier": 3
         },
         "Ratchet": {
           "name": "Neutral",
-          "raw": 1100,
+          "raw": 1980,
           "tier": 3
         },
         "Thunder Bluff": {
           "name": "Neutral",
-          "raw": 1687,
+          "raw": 2217,
           "tier": 3
         },
         "Undercity": {
           "name": "Honored",
-          "raw": 10456,
+          "raw": 11076,
           "tier": 5
         }
       },
       "spec": "Frost",
       "stats": {
-        "critters": 3,
-        "deaths": 11,
-        "drinks": 108,
-        "flights": 6,
-        "food": 92,
+        "critters": 15,
+        "deaths": 12,
+        "drinks": 133,
+        "flights": 15,
+        "food": 110,
         "health_potions": 1,
         "hearths": 12,
-        "killing_blows": 775,
-        "mobs": 1368,
-        "quests": 128
+        "killing_blows": 973,
+        "mana_potions": 1,
+        "mobs": 1800,
+        "quests": 153
       },
-      "xp": 773
+      "xp": 5550
     },
     "eu:ellena-lederriemen": {
       "achievements": {
@@ -64796,7 +64816,7 @@
       },
       "ilvl": 23,
       "last_explored": "Duskwood",
-      "last_login": 1798079284000,
+      "last_login": 1798079386000,
       "level": 37,
       "level_at": {
         "18": 1795149590,
@@ -70748,6 +70768,7 @@
     "Lavishly Jeweled Ring": "Reich mit Juwelen besetzter Ring",
     "Lead Band of the Boar": "Bleiband des Ebers",
     "Lead Band of the Eagle": "Bleiband des Adlers",
+    "Lead Band of the Owl": "Bleiband der Eule",
     "Lead Band of the Tiger": "Bleiband des Tigers",
     "Lead Surveyor's Mantle": "Mantel des leitenden Feldmessers",
     "Leader of the Pack": "Rudelführer",
@@ -74538,7 +74559,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1798079552,
+  "saved_at": 1798080103,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
