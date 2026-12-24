@@ -12,6 +12,7 @@
         "728": "Explore Durotar",
         "750": "Explore The Barrens",
         "765": "Explore Badlands",
+        "773": "Explore The Hinterlands",
         "774": "Explore Searing Gorge",
         "846": "Explore Thousand Needles",
         "847": "Explore Stonetalon Mountains",
@@ -47,8 +48,8 @@
         }
       },
       "ilvl": null,
-      "last_explored": "Silithus",
-      "last_login": 1798025077000,
+      "last_explored": "The Hinterlands",
+      "last_login": 1798078136000,
       "level": 20,
       "level_at": {
         "17": 1796768074,
@@ -47017,6 +47018,7 @@
         "728": "Explore Durotar",
         "750": "Explore The Barrens",
         "765": "Explore Badlands",
+        "773": "Explore The Hinterlands",
         "774": "Explore Searing Gorge",
         "846": "Explore Thousand Needles",
         "847": "Explore Stonetalon Mountains",
@@ -47059,7 +47061,7 @@
         },
         "1098": {
           "boss": "Onyxia",
-          "count": 1,
+          "count": 2,
           "instance": "Onyxia's Lair"
         },
         "15028": {
@@ -47069,12 +47071,12 @@
         },
         "15030": {
           "boss": "Darkmaster Gandling",
-          "count": 5,
+          "count": 9,
           "instance": "Scholomance"
         },
         "15031": {
           "boss": "Baron Rivendare",
-          "count": 1,
+          "count": 2,
           "instance": "Stratholme"
         },
         "6139": {
@@ -47151,6 +47153,10 @@
           "name": "Windreaver Greaves",
           "quality": "RARE"
         },
+        "16309": {
+          "name": "Drakefire Amulet",
+          "quality": "RARE"
+        },
         "16676": {
           "name": "Beaststalker's Gloves",
           "quality": "RARE"
@@ -47217,8 +47223,8 @@
         }
       },
       "ilvl": null,
-      "last_explored": "Silithus",
-      "last_login": 1798034440000,
+      "last_explored": "The Hinterlands",
+      "last_login": 1798078093000,
       "level": 60,
       "level_at": {
         "60": 1796768074
@@ -47227,7 +47233,7 @@
         "Cooking": 36,
         "First Aid": 300,
         "Fishing": 30,
-        "Leatherworking": 295,
+        "Leatherworking": 296,
         "Skinning": 300
       },
       "race": "Troll",
@@ -47241,6 +47247,10 @@
           {
             "id": 1537,
             "name": "Roasted Boar Meat"
+          },
+          {
+            "id": 11977,
+            "name": "Gingerbread Cookie"
           },
           {
             "id": 4353,
@@ -47871,7 +47881,7 @@
       "reputations": {
         "Argent Dawn": {
           "name": "Honored",
-          "raw": 9887,
+          "raw": 16131,
           "tier": 5
         },
         "Barkskin Burrow": {
@@ -47891,7 +47901,7 @@
         },
         "Booty Bay": {
           "name": "Friendly",
-          "raw": 8350,
+          "raw": 8525,
           "tier": 4
         },
         "Cenarion Circle": {
@@ -47901,7 +47911,7 @@
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 17502,
+          "raw": 17552,
           "tier": 5
         },
         "Durotar Supply and Logistics": {
@@ -47916,27 +47926,32 @@
         },
         "Everlook": {
           "name": "Friendly",
-          "raw": 8041,
+          "raw": 8216,
           "tier": 4
         },
         "Gadgetzan": {
           "name": "Honored",
-          "raw": 9368,
+          "raw": 9543,
           "tier": 5
+        },
+        "Guardians of Hyjal": {
+          "name": "Neutral",
+          "raw": 0,
+          "tier": 3
         },
         "Orgrimmar": {
           "name": "Revered",
-          "raw": 22285,
+          "raw": 22297,
           "tier": 6
         },
         "Powderfuse": {
           "name": "Friendly",
-          "raw": 8379,
+          "raw": 8554,
           "tier": 4
         },
         "Ratchet": {
           "name": "Honored",
-          "raw": 9759,
+          "raw": 9934,
           "tier": 5
         },
         "Thorium Brotherhood": {
@@ -47946,7 +47961,7 @@
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 14302,
+          "raw": 14315,
           "tier": 5
         },
         "Timbermaw Hold": {
@@ -47956,24 +47971,24 @@
         },
         "Undercity": {
           "name": "Honored",
-          "raw": 12121,
+          "raw": 12133,
           "tier": 5
         }
       },
       "spec": "Beast Mastery",
       "stats": {
-        "critters": 380,
-        "deaths": 89,
-        "drinks": 669,
-        "flights": 267,
-        "food": 44,
+        "critters": 441,
+        "deaths": 100,
+        "drinks": 804,
+        "flights": 273,
+        "food": 47,
         "health_potions": 70,
-        "hearths": 66,
+        "hearths": 68,
         "honorable_kills": 1,
-        "killing_blows": 10249,
-        "mana_potions": 15,
-        "mobs": 22214,
-        "quests": 813
+        "killing_blows": 10691,
+        "mana_potions": 16,
+        "mobs": 23761,
+        "quests": 842
       },
       "xp": 0
     },
@@ -68706,6 +68721,20 @@
   },
   "daily_digest": {
     "items": {
+      "eu:af-fa": {
+        "c": {
+          "name": "Af",
+          "region": "eu",
+          "surname": "Fa"
+        },
+        "lines": [
+          "🎖️ [Erkundet Hinterland](https://www.wowhead.com/forever/de/achievement=773)"
+        ],
+        "snap": {
+          "class": "Shaman",
+          "level": 20
+        }
+      },
       "eu:alto-belli": {
         "c": {
           "name": "Alto",
@@ -68837,6 +68866,20 @@
         ],
         "snap": {
           "class": "Warrior",
+          "level": 60
+        }
+      },
+      "eu:ny-vo": {
+        "c": {
+          "name": "Ny",
+          "region": "eu",
+          "surname": "Vo"
+        },
+        "lines": [
+          "🎖️ [Erkundet Hinterland](https://www.wowhead.com/forever/de/achievement=773)"
+        ],
+        "snap": {
+          "class": "Hunter",
           "level": 60
         }
       },
@@ -71886,6 +71929,7 @@
     "Sweeping Strikes": "Weitreichende Stöße",
     "Swift Empyrean Galestrider": "Schneller Himmelswindschreiter",
     "Swift Judgement": "Schnelles Richturteil",
+    "Swift Orange Raptor": "Schneller orangefarbener Raptor",
     "Swiftmend": "Rasche Heilung",
     "Swiftmend Cooldown Reduction": "Verringerte Abklingzeit für 'Rasche Heilung'",
     "Swiftwind": "Windhauch",
@@ -72572,7 +72616,8 @@
       "mounts": {
         "3111": "Cerulean Prideclaw",
         "3130": "Veteran Adventurer's Loyal Companion",
-        "38": "Violet Raptor"
+        "38": "Violet Raptor",
+        "99": "Swift Orange Raptor"
       }
     },
     "eu:aldric-crowood": {
@@ -73026,7 +73071,8 @@
       "mounts": {
         "3111": "Cerulean Prideclaw",
         "3130": "Veteran Adventurer's Loyal Companion",
-        "38": "Violet Raptor"
+        "38": "Violet Raptor",
+        "99": "Swift Orange Raptor"
       }
     },
     "eu:ogmar-donnerhammer": {
@@ -74492,7 +74538,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1798077366,
+  "saved_at": 1798078768,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
