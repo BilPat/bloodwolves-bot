@@ -538,6 +538,10 @@
           "name": "Enormous Ogre Belt",
           "quality": "RARE"
         },
+        "13243": {
+          "name": "Argent Defender",
+          "quality": "RARE"
+        },
         "13381": {
           "name": "Master Cannoneer Boots",
           "quality": "RARE"
@@ -749,7 +753,7 @@
       },
       "ilvl": 29,
       "last_explored": "Western Plaguelands",
-      "last_login": 1798151475000,
+      "last_login": 1798155426000,
       "level": 60,
       "level_at": {
         "26": 1794866470,
@@ -1207,7 +1211,7 @@
       "reputations": {
         "Argent Dawn": {
           "name": "Honored",
-          "raw": 9942,
+          "raw": 10992,
           "tier": 5
         },
         "Barkskin Burrow": {
@@ -1237,7 +1241,7 @@
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 12672,
+          "raw": 12697,
           "tier": 5
         },
         "Durotar Supply and Logistics": {
@@ -1267,7 +1271,7 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 14338,
+          "raw": 14363,
           "tier": 5
         },
         "Powderfuse": {
@@ -1287,7 +1291,7 @@
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 11215,
+          "raw": 11240,
           "tier": 5
         },
         "Timbermaw Hold": {
@@ -1297,7 +1301,7 @@
         },
         "Undercity": {
           "name": "Revered",
-          "raw": 25913,
+          "raw": 26013,
           "tier": 6
         }
       },
@@ -1305,16 +1309,16 @@
       "stats": {
         "critters": 247,
         "deaths": 88,
-        "drinks": 328,
+        "drinks": 329,
         "flights": 195,
         "food": 31,
         "health_potions": 37,
-        "hearths": 70,
+        "hearths": 71,
         "honorable_kills": 21,
-        "killing_blows": 7054,
+        "killing_blows": 7134,
         "mana_potions": 29,
-        "mobs": 16196,
-        "quests": 822
+        "mobs": 16283,
+        "quests": 828
       },
       "xp": 0
     },
@@ -33966,6 +33970,7 @@
     "eu:khaladin-ronen": {
       "achievements": {
         "61994": "Novice Mage",
+        "61995": "Experienced Mage",
         "62028": "Journeyman Tailor",
         "728": "Explore Durotar",
         "750": "Explore The Barrens"
@@ -34082,8 +34087,8 @@
       },
       "ilvl": 28,
       "last_explored": "The Barrens",
-      "last_login": 1797982539000,
-      "level": 44,
+      "last_login": 1798154726000,
+      "level": 45,
       "level_at": {
         "27": 1794866470,
         "28": 1795022064,
@@ -34102,7 +34107,8 @@
         "41": 1796411594,
         "42": 1796854718,
         "43": 1797462741,
-        "44": 1797640227
+        "44": 1797640227,
+        "45": 1798155636
       },
       "professions": {
         "Cooking": 27,
@@ -34115,70 +34121,30 @@
       "recipes": {
         "Cooking": [
           {
-            "id": 4786,
-            "name": "Herb Baked Egg"
-          },
-          {
-            "id": 52640,
-            "name": "Basic Campfire"
-          },
-          {
             "id": 1535,
             "name": "Charred Wolf Meat"
           },
           {
             "id": 1537,
             "name": "Roasted Boar Meat"
+          },
+          {
+            "id": 4786,
+            "name": "Herb Baked Egg"
+          },
+          {
+            "id": 52640,
+            "name": "Basic Campfire"
           }
         ],
         "Enchanting": [
           {
-            "id": 52649,
-            "name": "Enchanted Lute"
+            "id": 4402,
+            "name": "Enchant Boots - Minor Stamina"
           },
           {
             "id": 7999,
             "name": "Lesser Magic Wand"
-          },
-          {
-            "id": 4290,
-            "name": "Enchant Chest - Inferior Stamina"
-          },
-          {
-            "id": 4289,
-            "name": "Enchant Bracer - Inferior Stamina"
-          },
-          {
-            "id": 4300,
-            "name": "Enchant Cloak - Minor Resistance"
-          },
-          {
-            "id": 54213,
-            "name": "Dust to Motes"
-          },
-          {
-            "id": 4292,
-            "name": "Enchant Chest - Minor Absorption"
-          },
-          {
-            "id": 54214,
-            "name": "Novice's Practice Wand"
-          },
-          {
-            "id": 4291,
-            "name": "Runed Copper Rod"
-          },
-          {
-            "id": 7416,
-            "name": "Enchant Shield - Lesser Protection"
-          },
-          {
-            "id": 4301,
-            "name": "Enchant Bracer - Minor Stamina"
-          },
-          {
-            "id": 4402,
-            "name": "Enchant Boots - Minor Stamina"
           },
           {
             "id": 8000,
@@ -34189,8 +34155,48 @@
             "name": "Disenchant"
           },
           {
+            "id": 7416,
+            "name": "Enchant Shield - Lesser Protection"
+          },
+          {
+            "id": 4289,
+            "name": "Enchant Bracer - Inferior Stamina"
+          },
+          {
+            "id": 4290,
+            "name": "Enchant Chest - Inferior Stamina"
+          },
+          {
+            "id": 4291,
+            "name": "Runed Copper Rod"
+          },
+          {
+            "id": 4292,
+            "name": "Enchant Chest - Minor Absorption"
+          },
+          {
             "id": 4293,
             "name": "Enchant Bracer - Minor Deflect"
+          },
+          {
+            "id": 4300,
+            "name": "Enchant Cloak - Minor Resistance"
+          },
+          {
+            "id": 4301,
+            "name": "Enchant Bracer - Minor Stamina"
+          },
+          {
+            "id": 52649,
+            "name": "Enchanted Lute"
+          },
+          {
+            "id": 54213,
+            "name": "Dust to Motes"
+          },
+          {
+            "id": 54214,
+            "name": "Novice's Practice Wand"
           }
         ],
         "Fishing": [
@@ -34201,124 +34207,8 @@
         ],
         "Tailoring": [
           {
-            "id": 2366,
-            "name": "Blue Linen Shirt"
-          },
-          {
-            "id": 2367,
-            "name": "Reinforced Linen Cape"
-          },
-          {
-            "id": 2376,
-            "name": "Bolt of Silk Cloth"
-          },
-          {
-            "id": 4714,
-            "name": "Red Swashbuckler's Shirt"
-          },
-          {
-            "id": 3973,
-            "name": "Pearl-clasped Cloak"
-          },
-          {
-            "id": 52648,
-            "name": "Faction Banner"
-          },
-          {
-            "id": 4848,
-            "name": "Linen Belt"
-          },
-          {
-            "id": 2383,
-            "name": "Soft-soled Linen Boots"
-          },
-          {
-            "id": 6576,
-            "name": "Simple Linen Pants"
-          },
-          {
-            "id": 2380,
-            "name": "Handstitched Linen Britches"
-          },
-          {
-            "id": 2365,
-            "name": "White Linen Shirt"
-          },
-          {
-            "id": 55424,
-            "name": "Novice Ardent's Sash"
-          },
-          {
-            "id": 4001,
-            "name": "Linen Bag"
-          },
-          {
-            "id": 2369,
-            "name": "Green Linen Shirt"
-          },
-          {
-            "id": 4303,
-            "name": "White Linen Robe"
-          },
-          {
-            "id": 2408,
-            "name": "Brown Linen Pants"
-          },
-          {
-            "id": 2396,
-            "name": "Boots of the Enchanter"
-          },
-          {
-            "id": 2364,
-            "name": "Red Linen Shirt"
-          },
-          {
             "id": 6577,
             "name": "Simple Linen Boots"
-          },
-          {
-            "id": 2379,
-            "name": "Green Linen Bracers"
-          },
-          {
-            "id": 2377,
-            "name": "Bolt of Mageweave"
-          },
-          {
-            "id": 2378,
-            "name": "Heavy Linen Gloves"
-          },
-          {
-            "id": 4708,
-            "name": "Simple Dress"
-          },
-          {
-            "id": 55423,
-            "name": "Novice Arcanist's Sash"
-          },
-          {
-            "id": 2368,
-            "name": "Barbaric Linen Vest"
-          },
-          {
-            "id": 4302,
-            "name": "Brown Linen Robe"
-          },
-          {
-            "id": 2371,
-            "name": "Woolen Cape"
-          },
-          {
-            "id": 2360,
-            "name": "Linen Cloak"
-          },
-          {
-            "id": 4002,
-            "name": "Woolen Bag"
-          },
-          {
-            "id": 2409,
-            "name": "Brown Linen Shirt"
           },
           {
             "id": 6578,
@@ -34329,36 +34219,152 @@
             "name": "Hands of Darkness"
           },
           {
-            "id": 55459,
-            "name": "Pearly Circlet"
+            "id": 55423,
+            "name": "Novice Arcanist's Sash"
           },
           {
-            "id": 2363,
-            "name": "Linen Boots"
+            "id": 6576,
+            "name": "Simple Linen Pants"
+          },
+          {
+            "id": 2405,
+            "name": "Formal White Shirt"
+          },
+          {
+            "id": 2408,
+            "name": "Brown Linen Pants"
+          },
+          {
+            "id": 2409,
+            "name": "Brown Linen Shirt"
+          },
+          {
+            "id": 4848,
+            "name": "Linen Belt"
           },
           {
             "id": 4850,
             "name": "Azure Silk Hood"
           },
           {
-            "id": 2370,
-            "name": "Bolt of Woolen Cloth"
-          },
-          {
             "id": 2359,
             "name": "Bolt of Linen Cloth"
+          },
+          {
+            "id": 2360,
+            "name": "Linen Cloak"
           },
           {
             "id": 2361,
             "name": "Brown Linen Vest"
           },
           {
+            "id": 2363,
+            "name": "Linen Boots"
+          },
+          {
+            "id": 2364,
+            "name": "Red Linen Shirt"
+          },
+          {
+            "id": 2365,
+            "name": "White Linen Shirt"
+          },
+          {
+            "id": 2366,
+            "name": "Blue Linen Shirt"
+          },
+          {
+            "id": 2367,
+            "name": "Reinforced Linen Cape"
+          },
+          {
+            "id": 2368,
+            "name": "Barbaric Linen Vest"
+          },
+          {
+            "id": 2369,
+            "name": "Green Linen Shirt"
+          },
+          {
+            "id": 2370,
+            "name": "Bolt of Woolen Cloth"
+          },
+          {
+            "id": 2371,
+            "name": "Woolen Cape"
+          },
+          {
+            "id": 2376,
+            "name": "Bolt of Silk Cloth"
+          },
+          {
+            "id": 2377,
+            "name": "Bolt of Mageweave"
+          },
+          {
+            "id": 2378,
+            "name": "Heavy Linen Gloves"
+          },
+          {
+            "id": 2379,
+            "name": "Green Linen Bracers"
+          },
+          {
+            "id": 2380,
+            "name": "Handstitched Linen Britches"
+          },
+          {
+            "id": 2383,
+            "name": "Soft-soled Linen Boots"
+          },
+          {
+            "id": 2396,
+            "name": "Boots of the Enchanter"
+          },
+          {
+            "id": 3973,
+            "name": "Pearl-clasped Cloak"
+          },
+          {
+            "id": 4001,
+            "name": "Linen Bag"
+          },
+          {
+            "id": 4002,
+            "name": "Woolen Bag"
+          },
+          {
             "id": 4019,
             "name": "Red Linen Bag"
           },
           {
-            "id": 2405,
-            "name": "Formal White Shirt"
+            "id": 4714,
+            "name": "Red Swashbuckler's Shirt"
+          },
+          {
+            "id": 4708,
+            "name": "Simple Dress"
+          },
+          {
+            "id": 4302,
+            "name": "Brown Linen Robe"
+          },
+          {
+            "id": 4303,
+            "name": "White Linen Robe"
+          },
+          {
+            "id": 52648,
+            "name": "Faction Banner"
+          },
+          {
+            "id": 55424,
+            "name": "Novice Ardent's Sash"
+          },
+          {
+            "id": 55459,
+            "name": "Pearly Circlet"
           },
           {
             "id": 55366,
@@ -34384,12 +34390,12 @@
         },
         "Booty Bay": {
           "name": "Friendly",
-          "raw": 4094,
+          "raw": 4144,
           "tier": 4
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 12482,
+          "raw": 12563,
           "tier": 5
         },
         "Durotar Supply and Logistics": {
@@ -34404,12 +34410,12 @@
         },
         "Everlook": {
           "name": "Friendly",
-          "raw": 3633,
+          "raw": 3683,
           "tier": 4
         },
         "Gadgetzan": {
           "name": "Friendly",
-          "raw": 3986,
+          "raw": 4036,
           "tier": 4
         },
         "Gelkis Clan Centaur": {
@@ -34424,27 +34430,27 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 16122,
+          "raw": 16447,
           "tier": 5
         },
         "Powderfuse": {
           "name": "Friendly",
-          "raw": 4243,
+          "raw": 4343,
           "tier": 4
         },
         "Ratchet": {
           "name": "Friendly",
-          "raw": 5743,
+          "raw": 5793,
           "tier": 4
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 11208,
+          "raw": 11290,
           "tier": 5
         },
         "Undercity": {
           "name": "Friendly",
-          "raw": 6821,
+          "raw": 6902,
           "tier": 4
         }
       },
@@ -34452,17 +34458,17 @@
       "stats": {
         "critters": 37,
         "deaths": 28,
-        "drinks": 1353,
-        "flights": 104,
-        "food": 690,
+        "drinks": 1384,
+        "flights": 110,
+        "food": 716,
         "health_potions": 14,
         "hearths": 53,
-        "killing_blows": 3630,
+        "killing_blows": 3705,
         "mana_potions": 11,
-        "mobs": 6684,
-        "quests": 403
+        "mobs": 6757,
+        "quests": 411
       },
-      "xp": 80754
+      "xp": 22699
     },
     "eu:klebrige-finger": {
       "achievements": {
@@ -68903,6 +68909,20 @@
           "class": "Paladin",
           "level": 60
         }
+      },
+      "eu:khaladin-ronen": {
+        "c": {
+          "name": "Khaladin",
+          "region": "eu",
+          "surname": "Ronen"
+        },
+        "lines": [
+          "🎖️ [Experienced Mage](https://www.wowhead.com/forever/de/achievement=61995)"
+        ],
+        "snap": {
+          "class": "Mage",
+          "level": 45
+        }
       }
     },
     "last": "2026-12-24"
@@ -69039,6 +69059,7 @@
     "Argent Crusader": "Argentumkreuzfahrer",
     "Argent Dawn": "Argentumdämmerung",
     "Argent Dawn Commission": "Anstecknadel der Argentumdämmerung",
+    "Argent Defender": "Argentumverteidiger",
     "Armor": "Rüstung",
     "Armor of the Fang": "Rüstung des Giftzahns",
     "Arms": "Waffen",
@@ -74540,7 +74561,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1798154740,
+  "saved_at": 1798155637,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
