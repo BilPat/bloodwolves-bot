@@ -749,7 +749,7 @@
       },
       "ilvl": 29,
       "last_explored": "Western Plaguelands",
-      "last_login": 1798067737000,
+      "last_login": 1798151475000,
       "level": 60,
       "level_at": {
         "26": 1794866470,
@@ -1306,10 +1306,10 @@
         "critters": 247,
         "deaths": 88,
         "drinks": 328,
-        "flights": 194,
+        "flights": 195,
         "food": 31,
         "health_potions": 37,
-        "hearths": 69,
+        "hearths": 70,
         "honorable_kills": 21,
         "killing_blows": 7054,
         "mana_potions": 29,
@@ -27549,11 +27549,11 @@
       },
       "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6945/174/13081774-avatar.jpg",
       "best_item": {
-        "id": 19325,
+        "id": 226990,
         "ilvl": null,
-        "name": "Don Julio's Band",
+        "name": "Soulforge Handguards",
         "quality": "EPIC",
-        "slot": "Ring 1"
+        "slot": "Hands"
       },
       "boss_kills": {
         "1092": {
@@ -27576,6 +27576,11 @@
           "count": 1,
           "instance": "Blackrock Depths"
         },
+        "1096": {
+          "boss": "General Drakkisath",
+          "count": 1,
+          "instance": "Upper Blackrock Spire"
+        },
         "15028": {
           "boss": "Mutanus the Devourer",
           "count": 1,
@@ -27583,12 +27588,12 @@
         },
         "15030": {
           "boss": "Darkmaster Gandling",
-          "count": 9,
+          "count": 10,
           "instance": "Scholomance"
         },
         "15031": {
           "boss": "Baron Rivendare",
-          "count": 1,
+          "count": 2,
           "instance": "Stratholme"
         },
         "6139": {
@@ -27694,6 +27699,10 @@
           "name": "Lightforge Boots",
           "quality": "RARE"
         },
+        "16731": {
+          "name": "Helm of Valor",
+          "quality": "RARE"
+        },
         "17705": {
           "name": "Thrash Blade",
           "quality": "RARE"
@@ -27730,6 +27739,10 @@
           "name": "Marksman's Girdle",
           "quality": "RARE"
         },
+        "22331": {
+          "name": "Band of the Steadfast Hero",
+          "quality": "RARE"
+        },
         "226971": {
           "name": "Soulforge Belt",
           "quality": "RARE"
@@ -27745,6 +27758,10 @@
         "226990": {
           "name": "Soulforge Handguards",
           "quality": "EPIC"
+        },
+        "227935": {
+          "name": "Hammer of the Fallen Thane",
+          "quality": "RARE"
         },
         "272435": {
           "name": "Libram of Law",
@@ -27789,7 +27806,7 @@
       },
       "ilvl": null,
       "last_explored": "Tirisfal Glades",
-      "last_login": 1798109011000,
+      "last_login": 1798152038000,
       "level": 60,
       "level_at": {
         "52": 1796577188,
@@ -27806,7 +27823,7 @@
         "Blacksmithing": 250,
         "Cooking": 221,
         "First Aid": 300,
-        "Fishing": 202,
+        "Fishing": 203,
         "Mining": 300
       },
       "race": "Undead",
@@ -28250,7 +28267,7 @@
       "reputations": {
         "Argent Dawn": {
           "name": "Honored",
-          "raw": 15616,
+          "raw": 17552,
           "tier": 5
         },
         "Bloodsail Buccaneers": {
@@ -28285,7 +28302,7 @@
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 12376,
+          "raw": 12576,
           "tier": 5
         },
         "Durotar Supply and Logistics": {
@@ -28315,7 +28332,7 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 18193,
+          "raw": 18393,
           "tier": 5
         },
         "Powderfuse": {
@@ -28340,7 +28357,7 @@
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 11945,
+          "raw": 12145,
           "tier": 5
         },
         "Timbermaw Hold": {
@@ -28350,29 +28367,29 @@
         },
         "Undercity": {
           "name": "Revered",
-          "raw": 26701,
+          "raw": 26901,
           "tier": 6
         },
         "Warsong Outriders": {
           "name": "Neutral",
-          "raw": 1930,
+          "raw": 2110,
           "tier": 3
         }
       },
-      "spec": "Retribution",
+      "spec": "Protection",
       "stats": {
-        "critters": 278,
-        "deaths": 207,
-        "drinks": 396,
-        "flights": 270,
-        "food": 176,
-        "health_potions": 88,
-        "hearths": 67,
-        "honorable_kills": 1302,
-        "killing_blows": 8176,
+        "critters": 300,
+        "deaths": 224,
+        "drinks": 409,
+        "flights": 275,
+        "food": 177,
+        "health_potions": 94,
+        "hearths": 71,
+        "honorable_kills": 1423,
+        "killing_blows": 8312,
         "mana_potions": 45,
-        "mobs": 16301,
-        "quests": 854
+        "mobs": 16965,
+        "quests": 865
       },
       "xp": 0
     },
@@ -68871,7 +68888,22 @@
     ]
   },
   "daily_digest": {
-    "items": {},
+    "items": {
+      "eu:haxor-andersguat": {
+        "c": {
+          "name": "Haxor",
+          "region": "eu",
+          "surname": "Andersguat"
+        },
+        "lines": [
+          "🗝️ **[Obere Schwarzfelsspitze](https://www.wowhead.com/forever/de/search?q=Obere%20Schwarzfelsspitze)** zum ersten Mal abgeschlossen"
+        ],
+        "snap": {
+          "class": "Paladin",
+          "level": 60
+        }
+      }
+    },
     "last": "2026-12-24"
   },
   "de_names": {
@@ -69047,6 +69079,7 @@
     "Band of the Fist": "Band der Faust",
     "Band of the Hierophant": "Hierophanten-Band",
     "Band of the Penitent": "Band des reuigen Sünders",
+    "Band of the Steadfast Hero": "Band des standhaften Helden",
     "Band of the Undercity": "Band von Undercity",
     "Bandage used most": "Am häufigsten angelegter Verband",
     "Bandages used": "Angelegte Verbände",
@@ -70329,6 +70362,7 @@
     "Half-Eaten Boots": "Halbgefressene Stiefel",
     "Hall of Thanes": "Halle der Thanen",
     "Hamhock's Cleaver": "Hamhocks Spaltbeil",
+    "Hammer of the Fallen Thane": "Hammer des gefallenen Thans",
     "Hammerbone": "Hammerknochen",
     "Hand of Righteousness": "Hand der Rechtschaffenheit",
     "Handcrafted Mastersmith Leggings": "Handgefertigte Meisterschmiedgamaschen",
@@ -74505,7 +74539,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1798150436,
+  "saved_at": 1798152284,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
