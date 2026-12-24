@@ -60523,9 +60523,9 @@
       },
       "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/189/9497021-avatar.jpg",
       "best_item": {
-        "id": 275006,
+        "id": 16727,
         "ilvl": null,
-        "name": "Krol'dok Warplate Helmet",
+        "name": "Lightforge Helm",
         "quality": "RARE",
         "slot": "Head"
       },
@@ -60554,6 +60554,11 @@
           "boss": "Mutanus the Devourer",
           "count": 1,
           "instance": "Wailing Caverns"
+        },
+        "15030": {
+          "boss": "Darkmaster Gandling",
+          "count": 2,
+          "instance": "Scholomance"
         },
         "6137": {
           "boss": "Aku'mai",
@@ -60645,6 +60650,34 @@
           "name": "Wraith Scythe",
           "quality": "RARE"
         },
+        "13951": {
+          "name": "Vigorsteel Vambraces",
+          "quality": "RARE"
+        },
+        "13955": {
+          "name": "Stoneform Shoulders",
+          "quality": "RARE"
+        },
+        "14525": {
+          "name": "Boneclenched Gauntlets",
+          "quality": "RARE"
+        },
+        "14528": {
+          "name": "Rattlecage Buckler",
+          "quality": "RARE"
+        },
+        "14620": {
+          "name": "Deathbone Girdle",
+          "quality": "RARE"
+        },
+        "14623": {
+          "name": "Deathbone Legguards",
+          "quality": "RARE"
+        },
+        "16727": {
+          "name": "Lightforge Helm",
+          "quality": "RARE"
+        },
         "16886": {
           "name": "Outlaw Sabre",
           "quality": "RARE"
@@ -60663,6 +60696,10 @@
         },
         "19509": {
           "name": "Dusty Mail Boots",
+          "quality": "RARE"
+        },
+        "23201": {
+          "name": "Libram of Divinity",
           "quality": "RARE"
         },
         "250498": {
@@ -60804,7 +60841,7 @@
       },
       "ilvl": 37,
       "last_explored": "Searing Gorge",
-      "last_login": 1798050909000,
+      "last_login": 1798075673000,
       "level": 60,
       "level_at": {
         "35": 1794866470,
@@ -61375,7 +61412,7 @@
       "reputations": {
         "Argent Dawn": {
           "name": "Friendly",
-          "raw": 3246,
+          "raw": 5721,
           "tier": 4
         },
         "Barkskin Burrow": {
@@ -61410,7 +61447,7 @@
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 11268,
+          "raw": 11271,
           "tier": 5
         },
         "Durotar Supply and Logistics": {
@@ -61455,7 +61492,7 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 12783,
+          "raw": 12786,
           "tier": 5
         },
         "Powderfuse": {
@@ -61480,7 +61517,7 @@
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 10658,
+          "raw": 10661,
           "tier": 5
         },
         "Timbermaw Hold": {
@@ -61490,23 +61527,23 @@
         },
         "Undercity": {
           "name": "Revered",
-          "raw": 25240,
+          "raw": 25250,
           "tier": 6
         }
       },
       "spec": "Protection",
       "stats": {
-        "critters": 174,
-        "deaths": 101,
-        "drinks": 81,
-        "flights": 225,
-        "food": 137,
+        "critters": 225,
+        "deaths": 104,
+        "drinks": 87,
+        "flights": 227,
+        "food": 140,
         "health_potions": 82,
         "hearths": 79,
-        "killing_blows": 6386,
+        "killing_blows": 6511,
         "mana_potions": 12,
-        "mobs": 13853,
-        "quests": 879
+        "mobs": 14264,
+        "quests": 884
       },
       "xp": 0
     },
@@ -68816,6 +68853,20 @@
           "class": "Hunter",
           "level": 60
         }
+      },
+      "eu:vlad-impalar": {
+        "c": {
+          "name": "Vlad",
+          "region": "eu",
+          "surname": "Impalar"
+        },
+        "lines": [
+          "🗝️ **[Scholomance](https://www.wowhead.com/forever/de/search?q=Scholomance)** zum ersten Mal abgeschlossen"
+        ],
+        "snap": {
+          "class": "Paladin",
+          "level": 60
+        }
       }
     },
     "last": "2026-12-23"
@@ -70676,6 +70727,7 @@
     "Lethal Attacks": "Tödliche Angriffe",
     "Lethality": "Tödlichkeit",
     "Libram": "Buchband",
+    "Libram of Divinity": "Buchband der Offenbarung",
     "Libram of Law": "Buchband des Gesetzes",
     "Library Walkers": "Bibliotheksläufer",
     "Lichbane": "Lichbann",
@@ -71205,6 +71257,7 @@
     "Ratchet Wristwraps": "Gelenkbänder von Ratchet",
     "Rath'mael": "Rath'mael",
     "Rath'mael Kills (Ruins of Lordaeron)": "Siege über Rath'mael (Ruinen von Lordaeron)",
+    "Rattlecage Buckler": "Schädelknochenschild",
     "Ravager": "Verheerer",
     "Ravasaur Scale Boots": "Ravasaurusschuppenstiefel",
     "Ravasaur Trainers": "Ravasaurusausbilder",
@@ -71776,6 +71829,7 @@
     "Stomping Boots": "Stampfer-Stiefel",
     "Stonecloth Bindings": "Steinstoffbindungen",
     "Stonefist Girdle": "Steinfaustgurt",
+    "Stoneform Shoulders": "Steingestaltschultern",
     "Stonemason Trousers": "Steinmetz-Beinkleider",
     "Stoneskin Gargoyle Cape": "Steinhautgargoylecape",
     "Stoneslayer": "Steintöter",
@@ -74438,7 +74492,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1798075623,
+  "saved_at": 1798076637,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
