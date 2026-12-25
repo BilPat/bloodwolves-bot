@@ -13005,7 +13005,7 @@
       },
       "ilvl": null,
       "last_explored": "Hillsbrad Foothills",
-      "last_login": 1798198542000,
+      "last_login": 1798222000000,
       "level": 39,
       "level_at": {
         "23": 1796381696,
@@ -13542,7 +13542,7 @@
       "reputations": {
         "Argent Dawn": {
           "name": "Neutral",
-          "raw": 400,
+          "raw": 650,
           "tier": 3
         },
         "Bloodsail Buccaneers": {
@@ -13562,7 +13562,7 @@
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 14046,
+          "raw": 14165,
           "tier": 5
         },
         "Durotar Supply and Logistics": {
@@ -13587,7 +13587,7 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 16430,
+          "raw": 16473,
           "tier": 5
         },
         "Powderfuse": {
@@ -13602,12 +13602,12 @@
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 12405,
+          "raw": 12505,
           "tier": 5
         },
         "Undercity": {
           "name": "Honored",
-          "raw": 11425,
+          "raw": 11468,
           "tier": 5
         }
       },
@@ -13617,15 +13617,15 @@
         "deaths": 20,
         "drinks": 9,
         "flights": 174,
-        "food": 72,
+        "food": 75,
         "health_potions": 1,
         "hearths": 31,
-        "killing_blows": 3183,
+        "killing_blows": 3236,
         "mana_potions": 1,
-        "mobs": 5598,
-        "quests": 415
+        "mobs": 5651,
+        "quests": 420
       },
-      "xp": 21460
+      "xp": 43414
     },
     "eu:dokhan-eisenfaust": {
       "achievements": {
@@ -37343,7 +37343,7 @@
       },
       "ilvl": null,
       "last_explored": "Thousand Needles",
-      "last_login": 1798104916000,
+      "last_login": 1798222288000,
       "level": 60,
       "level_at": {
         "60": 1797204455
@@ -41173,8 +41173,8 @@
       },
       "ilvl": null,
       "last_explored": "Thousand Needles",
-      "last_login": 1798202371000,
-      "level": 34,
+      "last_login": 1798221978000,
+      "level": 35,
       "level_at": {
         "11": 1797358979,
         "12": 1797452207,
@@ -41194,14 +41194,15 @@
         "30": 1798100313,
         "31": 1798114896,
         "33": 1798136267,
-        "34": 1798202530
+        "34": 1798202530,
+        "35": 1798222659
       },
       "professions": {
-        "Alchemy": 225,
+        "Alchemy": 289,
         "Cooking": 140,
         "First Aid": 129,
-        "Fishing": 42,
-        "Herbalism": 120
+        "Fishing": 43,
+        "Herbalism": 124
       },
       "race": "Undead",
       "raids": {},
@@ -41280,6 +41281,26 @@
             "name": "Greater Mana Potion"
           },
           {
+            "id": 6008,
+            "name": "Draught of Detect Undead"
+          },
+          {
+            "id": 6009,
+            "name": "Arcane Elixir"
+          },
+          {
+            "id": 6011,
+            "name": "Elixir of Greater Intellect"
+          },
+          {
+            "id": 6013,
+            "name": "Elixir of Greater Agility"
+          },
+          {
+            "id": 8596,
+            "name": "Dreamless Sleep Potion"
+          },
+          {
             "id": 6848,
             "name": "Catseye Draught"
           },
@@ -41354,6 +41375,10 @@
             "name": "Hot Lion Chops"
           },
           {
+            "id": 13344,
+            "name": "Smoked Sagefish"
+          },
+          {
             "id": 1535,
             "name": "Charred Wolf Meat"
           },
@@ -41384,6 +41409,14 @@
           {
             "id": 11977,
             "name": "Gingerbread Cookie"
+          },
+          {
+            "id": 4359,
+            "name": "Bristle Whisker Catfish"
+          },
+          {
+            "id": 4391,
+            "name": "Rainbow Fin Albacore"
           },
           {
             "id": 3963,
@@ -41495,13 +41528,13 @@
         },
         "Darkspear Trolls": {
           "name": "Friendly",
-          "raw": 5753,
+          "raw": 5866,
           "tier": 4
         },
         "Durotar Supply and Logistics": {
-          "name": "Friendly",
-          "raw": 5525,
-          "tier": 4
+          "name": "Honored",
+          "raw": 9525,
+          "tier": 5
         },
         "Earthen Ring": {
           "name": "Neutral",
@@ -41520,7 +41553,7 @@
         },
         "Orgrimmar": {
           "name": "Friendly",
-          "raw": 5541,
+          "raw": 5991,
           "tier": 4
         },
         "Powderfuse": {
@@ -41535,30 +41568,30 @@
         },
         "Thunder Bluff": {
           "name": "Friendly",
-          "raw": 5260,
+          "raw": 5672,
           "tier": 4
         },
         "Undercity": {
           "name": "Honored",
-          "raw": 16193,
+          "raw": 16306,
           "tier": 5
         }
       },
       "spec": "Frost",
       "stats": {
         "critters": 14,
-        "deaths": 19,
-        "drinks": 786,
-        "flights": 68,
-        "food": 532,
-        "health_potions": 27,
-        "hearths": 22,
-        "killing_blows": 2384,
+        "deaths": 21,
+        "drinks": 817,
+        "flights": 81,
+        "food": 558,
+        "health_potions": 29,
+        "hearths": 24,
+        "killing_blows": 2425,
         "mana_potions": 23,
-        "mobs": 3141,
-        "quests": 250
+        "mobs": 3185,
+        "quests": 268
       },
-      "xp": 34444
+      "xp": 9620
     },
     "eu:mamulo-sham%C3%A4sich": {
       "achievements": {
@@ -52993,7 +53026,7 @@
       },
       "ilvl": 23,
       "last_explored": "Badlands",
-      "last_login": 1798214436000,
+      "last_login": 1798221865000,
       "level": 48,
       "level_at": {
         "25": 1794866470,
@@ -53023,9 +53056,9 @@
       },
       "professions": {
         "Alchemy": 249,
-        "Cooking": 244,
+        "Cooking": 248,
         "Fishing": 75,
-        "Herbalism": 266
+        "Herbalism": 271
       },
       "race": "Tauren",
       "raids": {},
@@ -53447,7 +53480,7 @@
         },
         "Bloodsail Buccaneers": {
           "name": "Hated",
-          "raw": -6875,
+          "raw": -7375,
           "tier": 0
         },
         "Bolder'ok Clan": {
@@ -53457,7 +53490,7 @@
         },
         "Booty Bay": {
           "name": "Friendly",
-          "raw": 5121,
+          "raw": 5428,
           "tier": 4
         },
         "Cenarion Circle": {
@@ -53467,7 +53500,7 @@
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 10385,
+          "raw": 10410,
           "tier": 5
         },
         "Durotar Supply and Logistics": {
@@ -53482,12 +53515,12 @@
         },
         "Everlook": {
           "name": "Friendly",
-          "raw": 5058,
+          "raw": 5316,
           "tier": 4
         },
         "Gadgetzan": {
           "name": "Friendly",
-          "raw": 6083,
+          "raw": 6548,
           "tier": 4
         },
         "Gelkis Clan Centaur": {
@@ -53502,27 +53535,27 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 12568,
+          "raw": 12593,
           "tier": 5
         },
         "Powderfuse": {
           "name": "Friendly",
-          "raw": 6061,
+          "raw": 6318,
           "tier": 4
         },
         "Ratchet": {
           "name": "Friendly",
-          "raw": 7002,
+          "raw": 7259,
           "tier": 4
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 17817,
+          "raw": 17842,
           "tier": 5
         },
         "Undercity": {
           "name": "Honored",
-          "raw": 9656,
+          "raw": 9756,
           "tier": 5
         }
       },
@@ -53531,16 +53564,16 @@
         "critters": 66,
         "deaths": 37,
         "drinks": 20,
-        "flights": 126,
+        "flights": 128,
         "food": 87,
-        "health_potions": 26,
-        "hearths": 65,
-        "killing_blows": 3494,
+        "health_potions": 27,
+        "hearths": 66,
+        "killing_blows": 3509,
         "mana_potions": 1,
-        "mobs": 6607,
-        "quests": 496
+        "mobs": 6626,
+        "quests": 503
       },
-      "xp": 49887
+      "xp": 85833
     },
     "eu:sainex-stampfhuf": {
       "achievements": {
@@ -53702,7 +53735,7 @@
       },
       "ilvl": null,
       "last_explored": "Arathi Highlands",
-      "last_login": 1798187902000,
+      "last_login": 1798222094000,
       "level": 42,
       "level_at": {
         "28": 1797442789,
@@ -53719,7 +53752,7 @@
         "42": 1798025153
       },
       "professions": {
-        "Cooking": 203,
+        "Cooking": 213,
         "First Aid": 211,
         "Fishing": 209,
         "Leatherworking": 165,
@@ -69331,6 +69364,20 @@
           "level": 44
         }
       },
+      "eu:magy-spell": {
+        "c": {
+          "name": "Magy",
+          "region": "eu",
+          "surname": "Spell"
+        },
+        "lines": [
+          "🤝 **Wohlwollend** bei Versorgung und Logistik Durotar"
+        ],
+        "snap": {
+          "class": "Mage",
+          "level": 35
+        }
+      },
       "eu:mia-graufuss": {
         "c": {
           "name": "Mia",
@@ -75097,7 +75144,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1798221337,
+  "saved_at": 1798222661,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
