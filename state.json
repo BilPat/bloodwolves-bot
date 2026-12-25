@@ -34201,7 +34201,7 @@
       },
       "ilvl": 28,
       "last_explored": "The Barrens",
-      "last_login": 1798154726000,
+      "last_login": 1798218396000,
       "level": 45,
       "level_at": {
         "27": 1794866470,
@@ -34509,7 +34509,7 @@
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 12563,
+          "raw": 12707,
           "tier": 5
         },
         "Durotar Supply and Logistics": {
@@ -34544,7 +34544,7 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 16447,
+          "raw": 16572,
           "tier": 5
         },
         "Powderfuse": {
@@ -34559,30 +34559,30 @@
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 11290,
+          "raw": 11358,
           "tier": 5
         },
         "Undercity": {
           "name": "Friendly",
-          "raw": 6902,
+          "raw": 7046,
           "tier": 4
         }
       },
       "spec": "Arcane",
       "stats": {
         "critters": 37,
-        "deaths": 28,
-        "drinks": 1384,
+        "deaths": 29,
+        "drinks": 1403,
         "flights": 110,
-        "food": 716,
+        "food": 734,
         "health_potions": 14,
         "hearths": 53,
-        "killing_blows": 3705,
+        "killing_blows": 3726,
         "mana_potions": 11,
-        "mobs": 6757,
-        "quests": 411
+        "mobs": 6776,
+        "quests": 416
       },
-      "xp": 22699
+      "xp": 54733
     },
     "eu:klebrige-finger": {
       "achievements": {
@@ -42661,6 +42661,7 @@
         "62006": "Novice Shaman",
         "62012": "Journeyman Alchemist",
         "62018": "Journeyman Enchanter",
+        "62021": "Journeyman Engineer",
         "728": "Explore Durotar",
         "847": "Explore Stonetalon Mountains",
         "855": "Explore Moonglade"
@@ -42689,7 +42690,7 @@
       },
       "ilvl": 6,
       "last_explored": "Stonetalon Mountains",
-      "last_login": 1798043913000,
+      "last_login": 1798218009000,
       "level": 28,
       "level_at": {
         "15": 1794866470,
@@ -42705,7 +42706,7 @@
       },
       "professions": {
         "Cooking": 90,
-        "Engineering": 141,
+        "Engineering": 150,
         "First Aid": 123,
         "Fishing": 102,
         "Mining": 115
@@ -42797,6 +42798,26 @@
             "name": "Silver-plated Shotgun"
           },
           {
+            "id": 2445,
+            "name": "Big Bronze Bomb"
+          },
+          {
+            "id": 2447,
+            "name": "Bronze Framework"
+          },
+          {
+            "id": 2448,
+            "name": "Moonsight Rifle"
+          },
+          {
+            "id": 2449,
+            "name": "Explosive Sheep"
+          },
+          {
+            "id": 2450,
+            "name": "Green Tinted Goggles"
+          },
+          {
             "id": 2413,
             "name": "Rough Blasting Powder"
           },
@@ -42877,8 +42898,20 @@
             "name": "Practice Lock"
           },
           {
+            "id": 5067,
+            "name": "Aquadynamic Fish Attractor"
+          },
+          {
+            "id": 3945,
+            "name": "Ornate Spyglass"
+          },
+          {
             "id": 4294,
             "name": "Arclight Spanner"
+          },
+          {
+            "id": 6857,
+            "name": "Gold Power Core"
           },
           {
             "id": 52650,
@@ -49490,8 +49523,8 @@
       },
       "ilvl": null,
       "last_explored": "Badlands",
-      "last_login": 1798129188000,
-      "level": 25,
+      "last_login": 1798217907000,
+      "level": 26,
       "level_at": {
         "11": 1795721971,
         "15": 1795802109,
@@ -49500,13 +49533,14 @@
         "20": 1796239140,
         "22": 1796403362,
         "24": 1796478867,
-        "25": 1796647495
+        "25": 1796647495,
+        "26": 1798218790
       },
       "professions": {
         "Cooking": 1,
         "First Aid": 94,
-        "Leatherworking": 107,
-        "Skinning": 185
+        "Leatherworking": 110,
+        "Skinning": 189
       },
       "race": "Troll",
       "raids": {},
@@ -49685,6 +49719,10 @@
             "name": "Hillman's Shoulders"
           },
           {
+            "id": 2179,
+            "name": "Toughened Leather Gloves"
+          },
+          {
             "id": 2195,
             "name": "Cured Light Hide"
           },
@@ -49760,7 +49798,7 @@
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 10353,
+          "raw": 10416,
           "tier": 5
         },
         "Durotar Supply and Logistics": {
@@ -49780,7 +49818,7 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 11822,
+          "raw": 11997,
           "tier": 5
         },
         "Powderfuse": {
@@ -49795,13 +49833,13 @@
         },
         "Thunder Bluff": {
           "name": "Friendly",
-          "raw": 6230,
+          "raw": 6292,
           "tier": 4
         },
         "Undercity": {
-          "name": "Neutral",
-          "raw": 2865,
-          "tier": 3
+          "name": "Friendly",
+          "raw": 3002,
+          "tier": 4
         }
       },
       "spec": "Beast Mastery",
@@ -49809,15 +49847,15 @@
         "critters": 33,
         "deaths": 4,
         "drinks": 2,
-        "flights": 34,
-        "food": 12,
+        "flights": 36,
+        "food": 13,
         "health_potions": 9,
         "hearths": 24,
-        "killing_blows": 1266,
-        "mobs": 1889,
-        "quests": 173
+        "killing_blows": 1332,
+        "mobs": 1953,
+        "quests": 175
       },
-      "xp": 31916
+      "xp": 15288
     },
     "eu:pippilotta-viktualiah": {
       "achievements": {
@@ -69293,6 +69331,22 @@
           "level": 44
         }
       },
+      "eu:mia-graufuss": {
+        "c": {
+          "name": "Mia",
+          "rank_name": "Gildenmitglied",
+          "region": "eu",
+          "surname": "Graufuss"
+        },
+        "lines": [
+          "🛠️ **Ingenieurskunst** auf 150",
+          "🎖️ [Journeyman Engineer](https://www.wowhead.com/forever/de/achievement=62021)"
+        ],
+        "snap": {
+          "class": "Paladin",
+          "level": 28
+        }
+      },
       "eu:naivius-gramgammel": {
         "c": {
           "name": "Naivius",
@@ -73109,8 +73163,8 @@
     }
   },
   "group_board": {
-    "last": "2026-12-24",
-    "message_id": "1585707031149543588"
+    "last": "2026-12-25",
+    "message_id": "1586069314161868811"
   },
   "officer_board": {
     "message_ids": [
@@ -74744,7 +74798,7 @@
       {
         "class": null,
         "guild": true,
-        "level": 31,
+        "level": 32,
         "name": "Dokhan",
         "rank": 5,
         "region": "eu",
@@ -74816,7 +74870,7 @@
       {
         "class": null,
         "guild": true,
-        "level": 45,
+        "level": 46,
         "name": "Zar",
         "rank": 6,
         "region": "eu",
@@ -74879,7 +74933,7 @@
       {
         "class": null,
         "guild": true,
-        "level": 25,
+        "level": 26,
         "name": "Pfeil",
         "rank": 2,
         "region": "eu",
@@ -74996,7 +75050,7 @@
       {
         "class": null,
         "guild": true,
-        "level": 34,
+        "level": 35,
         "name": "Magy",
         "rank": 6,
         "region": "eu",
@@ -75043,7 +75097,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1798217746,
+  "saved_at": 1798218793,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
