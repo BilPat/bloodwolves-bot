@@ -34588,6 +34588,7 @@
         "61499": "Novice Warrior",
         "61502": "Novice Druid",
         "61997": "Novice Paladin",
+        "62006": "Novice Shaman",
         "62009": "Novice Warlock",
         "62012": "Journeyman Alchemist",
         "62013": "Expert Alchemist",
@@ -34661,7 +34662,7 @@
       },
       "ilvl": null,
       "last_explored": "Thousand Needles",
-      "last_login": 1798040845000,
+      "last_login": 1798214889000,
       "level": 23,
       "level_at": {
         "19": 1795821218,
@@ -34672,7 +34673,7 @@
       "professions": {
         "Cooking": 1,
         "Engineering": 150,
-        "First Aid": 68,
+        "First Aid": 71,
         "Fishing": 2,
         "Mining": 118
       },
@@ -34913,7 +34914,7 @@
       "reputations": {
         "Booty Bay": {
           "name": "Neutral",
-          "raw": 1623,
+          "raw": 1873,
           "tier": 3
         },
         "Darkspear Trolls": {
@@ -34928,12 +34929,12 @@
         },
         "Everlook": {
           "name": "Neutral",
-          "raw": 1623,
+          "raw": 1873,
           "tier": 3
         },
         "Gadgetzan": {
           "name": "Neutral",
-          "raw": 1623,
+          "raw": 1873,
           "tier": 3
         },
         "Orgrimmar": {
@@ -34943,12 +34944,12 @@
         },
         "Powderfuse": {
           "name": "Neutral",
-          "raw": 1623,
+          "raw": 1873,
           "tier": 3
         },
         "Ratchet": {
           "name": "Friendly",
-          "raw": 3147,
+          "raw": 3647,
           "tier": 4
         },
         "Thunder Bluff": {
@@ -34970,17 +34971,17 @@
       "spec": "Assassination",
       "stats": {
         "critters": 25,
-        "deaths": 23,
-        "flights": 23,
-        "food": 3,
-        "health_potions": 9,
-        "hearths": 18,
+        "deaths": 26,
+        "flights": 25,
+        "food": 4,
+        "health_potions": 10,
+        "hearths": 19,
         "honorable_kills": 81,
-        "killing_blows": 1025,
-        "mobs": 1608,
-        "quests": 135
+        "killing_blows": 1079,
+        "mobs": 1663,
+        "quests": 140
       },
-      "xp": 1472
+      "xp": 20652
     },
     "eu:korgrim-h%C3%B6llenzorn": {
       "achievements": {
@@ -52953,7 +52954,7 @@
       },
       "ilvl": 23,
       "last_explored": "Badlands",
-      "last_login": 1798211063000,
+      "last_login": 1798214436000,
       "level": 48,
       "level_at": {
         "25": 1794866470,
@@ -68080,7 +68081,7 @@
       },
       "ilvl": 25,
       "last_explored": "Moonglade",
-      "last_login": 1798178783000,
+      "last_login": 1798214387000,
       "level": 50,
       "level_at": {
         "28": 1794965196,
@@ -69098,27 +69099,27 @@
           "tier": 5
         },
         "Timbermaw Hold": {
-          "name": "Hostile",
-          "raw": -3090,
-          "tier": 1
+          "name": "Unfriendly",
+          "raw": -2715,
+          "tier": 2
         }
       },
       "spec": "Fire",
       "stats": {
         "critters": 184,
         "deaths": 116,
-        "drinks": 2427,
-        "flights": 147,
-        "food": 428,
+        "drinks": 2438,
+        "flights": 148,
+        "food": 432,
         "health_potions": 73,
         "hearths": 43,
         "honorable_kills": 1,
-        "killing_blows": 4676,
-        "mana_potions": 44,
-        "mobs": 12406,
-        "quests": 540
+        "killing_blows": 4694,
+        "mana_potions": 48,
+        "mobs": 12435,
+        "quests": 542
       },
-      "xp": 15992
+      "xp": 34084
     }
   },
   "craft_board": {
@@ -69257,6 +69258,20 @@
         "snap": {
           "class": "Mage",
           "level": 45
+        }
+      },
+      "eu:klebrige-finger": {
+        "c": {
+          "name": "Klebrige",
+          "region": "eu",
+          "surname": "Finger"
+        },
+        "lines": [
+          "🎖️ [Novice Shaman](https://www.wowhead.com/forever/de/achievement=62006)"
+        ],
+        "snap": {
+          "class": "Rogue",
+          "level": 23
         }
       },
       "eu:lazy-quinn": {
@@ -75023,7 +75038,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1798214106,
+  "saved_at": 1798215342,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
