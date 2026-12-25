@@ -55643,6 +55643,7 @@
         "62006": "Novice Shaman",
         "62015": "Journeyman Blacksmith",
         "62018": "Journeyman Enchanter",
+        "62024": "Journeyman Leatherworker",
         "62028": "Journeyman Tailor",
         "62031": "Novice Spelunker",
         "62032": "Experienced Spelunker",
@@ -55752,7 +55753,7 @@
       },
       "ilvl": null,
       "last_explored": "Shen'dralas",
-      "last_login": 1798160673000,
+      "last_login": 1798194734000,
       "level": 35,
       "level_at": {
         "27": 1797739013,
@@ -55765,9 +55766,9 @@
       },
       "professions": {
         "Cooking": 25,
-        "First Aid": 167,
-        "Leatherworking": 145,
-        "Skinning": 230
+        "First Aid": 209,
+        "Leatherworking": 150,
+        "Skinning": 237
       },
       "race": "Windshaper Skyborne",
       "raids": {},
@@ -55798,6 +55799,10 @@
           {
             "id": 4414,
             "name": "Silk Bandage"
+          },
+          {
+            "id": 4415,
+            "name": "Heavy Silk Bandage"
           },
           {
             "id": 1838,
@@ -55949,17 +55954,17 @@
         },
         "Bloodsail Buccaneers": {
           "name": "Hated",
-          "raw": -7250,
+          "raw": -8250,
           "tier": 0
         },
         "Booty Bay": {
           "name": "Neutral",
-          "raw": 1522,
+          "raw": 1782,
           "tier": 3
         },
         "Darkspear Trolls": {
           "name": "Friendly",
-          "raw": 5508,
+          "raw": 5558,
           "tier": 4
         },
         "Earthen Ring": {
@@ -55969,12 +55974,12 @@
         },
         "Everlook": {
           "name": "Neutral",
-          "raw": 1440,
+          "raw": 1570,
           "tier": 3
         },
         "Gadgetzan": {
           "name": "Neutral",
-          "raw": 1440,
+          "raw": 1570,
           "tier": 3
         },
         "Nightclaw Druids": {
@@ -55984,27 +55989,27 @@
         },
         "Orgrimmar": {
           "name": "Friendly",
-          "raw": 6408,
+          "raw": 6608,
           "tier": 4
         },
         "Powderfuse": {
           "name": "Neutral",
-          "raw": 1440,
+          "raw": 1570,
           "tier": 3
         },
         "Ratchet": {
           "name": "Neutral",
-          "raw": 2297,
+          "raw": 2427,
           "tier": 3
         },
         "Thunder Bluff": {
           "name": "Friendly",
-          "raw": 7960,
+          "raw": 8010,
           "tier": 4
         },
         "Undercity": {
           "name": "Friendly",
-          "raw": 6727,
+          "raw": 6777,
           "tier": 4
         },
         "Windshapers": {
@@ -56017,17 +56022,17 @@
       "stats": {
         "critters": 34,
         "deaths": 25,
-        "drinks": 26,
-        "flights": 50,
+        "drinks": 27,
+        "flights": 51,
         "food": 22,
         "health_potions": 13,
-        "hearths": 23,
-        "killing_blows": 1956,
+        "hearths": 24,
+        "killing_blows": 2026,
         "mana_potions": 6,
-        "mobs": 3129,
-        "quests": 284
+        "mobs": 3198,
+        "quests": 288
       },
-      "xp": 2538
+      "xp": 27033
     },
     "eu:sloth-pride": {
       "achievements": {
@@ -69189,6 +69194,21 @@
           "level": 19
         }
       },
+      "eu:shuich%C3%AE-akai": {
+        "c": {
+          "name": "Shuichî",
+          "region": "eu",
+          "surname": "Akai"
+        },
+        "lines": [
+          "🛠️ **Lederverarbeitung** auf 150",
+          "🎖️ [Journeyman Leatherworker](https://www.wowhead.com/forever/de/achievement=62024)"
+        ],
+        "snap": {
+          "class": "Shaman",
+          "level": 35
+        }
+      },
       "eu:upsi-gepullt": {
         "c": {
           "name": "Upsi",
@@ -74874,7 +74894,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1798193740,
+  "saved_at": 1798195306,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
