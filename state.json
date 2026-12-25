@@ -13767,7 +13767,7 @@
       },
       "ilvl": null,
       "last_explored": "Thousand Needles",
-      "last_login": 1798207468000,
+      "last_login": 1798212345000,
       "level": 31,
       "level_at": {
         "17": 1796577188,
@@ -46028,6 +46028,7 @@
         "62012": "Journeyman Alchemist",
         "62013": "Expert Alchemist",
         "62015": "Journeyman Blacksmith",
+        "62016": "Expert Blacksmith",
         "62028": "Journeyman Tailor",
         "62031": "Novice Spelunker",
         "62032": "Experienced Spelunker",
@@ -46162,7 +46163,7 @@
       },
       "ilvl": null,
       "last_explored": "Thousand Needles",
-      "last_login": 1798204519000,
+      "last_login": 1798212122000,
       "level": 45,
       "level_at": {
         "43": 1797979215,
@@ -46170,10 +46171,10 @@
         "45": 1798202036
       },
       "professions": {
-        "Blacksmithing": 219,
+        "Blacksmithing": 229,
         "Cooking": 170,
         "First Aid": 51,
-        "Mining": 206
+        "Mining": 207
       },
       "race": "Undead",
       "raids": {},
@@ -46194,6 +46195,10 @@
           {
             "id": 1994,
             "name": "Green Iron Helm"
+          },
+          {
+            "id": 1995,
+            "name": "Golden Scale Coif"
           },
           {
             "id": 1998,
@@ -46655,7 +46660,7 @@
         },
         "Bloodsail Buccaneers": {
           "name": "Hated",
-          "raw": -14225,
+          "raw": -15475,
           "tier": 0
         },
         "Bolder'ok Clan": {
@@ -46665,7 +46670,7 @@
         },
         "Booty Bay": {
           "name": "Friendly",
-          "raw": 4275,
+          "raw": 4670,
           "tier": 4
         },
         "Darkmoon Faire": {
@@ -46690,12 +46695,12 @@
         },
         "Everlook": {
           "name": "Friendly",
-          "raw": 3437,
+          "raw": 3707,
           "tier": 4
         },
         "Gadgetzan": {
           "name": "Friendly",
-          "raw": 4417,
+          "raw": 4832,
           "tier": 4
         },
         "Gelkis Clan Centaur": {
@@ -46715,12 +46720,12 @@
         },
         "Powderfuse": {
           "name": "Friendly",
-          "raw": 3907,
+          "raw": 4177,
           "tier": 4
         },
         "Ratchet": {
           "name": "Friendly",
-          "raw": 3787,
+          "raw": 4057,
           "tier": 4
         },
         "Thunder Bluff": {
@@ -46738,17 +46743,17 @@
       "stats": {
         "critters": 66,
         "deaths": 24,
-        "drinks": 58,
-        "flights": 99,
+        "drinks": 61,
+        "flights": 101,
         "food": 79,
         "health_potions": 38,
-        "hearths": 56,
-        "killing_blows": 3159,
+        "hearths": 58,
+        "killing_blows": 3190,
         "mana_potions": 20,
-        "mobs": 6287,
-        "quests": 433
+        "mobs": 6320,
+        "quests": 439
       },
-      "xp": 24148
+      "xp": 59487
     },
     "eu:nekrion-grabw%C3%A4chter": {
       "achievements": {},
@@ -69275,7 +69280,9 @@
           "surname": "Gramgammel"
         },
         "lines": [
-          "🎖️ [Experienced Paladin](https://www.wowhead.com/forever/de/achievement=61998)"
+          "🎖️ [Experienced Paladin](https://www.wowhead.com/forever/de/achievement=61998)",
+          "🛠️ **Schmiedekunst** auf 225",
+          "🎖️ [Expert Blacksmith](https://www.wowhead.com/forever/de/achievement=62016)"
         ],
         "snap": {
           "class": "Paladin",
@@ -71809,6 +71816,7 @@
     "Relentless Strikes": "Unerbittliche Stöße",
     "Relic": "Relikt",
     "Reliquary Mantle": "Reliquiarmantelung",
+    "Reloading Assist Armbands": "Unterstützungsarmbänder des Nachladens",
     "Remorseless Attacks": "Gnadenlose Angriffe",
     "Rend": "Zerfleischen",
     "Rend and Tear": "Beißen und Reißen",
@@ -75015,7 +75023,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1798211679,
+  "saved_at": 1798212420,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
