@@ -8006,7 +8006,7 @@
       },
       "ilvl": 27,
       "last_explored": "Badlands",
-      "last_login": 1798158066000,
+      "last_login": 1798166106000,
       "level": 50,
       "level_at": {
         "25": 1794884198,
@@ -8035,8 +8035,8 @@
         "Cooking": 203,
         "Enchanting": 115,
         "First Aid": 51,
-        "Fishing": 93,
-        "Tailoring": 202
+        "Fishing": 100,
+        "Tailoring": 204
       },
       "race": "Undead",
       "raids": {},
@@ -8209,6 +8209,10 @@
             "name": "Enchant 2H Weapon - Lesser Spirit"
           },
           {
+            "id": 7377,
+            "name": "Enchant Cloak - Lesser Protection"
+          },
+          {
             "id": 4289,
             "name": "Enchant Bracer - Inferior Stamina"
           },
@@ -8311,6 +8315,18 @@
             "name": "Crimson Silk Pantaloons"
           },
           {
+            "id": 6603,
+            "name": "Black Mageweave Headband"
+          },
+          {
+            "id": 6605,
+            "name": "Black Mageweave Shoulders"
+          },
+          {
+            "id": 6608,
+            "name": "Simple Black Dress"
+          },
+          {
             "id": 12141,
             "name": "Green Holiday Shirt"
           },
@@ -8321,6 +8337,10 @@
           {
             "id": 6576,
             "name": "Simple Linen Pants"
+          },
+          {
+            "id": 6619,
+            "name": "Cindercloth Boots"
           },
           {
             "id": 2397,
@@ -8377,6 +8397,10 @@
           {
             "id": 6601,
             "name": "Dreamweave Vest"
+          },
+          {
+            "id": 6604,
+            "name": "Black Mageweave Boots"
           },
           {
             "id": 4848,
@@ -8559,6 +8583,10 @@
             "name": "Lesser Wizard's Robe"
           },
           {
+            "id": 6610,
+            "name": "Red Mageweave Bag"
+          },
+          {
             "id": 4714,
             "name": "Red Swashbuckler's Shirt"
           },
@@ -8668,7 +8696,7 @@
         },
         "Bloodsail Buccaneers": {
           "name": "Hated",
-          "raw": -22800,
+          "raw": -23550,
           "tier": 0
         },
         "Bolder'ok Clan": {
@@ -8678,12 +8706,17 @@
         },
         "Booty Bay": {
           "name": "Friendly",
-          "raw": 7390,
+          "raw": 7560,
           "tier": 4
+        },
+        "Darkspear Raiders": {
+          "name": "Neutral",
+          "raw": 0,
+          "tier": 3
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 11038,
+          "raw": 11338,
           "tier": 5
         },
         "Durotar Supply and Logistics": {
@@ -8693,61 +8726,61 @@
         },
         "Earthen Ring": {
           "name": "Neutral",
-          "raw": 1500,
+          "raw": 1800,
           "tier": 3
         },
         "Everlook": {
           "name": "Friendly",
-          "raw": 5563,
+          "raw": 5658,
           "tier": 4
         },
         "Gadgetzan": {
           "name": "Friendly",
-          "raw": 6388,
+          "raw": 6503,
           "tier": 4
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 11452,
+          "raw": 11527,
           "tier": 5
         },
         "Powderfuse": {
           "name": "Friendly",
-          "raw": 6741,
+          "raw": 6836,
           "tier": 4
         },
         "Ratchet": {
           "name": "Friendly",
-          "raw": 6123,
+          "raw": 6218,
           "tier": 4
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 9378,
+          "raw": 9453,
           "tier": 5
         },
         "Undercity": {
           "name": "Revered",
-          "raw": 22158,
+          "raw": 22233,
           "tier": 6
         }
       },
-      "spec": "Holy",
+      "spec": "Shadow Magic",
       "stats": {
         "critters": 149,
-        "deaths": 132,
+        "deaths": 135,
         "drinks": 233,
-        "flights": 104,
+        "flights": 109,
         "food": 156,
         "health_potions": 36,
-        "hearths": 77,
+        "hearths": 78,
         "honorable_kills": 7,
-        "killing_blows": 3733,
+        "killing_blows": 3775,
         "mana_potions": 49,
-        "mobs": 11298,
-        "quests": 572
+        "mobs": 11341,
+        "quests": 578
       },
-      "xp": 53307
+      "xp": 102538
     },
     "eu:bloodkaiser-nachtj%C3%A4ger": {
       "achievements": {
@@ -69831,6 +69864,7 @@
     "Darkmaster Gandling kills (Scholomance)": "Siege über Dunkelmeister Gandling (Scholomance)",
     "Darkmist Cape of the Beast": "Graunebelcape der Bestie",
     "Darkmoon Faire": "Dunkelmond-Jahrmarkt",
+    "Darkness": "Dunkelheit",
     "Darkspear Armsplints": "Armsplinte der Darkspear",
     "Darkspear Boots": "Stiefel der Darkspear",
     "Darkspear Cuffs": "Manschetten der Darkspear",
@@ -69940,6 +69974,7 @@
     "Devilsaur Eye": "Auge eines Teufelssauriers",
     "Devilsaur Glare": "Blick des Teufelssauriers",
     "Devilsaur Tooth": "Zahn eines Teufelssauriers",
+    "Devouring Contagion": "Verschlingende Ansteckung",
     "Devout Belt": "Gürtel des Gläubigen",
     "Devout Bracers": "Armschienen des Gläubigen",
     "Devout Crown": "Krone des Gläubigen",
@@ -70035,6 +70070,7 @@
     "Dusty Belt": "Staubiger Gürtel",
     "Dusty Mail Boots": "Verstaubte Panzerstiefel",
     "Dwarven Tome": "Zwergischer Foliant",
+    "Early Demise": "Vorzeitiges Ableben",
     "Earth Warder's Gloves": "Handschuhe des Erdenwächters",
     "Earth's Grasp": "Griff der Erde",
     "Earthbound": "Erdgebunden",
@@ -70782,6 +70818,7 @@
     "Improved Lightning Shield": "Verbesserter Blitzschlagschild",
     "Improved Mend Pet": "Verbessertes Tier heilen",
     "Improved Mind Blast": "Verbesserter Gedankenschlag",
+    "Improved Mind Flay": "Verbessertes Gedankenschinden",
     "Improved Overpower": "Verbessertes Überwältigen",
     "Improved Pick Pocket and Distract 01": "Verbesserter Taschendiebstahl und Ablenken 01",
     "Improved Poisons": "Verbesserte Gifte",
@@ -71119,6 +71156,7 @@
     "Mighty Chain Pants": "Mächtige Kettenhose",
     "Migi's Friendship Bracelet": "Migis Freundschaftsband",
     "Militant Shortsword of Nature Protection": "Militantes Kurzschwert des Naturschutzes",
+    "Mind Flay": "Gedankenschinden",
     "Mind-numbing Poison": "Gedankenbenebelndes Gift",
     "Mindbender Loop": "Geistbeugerspirale",
     "Mindburst Medallion": "Gedankenexplosion-Medaillon",
@@ -71827,8 +71865,10 @@
     "Shadow Gown": "Schattenrobe",
     "Shadow Magic": "Schattenmagie",
     "Shadow Mastery": "Schattenbeherrschung",
+    "Shadow Reach": "Schattenreichweite",
     "Shadow Resistance": "Schattenwiderstand",
     "Shadow Wand": "Schattenzauberstab",
+    "Shadow Weaving": "Schattenwirken",
     "Shadowbolt": "Schattenblitz",
     "Shadowcraft Armor": "Rüstung der Schattenkunst",
     "Shadowcraft Belt": "Gürtel der Schattenkunst",
@@ -71840,6 +71880,7 @@
     "Shadowcraft Spaulders": "Schiftung der Schattenkunst",
     "Shadowcraft Tunic": "Tunika der Schattenkunst",
     "Shadowfang Keep": "Burg Schattenfang",
+    "Shadowform": "Schattengestalt",
     "Shadowlight Athame": "Schattenlichtathame",
     "Shal'ma's Shawl": "Shal'mas Schal",
     "Shaman": "Schamane",
@@ -72354,6 +72395,7 @@
     "Ursa's Embrace": "Ursas Umarmung",
     "Vagabond Leggings": "Vagabunden-Gamaschen",
     "Valorous Wristguards": "Wackerer Handgelenksschutz",
+    "Vampiric Embrace": "Vampirumarmung",
     "Vanguard": "Frontkämpfer",
     "Vanguard Pauldrons": "Schulterstücke des Vorposten",
     "Vanity pets owned": "Anzahl der besessenen Haustiere",
@@ -74750,7 +74792,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1798165907,
+  "saved_at": 1798166543,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
