@@ -22570,7 +22570,7 @@
       },
       "ilvl": null,
       "last_explored": "Mount Hyjal",
-      "last_login": 1798204731000,
+      "last_login": 1798226670000,
       "level": 59,
       "level_at": {
         "50": 1797161288,
@@ -41125,11 +41125,11 @@
       },
       "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6937/75/195786571-avatar.jpg",
       "best_item": {
-        "id": 6226,
+        "id": 273051,
         "ilvl": null,
-        "name": "Bloody Apron",
+        "name": "Violet Sorcerer's Mantle",
         "quality": "RARE",
-        "slot": "Chest"
+        "slot": "Shoulders"
       },
       "boss_kills": {
         "1092": {
@@ -41151,6 +41151,11 @@
           "boss": "Rath'mael",
           "count": 3,
           "instance": "Ruins of Lordaeron"
+        },
+        "63572": {
+          "boss": "Shade of the Archmage",
+          "count": 1,
+          "instance": "City of Dalaran"
         }
       },
       "class": "Mage",
@@ -41169,8 +41174,24 @@
           "name": "Rotmender's Leggings",
           "quality": "RARE"
         },
+        "273039": {
+          "name": "Blightleaf Rope",
+          "quality": "RARE"
+        },
+        "273044": {
+          "name": "Violet Sorcerer's Robes",
+          "quality": "RARE"
+        },
+        "273051": {
+          "name": "Violet Sorcerer's Mantle",
+          "quality": "RARE"
+        },
         "273840": {
           "name": "Cursed Murloc Eye",
+          "quality": "RARE"
+        },
+        "279843": {
+          "name": "Enchanted Sandals",
           "quality": "RARE"
         },
         "286979": {
@@ -41180,11 +41201,15 @@
         "6226": {
           "name": "Bloody Apron",
           "quality": "RARE"
+        },
+        "937": {
+          "name": "Black Duskwood Staff",
+          "quality": "RARE"
         }
       },
       "ilvl": null,
       "last_explored": "Thousand Needles",
-      "last_login": 1798221978000,
+      "last_login": 1798226806000,
       "level": 35,
       "level_at": {
         "11": 1797358979,
@@ -41212,8 +41237,8 @@
         "Alchemy": 289,
         "Cooking": 140,
         "First Aid": 129,
-        "Fishing": 43,
-        "Herbalism": 124
+        "Fishing": 58,
+        "Herbalism": 126
       },
       "race": "Undead",
       "raids": {},
@@ -41308,8 +41333,16 @@
             "name": "Elixir of Greater Agility"
           },
           {
+            "id": 6019,
+            "name": "Draught of Detect Demon"
+          },
+          {
             "id": 8596,
             "name": "Dreamless Sleep Potion"
+          },
+          {
+            "id": 9936,
+            "name": "Stonescale Oil"
           },
           {
             "id": 6848,
@@ -41592,17 +41625,17 @@
       "stats": {
         "critters": 14,
         "deaths": 21,
-        "drinks": 817,
-        "flights": 81,
-        "food": 558,
+        "drinks": 839,
+        "flights": 82,
+        "food": 562,
         "health_potions": 29,
-        "hearths": 24,
-        "killing_blows": 2425,
+        "hearths": 25,
+        "killing_blows": 2467,
         "mana_potions": 23,
-        "mobs": 3185,
-        "quests": 268
+        "mobs": 3321,
+        "quests": 272
       },
-      "xp": 9620
+      "xp": 43539
     },
     "eu:mamulo-sham%C3%A4sich": {
       "achievements": {
@@ -69428,7 +69461,8 @@
           "surname": "Spell"
         },
         "lines": [
-          "🤝 **Wohlwollend** bei Versorgung und Logistik Durotar"
+          "🤝 **Wohlwollend** bei Versorgung und Logistik Durotar",
+          "⚔️ Erster Kill: **[den Schemen des Erzmagiers](https://www.wowhead.com/forever/de/search?q=den%20Schemen%20des%20Erzmagiers)** (City of Dalaran)"
         ],
         "snap": {
           "class": "Mage",
@@ -69844,6 +69878,7 @@
     "Birchwood Maul of Magic": "Birkenholzschlägel der Magie",
     "Birchwood Maul of Stamina": "Birkenholzschlägel der Ausdauer",
     "Bite of Serra'kis": "Biss von Serra'kis",
+    "Black Duskwood Staff": "Schwarzer Dämmerwaldstab",
     "Black Mageweave Gloves": "Schwarze Magiestoffhandschuhe",
     "Black Mageweave Shoulders": "Schwarze Magiestoffschultern",
     "Black Skeletal Horse": "Schwarzes Skelettpferd",
@@ -75201,7 +75236,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1798226053,
+  "saved_at": 1798226842,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
