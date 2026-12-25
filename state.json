@@ -25760,6 +25760,7 @@
       "achievements": {
         "61994": "Novice Mage",
         "61995": "Experienced Mage",
+        "61996": "Master Mage",
         "62012": "Journeyman Alchemist",
         "62013": "Expert Alchemist",
         "62014": "Artisan Alchemist",
@@ -25771,7 +25772,9 @@
         "761": "Explore Arathi Highlands",
         "765": "Explore Badlands",
         "769": "Explore Silverpine Forest",
+        "770": "Explore Western Plaguelands",
         "772": "Explore Hillsbrad Foothills",
+        "773": "Explore The Hinterlands",
         "774": "Explore Searing Gorge",
         "777": "Explore Deadwind Pass",
         "782": "Explore Swamp of Sorrows",
@@ -25918,9 +25921,9 @@
         }
       },
       "ilvl": null,
-      "last_explored": "Deadwind Pass",
-      "last_login": 1798193274000,
-      "level": 59,
+      "last_explored": "The Hinterlands",
+      "last_login": 1798237753000,
+      "level": 60,
       "level_at": {
         "50": 1797190045,
         "51": 1797283753,
@@ -25931,11 +25934,12 @@
         "56": 1797794834,
         "57": 1797977708,
         "58": 1798068434,
-        "59": 1798193738
+        "59": 1798193738,
+        "60": 1798238508
       },
       "professions": {
         "Alchemy": 300,
-        "Cooking": 259,
+        "Cooking": 270,
         "First Aid": 82,
         "Fishing": 277,
         "Herbalism": 300
@@ -26421,7 +26425,7 @@
       "reputations": {
         "Argent Dawn": {
           "name": "Friendly",
-          "raw": 4548,
+          "raw": 4768,
           "tier": 4
         },
         "Barkskin Burrow": {
@@ -26436,7 +26440,7 @@
         },
         "Booty Bay": {
           "name": "Friendly",
-          "raw": 8911,
+          "raw": 8961,
           "tier": 4
         },
         "Cenarion Circle": {
@@ -26456,7 +26460,7 @@
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 18767,
+          "raw": 19180,
           "tier": 5
         },
         "Durotar Supply and Logistics": {
@@ -26471,17 +26475,17 @@
         },
         "Everlook": {
           "name": "Friendly",
-          "raw": 7500,
+          "raw": 7600,
           "tier": 4
         },
         "Frostwolf Clan": {
-          "name": "Honored",
-          "raw": 11608,
-          "tier": 5
+          "name": "Revered",
+          "raw": 27838,
+          "tier": 6
         },
         "Gadgetzan": {
           "name": "Friendly",
-          "raw": 8214,
+          "raw": 8264,
           "tier": 4
         },
         "Gelkis Clan Centaur": {
@@ -26496,23 +26500,18 @@
         },
         "Orgrimmar": {
           "name": "Revered",
-          "raw": 24861,
+          "raw": 26511,
           "tier": 6
         },
         "Powderfuse": {
           "name": "Friendly",
-          "raw": 7495,
+          "raw": 7545,
           "tier": 4
         },
         "Ratchet": {
           "name": "Honored",
-          "raw": 9630,
+          "raw": 9680,
           "tier": 5
-        },
-        "Ravasaur Trainers": {
-          "name": "Neutral",
-          "raw": 0,
-          "tier": 3
         },
         "Thorium Brotherhood": {
           "name": "Neutral",
@@ -26521,7 +26520,7 @@
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 17457,
+          "raw": 17870,
           "tier": 5
         },
         "Timbermaw Hold": {
@@ -26531,7 +26530,7 @@
         },
         "Undercity": {
           "name": "Honored",
-          "raw": 16375,
+          "raw": 16787,
           "tier": 5
         },
         "Windshapers": {
@@ -26543,19 +26542,19 @@
       "spec": "Fire",
       "stats": {
         "critters": 88,
-        "deaths": 145,
-        "drinks": 2300,
-        "flights": 239,
-        "food": 308,
-        "health_potions": 96,
+        "deaths": 189,
+        "drinks": 2348,
+        "flights": 243,
+        "food": 312,
+        "health_potions": 97,
         "hearths": 93,
-        "honorable_kills": 736,
-        "killing_blows": 6658,
-        "mana_potions": 92,
-        "mobs": 12776,
-        "quests": 867
+        "honorable_kills": 1985,
+        "killing_blows": 6839,
+        "mana_potions": 95,
+        "mobs": 14924,
+        "quests": 883
       },
-      "xp": 62112
+      "xp": 0
     },
     "eu:gnom-brecher": {
       "achievements": {
@@ -69383,6 +69382,23 @@
           "level": 60
         }
       },
+      "eu:gertruda-heckmeck": {
+        "c": {
+          "name": "Gertruda",
+          "region": "eu",
+          "surname": "Heckmeck"
+        },
+        "lines": [
+          "🤝 **Respektvoll** bei Frostwolfklan",
+          "🎖️ [Erkundet Westliche Pestländer](https://www.wowhead.com/forever/de/achievement=770)",
+          "🎖️ [Erkundet Hinterland](https://www.wowhead.com/forever/de/achievement=773)",
+          "🎖️ [Master Mage](https://www.wowhead.com/forever/de/achievement=61996)"
+        ],
+        "snap": {
+          "class": "Mage",
+          "level": 60
+        }
+      },
       "eu:naivius-gramgammel": {
         "c": {
           "name": "Naivius",
@@ -73154,7 +73170,8 @@
         "eu:thalia-mondrabe",
         "eu:upsi-gepullt",
         "eu:windl%C3%A4ufer-%C3%ADuno",
-        "eu:beast-eye"
+        "eu:beast-eye",
+        "eu:gertruda-heckmeck"
       ]
     }
   },
@@ -75093,7 +75110,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1798237551,
+  "saved_at": 1798238510,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
