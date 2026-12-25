@@ -59448,11 +59448,11 @@
       },
       "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6949/145/3587729-avatar.jpg",
       "best_item": {
-        "id": 275736,
+        "id": 12641,
         "ilvl": null,
-        "name": "Horn of Ve'han",
-        "quality": "RARE",
-        "slot": "Neck"
+        "name": "Invulnerable Mail",
+        "quality": "EPIC",
+        "slot": "Chest"
       },
       "boss_kills": {
         "15028": {
@@ -59475,6 +59475,14 @@
       "dungeons": {},
       "first_seen": 1796663720,
       "gear": {
+        "12632": {
+          "name": "Storm Gauntlets",
+          "quality": "RARE"
+        },
+        "12641": {
+          "name": "Invulnerable Mail",
+          "quality": "EPIC"
+        },
         "13040": {
           "name": "Heartseeking Crossbow",
           "quality": "RARE"
@@ -59526,7 +59534,7 @@
       },
       "ilvl": null,
       "last_explored": "Moonglade",
-      "last_login": 1798111858000,
+      "last_login": 1798163513000,
       "level": 60,
       "level_at": {
         "50": 1796663720,
@@ -59653,8 +59661,20 @@
             "name": "Basic Campfire"
           },
           {
+            "id": 54498,
+            "name": "Raging Raptor Ribs"
+          },
+          {
             "id": 54506,
             "name": "Clam Linguine"
+          },
+          {
+            "id": 58468,
+            "name": "Briny Seafood Stew"
+          },
+          {
+            "id": 58469,
+            "name": "Plain Ol' Paletusk"
           },
           {
             "id": 56882,
@@ -59709,6 +59729,10 @@
           {
             "id": 10761,
             "name": "Heavy Scorpid Vest"
+          },
+          {
+            "id": 10784,
+            "name": "Living Leggings"
           },
           {
             "id": 10791,
@@ -60023,6 +60047,10 @@
             "name": "Camp Tent"
           },
           {
+            "id": 55026,
+            "name": "Forceful Rugged Armor Kit"
+          },
+          {
             "id": 55033,
             "name": "Supple Scorpid Sabatons"
           },
@@ -60139,6 +60167,14 @@
             "name": "Black Whelp Slippers"
           },
           {
+            "id": 55346,
+            "name": "Storm Gauntlets"
+          },
+          {
+            "id": 55349,
+            "name": "Invulnerable Mail"
+          },
+          {
             "id": 58812,
             "name": "Light Leather Reagent Bag"
           }
@@ -60192,7 +60228,7 @@
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 16068,
+          "raw": 16071,
           "tier": 5
         },
         "Durotar Supply and Logistics": {
@@ -60212,7 +60248,7 @@
         },
         "Frostwolf Clan": {
           "name": "Honored",
-          "raw": 12556,
+          "raw": 14065,
           "tier": 5
         },
         "Gadgetzan": {
@@ -60237,7 +60273,7 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 20216,
+          "raw": 20226,
           "tier": 5
         },
         "Powderfuse": {
@@ -60257,7 +60293,7 @@
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 12610,
+          "raw": 12612,
           "tier": 5
         },
         "Timbermaw Hold": {
@@ -60267,7 +60303,7 @@
         },
         "Undercity": {
           "name": "Friendly",
-          "raw": 7918,
+          "raw": 7921,
           "tier": 4
         },
         "Warsong Outriders": {
@@ -60279,17 +60315,17 @@
       "spec": "Beast Mastery",
       "stats": {
         "critters": 39,
-        "deaths": 258,
-        "drinks": 517,
-        "flights": 405,
-        "food": 423,
+        "deaths": 263,
+        "drinks": 519,
+        "flights": 411,
+        "food": 424,
         "health_potions": 76,
-        "hearths": 49,
-        "honorable_kills": 2368,
-        "killing_blows": 10168,
+        "hearths": 51,
+        "honorable_kills": 2498,
+        "killing_blows": 10317,
         "mana_potions": 20,
-        "mobs": 12962,
-        "quests": 786
+        "mobs": 13306,
+        "quests": 794
       },
       "xp": 0
     },
@@ -69037,6 +69073,20 @@
           "level": 45
         }
       },
+      "eu:upsi-gepullt": {
+        "c": {
+          "name": "Upsi",
+          "region": "eu",
+          "surname": "Gepullt"
+        },
+        "lines": [
+          "🟣 Neu angelegt: **[Unverwundbarer Panzer](https://www.wowhead.com/forever/de/item=12641)** (Chest)"
+        ],
+        "snap": {
+          "class": "Hunter",
+          "level": 60
+        }
+      },
       "us:aeri-moonglow": {
         "c": {
           "name": "aeri",
@@ -69072,6 +69122,7 @@
     "Acolyte's Robe": "Akolythenrobe",
     "Acolyte's Shoes": "Akolythenschuhe",
     "Acumen Robes": "Scharfsinn-Roben",
+    "Add Lightning Dam - Weap 03": "Blitzschlagschaden hinzufügen - Waffe 03",
     "Adept's Cloak": "Adepten-Umhang",
     "Adept's Gloves": "Adepten-Handschuhe",
     "Aegis of the Scarlet Commander": "Aegis des Scharlachroten Kommandanten",
@@ -70795,6 +70846,7 @@
     "Intricately Runed Shield": "Umständlich runenverziertes Schild",
     "Inventor's Focal Sword": "Fokusschwert des Erfinders",
     "Inventor's League Ring": "Erfinderliga-Ring",
+    "Invulnerable Mail": "Unverwundbarer Panzer",
     "Iridium Chain of the Bandit": "Iridiumkette des Banditen",
     "Iridium Circle of the Gorilla": "Iridiumreif des Gorillas",
     "Iron Creed": "Eiserner Glaube",
@@ -71354,6 +71406,7 @@
     "Private Rocknot's Spare Bracers": "Ersatzarmschienen des Gefreiten Rocknot",
     "Privateer Musket": "Freibeutermuskete",
     "Proc Self Heal 22": "Proc Selbstheilen 22",
+    "Proc Self Invulnerability": "Proc Selbst-Unverwundbarkeit",
     "Profane Ritual Robes": "Roben des profanen Rituals",
     "Professions": "Berufe",
     "Professions at maximum skill": "Berufe auf maximaler Stufe",
@@ -72031,6 +72084,7 @@
     "Stoneslayer": "Steintöter",
     "Stoneweaver Leggings": "Gamaschen des Steinwebers",
     "Stonewood Hammer": "Steinholzhammer",
+    "Storm Gauntlets": "Sturmstulpen",
     "Stormstrike": "Sturmschlag",
     "Stormwind Stockade": "Verlies von Stormwind",
     "Stormy Galestrider": "Stürmischer Windschreiter",
@@ -74701,7 +74755,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1798162961,
+  "saved_at": 1798163733,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
