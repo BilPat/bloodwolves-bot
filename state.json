@@ -3254,7 +3254,7 @@
       },
       "ilvl": 22,
       "last_explored": "Thousand Needles",
-      "last_login": 1798112323000,
+      "last_login": 1798183643000,
       "level": 34,
       "level_at": {
         "23": 1794866470,
@@ -3273,7 +3273,7 @@
         "Alchemy": 165,
         "Cooking": 1,
         "Fishing": 18,
-        "Herbalism": 143
+        "Herbalism": 145
       },
       "race": "Orc",
       "raids": {},
@@ -3452,17 +3452,17 @@
       "stats": {
         "critters": 37,
         "deaths": 33,
-        "drinks": 47,
+        "drinks": 48,
         "flights": 70,
         "food": 19,
         "health_potions": 12,
         "hearths": 31,
-        "killing_blows": 1823,
-        "mana_potions": 35,
-        "mobs": 3314,
-        "quests": 223
+        "killing_blows": 1876,
+        "mana_potions": 36,
+        "mobs": 3367,
+        "quests": 225
       },
-      "xp": 9686
+      "xp": 28148
     },
     "eu:at-ze": {
       "achievements": {
@@ -54335,6 +54335,7 @@
         "62006": "Novice Shaman",
         "728": "Explore Durotar",
         "736": "Explore Mulgore",
+        "846": "Explore Thousand Needles",
         "847": "Explore Stonetalon Mountains",
         "855": "Explore Moonglade"
       },
@@ -54371,8 +54372,8 @@
         }
       },
       "ilvl": null,
-      "last_explored": "Moonglade",
-      "last_login": 1797764815000,
+      "last_explored": "Thousand Needles",
+      "last_login": 1798184437000,
       "level": 19,
       "level_at": {
         "14": 1795904001,
@@ -54392,8 +54393,24 @@
       "recipes": {
         "Cooking": [
           {
-            "id": 4787,
-            "name": "Smoked Bear Meat"
+            "id": 8616,
+            "name": "Crispy Bat Wing"
+          },
+          {
+            "id": 1535,
+            "name": "Charred Wolf Meat"
+          },
+          {
+            "id": 1536,
+            "name": "Spiced Wolf Meat"
+          },
+          {
+            "id": 1537,
+            "name": "Roasted Boar Meat"
+          },
+          {
+            "id": 4353,
+            "name": "Brilliant Smallfish"
           },
           {
             "id": 4354,
@@ -54404,77 +54421,65 @@
             "name": "Herb Baked Egg"
           },
           {
+            "id": 4787,
+            "name": "Smoked Bear Meat"
+          },
+          {
             "id": 52640,
             "name": "Basic Campfire"
-          },
-          {
-            "id": 1536,
-            "name": "Spiced Wolf Meat"
-          },
-          {
-            "id": 4353,
-            "name": "Brilliant Smallfish"
-          },
-          {
-            "id": 8616,
-            "name": "Crispy Bat Wing"
-          },
-          {
-            "id": 1535,
-            "name": "Charred Wolf Meat"
-          },
-          {
-            "id": 1537,
-            "name": "Roasted Boar Meat"
           }
         ],
         "Enchanting": [
           {
-            "id": 52649,
-            "name": "Enchanted Lute"
-          },
-          {
             "id": 7999,
             "name": "Lesser Magic Wand"
-          },
-          {
-            "id": 4290,
-            "name": "Enchant Chest - Inferior Stamina"
-          },
-          {
-            "id": 4289,
-            "name": "Enchant Bracer - Inferior Stamina"
-          },
-          {
-            "id": 4300,
-            "name": "Enchant Cloak - Minor Resistance"
-          },
-          {
-            "id": 54213,
-            "name": "Dust to Motes"
-          },
-          {
-            "id": 4292,
-            "name": "Enchant Chest - Minor Absorption"
-          },
-          {
-            "id": 54214,
-            "name": "Novice's Practice Wand"
-          },
-          {
-            "id": 4291,
-            "name": "Runed Copper Rod"
           },
           {
             "id": 7316,
             "name": "Disenchant"
           },
           {
+            "id": 4289,
+            "name": "Enchant Bracer - Inferior Stamina"
+          },
+          {
+            "id": 4290,
+            "name": "Enchant Chest - Inferior Stamina"
+          },
+          {
+            "id": 4291,
+            "name": "Runed Copper Rod"
+          },
+          {
+            "id": 4292,
+            "name": "Enchant Chest - Minor Absorption"
+          },
+          {
             "id": 4293,
             "name": "Enchant Bracer - Minor Deflect"
+          },
+          {
+            "id": 4300,
+            "name": "Enchant Cloak - Minor Resistance"
+          },
+          {
+            "id": 52649,
+            "name": "Enchanted Lute"
+          },
+          {
+            "id": 54213,
+            "name": "Dust to Motes"
+          },
+          {
+            "id": 54214,
+            "name": "Novice's Practice Wand"
           }
         ],
         "First Aid": [
+          {
+            "id": 1838,
+            "name": "Linen Bandage"
+          },
           {
             "id": 1839,
             "name": "Heavy Linen Bandage"
@@ -54484,162 +54489,158 @@
             "name": "First Aid Kit"
           },
           {
-            "id": 1838,
-            "name": "Linen Bandage"
-          },
-          {
             "id": 54191,
             "name": "Minor Healing Potion"
           }
         ],
         "Tailoring": [
           {
-            "id": 2373,
-            "name": "Woolen Boots"
-          },
-          {
-            "id": 2367,
-            "name": "Reinforced Linen Cape"
-          },
-          {
-            "id": 3973,
-            "name": "Pearl-clasped Cloak"
-          },
-          {
-            "id": 52648,
-            "name": "Faction Banner"
-          },
-          {
-            "id": 4848,
-            "name": "Linen Belt"
-          },
-          {
-            "id": 2383,
-            "name": "Soft-soled Linen Boots"
-          },
-          {
-            "id": 6576,
-            "name": "Simple Linen Pants"
-          },
-          {
-            "id": 2380,
-            "name": "Handstitched Linen Britches"
-          },
-          {
-            "id": 2382,
-            "name": "Heavy Woolen Cloak"
-          },
-          {
-            "id": 2387,
-            "name": "Heavy Woolen Pants"
-          },
-          {
-            "id": 55424,
-            "name": "Novice Ardent's Sash"
-          },
-          {
-            "id": 4001,
-            "name": "Linen Bag"
-          },
-          {
-            "id": 4303,
-            "name": "White Linen Robe"
-          },
-          {
-            "id": 2408,
-            "name": "Brown Linen Pants"
-          },
-          {
-            "id": 2381,
-            "name": "Heavy Woolen Gloves"
-          },
-          {
             "id": 6577,
             "name": "Simple Linen Boots"
-          },
-          {
-            "id": 4000,
-            "name": "Green Woolen Bag"
-          },
-          {
-            "id": 2379,
-            "name": "Green Linen Bracers"
-          },
-          {
-            "id": 4020,
-            "name": "Red Woolen Bag"
-          },
-          {
-            "id": 2378,
-            "name": "Heavy Linen Gloves"
-          },
-          {
-            "id": 55423,
-            "name": "Novice Arcanist's Sash"
-          },
-          {
-            "id": 2368,
-            "name": "Barbaric Linen Vest"
-          },
-          {
-            "id": 4302,
-            "name": "Brown Linen Robe"
-          },
-          {
-            "id": 2371,
-            "name": "Woolen Cape"
-          },
-          {
-            "id": 2360,
-            "name": "Linen Cloak"
-          },
-          {
-            "id": 4002,
-            "name": "Woolen Bag"
-          },
-          {
-            "id": 2409,
-            "name": "Brown Linen Shirt"
           },
           {
             "id": 6578,
             "name": "Simple Kilt"
           },
           {
-            "id": 4311,
-            "name": "Greater Adept's Robe"
+            "id": 55423,
+            "name": "Novice Arcanist's Sash"
           },
           {
-            "id": 2372,
-            "name": "Green Woolen Vest"
+            "id": 6576,
+            "name": "Simple Linen Pants"
           },
           {
-            "id": 4306,
-            "name": "Blue Linen Robe"
+            "id": 2408,
+            "name": "Brown Linen Pants"
           },
           {
-            "id": 2363,
-            "name": "Linen Boots"
+            "id": 2409,
+            "name": "Brown Linen Shirt"
           },
           {
-            "id": 2370,
-            "name": "Bolt of Woolen Cloth"
-          },
-          {
-            "id": 2385,
-            "name": "Double-stitched Woolen Shoulders"
+            "id": 4848,
+            "name": "Linen Belt"
           },
           {
             "id": 2359,
             "name": "Bolt of Linen Cloth"
           },
           {
+            "id": 2360,
+            "name": "Linen Cloak"
+          },
+          {
             "id": 2361,
             "name": "Brown Linen Vest"
           },
           {
+            "id": 2363,
+            "name": "Linen Boots"
+          },
+          {
+            "id": 2367,
+            "name": "Reinforced Linen Cape"
+          },
+          {
+            "id": 2368,
+            "name": "Barbaric Linen Vest"
+          },
+          {
+            "id": 2370,
+            "name": "Bolt of Woolen Cloth"
+          },
+          {
+            "id": 2371,
+            "name": "Woolen Cape"
+          },
+          {
+            "id": 2372,
+            "name": "Green Woolen Vest"
+          },
+          {
+            "id": 2373,
+            "name": "Woolen Boots"
+          },
+          {
+            "id": 2378,
+            "name": "Heavy Linen Gloves"
+          },
+          {
+            "id": 2379,
+            "name": "Green Linen Bracers"
+          },
+          {
+            "id": 2380,
+            "name": "Handstitched Linen Britches"
+          },
+          {
+            "id": 2381,
+            "name": "Heavy Woolen Gloves"
+          },
+          {
+            "id": 2382,
+            "name": "Heavy Woolen Cloak"
+          },
+          {
+            "id": 2383,
+            "name": "Soft-soled Linen Boots"
+          },
+          {
+            "id": 2385,
+            "name": "Double-stitched Woolen Shoulders"
+          },
+          {
+            "id": 2387,
+            "name": "Heavy Woolen Pants"
+          },
+          {
+            "id": 3973,
+            "name": "Pearl-clasped Cloak"
+          },
+          {
+            "id": 4000,
+            "name": "Green Woolen Bag"
+          },
+          {
+            "id": 4001,
+            "name": "Linen Bag"
+          },
+          {
+            "id": 4002,
+            "name": "Woolen Bag"
+          },
+          {
             "id": 4019,
             "name": "Red Linen Bag"
+          },
+          {
+            "id": 4020,
+            "name": "Red Woolen Bag"
+          },
+          {
+            "id": 4302,
+            "name": "Brown Linen Robe"
+          },
+          {
+            "id": 4303,
+            "name": "White Linen Robe"
+          },
+          {
+            "id": 4306,
+            "name": "Blue Linen Robe"
+          },
+          {
+            "id": 4311,
+            "name": "Greater Adept's Robe"
+          },
+          {
+            "id": 52648,
+            "name": "Faction Banner"
+          },
+          {
+            "id": 55424,
+            "name": "Novice Ardent's Sash"
           }
         ]
       },
@@ -69126,6 +69127,20 @@
           "level": 45
         }
       },
+      "eu:satarion-zed": {
+        "c": {
+          "name": "Satarion",
+          "region": "eu",
+          "surname": "Zed"
+        },
+        "lines": [
+          "🎖️ [Erkundet Tausend Nadeln](https://www.wowhead.com/forever/de/achievement=846)"
+        ],
+        "snap": {
+          "class": "Mage",
+          "level": 19
+        }
+      },
       "eu:upsi-gepullt": {
         "c": {
           "name": "Upsi",
@@ -74817,7 +74832,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1798183630,
+  "saved_at": 1798185329,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
