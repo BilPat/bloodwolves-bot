@@ -19595,8 +19595,8 @@
       },
       "ilvl": null,
       "last_explored": "Moonglade",
-      "last_login": 1798149798000,
-      "level": 32,
+      "last_login": 1798160737000,
+      "level": 33,
       "level_at": {
         "12": 1797218738,
         "15": 1797290220,
@@ -19610,14 +19610,15 @@
         "29": 1797860483,
         "30": 1797897351,
         "31": 1797943403,
-        "32": 1798035418
+        "32": 1798035418,
+        "33": 1798161335
       },
       "professions": {
         "Blacksmithing": 80,
         "Cooking": 225,
         "First Aid": 225,
         "Fishing": 4,
-        "Mining": 132
+        "Mining": 150
       },
       "race": "Undead",
       "raids": {},
@@ -19920,6 +19921,10 @@
         ],
         "Mining": [
           {
+            "id": 1847,
+            "name": "Smelt Iron"
+          },
+          {
             "id": 1848,
             "name": "Smelt Tin"
           },
@@ -19928,8 +19933,16 @@
             "name": "Mining"
           },
           {
+            "id": 1599,
+            "name": "Smelt Silver"
+          },
+          {
             "id": 1600,
             "name": "Smelt Bronze"
+          },
+          {
+            "id": 2036,
+            "name": "Mining"
           },
           {
             "id": 3324,
@@ -19949,12 +19962,12 @@
         },
         "Booty Bay": {
           "name": "Neutral",
-          "raw": 700,
+          "raw": 725,
           "tier": 3
         },
         "Darkspear Trolls": {
           "name": "Friendly",
-          "raw": 3792,
+          "raw": 4136,
           "tier": 4
         },
         "Durotar Supply and Logistics": {
@@ -19969,37 +19982,37 @@
         },
         "Everlook": {
           "name": "Neutral",
-          "raw": 700,
+          "raw": 725,
           "tier": 3
         },
         "Gadgetzan": {
           "name": "Neutral",
-          "raw": 700,
+          "raw": 725,
           "tier": 3
         },
         "Orgrimmar": {
           "name": "Friendly",
-          "raw": 3905,
+          "raw": 4248,
           "tier": 4
         },
         "Powderfuse": {
           "name": "Neutral",
-          "raw": 700,
+          "raw": 725,
           "tier": 3
         },
         "Ratchet": {
           "name": "Neutral",
-          "raw": 900,
+          "raw": 925,
           "tier": 3
         },
         "Thunder Bluff": {
-          "name": "Neutral",
-          "raw": 2980,
-          "tier": 3
+          "name": "Friendly",
+          "raw": 3942,
+          "tier": 4
         },
         "Undercity": {
           "name": "Honored",
-          "raw": 13480,
+          "raw": 14236,
           "tier": 5
         }
       },
@@ -20007,16 +20020,16 @@
       "stats": {
         "critters": 43,
         "deaths": 4,
-        "flights": 38,
-        "food": 82,
+        "flights": 43,
+        "food": 88,
         "health_potions": 25,
-        "hearths": 16,
+        "hearths": 17,
         "honorable_kills": 1,
-        "killing_blows": 1678,
-        "mobs": 4683,
-        "quests": 166
+        "killing_blows": 1804,
+        "mobs": 4845,
+        "quests": 181
       },
-      "xp": 31537
+      "xp": 30614
     },
     "eu:finn-graufuss": {
       "achievements": {
@@ -55682,21 +55695,22 @@
       },
       "ilvl": null,
       "last_explored": "Shen'dralas",
-      "last_login": 1798122835000,
-      "level": 34,
+      "last_login": 1798160673000,
+      "level": 35,
       "level_at": {
         "27": 1797739013,
         "28": 1797740782,
         "30": 1797872116,
         "32": 1797910178,
         "33": 1797987038,
-        "34": 1798123214
+        "34": 1798123214,
+        "35": 1798161335
       },
       "professions": {
         "Cooking": 25,
         "First Aid": 167,
         "Leatherworking": 145,
-        "Skinning": 226
+        "Skinning": 230
       },
       "race": "Windshaper Skyborne",
       "raids": {},
@@ -55888,7 +55902,7 @@
         },
         "Darkspear Trolls": {
           "name": "Friendly",
-          "raw": 5283,
+          "raw": 5508,
           "tier": 4
         },
         "Earthen Ring": {
@@ -55913,7 +55927,7 @@
         },
         "Orgrimmar": {
           "name": "Friendly",
-          "raw": 6258,
+          "raw": 6408,
           "tier": 4
         },
         "Powderfuse": {
@@ -55928,12 +55942,12 @@
         },
         "Thunder Bluff": {
           "name": "Friendly",
-          "raw": 7885,
+          "raw": 7960,
           "tier": 4
         },
         "Undercity": {
           "name": "Friendly",
-          "raw": 6652,
+          "raw": 6727,
           "tier": 4
         },
         "Windshapers": {
@@ -55945,18 +55959,18 @@
       "spec": "Enhancement",
       "stats": {
         "critters": 34,
-        "deaths": 24,
-        "drinks": 22,
+        "deaths": 25,
+        "drinks": 26,
         "flights": 50,
         "food": 22,
         "health_potions": 13,
-        "hearths": 22,
-        "killing_blows": 1908,
+        "hearths": 23,
+        "killing_blows": 1956,
         "mana_potions": 6,
-        "mobs": 3054,
-        "quests": 279
+        "mobs": 3129,
+        "quests": 284
       },
-      "xp": 39624
+      "xp": 2538
     },
     "eu:sloth-pride": {
       "achievements": {
@@ -68929,6 +68943,20 @@
           "level": 50
         }
       },
+      "eu:f%C3%A9aral-seelentod": {
+        "c": {
+          "name": "Féaral",
+          "region": "eu",
+          "surname": "Seelentod"
+        },
+        "lines": [
+          "🛠️ **Bergbau** auf 150"
+        ],
+        "snap": {
+          "class": "Warrior",
+          "level": 33
+        }
+      },
       "eu:haxor-andersguat": {
         "c": {
           "name": "Haxor",
@@ -74606,7 +74634,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1798160476,
+  "saved_at": 1798161337,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
