@@ -26053,6 +26053,11 @@
           "count": 1,
           "instance": "Wailing Caverns"
         },
+        "15030": {
+          "boss": "Darkmaster Gandling",
+          "count": 1,
+          "instance": "Scholomance"
+        },
         "15031": {
           "boss": "Baron Rivendare",
           "count": 1,
@@ -26169,7 +26174,7 @@
       },
       "ilvl": null,
       "last_explored": "The Hinterlands",
-      "last_login": 1798286314000,
+      "last_login": 1798322088000,
       "level": 60,
       "level_at": {
         "50": 1797190045,
@@ -26420,6 +26425,10 @@
             "name": "Cleric's Elixir"
           },
           {
+            "id": 54544,
+            "name": "Elixir of the Owl"
+          },
+          {
             "id": 54658,
             "name": "Greater Spellblasting Potion"
           },
@@ -26520,6 +26529,14 @@
           {
             "id": 3927,
             "name": "Scorpid Surprise"
+          },
+          {
+            "id": 11976,
+            "name": "Egg Nog"
+          },
+          {
+            "id": 11977,
+            "name": "Gingerbread Cookie"
           },
           {
             "id": 11997,
@@ -26684,7 +26701,7 @@
       "reputations": {
         "Argent Dawn": {
           "name": "Friendly",
-          "raw": 4918,
+          "raw": 6438,
           "tier": 4
         },
         "Barkskin Burrow": {
@@ -26714,17 +26731,17 @@
         },
         "Darkspear Raiders": {
           "name": "Neutral",
-          "raw": 90,
+          "raw": 240,
           "tier": 3
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 19180,
+          "raw": 19232,
           "tier": 5
         },
         "Durotar Supply and Logistics": {
           "name": "Honored",
-          "raw": 10325,
+          "raw": 10625,
           "tier": 5
         },
         "Earthen Ring": {
@@ -26739,7 +26756,7 @@
         },
         "Frostwolf Clan": {
           "name": "Revered",
-          "raw": 27838,
+          "raw": 34827,
           "tier": 6
         },
         "Gadgetzan": {
@@ -26759,7 +26776,7 @@
         },
         "Orgrimmar": {
           "name": "Revered",
-          "raw": 26511,
+          "raw": 26571,
           "tier": 6
         },
         "Powderfuse": {
@@ -26779,7 +26796,7 @@
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 17870,
+          "raw": 17922,
           "tier": 5
         },
         "Timbermaw Hold": {
@@ -26789,7 +26806,7 @@
         },
         "Undercity": {
           "name": "Honored",
-          "raw": 16787,
+          "raw": 16990,
           "tier": 5
         },
         "Windshapers": {
@@ -26800,18 +26817,18 @@
       },
       "spec": "Fire",
       "stats": {
-        "critters": 88,
-        "deaths": 192,
-        "drinks": 2354,
-        "flights": 244,
-        "food": 313,
-        "health_potions": 97,
+        "critters": 157,
+        "deaths": 209,
+        "drinks": 2408,
+        "flights": 247,
+        "food": 316,
+        "health_potions": 98,
         "hearths": 93,
-        "honorable_kills": 1985,
-        "killing_blows": 6858,
-        "mana_potions": 96,
-        "mobs": 14946,
-        "quests": 886
+        "honorable_kills": 2376,
+        "killing_blows": 7084,
+        "mana_potions": 99,
+        "mobs": 16570,
+        "quests": 898
       },
       "xp": 0
     },
@@ -70814,6 +70831,20 @@
           "class": "Shaman",
           "level": 30
         }
+      },
+      "eu:gertruda-heckmeck": {
+        "c": {
+          "name": "Gertruda",
+          "region": "eu",
+          "surname": "Heckmeck"
+        },
+        "lines": [
+          "🗝️ **[Scholomance](https://www.wowhead.com/forever/de/search?q=Scholomance)** zum ersten Mal abgeschlossen"
+        ],
+        "snap": {
+          "class": "Mage",
+          "level": 60
+        }
       }
     },
     "last": "2026-12-26"
@@ -76548,7 +76579,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1798322143,
+  "saved_at": 1798323166,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
