@@ -50202,6 +50202,7 @@
         "61989": "Novice Hunter",
         "62012": "Journeyman Alchemist",
         "62013": "Expert Alchemist",
+        "62024": "Journeyman Leatherworker",
         "728": "Explore Durotar",
         "750": "Explore The Barrens",
         "765": "Explore Badlands",
@@ -50251,8 +50252,8 @@
       },
       "ilvl": null,
       "last_explored": "Badlands",
-      "last_login": 1798223324000,
-      "level": 26,
+      "last_login": 1798287976000,
+      "level": 29,
       "level_at": {
         "11": 1795721971,
         "15": 1795802109,
@@ -50262,13 +50263,14 @@
         "22": 1796403362,
         "24": 1796478867,
         "25": 1796647495,
-        "26": 1798218790
+        "26": 1798218790,
+        "29": 1798288231
       },
       "professions": {
-        "Cooking": 1,
-        "First Aid": 97,
-        "Leatherworking": 129,
-        "Skinning": 189
+        "Cooking": 3,
+        "First Aid": 105,
+        "Leatherworking": 150,
+        "Skinning": 222
       },
       "race": "Troll",
       "raids": {},
@@ -50439,6 +50441,10 @@
             "name": "Fletcher's Gloves"
           },
           {
+            "id": 5028,
+            "name": "Earthen Leather Shoulders"
+          },
+          {
             "id": 5047,
             "name": "Heavy Quiver"
           },
@@ -50503,6 +50509,34 @@
             "name": "Camp Tent"
           },
           {
+            "id": 55136,
+            "name": "Mender's Leather Belt"
+          },
+          {
+            "id": 55137,
+            "name": "Skycaller's Leather Belt"
+          },
+          {
+            "id": 55138,
+            "name": "Skirmisher's Leather Belt"
+          },
+          {
+            "id": 55139,
+            "name": "Warden's Leather Belt"
+          },
+          {
+            "id": 55140,
+            "name": "Stalker's Leather Belt"
+          },
+          {
+            "id": 55141,
+            "name": "Skulker's Leather Belt"
+          },
+          {
+            "id": 55142,
+            "name": "Prowler's Leather Belt"
+          },
+          {
             "id": 55176,
             "name": "Brawler's Leather Pants"
           },
@@ -50554,7 +50588,7 @@
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 10416,
+          "raw": 10972,
           "tier": 5
         },
         "Durotar Supply and Logistics": {
@@ -50574,7 +50608,7 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 11997,
+          "raw": 12553,
           "tier": 5
         },
         "Powderfuse": {
@@ -50589,29 +50623,29 @@
         },
         "Thunder Bluff": {
           "name": "Friendly",
-          "raw": 6292,
+          "raw": 7073,
           "tier": 4
         },
         "Undercity": {
           "name": "Friendly",
-          "raw": 3002,
+          "raw": 5002,
           "tier": 4
         }
       },
       "spec": "Beast Mastery",
       "stats": {
-        "critters": 33,
-        "deaths": 4,
-        "drinks": 2,
-        "flights": 36,
-        "food": 13,
-        "health_potions": 9,
-        "hearths": 24,
-        "killing_blows": 1332,
-        "mobs": 1953,
-        "quests": 175
+        "critters": 34,
+        "deaths": 6,
+        "drinks": 10,
+        "flights": 39,
+        "food": 20,
+        "health_potions": 12,
+        "hearths": 26,
+        "killing_blows": 1563,
+        "mobs": 2295,
+        "quests": 196
       },
-      "xp": 15288
+      "xp": 4830
     },
     "eu:pippilotta-viktualiah": {
       "achievements": {
@@ -70138,6 +70172,22 @@
           "level": 46
         }
       },
+      "eu:pfeil-gail": {
+        "c": {
+          "name": "Pfeil",
+          "rank_name": "Gildenmitglied",
+          "region": "eu",
+          "surname": "Gail"
+        },
+        "lines": [
+          "🛠️ **Lederverarbeitung** auf 150",
+          "🎖️ [Journeyman Leatherworker](https://www.wowhead.com/forever/de/achievement=62024)"
+        ],
+        "snap": {
+          "class": "Hunter",
+          "level": 29
+        }
+      },
       "eu:sainex-stampfhuf": {
         "c": {
           "name": "Sainex",
@@ -75894,7 +75944,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1798287506,
+  "saved_at": 1798288232,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
