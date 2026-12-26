@@ -40476,6 +40476,7 @@
         "62008": "Master Shaman",
         "62012": "Journeyman Alchemist",
         "62013": "Expert Alchemist",
+        "62014": "Artisan Alchemist",
         "62015": "Journeyman Blacksmith",
         "62016": "Expert Blacksmith",
         "62018": "Journeyman Enchanter",
@@ -40510,7 +40511,7 @@
       },
       "ilvl": 5,
       "last_explored": "Silverpine Forest",
-      "last_login": 1798229021000,
+      "last_login": 1798247764000,
       "level": 10,
       "level_at": {
         "10": 1795316059
@@ -43334,8 +43335,8 @@
       },
       "ilvl": 6,
       "last_explored": "Stonetalon Mountains",
-      "last_login": 1798218009000,
-      "level": 28,
+      "last_login": 1798247822000,
+      "level": 29,
       "level_at": {
         "15": 1794866470,
         "17": 1795380922,
@@ -43346,14 +43347,15 @@
         "23": 1797854147,
         "26": 1797906745,
         "27": 1797988617,
-        "28": 1798042599
+        "28": 1798042599,
+        "29": 1798248365
       },
       "professions": {
         "Cooking": 90,
         "Engineering": 150,
-        "First Aid": 123,
+        "First Aid": 128,
         "Fishing": 102,
-        "Mining": 115
+        "Mining": 116
       },
       "race": "Undead",
       "raids": {},
@@ -43658,7 +43660,7 @@
         },
         "Darkspear Trolls": {
           "name": "Friendly",
-          "raw": 5633,
+          "raw": 5746,
           "tier": 4
         },
         "Everlook": {
@@ -43673,7 +43675,7 @@
         },
         "Orgrimmar": {
           "name": "Friendly",
-          "raw": 7947,
+          "raw": 8060,
           "tier": 4
         },
         "Powderfuse": {
@@ -43688,30 +43690,30 @@
         },
         "Thunder Bluff": {
           "name": "Friendly",
-          "raw": 5517,
+          "raw": 5742,
           "tier": 4
         },
         "Undercity": {
           "name": "Honored",
-          "raw": 16292,
+          "raw": 16630,
           "tier": 5
         }
       },
       "spec": "Protection",
       "stats": {
         "critters": 4,
-        "deaths": 4,
+        "deaths": 5,
         "drinks": 7,
-        "flights": 33,
+        "flights": 34,
         "food": 16,
-        "health_potions": 50,
+        "health_potions": 57,
         "hearths": 11,
-        "killing_blows": 1941,
-        "mana_potions": 2,
-        "mobs": 2238,
-        "quests": 256
+        "killing_blows": 1983,
+        "mana_potions": 3,
+        "mobs": 2291,
+        "quests": 260
       },
-      "xp": 18215
+      "xp": 1155
     },
     "eu:milly-silverwood": {
       "achievements": {
@@ -69989,6 +69991,20 @@
           "level": 46
         }
       },
+      "eu:lockendotter-bonechrusher": {
+        "c": {
+          "name": "Lockendotter",
+          "region": "eu",
+          "surname": "Bonechrusher"
+        },
+        "lines": [
+          "🎖️ [Artisan Alchemist](https://www.wowhead.com/forever/de/achievement=62014)"
+        ],
+        "snap": {
+          "class": "Warlock",
+          "level": 10
+        }
+      },
       "eu:naivius-gramgammel": {
         "c": {
           "name": "Naivius",
@@ -75754,7 +75770,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1798247788,
+  "saved_at": 1798248366,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
