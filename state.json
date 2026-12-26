@@ -6987,9 +6987,9 @@
       },
       "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6947/165/133032357-avatar.jpg",
       "best_item": {
-        "id": 270117,
+        "id": 16677,
         "ilvl": null,
-        "name": "Shapeshifter's Helm",
+        "name": "Beaststalker's Cap",
         "quality": "RARE",
         "slot": "Head"
       },
@@ -7009,6 +7009,11 @@
           "count": 3,
           "instance": "Zul'Farrak"
         },
+        "1096": {
+          "boss": "General Drakkisath",
+          "count": 2,
+          "instance": "Upper Blackrock Spire"
+        },
         "15028": {
           "boss": "Mutanus the Devourer",
           "count": 1,
@@ -7016,7 +7021,7 @@
         },
         "15030": {
           "boss": "Darkmaster Gandling",
-          "count": 1,
+          "count": 2,
           "instance": "Scholomance"
         },
         "6137": {
@@ -7123,12 +7128,20 @@
           "name": "Voone's Vice Grips",
           "quality": "RARE"
         },
+        "13965": {
+          "name": "Blackhand's Breadth",
+          "quality": "RARE"
+        },
         "15444": {
           "name": "Staff of Orgrimmar",
           "quality": "RARE"
         },
         "16676": {
           "name": "Beaststalker's Gloves",
+          "quality": "RARE"
+        },
+        "16677": {
+          "name": "Beaststalker's Cap",
           "quality": "RARE"
         },
         "16680": {
@@ -7258,7 +7271,7 @@
       },
       "ilvl": null,
       "last_explored": "Mount Hyjal",
-      "last_login": 1798285029000,
+      "last_login": 1798304507000,
       "level": 60,
       "level_at": {
         "21": 1795806742,
@@ -7729,7 +7742,7 @@
       "reputations": {
         "Argent Dawn": {
           "name": "Friendly",
-          "raw": 4039,
+          "raw": 5119,
           "tier": 4
         },
         "Barkskin Burrow": {
@@ -7769,7 +7782,7 @@
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 13906,
+          "raw": 14106,
           "tier": 5
         },
         "Earthen Ring": {
@@ -7794,7 +7807,7 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 19613,
+          "raw": 19813,
           "tier": 5
         },
         "Powderfuse": {
@@ -7819,7 +7832,7 @@
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 11873,
+          "raw": 12073,
           "tier": 5
         },
         "Timbermaw Hold": {
@@ -7829,7 +7842,7 @@
         },
         "Undercity": {
           "name": "Honored",
-          "raw": 9481,
+          "raw": 9681,
           "tier": 5
         },
         "Warsong Outriders": {
@@ -7840,18 +7853,18 @@
       },
       "spec": "Beast Mastery",
       "stats": {
-        "critters": 167,
+        "critters": 190,
         "deaths": 109,
-        "drinks": 995,
+        "drinks": 1015,
         "flights": 135,
-        "food": 534,
-        "health_potions": 47,
-        "hearths": 56,
+        "food": 574,
+        "health_potions": 48,
+        "hearths": 57,
         "honorable_kills": 970,
-        "killing_blows": 7448,
+        "killing_blows": 7558,
         "mana_potions": 47,
-        "mobs": 13563,
-        "quests": 700
+        "mobs": 14064,
+        "quests": 704
       },
       "xp": 0
     },
@@ -57862,18 +57875,13 @@
       },
       "avatar": "https://render.worldofwarcraft.com/forever-eu/character/184/12834744-avatar.jpg",
       "best_item": {
-        "id": 279875,
-        "ilvl": 24,
-        "name": "Spare Part Bindings",
-        "quality": "UNCOMMON",
-        "slot": "Wrist"
+        "id": 10403,
+        "ilvl": null,
+        "name": "Blackened Defias Belt",
+        "quality": "RARE",
+        "slot": "Waist"
       },
       "boss_kills": {
-        "15027": {
-          "boss": "Bazzalan",
-          "count": 2,
-          "instance": "Ragefire Chasm"
-        },
         "15028": {
           "boss": "Mutanus the Devourer",
           "count": 1,
@@ -57913,7 +57921,7 @@
       },
       "ilvl": 13,
       "last_explored": "Mulgore",
-      "last_login": 1795346101000,
+      "last_login": 1798304827000,
       "level": 23,
       "level_at": {
         "22": 1794866470,
@@ -57931,48 +57939,28 @@
       "recipes": {
         "Cooking": [
           {
-            "id": 4786,
-            "name": "Herb Baked Egg"
-          },
-          {
-            "id": 54504,
-            "name": "Tasty Raptor Bites"
-          },
-          {
-            "id": 1543,
-            "name": "Crab Cake"
-          },
-          {
-            "id": 56882,
-            "name": "Pincer Bites"
-          },
-          {
-            "id": 52640,
-            "name": "Basic Campfire"
-          },
-          {
-            "id": 1538,
-            "name": "Coyote Steak"
+            "id": 1535,
+            "name": "Charred Wolf Meat"
           },
           {
             "id": 1536,
             "name": "Spiced Wolf Meat"
           },
           {
-            "id": 56881,
-            "name": "Skywall Souffle"
-          },
-          {
-            "id": 4353,
-            "name": "Brilliant Smallfish"
-          },
-          {
             "id": 1537,
             "name": "Roasted Boar Meat"
           },
           {
-            "id": 1535,
-            "name": "Charred Wolf Meat"
+            "id": 1538,
+            "name": "Coyote Steak"
+          },
+          {
+            "id": 1543,
+            "name": "Crab Cake"
+          },
+          {
+            "id": 4353,
+            "name": "Brilliant Smallfish"
           },
           {
             "id": 4354,
@@ -57981,6 +57969,26 @@
           {
             "id": 3964,
             "name": "Boiled Clams"
+          },
+          {
+            "id": 4786,
+            "name": "Herb Baked Egg"
+          },
+          {
+            "id": 52640,
+            "name": "Basic Campfire"
+          },
+          {
+            "id": 54504,
+            "name": "Tasty Raptor Bites"
+          },
+          {
+            "id": 56881,
+            "name": "Skywall Souffle"
+          },
+          {
+            "id": 56882,
+            "name": "Pincer Bites"
           }
         ],
         "First Aid": [
@@ -57989,48 +57997,48 @@
             "name": "Anti-Venom"
           },
           {
+            "id": 1838,
+            "name": "Linen Bandage"
+          },
+          {
             "id": 1839,
             "name": "Heavy Linen Bandage"
-          },
-          {
-            "id": 54192,
-            "name": "Lesser Healing Potion"
-          },
-          {
-            "id": 54191,
-            "name": "Minor Healing Potion"
-          },
-          {
-            "id": 52641,
-            "name": "First Aid Kit"
           },
           {
             "id": 1840,
             "name": "Wool Bandage"
           },
           {
-            "id": 1838,
-            "name": "Linen Bandage"
+            "id": 52641,
+            "name": "First Aid Kit"
+          },
+          {
+            "id": 54191,
+            "name": "Minor Healing Potion"
+          },
+          {
+            "id": 54192,
+            "name": "Lesser Healing Potion"
           }
         ],
         "Fishing": [
           {
-            "id": 52639,
-            "name": "Fish Bowl"
-          },
-          {
             "id": 4345,
             "name": "Fishing"
+          },
+          {
+            "id": 52639,
+            "name": "Fish Bowl"
           }
         ],
         "Mining": [
           {
-            "id": 3324,
-            "name": "Smelt Copper"
-          },
-          {
             "id": 1569,
             "name": "Mining"
+          },
+          {
+            "id": 3324,
+            "name": "Smelt Copper"
           }
         ],
         "Skinning": [
@@ -60710,7 +60718,7 @@
       },
       "ilvl": null,
       "last_explored": "Moonglade",
-      "last_login": 1798291982000,
+      "last_login": 1798304194000,
       "level": 60,
       "level_at": {
         "50": 1796663720,
@@ -61499,16 +61507,16 @@
       "spec": "Beast Mastery",
       "stats": {
         "critters": 39,
-        "deaths": 281,
+        "deaths": 292,
         "drinks": 522,
-        "flights": 424,
-        "food": 427,
+        "flights": 426,
+        "food": 429,
         "health_potions": 77,
         "hearths": 52,
-        "honorable_kills": 2640,
-        "killing_blows": 10359,
-        "mana_potions": 20,
-        "mobs": 13498,
+        "honorable_kills": 2676,
+        "killing_blows": 10365,
+        "mana_potions": 21,
+        "mobs": 13500,
         "quests": 797
       },
       "xp": 0
@@ -70769,7 +70777,8 @@
         "lines": [
           "🎖️ [Master Hunter](https://www.wowhead.com/forever/de/achievement=61993)",
           "🎖️ [Erkundet Mount Hyjal](https://www.wowhead.com/forever/de/achievement=62356)",
-          "🗝️ **[Scholomance](https://www.wowhead.com/forever/de/search?q=Scholomance)** zum ersten Mal abgeschlossen"
+          "🗝️ **[Scholomance](https://www.wowhead.com/forever/de/search?q=Scholomance)** zum ersten Mal abgeschlossen",
+          "🗝️ **[Obere Schwarzfelsspitze](https://www.wowhead.com/forever/de/search?q=Obere%20Schwarzfelsspitze)** zum ersten Mal abgeschlossen"
         ],
         "snap": {
           "class": "Hunter",
@@ -73450,7 +73459,7 @@
     "Raincaster Drape": "Regenzauberertuch",
     "Rainstrider Leggings": "Regenschreitergamaschen",
     "Rambling Boots": "Stromer-Stiefel",
-    "Ranged": "Distanzwaffe",
+    "Ranged": "Distanz",
     "Ranged Weapon Specialization": "Distanzwaffen-Spezialisierung",
     "Ranger Cloak of the Beast": "Waldläuferumhang der Bestie",
     "Ranger Wristguards of the Sorcerer": "Waldläuferhandgelenksschutz des Zauberers",
@@ -74799,8 +74808,8 @@
     }
   },
   "group_board": {
-    "last": "2026-12-25",
-    "message_id": "1586069314161868811"
+    "last": "2026-12-26",
+    "message_id": "1586431579054407691"
   },
   "officer_board": {
     "message_ids": [
@@ -76764,7 +76773,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1798304188,
+  "saved_at": 1798305163,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
