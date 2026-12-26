@@ -12903,11 +12903,11 @@
       },
       "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6841/117/139542133-avatar.jpg",
       "best_item": {
-        "id": 252515,
+        "id": 10711,
         "ilvl": null,
-        "name": "Wisdom's Leather Helm",
+        "name": "Dragon's Blood Necklace",
         "quality": "RARE",
-        "slot": "Head"
+        "slot": "Neck"
       },
       "boss_kills": {
         "1092": {
@@ -12917,7 +12917,7 @@
         },
         "1093": {
           "boss": "Scarlet Commander Mograine",
-          "count": 1,
+          "count": 2,
           "instance": "Scarlet Monastery"
         },
         "15028": {
@@ -12952,7 +12952,7 @@
         },
         "6786": {
           "boss": "High Inquisitor Whitemane",
-          "count": 1,
+          "count": 2,
           "instance": "Scarlet Monastery"
         }
       },
@@ -12960,6 +12960,14 @@
       "dungeons": {},
       "first_seen": 1796381696,
       "gear": {
+        "10329": {
+          "name": "Scarlet Belt",
+          "quality": "RARE"
+        },
+        "10333": {
+          "name": "Scarlet Wristguards",
+          "quality": "RARE"
+        },
         "10711": {
           "name": "Dragon's Blood Necklace",
           "quality": "RARE"
@@ -13080,6 +13088,10 @@
           "name": "Mograine's Might",
           "quality": "RARE"
         },
+        "7724": {
+          "name": "Gauntlets of Divinity",
+          "quality": "RARE"
+        },
         "7756": {
           "name": "Dog Training Gloves",
           "quality": "RARE"
@@ -13087,7 +13099,7 @@
       },
       "ilvl": null,
       "last_explored": "Hillsbrad Foothills",
-      "last_login": 1798309958000,
+      "last_login": 1798327485000,
       "level": 40,
       "level_at": {
         "23": 1796381696,
@@ -13693,11 +13705,6 @@
           "raw": 5825,
           "tier": 4
         },
-        "Shen'dralar": {
-          "name": "Neutral",
-          "raw": 0,
-          "tier": 3
-        },
         "Thunder Bluff": {
           "name": "Honored",
           "raw": 12705,
@@ -13711,19 +13718,19 @@
       },
       "spec": "Enhancement",
       "stats": {
-        "critters": 70,
+        "critters": 72,
         "deaths": 20,
         "drinks": 9,
-        "flights": 181,
-        "food": 84,
+        "flights": 183,
+        "food": 86,
         "health_potions": 1,
         "hearths": 31,
-        "killing_blows": 3404,
+        "killing_blows": 3463,
         "mana_potions": 1,
-        "mobs": 5835,
+        "mobs": 6063,
         "quests": 444
       },
-      "xp": 38773
+      "xp": 54695
     },
     "eu:dokhan-eisenfaust": {
       "achievements": {
@@ -27244,7 +27251,7 @@
         },
         "1093": {
           "boss": "Scarlet Commander Mograine",
-          "count": 1,
+          "count": 2,
           "instance": "Scarlet Monastery"
         },
         "15028": {
@@ -27279,7 +27286,7 @@
         },
         "6786": {
           "boss": "High Inquisitor Whitemane",
-          "count": 1,
+          "count": 2,
           "instance": "Scarlet Monastery"
         }
       },
@@ -27370,7 +27377,7 @@
       },
       "ilvl": null,
       "last_explored": "Thousand Needles",
-      "last_login": 1798145369000,
+      "last_login": 1798326794000,
       "level": 39,
       "level_at": {
         "14": 1795904001,
@@ -27507,8 +27514,16 @@
             "name": "Crusader's Chain Shirt"
           },
           {
+            "id": 54711,
+            "name": "Guard's Chain Helm"
+          },
+          {
             "id": 54713,
             "name": "Acolyte's Chain Helm"
+          },
+          {
+            "id": 54714,
+            "name": "Crusader's Chain Helm"
           },
           {
             "id": 54212,
@@ -27724,20 +27739,20 @@
       },
       "spec": "Retribution",
       "stats": {
-        "critters": 61,
+        "critters": 63,
         "deaths": 29,
-        "drinks": 54,
-        "flights": 94,
-        "food": 74,
+        "drinks": 55,
+        "flights": 95,
+        "food": 83,
         "health_potions": 29,
-        "hearths": 27,
+        "hearths": 28,
         "honorable_kills": 1,
-        "killing_blows": 3214,
+        "killing_blows": 3278,
         "mana_potions": 11,
-        "mobs": 5482,
+        "mobs": 5707,
         "quests": 452
       },
-      "xp": 45170
+      "xp": 77048
     },
     "eu:h%C3%A4uptling-blutmacht": {
       "achievements": {
@@ -61403,6 +61418,10 @@
           "name": "Premier Chain Bracers",
           "quality": "RARE"
         },
+        "272495": {
+          "name": "Premier Chain Gauntlets",
+          "quality": "RARE"
+        },
         "272640": {
           "name": "Premier Chain Shoulders",
           "quality": "RARE"
@@ -61418,7 +61437,7 @@
       },
       "ilvl": null,
       "last_explored": "Moonglade",
-      "last_login": 1798304194000,
+      "last_login": 1798326659000,
       "level": 60,
       "level_at": {
         "50": 1796663720,
@@ -62180,7 +62199,7 @@
         },
         "The Defilers": {
           "name": "Neutral",
-          "raw": 1100,
+          "raw": 1300,
           "tier": 3
         },
         "Thunder Bluff": {
@@ -62200,23 +62219,23 @@
         },
         "Warsong Outriders": {
           "name": "Neutral",
-          "raw": 1010,
+          "raw": 1645,
           "tier": 3
         }
       },
       "spec": "Beast Mastery",
       "stats": {
         "critters": 39,
-        "deaths": 292,
-        "drinks": 522,
-        "flights": 426,
-        "food": 429,
-        "health_potions": 77,
+        "deaths": 318,
+        "drinks": 527,
+        "flights": 430,
+        "food": 430,
+        "health_potions": 78,
         "hearths": 52,
-        "honorable_kills": 2676,
-        "killing_blows": 10365,
+        "honorable_kills": 2939,
+        "killing_blows": 10391,
         "mana_potions": 21,
-        "mobs": 13500,
+        "mobs": 13550,
         "quests": 797
       },
       "xp": 0
@@ -73619,6 +73638,7 @@
     "Mounts owned": "Reittiere besessen",
     "Mud's Crushers": "Muds Zermalmer",
     "Mugg's Jabber": "Muggs Seitenhieb",
+    "Multi-Shot Damage Increase": "Schadenserhöhung für Mehrfachschuss",
     "Murloc Scale Shoes": "Murlocschuppenschuhe",
     "Mutant Scale Breastplate": "Mutantenschuppenbrustplatte",
     "Mutanus the Devourer": "Mutanus den Verschlinger",
@@ -77291,7 +77311,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1798326740,
+  "saved_at": 1798327553,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
