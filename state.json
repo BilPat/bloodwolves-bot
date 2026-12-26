@@ -30558,8 +30558,10 @@
     },
     "eu:kamah-suhtrah": {
       "achievements": {
+        "61499": "Novice Warrior",
         "61502": "Novice Druid",
         "61997": "Novice Paladin",
+        "62006": "Novice Shaman",
         "62009": "Novice Warlock",
         "62012": "Journeyman Alchemist",
         "62013": "Expert Alchemist",
@@ -30691,7 +30693,7 @@
       },
       "ilvl": 22,
       "last_explored": "Thousand Needles",
-      "last_login": 1797704006000,
+      "last_login": 1798268856000,
       "level": 37,
       "level_at": {
         "28": 1794866470,
@@ -30717,144 +30719,280 @@
       "recipes": {
         "Blacksmithing": [
           {
-            "id": 1866,
-            "name": "Green Iron Boots"
-          },
-          {
-            "id": 54212,
-            "name": "Copper Rod"
-          },
-          {
-            "id": 5338,
-            "name": "Copper Claymore"
-          },
-          {
-            "id": 4285,
-            "name": "Heavy Copper Maul"
-          },
-          {
-            "id": 5307,
-            "name": "Barbaric Iron Breastplate"
-          },
-          {
             "id": 1984,
             "name": "Big Bronze Knife"
-          },
-          {
-            "id": 4390,
-            "name": "Silver Rod"
-          },
-          {
-            "id": 1855,
-            "name": "Copper Chain Boots"
-          },
-          {
-            "id": 11183,
-            "name": "Silver Skeleton Key"
-          },
-          {
-            "id": 4389,
-            "name": "Rough Bronze Boots"
-          },
-          {
-            "id": 54694,
-            "name": "Glowing Copper Boots"
-          },
-          {
-            "id": 1638,
-            "name": "Runed Copper Breastplate"
-          },
-          {
-            "id": 1865,
-            "name": "Silvered Bronze Gauntlets"
-          },
-          {
-            "id": 54772,
-            "name": "Justicar's Belt"
-          },
-          {
-            "id": 54693,
-            "name": "Strange Copper Boots"
-          },
-          {
-            "id": 1798,
-            "name": "Rough Weightstone"
-          },
-          {
-            "id": 1635,
-            "name": "Runed Copper Bracers"
-          },
-          {
-            "id": 1864,
-            "name": "Silvered Bronze Boots"
-          },
-          {
-            "id": 1652,
-            "name": "Copper Shortsword"
-          },
-          {
-            "id": 1851,
-            "name": "Thick War Axe"
-          },
-          {
-            "id": 1642,
-            "name": "Patterned Bronze Bracers"
-          },
-          {
-            "id": 4207,
-            "name": "Iron Shield Spike"
-          },
-          {
-            "id": 1640,
-            "name": "Rough Bronze Cuirass"
-          },
-          {
-            "id": 5341,
-            "name": "Bronze Battle Axe"
-          },
-          {
-            "id": 1651,
-            "name": "Copper Axe"
-          },
-          {
-            "id": 1636,
-            "name": "Coarse Sharpening Stone"
-          },
-          {
-            "id": 1862,
-            "name": "Rough Bronze Shoulders"
-          },
-          {
-            "id": 11184,
-            "name": "Golden Skeleton Key"
-          },
-          {
-            "id": 1637,
-            "name": "Runed Copper Belt"
-          },
-          {
-            "id": 54771,
-            "name": "Prefect's Belt"
-          },
-          {
-            "id": 5340,
-            "name": "Bronze Greatsword"
-          },
-          {
-            "id": 6636,
-            "name": "Rough Copper Vest"
-          },
-          {
-            "id": 1634,
-            "name": "Copper Bracers"
           },
           {
             "id": 1985,
             "name": "Hardened Iron Shortsword"
           },
           {
+            "id": 1988,
+            "name": "Golden Iron Destroyer"
+          },
+          {
+            "id": 1993,
+            "name": "Green Iron Bracers"
+          },
+          {
+            "id": 1994,
+            "name": "Green Iron Helm"
+          },
+          {
+            "id": 1997,
+            "name": "Golden Scale Shoulders"
+          },
+          {
+            "id": 7836,
+            "name": "Golden Rod"
+          },
+          {
+            "id": 1798,
+            "name": "Rough Weightstone"
+          },
+          {
+            "id": 1799,
+            "name": "Heavy Weightstone"
+          },
+          {
+            "id": 1800,
+            "name": "Coarse Weightstone"
+          },
+          {
+            "id": 1849,
+            "name": "Heavy Copper Broadsword"
+          },
+          {
+            "id": 1850,
+            "name": "Copper Battle Axe"
+          },
+          {
+            "id": 1851,
+            "name": "Thick War Axe"
+          },
+          {
             "id": 1853,
             "name": "Heavy Bronze Mace"
+          },
+          {
+            "id": 1855,
+            "name": "Copper Chain Boots"
+          },
+          {
+            "id": 1856,
+            "name": "Rough Grinding Stone"
+          },
+          {
+            "id": 1857,
+            "name": "Copper Chain Vest"
+          },
+          {
+            "id": 1858,
+            "name": "Runed Copper Gauntlets"
+          },
+          {
+            "id": 1859,
+            "name": "Runed Copper Pants"
+          },
+          {
+            "id": 1860,
+            "name": "Gemmed Copper Gauntlets"
+          },
+          {
+            "id": 1861,
+            "name": "Coarse Grinding Stone"
+          },
+          {
+            "id": 1862,
+            "name": "Rough Bronze Shoulders"
+          },
+          {
+            "id": 1864,
+            "name": "Silvered Bronze Boots"
+          },
+          {
+            "id": 1865,
+            "name": "Silvered Bronze Gauntlets"
+          },
+          {
+            "id": 1866,
+            "name": "Green Iron Boots"
+          },
+          {
+            "id": 1868,
+            "name": "Heavy Grinding Stone"
+          },
+          {
+            "id": 6636,
+            "name": "Rough Copper Vest"
+          },
+          {
+            "id": 1631,
+            "name": "Rough Sharpening Stone"
+          },
+          {
+            "id": 1632,
+            "name": "Copper Chain Belt"
+          },
+          {
+            "id": 1633,
+            "name": "Copper Chain Pants"
+          },
+          {
+            "id": 1634,
+            "name": "Copper Bracers"
+          },
+          {
+            "id": 1635,
+            "name": "Runed Copper Bracers"
+          },
+          {
+            "id": 1636,
+            "name": "Coarse Sharpening Stone"
+          },
+          {
+            "id": 1637,
+            "name": "Runed Copper Belt"
+          },
+          {
+            "id": 1638,
+            "name": "Runed Copper Breastplate"
+          },
+          {
+            "id": 1639,
+            "name": "Rough Bronze Leggings"
+          },
+          {
+            "id": 1640,
+            "name": "Rough Bronze Cuirass"
+          },
+          {
+            "id": 1642,
+            "name": "Patterned Bronze Bracers"
+          },
+          {
+            "id": 1644,
+            "name": "Heavy Sharpening Stone"
+          },
+          {
+            "id": 1645,
+            "name": "Shining Silver Breastplate"
+          },
+          {
+            "id": 1646,
+            "name": "Copper Mace"
+          },
+          {
+            "id": 1649,
+            "name": "Bronze Mace"
+          },
+          {
+            "id": 1650,
+            "name": "Bronze Axe"
+          },
+          {
+            "id": 1651,
+            "name": "Copper Axe"
+          },
+          {
+            "id": 1652,
+            "name": "Copper Shortsword"
+          },
+          {
+            "id": 1653,
+            "name": "Bronze Shortsword"
+          },
+          {
+            "id": 4847,
+            "name": "Iron Buckle"
+          },
+          {
+            "id": 4389,
+            "name": "Rough Bronze Boots"
+          },
+          {
+            "id": 4390,
+            "name": "Silver Rod"
+          },
+          {
+            "id": 11183,
+            "name": "Silver Skeleton Key"
+          },
+          {
+            "id": 11184,
+            "name": "Golden Skeleton Key"
+          },
+          {
+            "id": 3972,
+            "name": "Pearl-handled Dagger"
+          },
+          {
+            "id": 3975,
+            "name": "Silvered Bronze Breastplate"
+          },
+          {
+            "id": 4910,
+            "name": "Copper Dagger"
+          },
+          {
+            "id": 5307,
+            "name": "Barbaric Iron Breastplate"
+          },
+          {
+            "id": 5338,
+            "name": "Copper Claymore"
+          },
+          {
+            "id": 5339,
+            "name": "Bronze Warhammer"
+          },
+          {
+            "id": 5340,
+            "name": "Bronze Greatsword"
+          },
+          {
+            "id": 5341,
+            "name": "Bronze Battle Axe"
+          },
+          {
+            "id": 4207,
+            "name": "Iron Shield Spike"
+          },
+          {
+            "id": 4285,
+            "name": "Heavy Copper Maul"
+          },
+          {
+            "id": 52645,
+            "name": "Sharpening Wheel"
+          },
+          {
+            "id": 54692,
+            "name": "Gemmed Copper Boots"
+          },
+          {
+            "id": 54693,
+            "name": "Strange Copper Boots"
+          },
+          {
+            "id": 54694,
+            "name": "Glowing Copper Boots"
+          },
+          {
+            "id": 54695,
+            "name": "Sterling Silver Boots"
+          },
+          {
+            "id": 54711,
+            "name": "Guard's Chain Helm"
+          },
+          {
+            "id": 54713,
+            "name": "Acolyte's Chain Helm"
+          },
+          {
+            "id": 54768,
+            "name": "Officer's Belt"
           },
           {
             "id": 54769,
@@ -30865,166 +31003,94 @@
             "name": "Warder's Belt"
           },
           {
-            "id": 3972,
-            "name": "Pearl-handled Dagger"
+            "id": 54771,
+            "name": "Prefect's Belt"
           },
           {
-            "id": 1650,
-            "name": "Bronze Axe"
+            "id": 54772,
+            "name": "Justicar's Belt"
           },
           {
-            "id": 5339,
-            "name": "Bronze Warhammer"
-          },
-          {
-            "id": 7836,
-            "name": "Golden Rod"
-          },
-          {
-            "id": 1857,
-            "name": "Copper Chain Vest"
-          },
-          {
-            "id": 1799,
-            "name": "Heavy Weightstone"
-          },
-          {
-            "id": 3975,
-            "name": "Silvered Bronze Breastplate"
-          },
-          {
-            "id": 1645,
-            "name": "Shining Silver Breastplate"
-          },
-          {
-            "id": 54695,
-            "name": "Sterling Silver Boots"
-          },
-          {
-            "id": 1644,
-            "name": "Heavy Sharpening Stone"
-          },
-          {
-            "id": 1800,
-            "name": "Coarse Weightstone"
-          },
-          {
-            "id": 1856,
-            "name": "Rough Grinding Stone"
-          },
-          {
-            "id": 1639,
-            "name": "Rough Bronze Leggings"
-          },
-          {
-            "id": 1858,
-            "name": "Runed Copper Gauntlets"
-          },
-          {
-            "id": 52645,
-            "name": "Sharpening Wheel"
-          },
-          {
-            "id": 54768,
-            "name": "Officer's Belt"
-          },
-          {
-            "id": 1632,
-            "name": "Copper Chain Belt"
-          },
-          {
-            "id": 1988,
-            "name": "Golden Iron Destroyer"
-          },
-          {
-            "id": 1646,
-            "name": "Copper Mace"
-          },
-          {
-            "id": 1997,
-            "name": "Golden Scale Shoulders"
-          },
-          {
-            "id": 1631,
-            "name": "Rough Sharpening Stone"
-          },
-          {
-            "id": 1868,
-            "name": "Heavy Grinding Stone"
-          },
-          {
-            "id": 54713,
-            "name": "Acolyte's Chain Helm"
-          },
-          {
-            "id": 54711,
-            "name": "Guard's Chain Helm"
-          },
-          {
-            "id": 1849,
-            "name": "Heavy Copper Broadsword"
-          },
-          {
-            "id": 4847,
-            "name": "Iron Buckle"
-          },
-          {
-            "id": 1861,
-            "name": "Coarse Grinding Stone"
-          },
-          {
-            "id": 1649,
-            "name": "Bronze Mace"
+            "id": 54212,
+            "name": "Copper Rod"
           },
           {
             "id": 58811,
             "name": "Rough Copper Chain Boots"
-          },
-          {
-            "id": 1859,
-            "name": "Runed Copper Pants"
-          },
-          {
-            "id": 1653,
-            "name": "Bronze Shortsword"
-          },
-          {
-            "id": 4910,
-            "name": "Copper Dagger"
-          },
-          {
-            "id": 54692,
-            "name": "Gemmed Copper Boots"
-          },
-          {
-            "id": 1850,
-            "name": "Copper Battle Axe"
-          },
-          {
-            "id": 1633,
-            "name": "Copper Chain Pants"
           }
         ],
         "Cooking": [
           {
-            "id": 4391,
-            "name": "Rainbow Fin Albacore"
-          },
-          {
-            "id": 1545,
-            "name": "Dry Pork Ribs"
+            "id": 8616,
+            "name": "Crispy Bat Wing"
           },
           {
             "id": 1901,
             "name": "Big Bear Steak"
           },
           {
+            "id": 13344,
+            "name": "Smoked Sagefish"
+          },
+          {
+            "id": 1535,
+            "name": "Charred Wolf Meat"
+          },
+          {
+            "id": 1536,
+            "name": "Spiced Wolf Meat"
+          },
+          {
+            "id": 1537,
+            "name": "Roasted Boar Meat"
+          },
+          {
+            "id": 1538,
+            "name": "Coyote Steak"
+          },
+          {
+            "id": 1543,
+            "name": "Crab Cake"
+          },
+          {
+            "id": 1545,
+            "name": "Dry Pork Ribs"
+          },
+          {
             "id": 3927,
             "name": "Scorpid Surprise"
           },
           {
+            "id": 3928,
+            "name": "Roasted Kodo Meat"
+          },
+          {
+            "id": 3930,
+            "name": "Strider Stew"
+          },
+          {
+            "id": 4353,
+            "name": "Brilliant Smallfish"
+          },
+          {
             "id": 4354,
             "name": "Slitherskin Mackerel"
+          },
+          {
+            "id": 4355,
+            "name": "Longjaw Mud Snapper"
+          },
+          {
+            "id": 4359,
+            "name": "Bristle Whisker Catfish"
+          },
+          {
+            "id": 4391,
+            "name": "Rainbow Fin Albacore"
+          },
+          {
+            "id": 3964,
+            "name": "Boiled Clams"
           },
           {
             "id": 4786,
@@ -31035,82 +31101,30 @@
             "name": "Basic Campfire"
           },
           {
-            "id": 54479,
-            "name": "Venomous Smoothie"
-          },
-          {
-            "id": 1536,
-            "name": "Spiced Wolf Meat"
-          },
-          {
-            "id": 56881,
-            "name": "Skywall Souffle"
-          },
-          {
-            "id": 4353,
-            "name": "Brilliant Smallfish"
-          },
-          {
-            "id": 3964,
-            "name": "Boiled Clams"
-          },
-          {
-            "id": 8616,
-            "name": "Crispy Bat Wing"
-          },
-          {
-            "id": 1535,
-            "name": "Charred Wolf Meat"
-          },
-          {
-            "id": 1543,
-            "name": "Crab Cake"
-          },
-          {
-            "id": 13344,
-            "name": "Smoked Sagefish"
-          },
-          {
-            "id": 3928,
-            "name": "Roasted Kodo Meat"
-          },
-          {
-            "id": 1538,
-            "name": "Coyote Steak"
-          },
-          {
-            "id": 4359,
-            "name": "Bristle Whisker Catfish"
-          },
-          {
-            "id": 4355,
-            "name": "Longjaw Mud Snapper"
-          },
-          {
-            "id": 3930,
-            "name": "Strider Stew"
-          },
-          {
             "id": 54504,
             "name": "Tasty Raptor Bites"
           },
           {
-            "id": 1537,
-            "name": "Roasted Boar Meat"
+            "id": 54479,
+            "name": "Venomous Smoothie"
+          },
+          {
+            "id": 56881,
+            "name": "Skywall Souffle"
           }
         ],
         "First Aid": [
           {
-            "id": 54192,
-            "name": "Lesser Healing Potion"
+            "id": 4417,
+            "name": "Anti-Venom"
+          },
+          {
+            "id": 1838,
+            "name": "Linen Bandage"
           },
           {
             "id": 1839,
             "name": "Heavy Linen Bandage"
-          },
-          {
-            "id": 4417,
-            "name": "Anti-Venom"
           },
           {
             "id": 1840,
@@ -31121,12 +31135,12 @@
             "name": "First Aid Kit"
           },
           {
-            "id": 1838,
-            "name": "Linen Bandage"
-          },
-          {
             "id": 54191,
             "name": "Minor Healing Potion"
+          },
+          {
+            "id": 54192,
+            "name": "Lesser Healing Potion"
           },
           {
             "id": 55747,
@@ -31135,27 +31149,15 @@
         ],
         "Fishing": [
           {
-            "id": 52639,
-            "name": "Fish Bowl"
-          },
-          {
             "id": 4346,
             "name": "Fishing"
+          },
+          {
+            "id": 52639,
+            "name": "Fish Bowl"
           }
         ],
         "Mining": [
-          {
-            "id": 2036,
-            "name": "Mining"
-          },
-          {
-            "id": 1599,
-            "name": "Smelt Silver"
-          },
-          {
-            "id": 3324,
-            "name": "Smelt Copper"
-          },
           {
             "id": 1846,
             "name": "Smelt Gold"
@@ -31165,16 +31167,28 @@
             "name": "Smelt Iron"
           },
           {
+            "id": 1848,
+            "name": "Smelt Tin"
+          },
+          {
             "id": 1570,
             "name": "Mining"
+          },
+          {
+            "id": 1599,
+            "name": "Smelt Silver"
           },
           {
             "id": 1600,
             "name": "Smelt Bronze"
           },
           {
-            "id": 1848,
-            "name": "Smelt Tin"
+            "id": 2036,
+            "name": "Mining"
+          },
+          {
+            "id": 3324,
+            "name": "Smelt Copper"
           },
           {
             "id": 52643,
@@ -69997,6 +70011,21 @@
           "level": 60
         }
       },
+      "eu:kamah-suhtrah": {
+        "c": {
+          "name": "Kamah",
+          "region": "eu",
+          "surname": "Suhtrah"
+        },
+        "lines": [
+          "🎖️ [Novice Warrior](https://www.wowhead.com/forever/de/achievement=61499)",
+          "🎖️ [Novice Shaman](https://www.wowhead.com/forever/de/achievement=62006)"
+        ],
+        "snap": {
+          "class": "Paladin",
+          "level": 37
+        }
+      },
       "eu:khaladin-ronen": {
         "c": {
           "name": "Khaladin",
@@ -75790,7 +75819,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1798268128,
+  "saved_at": 1798269359,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
