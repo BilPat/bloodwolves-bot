@@ -15224,7 +15224,9 @@
         "768": "Explore Tirisfal Glades",
         "772": "Explore Hillsbrad Foothills",
         "773": "Explore The Hinterlands",
+        "775": "Explore Burning Steppes",
         "851": "Explore Tanaris",
+        "853": "Explore Felwood",
         "855": "Explore Moonglade"
       },
       "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6947/228/14176740-avatar.jpg",
@@ -15367,9 +15369,9 @@
         }
       },
       "ilvl": 25,
-      "last_explored": "Moonglade",
-      "last_login": 1798216838000,
-      "level": 45,
+      "last_explored": "Felwood",
+      "last_login": 1798247291000,
+      "level": 46,
       "level_at": {
         "22": 1794866470,
         "23": 1794945303,
@@ -15391,7 +15393,8 @@
         "42": 1797509836,
         "43": 1797625531,
         "44": 1797801282,
-        "45": 1797940590
+        "45": 1797940590,
+        "46": 1798247786
       },
       "professions": {
         "Cooking": 300,
@@ -16456,6 +16459,11 @@
           "raw": 5428,
           "tier": 4
         },
+        "Timbermaw Hold": {
+          "name": "Hostile",
+          "raw": -3185,
+          "tier": 1
+        },
         "Undercity": {
           "name": "Honored",
           "raw": 14523,
@@ -16465,18 +16473,19 @@
       "spec": "Shadow Magic",
       "stats": {
         "critters": 57,
-        "deaths": 263,
-        "drinks": 479,
-        "flights": 297,
-        "food": 498,
+        "deaths": 267,
+        "drinks": 485,
+        "flights": 301,
+        "food": 505,
         "health_potions": 16,
-        "hearths": 182,
-        "killing_blows": 3152,
+        "hearths": 184,
+        "honorable_kills": 1,
+        "killing_blows": 3186,
         "mana_potions": 102,
-        "mobs": 6991,
-        "quests": 471
+        "mobs": 7040,
+        "quests": 478
       },
-      "xp": 89267
+      "xp": 8915
     },
     "eu:efrye-frostmage": {
       "achievements": {
@@ -19672,12 +19681,20 @@
           "name": "Archmagister's Faceted Pendant",
           "quality": "RARE"
         },
+        "274293": {
+          "name": "Spellsever Crossbow",
+          "quality": "RARE"
+        },
         "286981": {
           "name": "Death Bindings",
           "quality": "RARE"
         },
         "3230": {
           "name": "Black Wolf Bracers",
+          "quality": "RARE"
+        },
+        "3456": {
+          "name": "Dog Whistle",
           "quality": "RARE"
         },
         "6321": {
@@ -19711,8 +19728,8 @@
       },
       "ilvl": null,
       "last_explored": "Moonglade",
-      "last_login": 1798160737000,
-      "level": 33,
+      "last_login": 1798246763000,
+      "level": 34,
       "level_at": {
         "12": 1797218738,
         "15": 1797290220,
@@ -19727,14 +19744,15 @@
         "30": 1797897351,
         "31": 1797943403,
         "32": 1798035418,
-        "33": 1798161335
+        "33": 1798161335,
+        "34": 1798247786
       },
       "professions": {
         "Blacksmithing": 80,
         "Cooking": 225,
         "First Aid": 225,
         "Fishing": 4,
-        "Mining": 150
+        "Mining": 160
       },
       "race": "Undead",
       "raids": {},
@@ -20083,7 +20101,7 @@
         },
         "Darkspear Trolls": {
           "name": "Friendly",
-          "raw": 4136,
+          "raw": 4367,
           "tier": 4
         },
         "Durotar Supply and Logistics": {
@@ -20108,7 +20126,7 @@
         },
         "Orgrimmar": {
           "name": "Friendly",
-          "raw": 4248,
+          "raw": 4480,
           "tier": 4
         },
         "Powderfuse": {
@@ -20123,12 +20141,12 @@
         },
         "Thunder Bluff": {
           "name": "Friendly",
-          "raw": 3942,
+          "raw": 4623,
           "tier": 4
         },
         "Undercity": {
           "name": "Honored",
-          "raw": 14236,
+          "raw": 14861,
           "tier": 5
         }
       },
@@ -20136,16 +20154,16 @@
       "stats": {
         "critters": 43,
         "deaths": 4,
-        "flights": 43,
-        "food": 88,
-        "health_potions": 25,
-        "hearths": 17,
+        "flights": 48,
+        "food": 96,
+        "health_potions": 27,
+        "hearths": 20,
         "honorable_kills": 1,
-        "killing_blows": 1804,
-        "mobs": 4845,
-        "quests": 181
+        "killing_blows": 1908,
+        "mobs": 5055,
+        "quests": 192
       },
-      "xp": 30614
+      "xp": 23944
     },
     "eu:finn-graufuss": {
       "achievements": {
@@ -41729,6 +41747,462 @@
         "quests": 272
       },
       "xp": 43539
+    },
+    "eu:makalemi-blackmud": {
+      "achievements": {
+        "61989": "Novice Hunter",
+        "61992": "Experienced Hunter",
+        "62024": "Journeyman Leatherworker",
+        "62025": "Expert Leatherworker",
+        "62041": "Rank 3",
+        "846": "Explore Thousand Needles"
+      },
+      "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6949/205/11994573-avatar.jpg",
+      "best_item": {
+        "id": 287011,
+        "ilvl": null,
+        "name": "Guise of Battle",
+        "quality": "RARE",
+        "slot": "Head"
+      },
+      "boss_kills": {
+        "1094": {
+          "boss": "Chief Ukorz Sandscalp",
+          "count": 1,
+          "instance": "Zul'Farrak"
+        },
+        "15028": {
+          "boss": "Mutanus the Devourer",
+          "count": 2,
+          "instance": "Wailing Caverns"
+        },
+        "6137": {
+          "boss": "Aku'mai",
+          "count": 2,
+          "instance": "Blackfathom Deeps"
+        },
+        "6139": {
+          "boss": "Charlga Razorflank",
+          "count": 1,
+          "instance": "Razorfen Kraul"
+        },
+        "63572": {
+          "boss": "Shade of the Archmage",
+          "count": 1,
+          "instance": "City of Dalaran"
+        },
+        "63589": {
+          "boss": "Lyn the Ignored",
+          "count": 1,
+          "instance": "City of Dalaran"
+        }
+      },
+      "class": "Hunter",
+      "dungeons": {},
+      "first_seen": 1798247786,
+      "gear": {
+        "13108": {
+          "name": "Tigerstrike Mantle",
+          "quality": "RARE"
+        },
+        "13125": {
+          "name": "Elven Chain Boots",
+          "quality": "RARE"
+        },
+        "1718": {
+          "name": "Basilisk Hide Pants",
+          "quality": "RARE"
+        },
+        "273047": {
+          "name": "Unstable Crystalline Shoulderpads",
+          "quality": "RARE"
+        },
+        "274646": {
+          "name": "Arch of the Covenant",
+          "quality": "RARE"
+        },
+        "275001": {
+          "name": "Bloodied Gutslicer",
+          "quality": "RARE"
+        },
+        "275009": {
+          "name": "Emblem of Slamming",
+          "quality": "RARE"
+        },
+        "275044": {
+          "name": "Bloodsport Band",
+          "quality": "RARE"
+        },
+        "287011": {
+          "name": "Guise of Battle",
+          "quality": "RARE"
+        },
+        "8347": {
+          "name": "Dragonscale Gauntlets",
+          "quality": "RARE"
+        },
+        "9533": {
+          "name": "Masons Fraternity Ring",
+          "quality": "RARE"
+        }
+      },
+      "ilvl": null,
+      "last_explored": "Thousand Needles",
+      "last_login": 1798240318000,
+      "level": 49,
+      "level_at": {
+        "49": 1798247786
+      },
+      "professions": {
+        "Cooking": 5,
+        "Fishing": 20,
+        "Leatherworking": 250,
+        "Skinning": 300
+      },
+      "race": "Orc",
+      "raids": {},
+      "recipes": {
+        "Cooking": [
+          {
+            "id": 1535,
+            "name": "Charred Wolf Meat"
+          },
+          {
+            "id": 1537,
+            "name": "Roasted Boar Meat"
+          },
+          {
+            "id": 4786,
+            "name": "Herb Baked Egg"
+          },
+          {
+            "id": 52640,
+            "name": "Basic Campfire"
+          }
+        ],
+        "Fishing": [
+          {
+            "id": 4344,
+            "name": "Fishing"
+          }
+        ],
+        "Leatherworking": [
+          {
+            "id": 4419,
+            "name": "Deviate Scale Belt"
+          },
+          {
+            "id": 12196,
+            "name": "Rugged Leather"
+          },
+          {
+            "id": 1353,
+            "name": "Handstitched Leather Boots"
+          },
+          {
+            "id": 1356,
+            "name": "Light Armor Kit"
+          },
+          {
+            "id": 1362,
+            "name": "Embossed Leather Vest"
+          },
+          {
+            "id": 1363,
+            "name": "Embossed Leather Boots"
+          },
+          {
+            "id": 1367,
+            "name": "Medium Armor Kit"
+          },
+          {
+            "id": 1368,
+            "name": "Toughened Leather Armor"
+          },
+          {
+            "id": 1370,
+            "name": "Dark Leather Cloak"
+          },
+          {
+            "id": 1708,
+            "name": "Light Leather"
+          },
+          {
+            "id": 10757,
+            "name": "Rugged Armor Kit"
+          },
+          {
+            "id": 2164,
+            "name": "Embossed Leather Gloves"
+          },
+          {
+            "id": 2167,
+            "name": "Embossed Leather Pants"
+          },
+          {
+            "id": 2168,
+            "name": "Hillman's Cloak"
+          },
+          {
+            "id": 5679,
+            "name": "Tough Scorpid Bracers"
+          },
+          {
+            "id": 5680,
+            "name": "Tough Scorpid Gloves"
+          },
+          {
+            "id": 5685,
+            "name": "Nightscape Pants"
+          },
+          {
+            "id": 4987,
+            "name": "Handstitched Leather Cloak"
+          },
+          {
+            "id": 4988,
+            "name": "Handstitched Leather Bracers"
+          },
+          {
+            "id": 4989,
+            "name": "Light Leather Quiver"
+          },
+          {
+            "id": 5047,
+            "name": "Heavy Quiver"
+          },
+          {
+            "id": 5048,
+            "name": "Heavy Leather Ammo Pouch"
+          },
+          {
+            "id": 5052,
+            "name": "Frost Leather Cloak"
+          },
+          {
+            "id": 2173,
+            "name": "Hillman's Leather Gloves"
+          },
+          {
+            "id": 2179,
+            "name": "Toughened Leather Gloves"
+          },
+          {
+            "id": 2185,
+            "name": "Green Leather Bracers"
+          },
+          {
+            "id": 2195,
+            "name": "Cured Light Hide"
+          },
+          {
+            "id": 2196,
+            "name": "Cured Medium Hide"
+          },
+          {
+            "id": 2197,
+            "name": "Cured Heavy Hide"
+          },
+          {
+            "id": 2199,
+            "name": "Heavy Armor Kit"
+          },
+          {
+            "id": 11756,
+            "name": "Medium Leather"
+          },
+          {
+            "id": 11757,
+            "name": "Heavy Leather"
+          },
+          {
+            "id": 11758,
+            "name": "Thick Leather"
+          },
+          {
+            "id": 5666,
+            "name": "Cured Thick Hide"
+          },
+          {
+            "id": 5667,
+            "name": "Thick Armor Kit"
+          },
+          {
+            "id": 5670,
+            "name": "Nightscape Headband"
+          },
+          {
+            "id": 4156,
+            "name": "Handstitched Leather Vest"
+          },
+          {
+            "id": 4159,
+            "name": "Dark Leather Pants"
+          },
+          {
+            "id": 4165,
+            "name": "Guardian Gloves"
+          },
+          {
+            "id": 52647,
+            "name": "Camp Tent"
+          },
+          {
+            "id": 55110,
+            "name": "Tooled Leather Belt"
+          },
+          {
+            "id": 55140,
+            "name": "Stalker's Leather Belt"
+          },
+          {
+            "id": 55142,
+            "name": "Prowler's Leather Belt"
+          },
+          {
+            "id": 55162,
+            "name": "Trapper's Leather Tunic"
+          },
+          {
+            "id": 55170,
+            "name": "Brawler's Leather Hood"
+          },
+          {
+            "id": 55185,
+            "name": "Mystic Medium Armor Kit"
+          },
+          {
+            "id": 55204,
+            "name": "Moonglow Boots"
+          },
+          {
+            "id": 55205,
+            "name": "Murloc Scale Shoes"
+          },
+          {
+            "id": 55207,
+            "name": "Black Whelp Slippers"
+          }
+        ],
+        "Skinning": [
+          {
+            "id": 5746,
+            "name": "Skinning"
+          },
+          {
+            "id": 52644,
+            "name": "Camp Chair"
+          }
+        ]
+      },
+      "reputations": {
+        "Argent Dawn": {
+          "name": "Neutral",
+          "raw": 400,
+          "tier": 3
+        },
+        "Bloodsail Buccaneers": {
+          "name": "Hated",
+          "raw": -19950,
+          "tier": 0
+        },
+        "Bolder'ok Clan": {
+          "name": "Friendly",
+          "raw": 3261,
+          "tier": 4
+        },
+        "Booty Bay": {
+          "name": "Friendly",
+          "raw": 8061,
+          "tier": 4
+        },
+        "Darkspear Raiders": {
+          "name": "Neutral",
+          "raw": 670,
+          "tier": 3
+        },
+        "Darkspear Trolls": {
+          "name": "Honored",
+          "raw": 10892,
+          "tier": 5
+        },
+        "Durotar Supply and Logistics": {
+          "name": "Neutral",
+          "raw": 2000,
+          "tier": 3
+        },
+        "Earthen Ring": {
+          "name": "Neutral",
+          "raw": 550,
+          "tier": 3
+        },
+        "Everlook": {
+          "name": "Friendly",
+          "raw": 6383,
+          "tier": 4
+        },
+        "Gadgetzan": {
+          "name": "Friendly",
+          "raw": 7713,
+          "tier": 4
+        },
+        "Orgrimmar": {
+          "name": "Honored",
+          "raw": 13932,
+          "tier": 5
+        },
+        "Powderfuse": {
+          "name": "Friendly",
+          "raw": 7693,
+          "tier": 4
+        },
+        "Ratchet": {
+          "name": "Friendly",
+          "raw": 8349,
+          "tier": 4
+        },
+        "The Defilers": {
+          "name": "Neutral",
+          "raw": 2010,
+          "tier": 3
+        },
+        "Thorium Brotherhood": {
+          "name": "Neutral",
+          "raw": 600,
+          "tier": 3
+        },
+        "Thunder Bluff": {
+          "name": "Honored",
+          "raw": 9933,
+          "tier": 5
+        },
+        "Undercity": {
+          "name": "Friendly",
+          "raw": 4282,
+          "tier": 4
+        },
+        "Warsong Outriders": {
+          "name": "Neutral",
+          "raw": 525,
+          "tier": 3
+        }
+      },
+      "spec": "Beast Mastery",
+      "stats": {
+        "critters": 57,
+        "deaths": 213,
+        "drinks": 148,
+        "flights": 196,
+        "food": 121,
+        "health_potions": 47,
+        "hearths": 17,
+        "honorable_kills": 2065,
+        "killing_blows": 6263,
+        "mana_potions": 27,
+        "mobs": 8662,
+        "quests": 431
+      },
+      "xp": 101708
     },
     "eu:mamulo-sham%C3%A4sich": {
       "achievements": {
@@ -66378,7 +66852,7 @@
       },
       "ilvl": 28,
       "last_explored": "Un'Goro Crater",
-      "last_login": 1798236736000,
+      "last_login": 1798246688000,
       "level": 52,
       "level_at": {
         "26": 1794965196,
@@ -67009,7 +67483,7 @@
         "critters": 198,
         "deaths": 93,
         "drinks": 249,
-        "flights": 174,
+        "flights": 175,
         "food": 121,
         "health_potions": 105,
         "hearths": 72,
@@ -69454,6 +69928,36 @@
           "level": 60
         }
       },
+      "eu:efrye-frostheal": {
+        "c": {
+          "name": "Efrye",
+          "rank_name": "Gildenmitglied",
+          "region": "eu",
+          "surname": "Frostheal"
+        },
+        "lines": [
+          "🎖️ [Erkundet Brennende Steppe](https://www.wowhead.com/forever/de/achievement=775)",
+          "🎖️ [Erkundet Teufelswald](https://www.wowhead.com/forever/de/achievement=853)"
+        ],
+        "snap": {
+          "class": "Priest",
+          "level": 46
+        }
+      },
+      "eu:f%C3%A9aral-seelentod": {
+        "c": {
+          "name": "Féaral",
+          "region": "eu",
+          "surname": "Seelentod"
+        },
+        "lines": [
+          "Neues Reittier: **[Treuer Gefährte des Abenteuerveteranen](https://www.wowhead.com/forever/de/search?q=Treuer%20Gef%C3%A4hrte%20des%20Abenteuerveteranen)**"
+        ],
+        "snap": {
+          "class": "Warrior",
+          "level": 34
+        }
+      },
       "eu:gertruda-heckmeck": {
         "c": {
           "name": "Gertruda",
@@ -69777,6 +70281,7 @@
     "Baron Rivendare kills (Stratholme)": "Siege über Baron Rivendare (Stratholme)",
     "Baron's Scepter": "Szepter des Barons",
     "Barrage": "Sperrfeuer",
+    "Basilisk Hide Pants": "Basilisken-Balg-Hose",
     "Battered Cloak": "Ramponierter Umhang",
     "Battered Leather Pants": "Ramponierte Lederhose",
     "Battered Viking Shield": "Ramponierter Wikingerschild",
@@ -69981,6 +70486,7 @@
     "Bracers of Heroism": "Armschienen des Heldentums",
     "Bracers of Valor": "Armschienen der Ehre",
     "Bracers of the People's Militia": "Armschienen der Volksmiliz",
+    "Brackwater Gauntlets": "Brackwasserstulpen",
     "Brackwater Leggings": "Brackwassergamaschen",
     "Brackwater Vest": "Brackwasserweste",
     "Braidfur Gloves": "Geschnürte Fellhandschuhe",
@@ -70123,6 +70629,7 @@
     "Charger's Boots": "Stürmerstiefel",
     "Charlga Razorflank": "Charlga Razorflank",
     "Charlga Razorflank kills (Razorfen Kraul)": "Siege über Charlga Razorflank (Kral von Razorfen)",
+    "Charred Leather Tunic": "Verkohlte Ledertunika",
     "Charred Wand": "Verkohlter Zauberstab",
     "Chasm Walkers": "Abgrundläufer",
     "Chausses of Westfall": "Westfall-Galoschen",
@@ -70448,6 +70955,7 @@
     "Dragon's Blood Necklace": "Drachenblut-Halskette",
     "Dragon's Eye": "Großdrachenauge",
     "Dragonclaw Ring": "Drachenklauenring",
+    "Dragonscale Gauntlets": "Drachenschuppenstulpen",
     "Drain Life": "Blutsauger",
     "Drakeclaw Band of the Bandit": "Drachenklauenband des Banditen",
     "Drakefang Butcher": "Drachenfang-Schlächter",
@@ -70535,6 +71043,7 @@
     "Elemental Weapons": "Elementarwaffen",
     "Elite Peacekeeper's Leggings": "Elite-Gamaschen des Friedensbewahrers",
     "Elixirs consumed": "Elixiere verbraucht",
+    "Elven Chain Boots": "Elfenkettenstiefel",
     "Emberscale Cape": "Glutschuppencape",
     "Embersilk Mantle of the Physician": "Glutseidenmantel des Heilers",
     "Embersilk Mitts of the Sorcerer": "Glutseidenfäustlinge des Zauberers",
@@ -72434,6 +72943,7 @@
     "Smotts' Compass": "Smotts' Kompass",
     "Snake Eye Kaleidoscope": "Schlangenaugenkaleidoskop",
     "Snake Hoop": "Natternreifen",
+    "Sniper Scope": "Heckenschützen-Zielfernrohr",
     "Sniper Shot": "Heckenschützenschuss",
     "Social": "Geselligkeit",
     "Soft Willow Cape": "Weiches Weidencape",
@@ -72703,6 +73213,7 @@
     "Tiger Hide Boots": "Tigerbalg-Stiefel",
     "Tiger Hunter Gloves": "Tigerjäger-Handschuhe",
     "Tigerbane": "Tigerbann",
+    "Tigerstrike Mantle": "Tigerfellmantel",
     "Tim's Lost Rib": "Tims verlorene Rippe",
     "Timbermaw Hold": "Holzschlundfeste",
     "Times camped": "Ruhezeiten im Lager",
@@ -72834,6 +73345,7 @@
     "Vagabond Leggings": "Vagabunden-Gamaschen",
     "Valorous Wristguards": "Wackerer Handgelenksschutz",
     "Vampiric Embrace": "Vampirumarmung",
+    "Vanadium Talisman of Agility": "Vanadiumtalisman der Beweglichkeit",
     "Vanguard": "Frontkämpfer",
     "Vanguard Pauldrons": "Schulterstücke des Vorposten",
     "Vanity pets owned": "Anzahl der besessenen Haustiere",
@@ -73483,7 +73995,8 @@
     },
     "eu:f%c3%a9aral-seelentod": {
       "mounts": {
-        "3111": "Cerulean Prideclaw"
+        "3111": "Cerulean Prideclaw",
+        "3130": "Veteran Adventurer's Loyal Companion"
       }
     },
     "eu:finn-graufuss": {
@@ -73696,6 +74209,11 @@
         "2955": "Empyrean Galestrider",
         "3111": "Cerulean Prideclaw",
         "3130": "Veteran Adventurer's Loyal Companion"
+      }
+    },
+    "eu:makalemi-blackmud": {
+      "mounts": {
+        "12": "Black Wolf"
       }
     },
     "eu:mamulo-sham%c3%a4sich": {
@@ -74136,6 +74654,7 @@
       "lockendotter-bonechrusher": "Lockendotter Bonechrusher",
       "lorenzo-b%C3%BCffelmann": "Lorenzo Büffelmann",
       "magy-spell": "Magy Spell",
+      "makalemi-blackmud": "Makalemi Blackmud",
       "mendias-blutwurst": "Mendias Blutwurst",
       "mento-zemento": "Mento Zemento",
       "mia-graufuss": "Mia Graufuss",
@@ -74297,7 +74816,7 @@
       {
         "class": null,
         "guild": true,
-        "level": 45,
+        "level": 46,
         "name": "Khaladin",
         "rank": 5,
         "region": "eu",
@@ -74504,7 +75023,7 @@
       {
         "class": null,
         "guild": true,
-        "level": 59,
+        "level": 60,
         "name": "Gertruda",
         "rank": 6,
         "region": "eu",
@@ -74594,7 +75113,7 @@
       {
         "class": null,
         "guild": true,
-        "level": 45,
+        "level": 46,
         "name": "Efrye",
         "rank": 2,
         "region": "eu",
@@ -75206,7 +75725,7 @@
       {
         "class": null,
         "guild": true,
-        "level": 33,
+        "level": 34,
         "name": "Féaral",
         "rank": 6,
         "region": "eu",
@@ -75220,13 +75739,22 @@
         "rank": 6,
         "region": "eu",
         "surname": "Destruktiv"
+      },
+      {
+        "class": null,
+        "guild": true,
+        "level": 49,
+        "name": "Makalemi",
+        "rank": 6,
+        "region": "eu",
+        "surname": "Blackmud"
       }
     ],
     "message_ids": [
       "1572047649069207714"
     ]
   },
-  "saved_at": 1798246700,
+  "saved_at": 1798247788,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
@@ -78309,6 +78837,58 @@
           "quests": 133
         },
         "xp": 4603
+      },
+      "eu:makalemi-blackmud": {
+        "achievements": 6,
+        "clears": {
+          "Blackfathom Deeps": 2,
+          "Razorfen Kraul": 1,
+          "Wailing Caverns": 2,
+          "Zul'Farrak": 1
+        },
+        "epics": [],
+        "level": 49,
+        "professions": {
+          "Cooking": 5,
+          "Fishing": 20,
+          "Leatherworking": 250,
+          "Skinning": 300
+        },
+        "rep": {
+          "Argent Dawn": 400,
+          "Bloodsail Buccaneers": -19950,
+          "Bolder'ok Clan": 3261,
+          "Booty Bay": 8061,
+          "Darkspear Raiders": 670,
+          "Darkspear Trolls": 10892,
+          "Durotar Supply and Logistics": 2000,
+          "Earthen Ring": 550,
+          "Everlook": 6383,
+          "Gadgetzan": 7713,
+          "Orgrimmar": 13932,
+          "Powderfuse": 7693,
+          "Ratchet": 8349,
+          "The Defilers": 2010,
+          "Thorium Brotherhood": 600,
+          "Thunder Bluff": 9933,
+          "Undercity": 4282,
+          "Warsong Outriders": 525
+        },
+        "stats": {
+          "critters": 57,
+          "deaths": 213,
+          "drinks": 148,
+          "flights": 196,
+          "food": 121,
+          "health_potions": 47,
+          "hearths": 17,
+          "honorable_kills": 2065,
+          "killing_blows": 6263,
+          "mana_potions": 27,
+          "mobs": 8662,
+          "quests": 431
+        },
+        "xp": 101708
       },
       "eu:maniac-menacepuppy": {
         "achievements": 1,
