@@ -50413,7 +50413,7 @@
       },
       "ilvl": null,
       "last_explored": "Badlands",
-      "last_login": 1798287976000,
+      "last_login": 1798295576000,
       "level": 29,
       "level_at": {
         "11": 1795721971,
@@ -50634,6 +50634,10 @@
             "name": "Toughened Leather Gloves"
           },
           {
+            "id": 2183,
+            "name": "Green Leather Belt"
+          },
+          {
             "id": 2195,
             "name": "Cured Light Hide"
           },
@@ -50658,12 +50662,24 @@
             "name": "Heavy Leather"
           },
           {
+            "id": 5050,
+            "name": "Dusky Leather Armor"
+          },
+          {
             "id": 4156,
             "name": "Handstitched Leather Vest"
           },
           {
             "id": 4159,
             "name": "Dark Leather Pants"
+          },
+          {
+            "id": 4160,
+            "name": "Guardian Pants"
+          },
+          {
+            "id": 4163,
+            "name": "Barbaric Shoulders"
           },
           {
             "id": 52647,
@@ -50732,7 +50748,7 @@
         ],
         "Skinning": [
           {
-            "id": 4768,
+            "id": 5746,
             "name": "Skinning"
           },
           {
@@ -50749,7 +50765,7 @@
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 10972,
+          "raw": 11047,
           "tier": 5
         },
         "Durotar Supply and Logistics": {
@@ -50769,7 +50785,7 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 12553,
+          "raw": 12628,
           "tier": 5
         },
         "Powderfuse": {
@@ -50784,12 +50800,12 @@
         },
         "Thunder Bluff": {
           "name": "Friendly",
-          "raw": 7073,
+          "raw": 7298,
           "tier": 4
         },
         "Undercity": {
           "name": "Friendly",
-          "raw": 5002,
+          "raw": 5152,
           "tier": 4
         }
       },
@@ -50798,15 +50814,15 @@
         "critters": 34,
         "deaths": 6,
         "drinks": 10,
-        "flights": 39,
+        "flights": 41,
         "food": 20,
         "health_potions": 12,
         "hearths": 26,
         "killing_blows": 1563,
         "mobs": 2295,
-        "quests": 196
+        "quests": 199
       },
-      "xp": 4830
+      "xp": 8794
     },
     "eu:pippilotta-viktualiah": {
       "achievements": {
@@ -53803,6 +53819,7 @@
         "61989": "Novice Hunter",
         "62012": "Journeyman Alchemist",
         "62013": "Expert Alchemist",
+        "62024": "Journeyman Leatherworker",
         "728": "Explore Durotar",
         "750": "Explore The Barrens",
         "765": "Explore Badlands",
@@ -53944,7 +53961,7 @@
       },
       "ilvl": 23,
       "last_explored": "Badlands",
-      "last_login": 1798221865000,
+      "last_login": 1798295657000,
       "level": 48,
       "level_at": {
         "25": 1794866470,
@@ -67338,9 +67355,9 @@
       },
       "avatar": "https://render.worldofwarcraft.com/forever-us/character/6925/49/20858161-avatar.jpg",
       "best_item": {
-        "id": 9534,
+        "id": 270117,
         "ilvl": null,
-        "name": "Engineer's Guild Headpiece",
+        "name": "Shapeshifter's Helm",
         "quality": "RARE",
         "slot": "Head"
       },
@@ -67492,8 +67509,16 @@
           "name": "Forest's Embrace",
           "quality": "RARE"
         },
+        "22274": {
+          "name": "Grizzled Pelt",
+          "quality": "RARE"
+        },
         "270081": {
           "name": "Purified Ring",
+          "quality": "RARE"
+        },
+        "270117": {
+          "name": "Shapeshifter's Helm",
           "quality": "RARE"
         },
         "270227": {
@@ -67611,7 +67636,7 @@
       },
       "ilvl": 28,
       "last_explored": "Un'Goro Crater",
-      "last_login": 1798250838000,
+      "last_login": 1798295648000,
       "level": 53,
       "level_at": {
         "26": 1794965196,
@@ -68110,6 +68135,10 @@
             "name": "Superior Healing Potion"
           },
           {
+            "id": 55741,
+            "name": "Surgical Tourniquet"
+          },
+          {
             "id": 55742,
             "name": "Leather Tourniquet"
           },
@@ -68184,7 +68213,7 @@
         },
         "Darnassus": {
           "name": "Honored",
-          "raw": 19551,
+          "raw": 19578,
           "tier": 5
         },
         "Everlook": {
@@ -68204,12 +68233,12 @@
         },
         "Gnomeregan Exiles": {
           "name": "Honored",
-          "raw": 10935,
+          "raw": 10962,
           "tier": 5
         },
         "Ironforge": {
           "name": "Honored",
-          "raw": 12211,
+          "raw": 12321,
           "tier": 5
         },
         "Kirin Tor": {
@@ -68234,26 +68263,26 @@
         },
         "Stormwind": {
           "name": "Honored",
-          "raw": 16372,
+          "raw": 16400,
           "tier": 5
         }
       },
-      "spec": "Restoration",
+      "spec": "Feral Combat",
       "stats": {
         "critters": 198,
         "deaths": 94,
         "drinks": 249,
-        "flights": 177,
+        "flights": 179,
         "food": 121,
         "health_potions": 105,
-        "hearths": 73,
+        "hearths": 74,
         "honorable_kills": 5,
-        "killing_blows": 2377,
+        "killing_blows": 2386,
         "mana_potions": 88,
-        "mobs": 10820,
-        "quests": 634
+        "mobs": 10829,
+        "quests": 637
       },
-      "xp": 21434
+      "xp": 35501
     },
     "us:steel-appeal": {
       "achievements": {
@@ -70857,6 +70886,21 @@
           "level": 29
         }
       },
+      "eu:redbully-badbully": {
+        "c": {
+          "name": "Redbully",
+          "rank_name": "Gildenmitglied",
+          "region": "eu",
+          "surname": "Badbully"
+        },
+        "lines": [
+          "🎖️ [Journeyman Leatherworker](https://www.wowhead.com/forever/de/achievement=62024)"
+        ],
+        "snap": {
+          "class": "Druid",
+          "level": 48
+        }
+      },
       "eu:sainex-stampfhuf": {
         "c": {
           "name": "Sainex",
@@ -73327,7 +73371,7 @@
     "Raincaster Drape": "Regenzauberertuch",
     "Rainstrider Leggings": "Regenschreitergamaschen",
     "Rambling Boots": "Stromer-Stiefel",
-    "Ranged": "Distanzwaffe",
+    "Ranged": "Distanz",
     "Ranged Weapon Specialization": "Distanzwaffen-Spezialisierung",
     "Ranger Cloak of the Beast": "Waldläuferumhang der Bestie",
     "Ranger Wristguards of the Sorcerer": "Waldläuferhandgelenksschutz des Zauberers",
@@ -73658,6 +73702,7 @@
     "Serpentbane": "Schlangenfluch",
     "Serpentbane Crown": "Schlangenbannkrone",
     "Serpentine Loop of the Bandit": "Serpentinschleife des Banditen",
+    "Serpentskin Cloak": "Schlangenhaut-Umhang",
     "Serrated Knife": "Sägemesser",
     "Settler's Leggings": "Siedler-Gamaschen",
     "Setup": "Reinlegen",
@@ -76635,7 +76680,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1798295145,
+  "saved_at": 1798296093,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
