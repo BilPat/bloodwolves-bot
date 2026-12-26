@@ -19609,6 +19609,7 @@
     "eu:f%C3%A9aral-seelentod": {
       "achievements": {
         "61499": "Novice Warrior",
+        "62015": "Journeyman Blacksmith",
         "855": "Explore Moonglade"
       },
       "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6855/20/196242708-avatar.jpg",
@@ -19670,6 +19671,10 @@
       "dungeons": {},
       "first_seen": 1797218738,
       "gear": {
+        "250556": {
+          "name": "Officer's Belt",
+          "quality": "RARE"
+        },
         "250620": {
           "name": "Gemmed Copper Boots",
           "quality": "RARE"
@@ -19714,6 +19719,10 @@
           "name": "Death Bindings",
           "quality": "RARE"
         },
+        "2870": {
+          "name": "Shining Silver Breastplate",
+          "quality": "RARE"
+        },
         "3230": {
           "name": "Black Wolf Bracers",
           "quality": "RARE"
@@ -19753,7 +19762,7 @@
       },
       "ilvl": null,
       "last_explored": "Moonglade",
-      "last_login": 1798279162000,
+      "last_login": 1798289644000,
       "level": 34,
       "level_at": {
         "12": 1797218738,
@@ -19773,7 +19782,7 @@
         "34": 1798247786
       },
       "professions": {
-        "Blacksmithing": 86,
+        "Blacksmithing": 150,
         "Cooking": 225,
         "First Aid": 225,
         "Fishing": 4,
@@ -19788,8 +19797,20 @@
             "name": "Big Bronze Knife"
           },
           {
+            "id": 1986,
+            "name": "Jade Serpentblade"
+          },
+          {
+            "id": 7836,
+            "name": "Golden Rod"
+          },
+          {
             "id": 1798,
             "name": "Rough Weightstone"
+          },
+          {
+            "id": 1799,
+            "name": "Heavy Weightstone"
           },
           {
             "id": 1800,
@@ -19806,6 +19827,10 @@
           {
             "id": 1851,
             "name": "Thick War Axe"
+          },
+          {
+            "id": 1853,
+            "name": "Heavy Bronze Mace"
           },
           {
             "id": 1855,
@@ -19826,6 +19851,22 @@
           {
             "id": 1861,
             "name": "Coarse Grinding Stone"
+          },
+          {
+            "id": 1862,
+            "name": "Rough Bronze Shoulders"
+          },
+          {
+            "id": 1864,
+            "name": "Silvered Bronze Boots"
+          },
+          {
+            "id": 1865,
+            "name": "Silvered Bronze Gauntlets"
+          },
+          {
+            "id": 1868,
+            "name": "Heavy Grinding Stone"
           },
           {
             "id": 6636,
@@ -19872,8 +19913,28 @@
             "name": "Rough Bronze Cuirass"
           },
           {
+            "id": 1642,
+            "name": "Patterned Bronze Bracers"
+          },
+          {
+            "id": 1644,
+            "name": "Heavy Sharpening Stone"
+          },
+          {
+            "id": 1645,
+            "name": "Shining Silver Breastplate"
+          },
+          {
             "id": 1646,
             "name": "Copper Mace"
+          },
+          {
+            "id": 1649,
+            "name": "Bronze Mace"
+          },
+          {
+            "id": 1650,
+            "name": "Bronze Axe"
           },
           {
             "id": 1651,
@@ -19882,6 +19943,18 @@
           {
             "id": 1652,
             "name": "Copper Shortsword"
+          },
+          {
+            "id": 1653,
+            "name": "Bronze Shortsword"
+          },
+          {
+            "id": 6637,
+            "name": "Silvered Bronze Leggings"
+          },
+          {
+            "id": 4847,
+            "name": "Iron Buckle"
           },
           {
             "id": 4389,
@@ -19896,12 +19969,32 @@
             "name": "Silver Skeleton Key"
           },
           {
+            "id": 11184,
+            "name": "Golden Skeleton Key"
+          },
+          {
+            "id": 3972,
+            "name": "Pearl-handled Dagger"
+          },
+          {
             "id": 4910,
             "name": "Copper Dagger"
           },
           {
             "id": 5338,
             "name": "Copper Claymore"
+          },
+          {
+            "id": 5339,
+            "name": "Bronze Warhammer"
+          },
+          {
+            "id": 5340,
+            "name": "Bronze Greatsword"
+          },
+          {
+            "id": 5341,
+            "name": "Bronze Battle Axe"
           },
           {
             "id": 4285,
@@ -19924,8 +20017,36 @@
             "name": "Glowing Copper Boots"
           },
           {
+            "id": 54695,
+            "name": "Sterling Silver Boots"
+          },
+          {
             "id": 54703,
             "name": "Acolyte's Chain Shirt"
+          },
+          {
+            "id": 54712,
+            "name": "Protector's Chain Helm"
+          },
+          {
+            "id": 54768,
+            "name": "Officer's Belt"
+          },
+          {
+            "id": 54769,
+            "name": "Sentinel's Belt"
+          },
+          {
+            "id": 54770,
+            "name": "Warder's Belt"
+          },
+          {
+            "id": 54771,
+            "name": "Prefect's Belt"
+          },
+          {
+            "id": 54772,
+            "name": "Justicar's Belt"
           },
           {
             "id": 54212,
@@ -20180,7 +20301,7 @@
         "critters": 43,
         "deaths": 4,
         "flights": 50,
-        "food": 96,
+        "food": 98,
         "health_potions": 27,
         "hearths": 20,
         "honorable_kills": 1,
@@ -70061,7 +70182,9 @@
           "surname": "Seelentod"
         },
         "lines": [
-          "Neues Reittier: **[Treuer Gefährte des Abenteuerveteranen](https://www.wowhead.com/forever/de/search?q=Treuer%20Gef%C3%A4hrte%20des%20Abenteuerveteranen)**"
+          "Neues Reittier: **[Treuer Gefährte des Abenteuerveteranen](https://www.wowhead.com/forever/de/search?q=Treuer%20Gef%C3%A4hrte%20des%20Abenteuerveteranen)**",
+          "🛠️ **Schmiedekunst** auf 150",
+          "🎖️ [Journeyman Blacksmith](https://www.wowhead.com/forever/de/achievement=62015)"
         ],
         "snap": {
           "class": "Warrior",
@@ -75944,7 +76067,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1798288232,
+  "saved_at": 1798289715,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
