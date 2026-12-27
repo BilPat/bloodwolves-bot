@@ -418,7 +418,7 @@
         },
         "15030": {
           "boss": "Darkmaster Gandling",
-          "count": 2,
+          "count": 3,
           "instance": "Scholomance"
         },
         "15031": {
@@ -570,6 +570,10 @@
           "name": "Helm of Valor",
           "quality": "RARE"
         },
+        "16734": {
+          "name": "Boots of Valor",
+          "quality": "RARE"
+        },
         "16736": {
           "name": "Belt of Valor",
           "quality": "RARE"
@@ -588,6 +592,10 @@
         },
         "19509": {
           "name": "Dusty Mail Boots",
+          "quality": "RARE"
+        },
+        "23201": {
+          "name": "Libram of Divinity",
           "quality": "RARE"
         },
         "250498": {
@@ -757,7 +765,7 @@
       },
       "ilvl": 29,
       "last_explored": "Western Plaguelands",
-      "last_login": 1798360796000,
+      "last_login": 1798404981000,
       "level": 60,
       "level_at": {
         "26": 1794866470,
@@ -1215,7 +1223,7 @@
       "reputations": {
         "Argent Dawn": {
           "name": "Honored",
-          "raw": 12452,
+          "raw": 14822,
           "tier": 5
         },
         "Barkskin Burrow": {
@@ -1245,7 +1253,7 @@
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 12772,
+          "raw": 12822,
           "tier": 5
         },
         "Durotar Supply and Logistics": {
@@ -1275,7 +1283,7 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 14438,
+          "raw": 14488,
           "tier": 5
         },
         "Powderfuse": {
@@ -1295,7 +1303,7 @@
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 11315,
+          "raw": 11365,
           "tier": 5
         },
         "Timbermaw Hold": {
@@ -1305,24 +1313,24 @@
         },
         "Undercity": {
           "name": "Revered",
-          "raw": 26313,
+          "raw": 26513,
           "tier": 6
         }
       },
       "spec": "Protection",
       "stats": {
-        "critters": 264,
-        "deaths": 92,
-        "drinks": 355,
-        "flights": 198,
+        "critters": 285,
+        "deaths": 95,
+        "drinks": 367,
+        "flights": 199,
         "food": 31,
         "health_potions": 39,
-        "hearths": 75,
+        "hearths": 77,
         "honorable_kills": 21,
-        "killing_blows": 7217,
+        "killing_blows": 7307,
         "mana_potions": 33,
-        "mobs": 16702,
-        "quests": 843
+        "mobs": 17063,
+        "quests": 845
       },
       "xp": 0
     },
@@ -72138,6 +72146,21 @@
   },
   "daily_digest": {
     "items": {
+      "eu:alto-belli": {
+        "c": {
+          "name": "Alto",
+          "rank_name": "Gildenmitglied",
+          "region": "eu",
+          "surname": "Belli"
+        },
+        "lines": [
+          "Neues Reittier: **[Streitross der Verlassenen beschwören](https://www.wowhead.com/forever/de/search?q=Streitross%20der%20Verlassenen%20beschw%C3%B6ren)**"
+        ],
+        "snap": {
+          "class": "Paladin",
+          "level": 60
+        }
+      },
       "eu:ogmar-donnerhammer": {
         "c": {
           "name": "Ogmar",
@@ -75264,6 +75287,7 @@
     "Subterranean Cape": "Unterirdisches Cape",
     "Subtlety": "Feingefühl",
     "Summon Felsteed": "Teufelsross beschwören",
+    "Summon Forsaken Charger": "Streitross der Verlassenen beschwören",
     "Summon Hawk": "Falke beschwören",
     "Summon Tracking Hound": "Fährtenleserhund beschwören",
     "Summon Warhorse": "Schlachtross beschwören",
@@ -76009,6 +76033,7 @@
     "eu:alto-belli": {
       "mounts": {
         "2923": "Summon Warhorse",
+        "3001": "Summon Forsaken Charger",
         "3111": "Cerulean Prideclaw",
         "3130": "Veteran Adventurer's Loyal Companion"
       }
@@ -77989,7 +78014,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1798404923,
+  "saved_at": 1798405952,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
