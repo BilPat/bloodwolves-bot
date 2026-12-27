@@ -9049,7 +9049,7 @@
         }
       },
       "ilvl": null,
-      "last_explored": null,
+      "last_explored": "Thousand Needles",
       "last_login": 1796939763000,
       "level": 32,
       "level_at": {
@@ -19321,7 +19321,7 @@
       },
       "ilvl": null,
       "last_explored": "Silverpine Forest",
-      "last_login": 1798279759000,
+      "last_login": 1798400887000,
       "level": 24,
       "level_at": {
         "17": 1797811092,
@@ -19515,7 +19515,7 @@
         "flights": 14,
         "food": 69,
         "health_potions": 30,
-        "hearths": 11,
+        "hearths": 12,
         "killing_blows": 1185,
         "mobs": 1791,
         "quests": 161
@@ -56172,6 +56172,10 @@
           "name": "Runemender's Seal",
           "quality": "RARE"
         },
+        "274606": {
+          "name": "Bloodspine Staff",
+          "quality": "RARE"
+        },
         "4197": {
           "name": "Berylline Pads",
           "quality": "RARE"
@@ -56187,16 +56191,18 @@
       },
       "ilvl": null,
       "last_explored": "The Barrens",
-      "last_login": 1798385226000,
-      "level": 39,
+      "last_login": 1798400846000,
+      "level": 40,
       "level_at": {
         "37": 1798068434,
         "38": 1798290847,
-        "39": 1798382473
+        "39": 1798382473,
+        "40": 1798401385
       },
       "professions": {
         "Cooking": 1,
         "First Aid": 1,
+        "Fishing": 1,
         "Herbalism": 24,
         "Tailoring": 82
       },
@@ -56229,6 +56235,12 @@
           {
             "id": 54191,
             "name": "Minor Healing Potion"
+          }
+        ],
+        "Fishing": [
+          {
+            "id": 4344,
+            "name": "Fishing"
           }
         ],
         "Herbalism": [
@@ -56392,17 +56404,17 @@
         },
         "Bloodsail Buccaneers": {
           "name": "Hated",
-          "raw": -9150,
+          "raw": -10150,
           "tier": 0
         },
         "Booty Bay": {
-          "name": "Neutral",
-          "raw": 2902,
-          "tier": 3
+          "name": "Friendly",
+          "raw": 3277,
+          "tier": 4
         },
         "Darkspear Trolls": {
           "name": "Friendly",
-          "raw": 8317,
+          "raw": 8567,
           "tier": 4
         },
         "Durotar Supply and Logistics": {
@@ -56417,12 +56429,12 @@
         },
         "Everlook": {
           "name": "Neutral",
-          "raw": 2595,
+          "raw": 2845,
           "tier": 3
         },
         "Gadgetzan": {
           "name": "Neutral",
-          "raw": 2595,
+          "raw": 2845,
           "tier": 3
         },
         "Gelkis Clan Centaur": {
@@ -56437,17 +56449,17 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 10280,
+          "raw": 10530,
           "tier": 5
         },
         "Powderfuse": {
           "name": "Neutral",
-          "raw": 2595,
+          "raw": 2820,
           "tier": 3
         },
         "Ratchet": {
           "name": "Friendly",
-          "raw": 4757,
+          "raw": 5007,
           "tier": 4
         },
         "The Defilers": {
@@ -56457,31 +56469,31 @@
         },
         "Thunder Bluff": {
           "name": "Friendly",
-          "raw": 7512,
+          "raw": 7612,
           "tier": 4
         },
         "Undercity": {
           "name": "Honored",
-          "raw": 13888,
+          "raw": 13988,
           "tier": 5
         }
       },
       "spec": "Affliction",
       "stats": {
-        "critters": 69,
-        "deaths": 60,
+        "critters": 90,
+        "deaths": 61,
         "drinks": 141,
-        "flights": 99,
-        "food": 105,
-        "health_potions": 44,
-        "hearths": 42,
+        "flights": 104,
+        "food": 106,
+        "health_potions": 45,
+        "hearths": 44,
         "honorable_kills": 86,
-        "killing_blows": 2910,
+        "killing_blows": 2978,
         "mana_potions": 22,
-        "mobs": 5363,
-        "quests": 311
+        "mobs": 5597,
+        "quests": 318
       },
-      "xp": 65405
+      "xp": 31303
     },
     "eu:satarion-zed": {
       "achievements": {
@@ -65148,15 +65160,16 @@
       },
       "ilvl": null,
       "last_explored": "Silverpine Forest",
-      "last_login": 1798290256000,
-      "level": 39,
+      "last_login": 1798400840000,
+      "level": 40,
       "level_at": {
-        "39": 1798295143
+        "39": 1798295143,
+        "40": 1798401385
       },
       "professions": {
         "Alchemy": 218,
-        "Cooking": 174,
-        "First Aid": 138,
+        "Cooking": 178,
+        "First Aid": 144,
         "Fishing": 105,
         "Herbalism": 226
       },
@@ -65291,6 +65304,14 @@
         ],
         "Cooking": [
           {
+            "id": 8618,
+            "name": "Roast Raptor"
+          },
+          {
+            "id": 1875,
+            "name": "Curiously Tasty Omelet"
+          },
+          {
             "id": 1901,
             "name": "Big Bear Steak"
           },
@@ -65321,6 +65342,10 @@
           {
             "id": 1545,
             "name": "Dry Pork Ribs"
+          },
+          {
+            "id": 8620,
+            "name": "Jungle Stew"
           },
           {
             "id": 4353,
@@ -65454,12 +65479,12 @@
         },
         "Booty Bay": {
           "name": "Friendly",
-          "raw": 3537,
+          "raw": 3712,
           "tier": 4
         },
         "Darkspear Trolls": {
           "name": "Friendly",
-          "raw": 7445,
+          "raw": 8007,
           "tier": 4
         },
         "Durotar Supply and Logistics": {
@@ -65469,17 +65494,17 @@
         },
         "Earthen Ring": {
           "name": "Neutral",
-          "raw": 1400,
+          "raw": 1700,
           "tier": 3
         },
         "Everlook": {
           "name": "Friendly",
-          "raw": 3015,
+          "raw": 3165,
           "tier": 4
         },
         "Gadgetzan": {
           "name": "Friendly",
-          "raw": 3015,
+          "raw": 3165,
           "tier": 4
         },
         "Nightclaw Druids": {
@@ -65489,27 +65514,27 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 9477,
+          "raw": 9852,
           "tier": 5
         },
         "Powderfuse": {
           "name": "Friendly",
-          "raw": 3015,
+          "raw": 3140,
           "tier": 4
         },
         "Ratchet": {
           "name": "Friendly",
-          "raw": 5007,
+          "raw": 5157,
           "tier": 4
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 10080,
+          "raw": 10267,
           "tier": 5
         },
         "Undercity": {
           "name": "Friendly",
-          "raw": 7182,
+          "raw": 7370,
           "tier": 4
         },
         "Windshapers": {
@@ -65520,20 +65545,20 @@
       },
       "spec": "Elemental Combat",
       "stats": {
-        "critters": 71,
+        "critters": 92,
         "deaths": 51,
-        "drinks": 488,
-        "flights": 66,
-        "food": 164,
+        "drinks": 503,
+        "flights": 68,
+        "food": 166,
         "health_potions": 105,
-        "hearths": 31,
+        "hearths": 32,
         "honorable_kills": 1,
-        "killing_blows": 2798,
-        "mana_potions": 76,
-        "mobs": 5786,
-        "quests": 350
+        "killing_blows": 2847,
+        "mana_potions": 77,
+        "mobs": 6012,
+        "quests": 356
       },
-      "xp": 21693
+      "xp": 443
     },
     "eu:windl%C3%A4ufer-%C3%ADuno": {
       "achievements": {
@@ -72336,11 +72361,13 @@
         },
         "lines": [
           "🗝️ **[Hügel von Razorfen](https://www.wowhead.com/forever/de/search?q=H%C3%BCgel%20von%20Razorfen)** zum ersten Mal abgeschlossen",
-          "🗝️ **[Scarlet Monastery: Cathedral](https://www.wowhead.com/forever/de/search?q=Scarlet%20Monastery%3A%20Cathedral)** zum ersten Mal abgeschlossen"
+          "🗝️ **[Scarlet Monastery: Cathedral](https://www.wowhead.com/forever/de/search?q=Scarlet%20Monastery%3A%20Cathedral)** zum ersten Mal abgeschlossen",
+          "📜 Neuer Beruf: **Angeln**",
+          "Neues Reittier: **[Teufelsross beschwören](https://www.wowhead.com/forever/de/search?q=Teufelsross%20beschw%C3%B6ren)**"
         ],
         "snap": {
           "class": "Warlock",
-          "level": 39
+          "level": 40
         }
       },
       "eu:spiritre-huntre": {
@@ -72543,6 +72570,7 @@
     "Archer's Boots of the Monkey": "Bogenschützen-Stiefel des Affen",
     "Archer's Bracers of the Falcon": "Bogenschützen-Armschienen des Falken",
     "Archer's Gloves of the Bear": "Bogenschützen-Handschuhe des Bären",
+    "Archer's Trousers of Nature's Wrath": "Bogenschützen-Beinkleider des Naturzorns",
     "Archery Training Gloves": "Ausbildungshandschuhe zum Bogenschießen",
     "Archmage Arugal": "Erzmagier Arugal",
     "Archmage Arugal kills (Shadowfang Keep)": "Siege über Erzmagier Arugal (Burg Schattenfang)",
@@ -72809,6 +72837,7 @@
     "Bloodsport Band": "Blutsportring",
     "Bloodthirst": "Blutdurst",
     "Bloodthrill": "Rausch des Blutes",
+    "Bloodwoven Cord of Intellect": "Blutgewebte Kordel der Intelligenz",
     "Bloodwoven Mitts": "Blutgewebte Fäustlinge",
     "Bloodwoven Pads of the Channeler": "Blutgewebte Polster des Kanalisierers",
     "Bloody Apron": "Blutige Schürze",
@@ -73170,6 +73199,7 @@
     "Darkmaster Gandling": "Dunkelmeister Gandling",
     "Darkmaster Gandling kills (Scholomance)": "Siege über Dunkelmeister Gandling (Scholomance)",
     "Darkmist Cape of the Beast": "Graunebelcape der Bestie",
+    "Darkmist Wizard Hat of Intellect": "Graunebelhexerhut der Intelligenz",
     "Darkmoon Faire": "Dunkelmond-Jahrmarkt",
     "Darkness": "Dunkelheit",
     "Darkspear Armsplints": "Armsplinte der Darkspear",
@@ -73407,6 +73437,7 @@
     "Elder Wizard's Mantle": "Hexerältestenmantel",
     "Elder's Boots of the Owl": "Ältestenstiefel der Eule",
     "Elder's Bracers of the Elder": "Ältestenarmschienen des Ältesten",
+    "Elder's Cloak": "Ältestenumhang",
     "Elder's Cloak of Frost Protection": "Ältestenumhang des Frostschutzes",
     "Elder's Pants": "Ältestenhose",
     "Elder's Pants of the Prophet": "Ältestenhose des Propheten",
@@ -73797,6 +73828,7 @@
     "Glutton's Cleaver": "Nimmersatts Spaltbeil",
     "Glyphed Belt": "Glyphenverzierter Gürtel",
     "Glyphed Boots": "Glyphenverzierte Stiefel",
+    "Glyphed Helm": "Glyphenverzierter Helm",
     "Glyphed Mitts": "Glyphenverzierte Fäustlinge",
     "Gnarled Necromancer's Staff": "Knorriger Stab des Totenbeschwörers",
     "Gnoll Crusher Leggings": "Gamaschen des Gnollbrechers",
@@ -73816,6 +73848,7 @@
     "Golem War Cloak": "Kriegsumhang des Golems",
     "Golemsight Long Gun": "Langgewehr der Golemsicht",
     "Gore Drinker": "Blutgier",
+    "Gossamer Boots of Intellect": "Hauchzarte Stiefel der Intelligenz",
     "Gossamer Cape of Intellect": "Hauchzartes Cape der Intelligenz",
     "Grace of the Seven": "Anmut der Sieben",
     "Grass Killer": "Grastöter",
@@ -74421,6 +74454,7 @@
     "Mage portal taken most": "Am häufigsten benutztes Magierportal",
     "Magefist Gloves": "Handschuhe der Magiekraft",
     "Magically Fortified Legguards": "Magisch verstärkte Beinschützer",
+    "Magician Staff": "Magicusstab",
     "Magister Cowl": "Magistergugel",
     "Magistrate's Pantaloons": "Pantalons des Magistrats",
     "Magram Clan Centaur": "Magramklan",
@@ -74943,6 +74977,7 @@
     "Renegade Bracers of the Tiger": "Renegaten-Armschienen des Tigers",
     "Renegade Gauntlets of the Boar": "Renegaten-Stulpen des Ebers",
     "Renegade Leggings of the Eagle": "Renegaten-Gamaschen des Adlers",
+    "Renegade Pauldrons of the Defender": "Renegaten-Schulterstücke des Verteidigers",
     "Renegotiated Ring": "Nachverhandelter Ring",
     "Renewed Hope": "Erneuerte Hoffnung",
     "Repairman's Cape": "Schlossercape",
@@ -76198,7 +76233,9 @@
         "eu:sainex-stampfhuf",
         "eu:mimisiku-meatshield",
         "eu:zulka-seelenfluch",
-        "eu:doc-samedi"
+        "eu:doc-samedi",
+        "eu:vrana-lusati",
+        "eu:salas-lusati"
       ],
       "50": [
         "eu:krakmor-ci%C3%B3rdan",
@@ -76805,6 +76842,7 @@
     },
     "eu:salas-lusati": {
       "mounts": {
+        "17": "Summon Felsteed",
         "3111": "Cerulean Prideclaw"
       }
     },
@@ -78241,7 +78279,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1798400399,
+  "saved_at": 1798401387,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
