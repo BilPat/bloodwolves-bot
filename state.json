@@ -55196,6 +55196,11 @@
           "count": 1,
           "instance": "Gnomeregan"
         },
+        "6141": {
+          "boss": "Amnennar the Coldbringer",
+          "count": 2,
+          "instance": "Razorfen Downs"
+        },
         "63571": {
           "boss": "Rath'mael",
           "count": 1,
@@ -55227,6 +55232,18 @@
         },
         "10413": {
           "name": "Gloves of the Fang",
+          "quality": "RARE"
+        },
+        "10774": {
+          "name": "Fleshhide Shoulders",
+          "quality": "RARE"
+        },
+        "10776": {
+          "name": "Silky Spider Cape",
+          "quality": "RARE"
+        },
+        "13093": {
+          "name": "Blush Ember Ring",
           "quality": "RARE"
         },
         "252490": {
@@ -55296,8 +55313,8 @@
       },
       "ilvl": null,
       "last_explored": "Arathi Highlands",
-      "last_login": 1798297900000,
-      "level": 43,
+      "last_login": 1798372540000,
+      "level": 44,
       "level_at": {
         "28": 1797442789,
         "31": 1797469082,
@@ -55311,14 +55328,15 @@
         "40": 1797938049,
         "41": 1797977708,
         "42": 1798025153,
-        "43": 1798298030
+        "43": 1798298030,
+        "44": 1798373917
       },
       "professions": {
         "Cooking": 213,
-        "First Aid": 211,
+        "First Aid": 225,
         "Fishing": 212,
         "Leatherworking": 196,
-        "Skinning": 272
+        "Skinning": 274
       },
       "race": "Tauren",
       "raids": {},
@@ -55483,6 +55501,10 @@
             "name": "Fine Leather Tunic"
           },
           {
+            "id": 5678,
+            "name": "Big Voodoo Mask"
+          },
+          {
             "id": 4987,
             "name": "Handstitched Leather Cloak"
           },
@@ -55545,6 +55567,10 @@
           {
             "id": 5667,
             "name": "Thick Armor Kit"
+          },
+          {
+            "id": 5675,
+            "name": "Big Voodoo Robe"
           },
           {
             "id": 4156,
@@ -55611,7 +55637,7 @@
         },
         "Bolder'ok Clan": {
           "name": "Neutral",
-          "raw": 411,
+          "raw": 911,
           "tier": 3
         },
         "Booty Bay": {
@@ -55626,7 +55652,7 @@
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 15411,
+          "raw": 15536,
           "tier": 5
         },
         "Durotar Supply and Logistics": {
@@ -55636,7 +55662,7 @@
         },
         "Earthen Ring": {
           "name": "Neutral",
-          "raw": 1300,
+          "raw": 1600,
           "tier": 3
         },
         "Everlook": {
@@ -55651,7 +55677,7 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 18783,
+          "raw": 18927,
           "tier": 5
         },
         "Powderfuse": {
@@ -55666,30 +55692,30 @@
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 19935,
+          "raw": 20228,
           "tier": 5
         },
         "Undercity": {
           "name": "Honored",
-          "raw": 9500,
+          "raw": 9812,
           "tier": 5
         }
       },
       "spec": "Feral Combat",
       "stats": {
-        "critters": 82,
+        "critters": 105,
         "deaths": 14,
-        "drinks": 28,
-        "flights": 102,
-        "food": 31,
+        "drinks": 29,
+        "flights": 108,
+        "food": 32,
         "health_potions": 19,
-        "hearths": 51,
-        "killing_blows": 4097,
+        "hearths": 53,
+        "killing_blows": 4291,
         "mana_potions": 3,
-        "mobs": 6491,
-        "quests": 522
+        "mobs": 7111,
+        "quests": 534
       },
-      "xp": 49772
+      "xp": 32080
     },
     "eu:salas-lusati": {
       "achievements": {
@@ -71742,6 +71768,21 @@
           "level": 60
         }
       },
+      "eu:sainex-stampfhuf": {
+        "c": {
+          "name": "Sainex",
+          "region": "eu",
+          "surname": "Stampfhuf"
+        },
+        "lines": [
+          "🛠️ **Erste Hilfe** auf 225",
+          "🗝️ **[Hügel von Razorfen](https://www.wowhead.com/forever/de/search?q=H%C3%BCgel%20von%20Razorfen)** zum ersten Mal abgeschlossen"
+        ],
+        "snap": {
+          "class": "Druid",
+          "level": 44
+        }
+      },
       "eu:vlad-impalar": {
         "c": {
           "name": "Vlad",
@@ -72484,6 +72525,7 @@
     "Cursed Murloc Eye": "Verfluchtes Murlocauge",
     "Curved Dagger of the Wolf": "Geschwungener Dolch des Wolfs",
     "Cutthroat Chestguard": "Brustschutz des Halsabschneiders",
+    "Cutthroat's Hat of the Bear": "Halsabschneider-Hut des Bären",
     "Daewyn's Girdle": "Daewyns Gurt",
     "Dagger": "Dolch",
     "Dagmire Gauntlets": "Moorlandstulpen",
@@ -77553,7 +77595,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1798372526,
+  "saved_at": 1798373918,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
