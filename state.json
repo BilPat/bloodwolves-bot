@@ -7324,7 +7324,7 @@
       },
       "ilvl": null,
       "last_explored": "Mount Hyjal",
-      "last_login": 1798392879000,
+      "last_login": 1798399414000,
       "level": 60,
       "level_at": {
         "21": 1795806742,
@@ -7407,6 +7407,10 @@
           {
             "id": 11873,
             "name": "Mithril Headed Trout"
+          },
+          {
+            "id": 12905,
+            "name": "Heavy Crocolisk Stew"
           },
           {
             "id": 13344,
@@ -7811,7 +7815,7 @@
       "reputations": {
         "Argent Dawn": {
           "name": "Friendly",
-          "raw": 6778,
+          "raw": 7128,
           "tier": 4
         },
         "Barkskin Burrow": {
@@ -7866,7 +7870,7 @@
         },
         "Frostwolf Clan": {
           "name": "Honored",
-          "raw": 9768,
+          "raw": 10873,
           "tier": 5
         },
         "Gadgetzan": {
@@ -7923,17 +7927,17 @@
       "spec": "Beast Mastery",
       "stats": {
         "critters": 202,
-        "deaths": 124,
-        "drinks": 1140,
-        "flights": 141,
-        "food": 616,
+        "deaths": 125,
+        "drinks": 1143,
+        "flights": 144,
+        "food": 622,
         "health_potions": 50,
-        "hearths": 59,
-        "honorable_kills": 1083,
-        "killing_blows": 7822,
+        "hearths": 60,
+        "honorable_kills": 1146,
+        "killing_blows": 7826,
         "mana_potions": 48,
-        "mobs": 15414,
-        "quests": 707
+        "mobs": 15591,
+        "quests": 712
       },
       "xp": 0
     },
@@ -22987,7 +22991,7 @@
       },
       "ilvl": null,
       "last_explored": "Mount Hyjal",
-      "last_login": 1798332168000,
+      "last_login": 1798399052000,
       "level": 60,
       "level_at": {
         "50": 1797161288,
@@ -39800,9 +39804,11 @@
       "achievements": {
         "61502": "Novice Druid",
         "61997": "Novice Paladin",
+        "62000": "Novice Priest",
         "62006": "Novice Shaman",
         "62018": "Journeyman Enchanter",
         "62024": "Journeyman Leatherworker",
+        "62028": "Journeyman Tailor",
         "728": "Explore Durotar",
         "846": "Explore Thousand Needles",
         "855": "Explore Moonglade"
@@ -39981,7 +39987,7 @@
       },
       "ilvl": 32,
       "last_explored": "Thousand Needles",
-      "last_login": 1798209626000,
+      "last_login": 1798398796000,
       "level": 44,
       "level_at": {
         "24": 1794866470,
@@ -67717,7 +67723,7 @@
       },
       "ilvl": 31,
       "last_explored": "Dustwallow Marsh",
-      "last_login": 1798396482000,
+      "last_login": 1798399001000,
       "level": 49,
       "level_at": {
         "29": 1795218860,
@@ -67933,9 +67939,9 @@
         "health_potions": 63,
         "hearths": 65,
         "honorable_kills": 44,
-        "killing_blows": 4382,
+        "killing_blows": 4383,
         "mana_potions": 9,
-        "mobs": 8418,
+        "mobs": 8419,
         "quests": 577
       },
       "xp": 14615
@@ -72231,6 +72237,21 @@
         "snap": {
           "class": "Paladin",
           "level": 60
+        }
+      },
+      "eu:lazy-quinn": {
+        "c": {
+          "name": "Lazy",
+          "region": "eu",
+          "surname": "Quinn"
+        },
+        "lines": [
+          "🎖️ [Novice Priest](https://www.wowhead.com/forever/de/achievement=62000)",
+          "🎖️ [Journeyman Tailor](https://www.wowhead.com/forever/de/achievement=62028)"
+        ],
+        "snap": {
+          "class": "Shaman",
+          "level": 44
         }
       },
       "eu:naivius-gramgammel": {
@@ -78207,7 +78228,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1798398791,
+  "saved_at": 1798399546,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
