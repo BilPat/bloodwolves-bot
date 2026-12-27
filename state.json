@@ -418,7 +418,7 @@
         },
         "15030": {
           "boss": "Darkmaster Gandling",
-          "count": 1,
+          "count": 2,
           "instance": "Scholomance"
         },
         "15031": {
@@ -548,6 +548,10 @@
         },
         "13397": {
           "name": "Stoneskin Gargoyle Cape",
+          "quality": "RARE"
+        },
+        "14525": {
+          "name": "Boneclenched Gauntlets",
           "quality": "RARE"
         },
         "14549": {
@@ -753,7 +757,7 @@
       },
       "ilvl": 29,
       "last_explored": "Western Plaguelands",
-      "last_login": 1798271030000,
+      "last_login": 1798331600000,
       "level": 60,
       "level_at": {
         "26": 1794866470,
@@ -1211,7 +1215,7 @@
       "reputations": {
         "Argent Dawn": {
           "name": "Honored",
-          "raw": 10992,
+          "raw": 12452,
           "tier": 5
         },
         "Barkskin Burrow": {
@@ -1241,7 +1245,7 @@
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 12697,
+          "raw": 12772,
           "tier": 5
         },
         "Durotar Supply and Logistics": {
@@ -1271,7 +1275,7 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 14363,
+          "raw": 14438,
           "tier": 5
         },
         "Powderfuse": {
@@ -1291,7 +1295,7 @@
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 11240,
+          "raw": 11315,
           "tier": 5
         },
         "Timbermaw Hold": {
@@ -1301,24 +1305,24 @@
         },
         "Undercity": {
           "name": "Revered",
-          "raw": 26013,
+          "raw": 26313,
           "tier": 6
         }
       },
       "spec": "Protection",
       "stats": {
-        "critters": 247,
-        "deaths": 88,
-        "drinks": 329,
-        "flights": 195,
+        "critters": 264,
+        "deaths": 92,
+        "drinks": 355,
+        "flights": 198,
         "food": 31,
-        "health_potions": 37,
-        "hearths": 72,
+        "health_potions": 39,
+        "hearths": 75,
         "honorable_kills": 21,
-        "killing_blows": 7134,
-        "mana_potions": 29,
-        "mobs": 16283,
-        "quests": 834
+        "killing_blows": 7217,
+        "mana_potions": 33,
+        "mobs": 16702,
+        "quests": 843
       },
       "xp": 0
     },
@@ -3865,7 +3869,7 @@
       },
       "ilvl": null,
       "last_explored": "The Barrens",
-      "last_login": 1798312733000,
+      "last_login": 1798331874000,
       "level": 37,
       "level_at": {
         "10": 1796318366,
@@ -3899,7 +3903,7 @@
         "Cooking": 150,
         "First Aid": 89,
         "Fishing": 1,
-        "Herbalism": 213
+        "Herbalism": 216
       },
       "race": "Troll",
       "raids": {},
@@ -3932,6 +3936,10 @@
           {
             "id": 1931,
             "name": "Lesser Invisibility Potion"
+          },
+          {
+            "id": 1932,
+            "name": "Shadow Oil"
           },
           {
             "id": 1933,
@@ -4168,6 +4176,11 @@
         ]
       },
       "reputations": {
+        "Argent Dawn": {
+          "name": "Neutral",
+          "raw": 200,
+          "tier": 3
+        },
         "Bloodsail Buccaneers": {
           "name": "Hated",
           "raw": -9375,
@@ -4247,18 +4260,18 @@
       "spec": "Affliction",
       "stats": {
         "critters": 43,
-        "deaths": 94,
-        "drinks": 35,
-        "flights": 105,
-        "food": 67,
+        "deaths": 95,
+        "drinks": 36,
+        "flights": 112,
+        "food": 68,
         "health_potions": 30,
-        "hearths": 60,
-        "killing_blows": 3497,
-        "mana_potions": 55,
-        "mobs": 5685,
-        "quests": 369
+        "hearths": 62,
+        "killing_blows": 3518,
+        "mana_potions": 57,
+        "mobs": 5707,
+        "quests": 381
       },
-      "xp": 28524
+      "xp": 57850
     },
     "eu:ayahuas-ca": {
       "achievements": {
@@ -22644,6 +22657,7 @@
       "achievements": {
         "61499": "Novice Warrior",
         "61500": "Experienced Warrior",
+        "61501": "Master Warrior",
         "62012": "Journeyman Alchemist",
         "62013": "Expert Alchemist",
         "62014": "Artisan Alchemist",
@@ -22683,9 +22697,14 @@
           "count": 1,
           "instance": "Wailing Caverns"
         },
+        "15030": {
+          "boss": "Darkmaster Gandling",
+          "count": 1,
+          "instance": "Scholomance"
+        },
         "15031": {
           "boss": "Baron Rivendare",
-          "count": 1,
+          "count": 3,
           "instance": "Stratholme"
         },
         "6137": {
@@ -22712,6 +22731,11 @@
           "boss": "Shade of Eranikus",
           "count": 1,
           "instance": "Sunken Temple"
+        },
+        "6145": {
+          "boss": "Overlord Wyrmthalak",
+          "count": 1,
+          "instance": "Lower Blackrock Spire"
         },
         "63571": {
           "boss": "Rath'mael",
@@ -22753,6 +22777,10 @@
           "name": "Stoneskin Gargoyle Cape",
           "quality": "RARE"
         },
+        "16734": {
+          "name": "Boots of Valor",
+          "quality": "RARE"
+        },
         "16735": {
           "name": "Bracers of Valor",
           "quality": "RARE"
@@ -22791,6 +22819,10 @@
         },
         "20521": {
           "name": "Fury Visor",
+          "quality": "RARE"
+        },
+        "22411": {
+          "name": "Helm of the Executioner",
           "quality": "RARE"
         },
         "2246": {
@@ -22848,8 +22880,8 @@
       },
       "ilvl": null,
       "last_explored": "Mount Hyjal",
-      "last_login": 1798226670000,
-      "level": 59,
+      "last_login": 1798332168000,
+      "level": 60,
       "level_at": {
         "50": 1797161288,
         "51": 1797196575,
@@ -22860,7 +22892,8 @@
         "56": 1797787112,
         "57": 1797889210,
         "58": 1797966770,
-        "59": 1798065705
+        "59": 1798065705,
+        "60": 1798332792
       },
       "professions": {
         "Alchemy": 300,
@@ -23057,9 +23090,9 @@
       },
       "reputations": {
         "Argent Dawn": {
-          "name": "Neutral",
-          "raw": 2351,
-          "tier": 3
+          "name": "Friendly",
+          "raw": 5637,
+          "tier": 4
         },
         "Barkskin Burrow": {
           "name": "Unfriendly",
@@ -23088,7 +23121,7 @@
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 16522,
+          "raw": 16647,
           "tier": 5
         },
         "Durotar Supply and Logistics": {
@@ -23117,9 +23150,9 @@
           "tier": 3
         },
         "Orgrimmar": {
-          "name": "Honored",
-          "raw": 20726,
-          "tier": 5
+          "name": "Revered",
+          "raw": 21151,
+          "tier": 6
         },
         "Powderfuse": {
           "name": "Friendly",
@@ -23138,7 +23171,7 @@
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 14291,
+          "raw": 14416,
           "tier": 5
         },
         "Timbermaw Hold": {
@@ -23148,24 +23181,24 @@
         },
         "Undercity": {
           "name": "Honored",
-          "raw": 11580,
+          "raw": 11780,
           "tier": 5
         }
       },
       "spec": "Protection",
       "stats": {
-        "critters": 104,
-        "deaths": 57,
-        "flights": 153,
+        "critters": 152,
+        "deaths": 62,
+        "flights": 156,
         "food": 60,
         "health_potions": 55,
-        "hearths": 66,
+        "hearths": 67,
         "honorable_kills": 1,
-        "killing_blows": 5746,
-        "mobs": 10113,
-        "quests": 792
+        "killing_blows": 5888,
+        "mobs": 11018,
+        "quests": 806
       },
-      "xp": 86635
+      "xp": 0
     },
     "eu:freya-graufuss": {
       "achievements": {
@@ -49742,7 +49775,7 @@
       },
       "ilvl": 15,
       "last_explored": "The Barrens",
-      "last_login": 1798329987000,
+      "last_login": 1798332048000,
       "level": 47,
       "level_at": {
         "15": 1794866470,
@@ -49859,6 +49892,10 @@
           {
             "id": 4359,
             "name": "Bristle Whisker Catfish"
+          },
+          {
+            "id": 4391,
+            "name": "Rainbow Fin Albacore"
           },
           {
             "id": 4392,
@@ -49998,7 +50035,7 @@
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 13992,
+          "raw": 14092,
           "tier": 5
         },
         "Durotar Supply and Logistics": {
@@ -50033,7 +50070,7 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 19546,
+          "raw": 19946,
           "tier": 5
         },
         "Powderfuse": {
@@ -50048,12 +50085,12 @@
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 12743,
+          "raw": 12843,
           "tier": 5
         },
         "Undercity": {
           "name": "Friendly",
-          "raw": 8297,
+          "raw": 8397,
           "tier": 4
         }
       },
@@ -50062,16 +50099,16 @@
         "critters": 66,
         "deaths": 66,
         "drinks": 307,
-        "flights": 133,
+        "flights": 134,
         "food": 91,
         "health_potions": 59,
         "hearths": 21,
         "killing_blows": 6635,
         "mana_potions": 13,
         "mobs": 7669,
-        "quests": 537
+        "quests": 541
       },
-      "xp": 16226
+      "xp": 33276
     },
     "eu:palacetamol-sechshundert": {
       "achievements": {
@@ -71507,6 +71544,23 @@
   },
   "daily_digest": {
     "items": {
+      "eu:fred-haudrauf": {
+        "c": {
+          "name": "Fred",
+          "region": "eu",
+          "surname": "Haudrauf"
+        },
+        "lines": [
+          "🗝️ **[Untere Schwarzfelsspitze](https://www.wowhead.com/forever/de/search?q=Untere%20Schwarzfelsspitze)** zum ersten Mal abgeschlossen",
+          "🗝️ **[Scholomance](https://www.wowhead.com/forever/de/search?q=Scholomance)** zum ersten Mal abgeschlossen",
+          "🤝 **Respektvoll** bei Orgrimmar",
+          "🎖️ [Master Warrior](https://www.wowhead.com/forever/de/achievement=61501)"
+        ],
+        "snap": {
+          "class": "Warrior",
+          "level": 60
+        }
+      },
       "eu:freya-graufuss": {
         "c": {
           "name": "Freya",
@@ -72258,6 +72312,7 @@
     "Crest of Supremacy": "Wappen der Vorherrschaft",
     "Criminal's Pauldrons": "Schulterstücke des Verbrechers",
     "Crimson Felt Hat": "Purpurroter Filzhut",
+    "Crimson Silk Belt": "Purpurroter Seidengürtel",
     "Crimson Silk Pantaloons": "Purpurrote Seidenpantalons",
     "Crimson Silk Vest": "Purpurrote Seidenweste",
     "Cripple": "Verkrüppeln",
@@ -73135,6 +73190,7 @@
     "Helm of Heroism": "Helm des Heldentums",
     "Helm of The Five Thunders": "Helm der fünf Donner",
     "Helm of Valor": "Helm der Ehre",
+    "Helm of the Executioner": "Helm des Henkers",
     "Helm of the Mountain": "Helm des Berges",
     "Hematite Link of Strength": "Hämatitverbindung der Stärke",
     "Heraldic Belt": "Heraldischer Gürtel",
@@ -74662,6 +74718,7 @@
     "Swift Empyrean Galestrider": "Schneller Himmelswindschreiter",
     "Swift Judgement": "Schnelles Richturteil",
     "Swift Orange Raptor": "Schneller orangefarbener Raptor",
+    "Swift Timber Wolf": "Schneller Waldwolf",
     "Swiftmend": "Rasche Heilung",
     "Swiftmend Cooldown Reduction": "Verringerte Abklingzeit für 'Rasche Heilung'",
     "Swiftwind": "Windhauch",
@@ -75347,7 +75404,8 @@
         "eu:upsi-gepullt",
         "eu:windl%C3%A4ufer-%C3%ADuno",
         "eu:beast-eye",
-        "eu:gertruda-heckmeck"
+        "eu:gertruda-heckmeck",
+        "eu:fred-haudrauf"
       ]
     }
   },
@@ -75571,6 +75629,7 @@
     },
     "eu:fred-haudrauf": {
       "mounts": {
+        "105": "Swift Timber Wolf",
         "19": "Dire Wolf"
       }
     },
@@ -77347,7 +77406,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1798331707,
+  "saved_at": 1798332794,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
