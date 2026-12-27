@@ -41398,7 +41398,7 @@
       },
       "ilvl": 5,
       "last_explored": "Silverpine Forest",
-      "last_login": 1798379318000,
+      "last_login": 1798406857000,
       "level": 10,
       "level_at": {
         "10": 1795316059
@@ -63389,6 +63389,11 @@
           "count": 2,
           "instance": "City of Dalaran"
         },
+        "63574": {
+          "boss": "Nanaya",
+          "count": 1,
+          "instance": "Shaper's Terrace"
+        },
         "63575": {
           "boss": "Blazeroar",
           "count": 2,
@@ -63503,6 +63508,10 @@
         },
         "271810": {
           "name": "Corpsefeeder's Shedding",
+          "quality": "RARE"
+        },
+        "272409": {
+          "name": "Ring of Awareness",
           "quality": "RARE"
         },
         "273035": {
@@ -63624,7 +63633,7 @@
       },
       "ilvl": 37,
       "last_explored": "Searing Gorge",
-      "last_login": 1798382236000,
+      "last_login": 1798407406000,
       "level": 60,
       "level_at": {
         "35": 1794866470,
@@ -63652,7 +63661,7 @@
         "60": 1797377437
       },
       "professions": {
-        "Blacksmithing": 240,
+        "Blacksmithing": 243,
         "Cooking": 300,
         "First Aid": 62,
         "Fishing": 178,
@@ -64195,7 +64204,7 @@
       "reputations": {
         "Argent Dawn": {
           "name": "Honored",
-          "raw": 10143,
+          "raw": 11465,
           "tier": 5
         },
         "Barkskin Burrow": {
@@ -64230,7 +64239,7 @@
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 11458,
+          "raw": 11571,
           "tier": 5
         },
         "Durotar Supply and Logistics": {
@@ -64240,7 +64249,7 @@
         },
         "Earthen Ring": {
           "name": "Neutral",
-          "raw": 2500,
+          "raw": 2600,
           "tier": 3
         },
         "Everlook": {
@@ -64275,7 +64284,7 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 12861,
+          "raw": 13086,
           "tier": 5
         },
         "Powderfuse": {
@@ -64300,7 +64309,7 @@
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 10736,
+          "raw": 10848,
           "tier": 5
         },
         "Timbermaw Hold": {
@@ -64310,23 +64319,23 @@
         },
         "Undercity": {
           "name": "Revered",
-          "raw": 25437,
+          "raw": 25775,
           "tier": 6
         }
       },
       "spec": "Protection",
       "stats": {
-        "critters": 248,
-        "deaths": 108,
-        "drinks": 91,
-        "flights": 236,
+        "critters": 250,
+        "deaths": 112,
+        "drinks": 93,
+        "flights": 241,
         "food": 143,
-        "health_potions": 85,
+        "health_potions": 88,
         "hearths": 80,
-        "killing_blows": 6828,
+        "killing_blows": 7025,
         "mana_potions": 12,
-        "mobs": 15652,
-        "quests": 907
+        "mobs": 16284,
+        "quests": 915
       },
       "xp": 0
     },
@@ -72161,6 +72170,21 @@
           "level": 60
         }
       },
+      "eu:lockendotter-bonechrusher": {
+        "c": {
+          "name": "Lockendotter",
+          "region": "eu",
+          "surname": "Bonechrusher"
+        },
+        "lines": [
+          "Neues Reittier: **[Blaues Skelettpferd](https://www.wowhead.com/forever/de/search?q=Blaues%20Skelettpferd)**",
+          "Neues Reittier: **[Schlachtross beschwören](https://www.wowhead.com/forever/de/search?q=Schlachtross%20beschw%C3%B6ren)**"
+        ],
+        "snap": {
+          "class": "Warlock",
+          "level": 10
+        }
+      },
       "eu:ogmar-donnerhammer": {
         "c": {
           "name": "Ogmar",
@@ -72174,6 +72198,20 @@
         "snap": {
           "class": "Shaman",
           "level": 48
+        }
+      },
+      "eu:vlad-impalar": {
+        "c": {
+          "name": "Vlad",
+          "region": "eu",
+          "surname": "Impalar"
+        },
+        "lines": [
+          "⚔️ Erster Kill: **[Nanaya](https://www.wowhead.com/forever/de/search?q=Nanaya)** (Shaper's Terrace)"
+        ],
+        "snap": {
+          "class": "Paladin",
+          "level": 60
         }
       }
     },
@@ -74758,6 +74796,7 @@
     "Rigid Shoulders of Stamina": "Starre Schultern der Ausdauer",
     "Rigid Shoulders of the Bandit": "Starre Schultern des Banditen",
     "Ring 1": "Ring 2",
+    "Ring of Awareness": "Ring des Bewusstseins",
     "Ring of Iron Will": "Ring des eisernen Willens",
     "Ring of Power Regulation": "Ring der Machtregulierung",
     "Ring of Protection": "Ring des Schutzes",
@@ -76404,8 +76443,10 @@
     "eu:lockendotter-bonechrusher": {
       "mounts": {
         "12": "Black Wolf",
+        "2923": "Summon Warhorse",
         "3111": "Cerulean Prideclaw",
-        "3130": "Veteran Adventurer's Loyal Companion"
+        "3130": "Veteran Adventurer's Loyal Companion",
+        "66": "Blue Skeletal Horse"
       }
     },
     "eu:lognaar-leafnon": {
@@ -78014,7 +78055,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1798406754,
+  "saved_at": 1798407604,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
