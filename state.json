@@ -41895,31 +41895,44 @@
         "769": "Explore Silverpine Forest",
         "770": "Explore Western Plaguelands",
         "846": "Explore Thousand Needles",
-        "854": "Explore Un'Goro Crater"
+        "854": "Explore Un'Goro Crater",
+        "855": "Explore Moonglade"
       },
       "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6937/102/3483238-avatar.jpg",
       "best_item": {
-        "id": 2300,
+        "id": 15444,
         "ilvl": null,
-        "name": "Embossed Leather Vest",
-        "quality": "UNCOMMON",
-        "slot": "Chest"
+        "name": "Staff of Orgrimmar",
+        "quality": "RARE",
+        "slot": "Main Hand"
       },
-      "boss_kills": {},
+      "boss_kills": {
+        "15027": {
+          "boss": "Bazzalan",
+          "count": 1,
+          "instance": "Ragefire Chasm"
+        }
+      },
       "class": "Druid",
       "dungeons": {},
       "first_seen": 1798388774,
-      "gear": {},
+      "gear": {
+        "15444": {
+          "name": "Staff of Orgrimmar",
+          "quality": "RARE"
+        }
+      },
       "ilvl": null,
-      "last_explored": "Western Plaguelands",
-      "last_login": 1798388156000,
-      "level": 11,
+      "last_explored": "Moonglade",
+      "last_login": 1798415074000,
+      "level": 15,
       "level_at": {
-        "11": 1798388774
+        "11": 1798388774,
+        "15": 1798415751
       },
       "professions": {
-        "Cooking": 20,
-        "Leatherworking": 50,
+        "Cooking": 49,
+        "Leatherworking": 59,
         "Skinning": 75
       },
       "race": "Tauren",
@@ -41937,6 +41950,10 @@
           {
             "id": 1537,
             "name": "Roasted Boar Meat"
+          },
+          {
+            "id": 11977,
+            "name": "Gingerbread Cookie"
           },
           {
             "id": 4786,
@@ -42013,6 +42030,10 @@
             "name": "Light Leather Bracers"
           },
           {
+            "id": 2172,
+            "name": "Fine Leather Belt"
+          },
+          {
             "id": 2195,
             "name": "Cured Light Hide"
           },
@@ -42057,42 +42078,71 @@
         ]
       },
       "reputations": {
+        "Booty Bay": {
+          "name": "Neutral",
+          "raw": 525,
+          "tier": 3
+        },
         "Cenarion Circle": {
           "name": "Neutral",
-          "raw": 2025,
+          "raw": 2210,
           "tier": 3
         },
         "Darkspear Trolls": {
           "name": "Friendly",
-          "raw": 3250,
+          "raw": 3550,
           "tier": 4
+        },
+        "Everlook": {
+          "name": "Neutral",
+          "raw": 525,
+          "tier": 3
+        },
+        "Gadgetzan": {
+          "name": "Neutral",
+          "raw": 525,
+          "tier": 3
         },
         "Orgrimmar": {
           "name": "Friendly",
-          "raw": 3250,
+          "raw": 3887,
           "tier": 4
         },
+        "Powderfuse": {
+          "name": "Neutral",
+          "raw": 525,
+          "tier": 3
+        },
+        "Ratchet": {
+          "name": "Neutral",
+          "raw": 525,
+          "tier": 3
+        },
         "Thunder Bluff": {
-          "name": "Friendly",
-          "raw": 7530,
-          "tier": 4
+          "name": "Honored",
+          "raw": 9112,
+          "tier": 5
         },
         "Undercity": {
           "name": "Neutral",
-          "raw": 650,
+          "raw": 1175,
           "tier": 3
         }
       },
       "spec": "Restoration",
       "stats": {
-        "drinks": 5,
-        "food": 8,
-        "health_potions": 2,
-        "killing_blows": 233,
-        "mobs": 247,
-        "quests": 47
+        "critters": 1,
+        "deaths": 1,
+        "drinks": 7,
+        "flights": 1,
+        "food": 13,
+        "health_potions": 3,
+        "hearths": 2,
+        "killing_blows": 308,
+        "mobs": 423,
+        "quests": 81
       },
-      "xp": 3866
+      "xp": 3435
     },
     "eu:lotiph-banane": {
       "achievements": {
@@ -72234,6 +72284,23 @@
           "level": 10
         }
       },
+      "eu:lorenzo-b%C3%BCffelmann": {
+        "c": {
+          "name": "Lorenzo",
+          "region": "eu",
+          "surname": "Büffelmann"
+        },
+        "lines": [
+          "🤝 **Wohlwollend** bei Donnerfels",
+          "🎖️ [Erkundet Mondlichtung](https://www.wowhead.com/forever/de/achievement=855)",
+          "🔵 Erstes blaues Item: **[Stab von Orgrimmar](https://www.wowhead.com/forever/de/item=15444)** (Main Hand)",
+          "Neues Reittier: **[Streitross der Verlassenen beschwören](https://www.wowhead.com/forever/de/search?q=Streitross%20der%20Verlassenen%20beschw%C3%B6ren)**"
+        ],
+        "snap": {
+          "class": "Druid",
+          "level": 15
+        }
+      },
       "eu:ogmar-donnerhammer": {
         "c": {
           "name": "Ogmar",
@@ -74290,6 +74357,7 @@
     "Lupine Cord of the Falcon": "Werwolf-Kordel des Falken",
     "Lupine Cord of the Monkey": "Werwolf-Kordel des Affen",
     "Lupine Cord of the Whale": "Werwolf-Kordel des Wals",
+    "Lupine Handwraps of the Eagle": "Werwolf-Handlappen des Adlers",
     "Lupine Leggings of Nature Protection": "Werwolf-Gamaschen des Naturschutzes",
     "Lupine Leggings of the Monkey": "Werwolf-Gamaschen des Affen",
     "Lupine Mantle": "Werwolf-Mantel",
@@ -76538,6 +76606,7 @@
     "eu:lorenzo-b%c3%bcffelmann": {
       "mounts": {
         "2923": "Summon Warhorse",
+        "3001": "Summon Forsaken Charger",
         "3111": "Cerulean Prideclaw",
         "3130": "Veteran Adventurer's Loyal Companion"
       }
@@ -78138,7 +78207,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1798414886,
+  "saved_at": 1798415753,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
