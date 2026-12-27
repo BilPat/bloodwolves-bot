@@ -47818,11 +47818,13 @@
         "62009": "Novice Warlock",
         "62012": "Journeyman Alchemist",
         "62013": "Expert Alchemist",
+        "62014": "Artisan Alchemist",
         "62015": "Journeyman Blacksmith",
         "62016": "Expert Blacksmith",
         "62028": "Journeyman Tailor",
         "62031": "Novice Spelunker",
         "62032": "Experienced Spelunker",
+        "63684": "Explore Shen'dralas",
         "769": "Explore Silverpine Forest",
         "846": "Explore Thousand Needles"
       },
@@ -47970,21 +47972,22 @@
         }
       },
       "ilvl": null,
-      "last_explored": "Thousand Needles",
-      "last_login": 1798352619000,
-      "level": 47,
+      "last_explored": "Shen'dralas",
+      "last_login": 1798397802000,
+      "level": 48,
       "level_at": {
         "43": 1797979215,
         "44": 1798028380,
         "45": 1798202036,
         "46": 1798232126,
-        "47": 1798277194
+        "47": 1798277194,
+        "48": 1798398789
       },
       "professions": {
-        "Blacksmithing": 229,
+        "Blacksmithing": 238,
         "Cooking": 170,
         "First Aid": 51,
-        "Mining": 219
+        "Mining": 226
       },
       "race": "Undead",
       "raids": {},
@@ -48470,7 +48473,7 @@
         },
         "Bloodsail Buccaneers": {
           "name": "Hated",
-          "raw": -15475,
+          "raw": -17500,
           "tier": 0
         },
         "Bolder'ok Clan": {
@@ -48480,8 +48483,13 @@
         },
         "Booty Bay": {
           "name": "Friendly",
-          "raw": 4820,
+          "raw": 5220,
           "tier": 4
+        },
+        "Cenarion Circle": {
+          "name": "Neutral",
+          "raw": 0,
+          "tier": 3
         },
         "Darkmoon Faire": {
           "name": "Neutral",
@@ -48490,7 +48498,7 @@
         },
         "Darkspear Trolls": {
           "name": "Friendly",
-          "raw": 8648,
+          "raw": 8698,
           "tier": 4
         },
         "Durotar Supply and Logistics": {
@@ -48505,47 +48513,52 @@
         },
         "Everlook": {
           "name": "Friendly",
-          "raw": 3857,
+          "raw": 4057,
           "tier": 4
         },
         "Gadgetzan": {
           "name": "Friendly",
-          "raw": 5132,
+          "raw": 5332,
           "tier": 4
         },
         "Gelkis Clan Centaur": {
           "name": "Friendly",
-          "raw": 6250,
+          "raw": 6290,
           "tier": 4
         },
         "Magram Clan Centaur": {
           "name": "Hated",
-          "raw": -19250,
+          "raw": -19450,
           "tier": 0
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 9020,
+          "raw": 9070,
           "tier": 5
         },
         "Powderfuse": {
           "name": "Friendly",
-          "raw": 4327,
+          "raw": 4527,
           "tier": 4
         },
         "Ratchet": {
           "name": "Friendly",
-          "raw": 4207,
+          "raw": 4407,
           "tier": 4
+        },
+        "Shen'dralar": {
+          "name": "Neutral",
+          "raw": 0,
+          "tier": 3
         },
         "Thunder Bluff": {
           "name": "Friendly",
-          "raw": 6343,
+          "raw": 6393,
           "tier": 4
         },
         "Undercity": {
           "name": "Honored",
-          "raw": 20432,
+          "raw": 20632,
           "tier": 5
         }
       },
@@ -48553,17 +48566,17 @@
       "stats": {
         "critters": 66,
         "deaths": 24,
-        "drinks": 66,
-        "flights": 107,
-        "food": 83,
-        "health_potions": 40,
-        "hearths": 62,
-        "killing_blows": 3444,
+        "drinks": 69,
+        "flights": 113,
+        "food": 86,
+        "health_potions": 42,
+        "hearths": 65,
+        "killing_blows": 3487,
         "mana_potions": 22,
-        "mobs": 7203,
-        "quests": 461
+        "mobs": 7256,
+        "quests": 476
       },
-      "xp": 79729
+      "xp": 5133
     },
     "eu:nekrion-grabw%C3%A4chter": {
       "achievements": {},
@@ -62012,7 +62025,7 @@
       },
       "ilvl": null,
       "last_explored": "Moonglade",
-      "last_login": 1798376897000,
+      "last_login": 1798398211000,
       "level": 60,
       "level_at": {
         "50": 1796663720,
@@ -62081,6 +62094,14 @@
           {
             "id": 3927,
             "name": "Scorpid Surprise"
+          },
+          {
+            "id": 11997,
+            "name": "Spider Sausage"
+          },
+          {
+            "id": 13375,
+            "name": "Sagefish Delight"
           },
           {
             "id": 3930,
@@ -62774,7 +62795,7 @@
         },
         "The Defilers": {
           "name": "Neutral",
-          "raw": 1400,
+          "raw": 1440,
           "tier": 3
         },
         "Thunder Bluff": {
@@ -62801,17 +62822,17 @@
       "spec": "Beast Mastery",
       "stats": {
         "critters": 39,
-        "deaths": 319,
-        "drinks": 527,
-        "flights": 435,
-        "food": 431,
+        "deaths": 326,
+        "drinks": 529,
+        "flights": 439,
+        "food": 433,
         "health_potions": 78,
         "hearths": 52,
-        "honorable_kills": 2988,
-        "killing_blows": 10399,
+        "honorable_kills": 3038,
+        "killing_blows": 10409,
         "mana_potions": 21,
-        "mobs": 13564,
-        "quests": 798
+        "mobs": 13570,
+        "quests": 799
       },
       "xp": 0
     },
@@ -72212,6 +72233,22 @@
           "level": 60
         }
       },
+      "eu:naivius-gramgammel": {
+        "c": {
+          "name": "Naivius",
+          "region": "eu",
+          "surname": "Gramgammel"
+        },
+        "lines": [
+          "🛠️ **Bergbau** auf 225",
+          "🎖️ [Artisan Alchemist](https://www.wowhead.com/forever/de/achievement=62014)",
+          "🎖️ [Erkundet Shen'dralas](https://www.wowhead.com/forever/de/achievement=63684)"
+        ],
+        "snap": {
+          "class": "Paladin",
+          "level": 48
+        }
+      },
       "eu:ny-vo": {
         "c": {
           "name": "Ny",
@@ -78170,7 +78207,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1798397793,
+  "saved_at": 1798398791,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
