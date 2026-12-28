@@ -7,6 +7,7 @@
         "61993": "Master Hunter",
         "62024": "Journeyman Leatherworker",
         "62025": "Expert Leatherworker",
+        "62026": "Artisan Leatherworker",
         "62356": "Explore Mount Hyjal",
         "684": "Conqueror of the Lair",
         "728": "Explore Durotar",
@@ -49,7 +50,7 @@
       },
       "ilvl": null,
       "last_explored": "The Hinterlands",
-      "last_login": 1798078136000,
+      "last_login": 1798456599000,
       "level": 20,
       "level_at": {
         "17": 1796768074,
@@ -62,7 +63,7 @@
         "Cooking": 29,
         "First Aid": 81,
         "Fishing": 1,
-        "Herbalism": 50
+        "Herbalism": 65
       },
       "race": "Tauren",
       "raids": {},
@@ -161,12 +162,12 @@
       "reputations": {
         "Darkspear Trolls": {
           "name": "Friendly",
-          "raw": 3617,
+          "raw": 3717,
           "tier": 4
         },
         "Orgrimmar": {
           "name": "Friendly",
-          "raw": 3917,
+          "raw": 4017,
           "tier": 4
         },
         "Ratchet": {
@@ -176,27 +177,27 @@
         },
         "Thunder Bluff": {
           "name": "Friendly",
-          "raw": 8645,
+          "raw": 8745,
           "tier": 4
         },
         "Undercity": {
           "name": "Neutral",
-          "raw": 1217,
+          "raw": 1942,
           "tier": 3
         }
       },
       "spec": "Restoration",
       "stats": {
         "drinks": 22,
-        "flights": 1,
+        "flights": 2,
         "food": 3,
         "health_potions": 5,
         "hearths": 3,
-        "killing_blows": 529,
-        "mobs": 1402,
-        "quests": 87
+        "killing_blows": 604,
+        "mobs": 1483,
+        "quests": 93
       },
-      "xp": 3300
+      "xp": 14495
     },
     "eu:aldric-crowood": {
       "achievements": {},
@@ -53927,7 +53928,7 @@
       },
       "ilvl": null,
       "last_explored": "Alterac Mountains",
-      "last_login": 1798319263000,
+      "last_login": 1798456959000,
       "level": 42,
       "level_at": {
         "34": 1796649522,
@@ -53943,7 +53944,7 @@
       "professions": {
         "Blacksmithing": 193,
         "Cooking": 114,
-        "First Aid": 194,
+        "First Aid": 195,
         "Fishing": 28,
         "Mining": 228
       },
@@ -54503,7 +54504,7 @@
         },
         "Darkspear Trolls": {
           "name": "Friendly",
-          "raw": 8891,
+          "raw": 8910,
           "tier": 4
         },
         "Durotar Supply and Logistics": {
@@ -54528,7 +54529,7 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 11626,
+          "raw": 11645,
           "tier": 5
         },
         "Powderfuse": {
@@ -54543,12 +54544,12 @@
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 17003,
+          "raw": 17022,
           "tier": 5
         },
         "Undercity": {
           "name": "Friendly",
-          "raw": 7168,
+          "raw": 7243,
           "tier": 4
         }
       },
@@ -54557,15 +54558,15 @@
         "critters": 66,
         "deaths": 41,
         "drinks": 1,
-        "flights": 111,
+        "flights": 113,
         "food": 114,
         "health_potions": 70,
-        "hearths": 57,
-        "killing_blows": 4864,
-        "mobs": 7376,
-        "quests": 413
+        "hearths": 58,
+        "killing_blows": 4908,
+        "mobs": 7475,
+        "quests": 416
       },
-      "xp": 49845
+      "xp": 63540
     },
     "eu:rausmit-deviechers": {
       "achievements": {
@@ -62278,7 +62279,7 @@
       },
       "ilvl": null,
       "last_explored": "Moonglade",
-      "last_login": 1798416472000,
+      "last_login": 1798455912000,
       "level": 60,
       "level_at": {
         "50": 1796663720,
@@ -63077,14 +63078,14 @@
         "critters": 39,
         "deaths": 330,
         "drinks": 530,
-        "flights": 441,
+        "flights": 442,
         "food": 434,
         "health_potions": 78,
         "hearths": 52,
         "honorable_kills": 3071,
-        "killing_blows": 10413,
+        "killing_blows": 10421,
         "mana_potions": 24,
-        "mobs": 13573,
+        "mobs": 13574,
         "quests": 799
       },
       "xp": 0
@@ -72381,6 +72382,20 @@
   },
   "daily_digest": {
     "items": {
+      "eu:af-fa": {
+        "c": {
+          "name": "Af",
+          "region": "eu",
+          "surname": "Fa"
+        },
+        "lines": [
+          "🎖️ [Artisan Leatherworker](https://www.wowhead.com/forever/de/achievement=62026)"
+        ],
+        "snap": {
+          "class": "Shaman",
+          "level": 20
+        }
+      },
       "eu:alto-belli": {
         "c": {
           "name": "Alto",
@@ -73503,6 +73518,7 @@
     "Disciple's Bracers": "Jüngerarmschienen",
     "Disciple's Cloak": "Jüngerumhang",
     "Disciple's Gloves": "Jüngerhandschuhe",
+    "Disciple's Robe of Magic": "Jüngerrobe der Magie",
     "Disciple's Robe of Power": "Jüngerrobe der Macht",
     "Disciple's Stein of Frost Protection": "Jüngerbierkrug des Frostschutzes",
     "Discipline": "Disziplin",
@@ -78478,7 +78494,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1798455342,
+  "saved_at": 1798458032,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
