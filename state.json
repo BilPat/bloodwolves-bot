@@ -19306,6 +19306,7 @@
     },
     "eu:erna-destruktiv": {
       "achievements": {
+        "61997": "Novice Paladin",
         "62006": "Novice Shaman",
         "62012": "Journeyman Alchemist",
         "62031": "Novice Spelunker",
@@ -19372,8 +19373,8 @@
       },
       "ilvl": null,
       "last_explored": "Silverpine Forest",
-      "last_login": 1798400887000,
-      "level": 24,
+      "last_login": 1798458332000,
+      "level": 25,
       "level_at": {
         "17": 1797811092,
         "18": 1797885674,
@@ -19382,7 +19383,8 @@
         "21": 1797978397,
         "22": 1798055785,
         "23": 1798068434,
-        "24": 1798186795
+        "24": 1798186795,
+        "25": 1798458914
       },
       "professions": {
         "Cooking": 106,
@@ -19397,6 +19399,10 @@
           {
             "id": 8616,
             "name": "Crispy Bat Wing"
+          },
+          {
+            "id": 13344,
+            "name": "Smoked Sagefish"
           },
           {
             "id": 1535,
@@ -19433,6 +19439,10 @@
           {
             "id": 4355,
             "name": "Longjaw Mud Snapper"
+          },
+          {
+            "id": 4359,
+            "name": "Bristle Whisker Catfish"
           },
           {
             "id": 4391,
@@ -19519,7 +19529,7 @@
         },
         "Darkspear Trolls": {
           "name": "Friendly",
-          "raw": 3423,
+          "raw": 3492,
           "tier": 4
         },
         "Everlook": {
@@ -19534,7 +19544,7 @@
         },
         "Orgrimmar": {
           "name": "Friendly",
-          "raw": 3536,
+          "raw": 3605,
           "tier": 4
         },
         "Powderfuse": {
@@ -19549,12 +19559,12 @@
         },
         "Thunder Bluff": {
           "name": "Neutral",
-          "raw": 2261,
+          "raw": 2330,
           "tier": 3
         },
         "Undercity": {
           "name": "Honored",
-          "raw": 14505,
+          "raw": 14780,
           "tier": 5
         }
       },
@@ -19562,16 +19572,16 @@
       "stats": {
         "critters": 13,
         "deaths": 20,
-        "drinks": 43,
-        "flights": 14,
-        "food": 69,
-        "health_potions": 30,
+        "drinks": 45,
+        "flights": 15,
+        "food": 72,
+        "health_potions": 32,
         "hearths": 12,
-        "killing_blows": 1185,
-        "mobs": 1791,
-        "quests": 161
+        "killing_blows": 1219,
+        "mobs": 1825,
+        "quests": 164
       },
-      "xp": 17759
+      "xp": 653
     },
     "eu:erna-sturmtanz": {
       "achievements": {
@@ -41506,7 +41516,7 @@
       },
       "ilvl": 5,
       "last_explored": "Silverpine Forest",
-      "last_login": 1798426311000,
+      "last_login": 1798458244000,
       "level": 10,
       "level_at": {
         "10": 1795316059
@@ -42002,11 +42012,12 @@
       },
       "ilvl": null,
       "last_explored": "Moonglade",
-      "last_login": 1798436881000,
-      "level": 15,
+      "last_login": 1798457976000,
+      "level": 16,
       "level_at": {
         "11": 1798388774,
-        "15": 1798415751
+        "15": 1798415751,
+        "16": 1798458914
       },
       "professions": {
         "Cooking": 49,
@@ -42163,12 +42174,12 @@
         },
         "Cenarion Circle": {
           "name": "Neutral",
-          "raw": 2285,
+          "raw": 2360,
           "tier": 3
         },
         "Darkspear Trolls": {
           "name": "Friendly",
-          "raw": 3555,
+          "raw": 3723,
           "tier": 4
         },
         "Everlook": {
@@ -42183,7 +42194,7 @@
         },
         "Orgrimmar": {
           "name": "Friendly",
-          "raw": 3892,
+          "raw": 4380,
           "tier": 4
         },
         "Powderfuse": {
@@ -42198,29 +42209,29 @@
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 9132,
+          "raw": 9357,
           "tier": 5
         },
         "Undercity": {
           "name": "Neutral",
-          "raw": 1180,
+          "raw": 1480,
           "tier": 3
         }
       },
       "spec": "Restoration",
       "stats": {
         "critters": 1,
-        "deaths": 1,
+        "deaths": 2,
         "drinks": 7,
-        "flights": 1,
-        "food": 15,
+        "flights": 3,
+        "food": 18,
         "health_potions": 3,
         "hearths": 2,
-        "killing_blows": 343,
-        "mobs": 456,
-        "quests": 85
+        "killing_blows": 414,
+        "mobs": 527,
+        "quests": 93
       },
-      "xp": 7079
+      "xp": 6485
     },
     "eu:lotiph-banane": {
       "achievements": {
@@ -72440,6 +72451,20 @@
           "level": 55
         }
       },
+      "eu:erna-destruktiv": {
+        "c": {
+          "name": "Erna",
+          "region": "eu",
+          "surname": "Destruktiv"
+        },
+        "lines": [
+          "🎖️ [Novice Paladin](https://www.wowhead.com/forever/de/achievement=61997)"
+        ],
+        "snap": {
+          "class": "Paladin",
+          "level": 25
+        }
+      },
       "eu:f%C3%A9aral-seelentod": {
         "c": {
           "name": "Féaral",
@@ -75939,6 +75964,7 @@
     "Triprunner Dungarees": "Stolperläufer-Latzhose",
     "Triumphant Sabatons of the Owl": "Triumphale Sabatons der Eule",
     "Triune Amulet": "Triunen-Amulett",
+    "Trophy Belt": "Trophäengürtel",
     "Trueshot Aura": "Aura des Volltreffers",
     "Truesilver Breastplate": "Echtsilberbrustplatte",
     "Truesilver Gauntlets": "Echtsilberstulpen",
@@ -76178,6 +76204,7 @@
     "Willow Bracers of Magic": "Weidenarmschienen der Magie",
     "Willow Bracers of the Eagle": "Weidenarmschienen des Adlers",
     "Willow Cape of Intellect": "Weidencape der Intelligenz",
+    "Willow Cape of Stamina": "Weidencape der Ausdauer",
     "Willow Gloves of Intellect": "Weidenhandschuhe der Intelligenz",
     "Willow Gloves of the Whale": "Weidenhandschuhe des Wals",
     "Willow Pants of Intellect": "Weidenhose der Intelligenz",
@@ -78494,7 +78521,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1798458032,
+  "saved_at": 1798458916,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
