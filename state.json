@@ -19806,17 +19806,22 @@
       },
       "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6855/20/196242708-avatar.jpg",
       "best_item": {
-        "id": 6686,
+        "id": 10711,
         "ilvl": null,
-        "name": "Tusken Helm",
+        "name": "Dragon's Blood Necklace",
         "quality": "RARE",
-        "slot": "Head"
+        "slot": "Neck"
       },
       "boss_kills": {
         "1092": {
           "boss": "Archmage Arugal",
           "count": 1,
           "instance": "Shadowfang Keep"
+        },
+        "1093": {
+          "boss": "Scarlet Commander Mograine",
+          "count": 1,
+          "instance": "Scarlet Monastery"
         },
         "15027": {
           "boss": "Bazzalan",
@@ -19857,12 +19862,33 @@
           "boss": "Lyn the Ignored",
           "count": 1,
           "instance": "City of Dalaran"
+        },
+        "6786": {
+          "boss": "High Inquisitor Whitemane",
+          "count": 1,
+          "instance": "Scarlet Monastery"
         }
       },
       "class": "Warrior",
       "dungeons": {},
       "first_seen": 1797218738,
       "gear": {
+        "10331": {
+          "name": "Scarlet Gauntlets",
+          "quality": "RARE"
+        },
+        "10333": {
+          "name": "Scarlet Wristguards",
+          "quality": "RARE"
+        },
+        "10711": {
+          "name": "Dragon's Blood Necklace",
+          "quality": "RARE"
+        },
+        "19509": {
+          "name": "Dusty Mail Boots",
+          "quality": "RARE"
+        },
         "250556": {
           "name": "Officer's Belt",
           "quality": "RARE"
@@ -19950,12 +19976,16 @@
         "6975": {
           "name": "Whirlwind Axe",
           "quality": "RARE"
+        },
+        "7718": {
+          "name": "Herod's Shoulder",
+          "quality": "RARE"
         }
       },
       "ilvl": null,
       "last_explored": "Moonglade",
-      "last_login": 1798396770000,
-      "level": 36,
+      "last_login": 1798419238000,
+      "level": 37,
       "level_at": {
         "12": 1797218738,
         "15": 1797290220,
@@ -19972,7 +20002,8 @@
         "32": 1798035418,
         "33": 1798161335,
         "34": 1798247786,
-        "36": 1798331705
+        "36": 1798331705,
+        "37": 1798419279
       },
       "professions": {
         "Blacksmithing": 150,
@@ -20456,7 +20487,7 @@
         },
         "Darkspear Trolls": {
           "name": "Friendly",
-          "raw": 4867,
+          "raw": 4917,
           "tier": 4
         },
         "Durotar Supply and Logistics": {
@@ -20481,7 +20512,7 @@
         },
         "Orgrimmar": {
           "name": "Friendly",
-          "raw": 4955,
+          "raw": 5005,
           "tier": 4
         },
         "Powderfuse": {
@@ -20496,29 +20527,29 @@
         },
         "Thunder Bluff": {
           "name": "Friendly",
-          "raw": 4823,
+          "raw": 4873,
           "tier": 4
         },
         "Undercity": {
           "name": "Honored",
-          "raw": 15136,
+          "raw": 15336,
           "tier": 5
         }
       },
-      "spec": "Fury",
+      "spec": "Arms",
       "stats": {
         "critters": 61,
         "deaths": 8,
-        "flights": 55,
-        "food": 117,
-        "health_potions": 28,
-        "hearths": 23,
+        "flights": 57,
+        "food": 124,
+        "health_potions": 29,
+        "hearths": 25,
         "honorable_kills": 2,
-        "killing_blows": 2226,
-        "mobs": 5874,
-        "quests": 209
+        "killing_blows": 2325,
+        "mobs": 6270,
+        "quests": 211
       },
-      "xp": 25473
+      "xp": 2512
     },
     "eu:finn-graufuss": {
       "achievements": {
@@ -72279,6 +72310,20 @@
           "level": 60
         }
       },
+      "eu:f%C3%A9aral-seelentod": {
+        "c": {
+          "name": "Féaral",
+          "region": "eu",
+          "surname": "Seelentod"
+        },
+        "lines": [
+          "🗝️ **[Scarlet Monastery: Cathedral](https://www.wowhead.com/forever/de/search?q=Scarlet%20Monastery%3A%20Cathedral)** zum ersten Mal abgeschlossen"
+        ],
+        "snap": {
+          "class": "Warrior",
+          "level": 37
+        }
+      },
       "eu:lockendotter-bonechrusher": {
         "c": {
           "name": "Lockendotter",
@@ -72914,6 +72959,7 @@
     "Cape of the Brotherhood": "Cape der Bruderschaft",
     "Captain Rackmore's Tiller": "Käpt'n Rackmores Pinne",
     "Captain's Bracers of the Bandit": "Hauptmanns-Armschienen des Banditen",
+    "Captain's Circlet of the Bear": "Hauptmanns-Reif des Bären",
     "Captain's Cloak of the Owl": "Hauptmanns-Umhang der Eule",
     "Carapace of Tuten'kash": "Knochenpanzer von Tuten'kash",
     "Careful Aim": "Sorgfältiges Zielen",
@@ -78232,7 +78278,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1798418140,
+  "saved_at": 1798419280,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
