@@ -54014,6 +54014,7 @@
       "achievements": {
         "61499": "Novice Warrior",
         "62015": "Journeyman Blacksmith",
+        "62031": "Novice Spelunker",
         "728": "Explore Durotar",
         "736": "Explore Mulgore",
         "750": "Explore The Barrens",
@@ -54039,7 +54040,7 @@
         },
         "1093": {
           "boss": "Scarlet Commander Mograine",
-          "count": 1,
+          "count": 2,
           "instance": "Scarlet Monastery"
         },
         "15028": {
@@ -54062,6 +54063,11 @@
           "count": 1,
           "instance": "Gnomeregan"
         },
+        "63570": {
+          "boss": "Edwin VanCleef",
+          "count": 1,
+          "instance": "Deadmines"
+        },
         "63571": {
           "boss": "Rath'mael",
           "count": 2,
@@ -54079,7 +54085,7 @@
         },
         "6786": {
           "boss": "High Inquisitor Whitemane",
-          "count": 1,
+          "count": 2,
           "instance": "Scarlet Monastery"
         }
       },
@@ -54127,6 +54133,10 @@
           "name": "Houndmaster Boomerang",
           "quality": "RARE"
         },
+        "274607": {
+          "name": "Viscera Spaulders",
+          "quality": "RARE"
+        },
         "274608": {
           "name": "Maw of Min'loth",
           "quality": "RARE"
@@ -54166,8 +54176,8 @@
       },
       "ilvl": null,
       "last_explored": "Alterac Mountains",
-      "last_login": 1798468085000,
-      "level": 42,
+      "last_login": 1798501584000,
+      "level": 43,
       "level_at": {
         "34": 1796649522,
         "35": 1796672319,
@@ -54177,7 +54187,8 @@
         "39": 1797339005,
         "40": 1797537386,
         "41": 1797614082,
-        "42": 1797981944
+        "42": 1797981944,
+        "43": 1798502269
       },
       "professions": {
         "Blacksmithing": 193,
@@ -54515,6 +54526,10 @@
             "name": "Glowing Copper Boots"
           },
           {
+            "id": 54703,
+            "name": "Acolyte's Chain Shirt"
+          },
+          {
             "id": 54768,
             "name": "Officer's Belt"
           },
@@ -54741,12 +54756,12 @@
         },
         "Booty Bay": {
           "name": "Friendly",
-          "raw": 4086,
+          "raw": 4261,
           "tier": 4
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 9122,
+          "raw": 9653,
           "tier": 5
         },
         "Durotar Supply and Logistics": {
@@ -54761,54 +54776,54 @@
         },
         "Everlook": {
           "name": "Friendly",
-          "raw": 3566,
+          "raw": 3716,
           "tier": 4
         },
         "Gadgetzan": {
           "name": "Friendly",
-          "raw": 3596,
+          "raw": 3746,
           "tier": 4
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 11857,
+          "raw": 12295,
           "tier": 5
         },
         "Powderfuse": {
           "name": "Friendly",
-          "raw": 3541,
+          "raw": 3666,
           "tier": 4
         },
         "Ratchet": {
           "name": "Friendly",
-          "raw": 5582,
+          "raw": 5732,
           "tier": 4
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 17253,
+          "raw": 17447,
           "tier": 5
         },
         "Undercity": {
           "name": "Friendly",
-          "raw": 7475,
+          "raw": 7668,
           "tier": 4
         }
       },
       "spec": "Protection",
       "stats": {
-        "critters": 66,
+        "critters": 93,
         "deaths": 41,
         "drinks": 1,
-        "flights": 115,
-        "food": 114,
-        "health_potions": 70,
-        "hearths": 59,
-        "killing_blows": 4934,
-        "mobs": 7497,
-        "quests": 420
+        "flights": 118,
+        "food": 115,
+        "health_potions": 72,
+        "hearths": 63,
+        "killing_blows": 5141,
+        "mobs": 8061,
+        "quests": 428
       },
-      "xp": 74571
+      "xp": 66642
     },
     "eu:rausmit-deviechers": {
       "achievements": {
@@ -72720,6 +72735,21 @@
           "class": "Hunter",
           "level": 39
         }
+      },
+      "eu:rammsie-durchdiewand": {
+        "c": {
+          "name": "Rammsie",
+          "region": "eu",
+          "surname": "Durchdiewand"
+        },
+        "lines": [
+          "🗝️ **[The Deadmines](https://www.wowhead.com/forever/de/search?q=The%20Deadmines)** zum ersten Mal abgeschlossen",
+          "🎖️ [Novice Spelunker](https://www.wowhead.com/forever/de/achievement=62031)"
+        ],
+        "snap": {
+          "class": "Warrior",
+          "level": 43
+        }
       }
     },
     "last": "2026-12-28"
@@ -78616,7 +78646,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1798501283,
+  "saved_at": 1798502271,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
