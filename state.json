@@ -48105,6 +48105,7 @@
         "62015": "Journeyman Blacksmith",
         "62016": "Expert Blacksmith",
         "62028": "Journeyman Tailor",
+        "62029": "Expert Tailor",
         "62031": "Novice Spelunker",
         "62032": "Experienced Spelunker",
         "63684": "Explore Shen'dralas",
@@ -48256,7 +48257,7 @@
       },
       "ilvl": null,
       "last_explored": "Shen'dralas",
-      "last_login": 1798397802000,
+      "last_login": 1798493060000,
       "level": 48,
       "level_at": {
         "43": 1797979215,
@@ -48769,11 +48770,6 @@
           "raw": 5220,
           "tier": 4
         },
-        "Cenarion Circle": {
-          "name": "Neutral",
-          "raw": 0,
-          "tier": 3
-        },
         "Darkmoon Faire": {
           "name": "Neutral",
           "raw": 50,
@@ -48829,11 +48825,6 @@
           "raw": 4407,
           "tier": 4
         },
-        "Shen'dralar": {
-          "name": "Neutral",
-          "raw": 0,
-          "tier": 3
-        },
         "Thunder Bluff": {
           "name": "Friendly",
           "raw": 6393,
@@ -48850,7 +48841,7 @@
         "critters": 66,
         "deaths": 24,
         "drinks": 69,
-        "flights": 113,
+        "flights": 115,
         "food": 86,
         "health_potions": 42,
         "hearths": 65,
@@ -58712,7 +58703,7 @@
       },
       "ilvl": null,
       "last_explored": "Mulgore",
-      "last_login": 1798462126000,
+      "last_login": 1798491377000,
       "level": 60,
       "level_at": {
         "57": 1795968947,
@@ -72567,7 +72558,22 @@
     ]
   },
   "daily_digest": {
-    "items": {},
+    "items": {
+      "eu:naivius-gramgammel": {
+        "c": {
+          "name": "Naivius",
+          "region": "eu",
+          "surname": "Gramgammel"
+        },
+        "lines": [
+          "🎖️ [Expert Tailor](https://www.wowhead.com/forever/de/achievement=62029)"
+        ],
+        "snap": {
+          "class": "Paladin",
+          "level": 48
+        }
+      }
+    },
     "last": "2026-12-28"
   },
   "de_names": {
@@ -78459,7 +78465,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1798491415,
+  "saved_at": 1798493154,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
