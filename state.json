@@ -49302,11 +49302,11 @@
       },
       "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6939/173/2805933-avatar.jpg",
       "best_item": {
-        "id": 272397,
+        "id": 226881,
         "ilvl": null,
-        "name": "Ranger's Belt",
+        "name": "Beastmaster's Treads",
         "quality": "EPIC",
-        "slot": "Waist"
+        "slot": "Feet"
       },
       "boss_kills": {
         "1092": {
@@ -49351,7 +49351,7 @@
         },
         "15031": {
           "boss": "Baron Rivendare",
-          "count": 2,
+          "count": 7,
           "instance": "Stratholme"
         },
         "6139": {
@@ -49378,6 +49378,11 @@
           "boss": "Overlord Wyrmthalak",
           "count": 2,
           "instance": "Lower Blackrock Spire"
+        },
+        "6146": {
+          "boss": "King Gordok",
+          "count": 1,
+          "instance": "Dire Maul"
         },
         "63572": {
           "boss": "Shade of the Archmage",
@@ -49468,13 +49473,29 @@
           "name": "Woven Ivy Necklace",
           "quality": "RARE"
         },
+        "22150": {
+          "name": "Beads of Ogre Might",
+          "quality": "RARE"
+        },
         "22321": {
           "name": "Heart of Wyrmthalak",
+          "quality": "RARE"
+        },
+        "226881": {
+          "name": "Beastmaster's Treads",
+          "quality": "EPIC"
+        },
+        "226882": {
+          "name": "Beastmaster's Pants",
           "quality": "RARE"
         },
         "226883": {
           "name": "Beastmaster's Gauntlets",
           "quality": "EPIC"
+        },
+        "226884": {
+          "name": "Beastmaster's Mantle",
+          "quality": "RARE"
         },
         "226885": {
           "name": "Beastmaster's Bindings",
@@ -49507,7 +49528,7 @@
       },
       "ilvl": null,
       "last_explored": "The Hinterlands",
-      "last_login": 1798386773000,
+      "last_login": 1798423796000,
       "level": 60,
       "level_at": {
         "60": 1796768074
@@ -49680,6 +49701,10 @@
           {
             "id": 10776,
             "name": "Heavy Scorpid Belt"
+          },
+          {
+            "id": 10779,
+            "name": "Chimeric Leggings"
           },
           {
             "id": 10780,
@@ -50058,6 +50083,10 @@
             "name": "Tooled Leather Bracers"
           },
           {
+            "id": 55097,
+            "name": "Mender's Leather Gauntlets"
+          },
+          {
             "id": 55101,
             "name": "Prowler's Leather Gauntlets"
           },
@@ -50175,9 +50204,9 @@
       },
       "reputations": {
         "Argent Dawn": {
-          "name": "Honored",
-          "raw": 17571,
-          "tier": 5
+          "name": "Revered",
+          "raw": 22599,
+          "tier": 6
         },
         "Barkskin Burrow": {
           "name": "Unfriendly",
@@ -50206,7 +50235,7 @@
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 17955,
+          "raw": 18105,
           "tier": 5
         },
         "Durotar Supply and Logistics": {
@@ -50236,7 +50265,7 @@
         },
         "Orgrimmar": {
           "name": "Revered",
-          "raw": 22750,
+          "raw": 22900,
           "tier": 6
         },
         "Powderfuse": {
@@ -50249,6 +50278,11 @@
           "raw": 9934,
           "tier": 5
         },
+        "Shen'dralar": {
+          "name": "Neutral",
+          "raw": 200,
+          "tier": 3
+        },
         "Thorium Brotherhood": {
           "name": "Neutral",
           "raw": 700,
@@ -50256,7 +50290,7 @@
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 14792,
+          "raw": 14942,
           "tier": 5
         },
         "Timbermaw Hold": {
@@ -50266,29 +50300,24 @@
         },
         "Undercity": {
           "name": "Honored",
-          "raw": 13068,
+          "raw": 13218,
           "tier": 5
-        },
-        "Windshapers": {
-          "name": "Neutral",
-          "raw": 0,
-          "tier": 3
         }
       },
       "spec": "Beast Mastery",
       "stats": {
-        "critters": 442,
-        "deaths": 101,
-        "drinks": 829,
-        "flights": 287,
+        "critters": 453,
+        "deaths": 102,
+        "drinks": 918,
+        "flights": 293,
         "food": 47,
         "health_potions": 70,
-        "hearths": 70,
+        "hearths": 73,
         "honorable_kills": 1,
-        "killing_blows": 11040,
-        "mana_potions": 16,
-        "mobs": 24110,
-        "quests": 920
+        "killing_blows": 11457,
+        "mana_potions": 17,
+        "mobs": 25731,
+        "quests": 928
       },
       "xp": 0
     },
@@ -72400,6 +72429,22 @@
           "level": 15
         }
       },
+      "eu:ny-vo": {
+        "c": {
+          "name": "Ny",
+          "region": "eu",
+          "surname": "Vo"
+        },
+        "lines": [
+          "🗝️ **[Dire Maul: North](https://www.wowhead.com/forever/de/search?q=Dire%20Maul%3A%20North)** zum ersten Mal abgeschlossen",
+          "🤝 **Respektvoll** bei Argentumdämmerung",
+          "🟣 Neu angelegt: **[Treter der Tierherrschaft](https://www.wowhead.com/forever/de/item=226881)** (Feet)"
+        ],
+        "snap": {
+          "class": "Hunter",
+          "level": 60
+        }
+      },
       "eu:ogmar-donnerhammer": {
         "c": {
           "name": "Ogmar",
@@ -72769,7 +72814,10 @@
     "Beastmaster's Gloves": "Handschuhe der Tierherrschaft",
     "Beastmaster's Helm": "Helm der Tierherrschaft",
     "Beastmaster's Legs": "Beine der Tierherrschaft",
+    "Beastmaster's Mantle": "Mantel der Tierherrschaft",
+    "Beastmaster's Pants": "Hose der Tierherrschaft",
     "Beastmaster's Shoulders": "Schultern der Tierherrschaft",
+    "Beastmaster's Treads": "Treter der Tierherrschaft",
     "Beastmaster's Waist": "Hüfte der Tierherrschaft",
     "Beastslayer's Trident": "Dreizack des Bestientöters",
     "Beaststalker Armor": "Rüstung des Bestienjägers",
@@ -74282,6 +74330,7 @@
     "Increased Dodge 1": "Erhöhtes Ausweichen 1",
     "Increased Feral Combat": "Verbesserter 'Wilder Kampf'",
     "Increased Pet Crit +2%": "Kritische Trefferchance des Begleiters +2% erhöht",
+    "Increased Pet Damage +3%": "Schaden des Begleiters +3% erhöht",
     "Increased Regrowth Healing": "Heilungserhöhung für 'Nachwachsen'",
     "Indoctrinated Choker": "Halsreif des Indoktrinierten",
     "Infantry Bracers": "Infanteriearmschienen",
@@ -77351,7 +77400,7 @@
       {
         "class": null,
         "guild": true,
-        "level": 11,
+        "level": 15,
         "name": "Lorenzo",
         "rank": 5,
         "region": "eu",
@@ -77459,7 +77508,7 @@
       {
         "class": null,
         "guild": true,
-        "level": 54,
+        "level": 55,
         "name": "Blck",
         "rank": 5,
         "region": "eu",
@@ -77801,7 +77850,7 @@
       {
         "class": null,
         "guild": true,
-        "level": 33,
+        "level": 34,
         "name": "Freya",
         "rank": 2,
         "region": "eu",
@@ -78053,7 +78102,7 @@
       {
         "class": null,
         "guild": true,
-        "level": 35,
+        "level": 36,
         "name": "Dokhan",
         "rank": 5,
         "region": "eu",
@@ -78260,7 +78309,7 @@
       {
         "class": null,
         "guild": true,
-        "level": 38,
+        "level": 39,
         "name": "Aya",
         "rank": 5,
         "region": "eu",
@@ -78350,7 +78399,7 @@
       {
         "class": null,
         "guild": true,
-        "level": 36,
+        "level": 37,
         "name": "Féaral",
         "rank": 6,
         "region": "eu",
@@ -78370,7 +78419,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1798422990,
+  "saved_at": 1798424432,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
