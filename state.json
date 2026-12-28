@@ -7116,7 +7116,7 @@
         },
         "15030": {
           "boss": "Darkmaster Gandling",
-          "count": 2,
+          "count": 3,
           "instance": "Scholomance"
         },
         "15031": {
@@ -7151,7 +7151,7 @@
         },
         "6145": {
           "boss": "Overlord Wyrmthalak",
-          "count": 3,
+          "count": 4,
           "instance": "Lower Blackrock Spire"
         },
         "63571": {
@@ -7277,6 +7277,10 @@
           "name": "Demondash Spaulders",
           "quality": "RARE"
         },
+        "19107": {
+          "name": "Bloodseeker",
+          "quality": "RARE"
+        },
         "19159": {
           "name": "Woven Ivy Necklace",
           "quality": "RARE"
@@ -7392,7 +7396,7 @@
       },
       "ilvl": null,
       "last_explored": "Mount Hyjal",
-      "last_login": 1798482233000,
+      "last_login": 1798497940000,
       "level": 60,
       "level_at": {
         "21": 1795806742,
@@ -7883,7 +7887,7 @@
       "reputations": {
         "Argent Dawn": {
           "name": "Friendly",
-          "raw": 7128,
+          "raw": 8658,
           "tier": 4
         },
         "Barkskin Burrow": {
@@ -7923,7 +7927,7 @@
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 14206,
+          "raw": 14258,
           "tier": 5
         },
         "Earthen Ring": {
@@ -7938,7 +7942,7 @@
         },
         "Frostwolf Clan": {
           "name": "Honored",
-          "raw": 10873,
+          "raw": 11083,
           "tier": 5
         },
         "Gadgetzan": {
@@ -7948,7 +7952,7 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 19951,
+          "raw": 20161,
           "tier": 5
         },
         "Powderfuse": {
@@ -7973,7 +7977,7 @@
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 12248,
+          "raw": 12301,
           "tier": 5
         },
         "Timbermaw Hold": {
@@ -7983,29 +7987,29 @@
         },
         "Undercity": {
           "name": "Honored",
-          "raw": 9968,
+          "raw": 10021,
           "tier": 5
         },
         "Warsong Outriders": {
           "name": "Neutral",
-          "raw": 730,
+          "raw": 865,
           "tier": 3
         }
       },
-      "spec": "Beast Mastery",
+      "spec": "Marksmanship",
       "stats": {
-        "critters": 214,
-        "deaths": 125,
-        "drinks": 1197,
-        "flights": 148,
-        "food": 628,
+        "critters": 253,
+        "deaths": 137,
+        "drinks": 1248,
+        "flights": 154,
+        "food": 634,
         "health_potions": 51,
-        "hearths": 62,
-        "honorable_kills": 1146,
-        "killing_blows": 7988,
+        "hearths": 65,
+        "honorable_kills": 1209,
+        "killing_blows": 8133,
         "mana_potions": 48,
-        "mobs": 16080,
-        "quests": 714
+        "mobs": 16532,
+        "quests": 725
       },
       "xp": 0
     },
@@ -48973,6 +48977,11 @@
           "count": 1,
           "instance": "Shadowfang Keep"
         },
+        "1093": {
+          "boss": "Scarlet Commander Mograine",
+          "count": 2,
+          "instance": "Scarlet Monastery"
+        },
         "15028": {
           "boss": "Mutanus the Devourer",
           "count": 1,
@@ -49012,12 +49021,21 @@
           "boss": "Lyn the Ignored",
           "count": 1,
           "instance": "City of Dalaran"
+        },
+        "6786": {
+          "boss": "High Inquisitor Whitemane",
+          "count": 2,
+          "instance": "Scarlet Monastery"
         }
       },
       "class": "Hunter",
       "dungeons": {},
       "first_seen": 1797537386,
       "gear": {
+        "19508": {
+          "name": "Branded Leather Bracers",
+          "quality": "RARE"
+        },
         "251533": {
           "name": "Forsaken Greataxe",
           "quality": "RARE"
@@ -49082,6 +49100,10 @@
           "name": "Agamaggan's Clutch",
           "quality": "RARE"
         },
+        "6802": {
+          "name": "Sword of Omen",
+          "quality": "RARE"
+        },
         "7689": {
           "name": "Morbid Dawn",
           "quality": "RARE"
@@ -49097,8 +49119,8 @@
       },
       "ilvl": null,
       "last_explored": "Thousand Needles",
-      "last_login": 1798478523000,
-      "level": 38,
+      "last_login": 1798498312000,
+      "level": 39,
       "level_at": {
         "31": 1797537386,
         "32": 1797615598,
@@ -49107,12 +49129,13 @@
         "35": 1797981226,
         "36": 1798290847,
         "37": 1798358125,
-        "38": 1798388774
+        "38": 1798388774,
+        "39": 1798498507
       },
       "professions": {
         "Cooking": 53,
         "Engineering": 125,
-        "First Aid": 142,
+        "First Aid": 150,
         "Mining": 115
       },
       "race": "Tauren",
@@ -49268,6 +49291,10 @@
         ],
         "First Aid": [
           {
+            "id": 4414,
+            "name": "Silk Bandage"
+          },
+          {
             "id": 4417,
             "name": "Anti-Venom"
           },
@@ -49357,7 +49384,7 @@
         },
         "Darkspear Trolls": {
           "name": "Friendly",
-          "raw": 8781,
+          "raw": 8831,
           "tier": 4
         },
         "Durotar Supply and Logistics": {
@@ -49382,7 +49409,7 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 10870,
+          "raw": 10920,
           "tier": 5
         },
         "Powderfuse": {
@@ -49397,30 +49424,30 @@
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 16175,
+          "raw": 16225,
           "tier": 5
         },
         "Undercity": {
           "name": "Friendly",
-          "raw": 6975,
+          "raw": 7175,
           "tier": 4
         }
       },
       "spec": "Beast Mastery",
       "stats": {
-        "critters": 52,
+        "critters": 54,
         "deaths": 17,
-        "drinks": 48,
-        "flights": 124,
+        "drinks": 49,
+        "flights": 126,
         "food": 33,
         "health_potions": 16,
-        "hearths": 34,
-        "killing_blows": 2772,
+        "hearths": 35,
+        "killing_blows": 2869,
         "mana_potions": 4,
-        "mobs": 4285,
-        "quests": 329
+        "mobs": 4599,
+        "quests": 332
       },
-      "xp": 69697
+      "xp": 36646
     },
     "eu:ny-vo": {
       "achievements": {
@@ -72622,6 +72649,21 @@
           "class": "Paladin",
           "level": 48
         }
+      },
+      "eu:nero-dirt": {
+        "c": {
+          "name": "Nero",
+          "region": "eu",
+          "surname": "Dirt"
+        },
+        "lines": [
+          "🛠️ **Erste Hilfe** auf 150",
+          "🗝️ **[Scarlet Monastery: Cathedral](https://www.wowhead.com/forever/de/search?q=Scarlet%20Monastery%3A%20Cathedral)** zum ersten Mal abgeschlossen"
+        ],
+        "snap": {
+          "class": "Hunter",
+          "level": 39
+        }
       }
     },
     "last": "2026-12-28"
@@ -73008,6 +73050,7 @@
     "Bloodmaster's Ring": "Blutmeisterring",
     "Bloodmoon Cloak": "Blutmondumhang",
     "Bloodsail Buccaneers": "Blutsegelbukaniere",
+    "Bloodseeker": "Blutsucher",
     "Bloodshot Greaves": "Blutunterlaufene Schienbeinschützer",
     "Bloodsnout Striker": "Blutschnauzenschläger",
     "Bloodspattered Gloves of Magic": "Blutbespritzte Handschuhe der Magie",
@@ -77605,7 +77648,7 @@
       {
         "class": null,
         "guild": true,
-        "level": 56,
+        "level": 57,
         "name": "Blck",
         "rank": 5,
         "region": "eu",
@@ -77695,7 +77738,7 @@
       {
         "class": null,
         "guild": true,
-        "level": 36,
+        "level": 37,
         "name": "Thalgrim",
         "rank": 5,
         "region": "eu",
@@ -77841,7 +77884,7 @@
         "guild": true,
         "level": 60,
         "name": "Fred",
-        "rank": 6,
+        "rank": 5,
         "region": "eu",
         "surname": "Haudrauf"
       },
@@ -78055,7 +78098,7 @@
       {
         "class": null,
         "guild": true,
-        "level": 42,
+        "level": 43,
         "name": "Rammsie",
         "rank": 5,
         "region": "eu",
@@ -78208,7 +78251,7 @@
       {
         "class": null,
         "guild": true,
-        "level": 38,
+        "level": 39,
         "name": "Nero",
         "rank": 5,
         "region": "eu",
@@ -78316,9 +78359,9 @@
       {
         "class": null,
         "guild": true,
-        "level": 21,
+        "level": 22,
         "name": "Af",
-        "rank": 6,
+        "rank": 5,
         "region": "eu",
         "surname": "Fa"
       },
@@ -78498,7 +78541,7 @@
         "guild": true,
         "level": 37,
         "name": "Féaral",
-        "rank": 6,
+        "rank": 5,
         "region": "eu",
         "surname": "Seelentod"
       },
@@ -78507,7 +78550,7 @@
         "guild": true,
         "level": 25,
         "name": "Erna",
-        "rank": 6,
+        "rank": 5,
         "region": "eu",
         "surname": "Destruktiv"
       }
@@ -78516,7 +78559,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1798497746,
+  "saved_at": 1798498508,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
