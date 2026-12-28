@@ -22927,6 +22927,11 @@
           "count": 1,
           "instance": "Zul'Farrak"
         },
+        "1096": {
+          "boss": "General Drakkisath",
+          "count": 1,
+          "instance": "Upper Blackrock Spire"
+        },
         "15028": {
           "boss": "Mutanus the Devourer",
           "count": 1,
@@ -23000,6 +23005,14 @@
           "name": "Crest of Supremacy",
           "quality": "RARE"
         },
+        "12602": {
+          "name": "Draconian Deflector",
+          "quality": "RARE"
+        },
+        "12935": {
+          "name": "Warmaster Legguards",
+          "quality": "RARE"
+        },
         "13377": {
           "name": "Miniature Cannon Balls",
           "quality": "RARE"
@@ -23010,6 +23023,10 @@
         },
         "13397": {
           "name": "Stoneskin Gargoyle Cape",
+          "quality": "RARE"
+        },
+        "13966": {
+          "name": "Mark of Tyranny",
           "quality": "RARE"
         },
         "16734": {
@@ -23064,6 +23081,10 @@
           "name": "Myrmidon's Signet",
           "quality": "EPIC"
         },
+        "226865": {
+          "name": "Wristguards of Heroism",
+          "quality": "RARE"
+        },
         "274643": {
           "name": "Gutcutter Hatchet",
           "quality": "RARE"
@@ -23115,7 +23136,7 @@
       },
       "ilvl": null,
       "last_explored": "Mount Hyjal",
-      "last_login": 1798399052000,
+      "last_login": 1798475738000,
       "level": 60,
       "level_at": {
         "50": 1797161288,
@@ -23356,7 +23377,7 @@
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 16647,
+          "raw": 16851,
           "tier": 5
         },
         "Durotar Supply and Logistics": {
@@ -23386,7 +23407,7 @@
         },
         "Orgrimmar": {
           "name": "Revered",
-          "raw": 21151,
+          "raw": 21355,
           "tier": 6
         },
         "Powderfuse": {
@@ -23406,7 +23427,7 @@
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 14416,
+          "raw": 14620,
           "tier": 5
         },
         "Timbermaw Hold": {
@@ -23416,22 +23437,22 @@
         },
         "Undercity": {
           "name": "Honored",
-          "raw": 11780,
+          "raw": 11984,
           "tier": 5
         }
       },
       "spec": "Protection",
       "stats": {
-        "critters": 152,
+        "critters": 156,
         "deaths": 62,
-        "flights": 156,
+        "flights": 159,
         "food": 60,
         "health_potions": 55,
-        "hearths": 67,
+        "hearths": 69,
         "honorable_kills": 1,
-        "killing_blows": 5888,
-        "mobs": 11018,
-        "quests": 806
+        "killing_blows": 5948,
+        "mobs": 11217,
+        "quests": 811
       },
       "xp": 0
     },
@@ -27187,17 +27208,17 @@
       "gear": {},
       "ilvl": null,
       "last_explored": "Thousand Needles",
-      "last_login": 1798366208000,
+      "last_login": 1798475794000,
       "level": 13,
       "level_at": {
         "12": 1798323933,
         "13": 1798366424
       },
       "professions": {
-        "Cooking": 75,
-        "Enchanting": 62,
+        "Cooking": 76,
+        "Enchanting": 82,
         "First Aid": 35,
-        "Fishing": 21,
+        "Fishing": 22,
         "Tailoring": 112
       },
       "race": "Orc",
@@ -27209,8 +27230,20 @@
             "name": "Charred Wolf Meat"
           },
           {
+            "id": 1536,
+            "name": "Spiced Wolf Meat"
+          },
+          {
             "id": 1537,
             "name": "Roasted Boar Meat"
+          },
+          {
+            "id": 1538,
+            "name": "Coyote Steak"
+          },
+          {
+            "id": 1543,
+            "name": "Crab Cake"
           },
           {
             "id": 11976,
@@ -27219,6 +27252,14 @@
           {
             "id": 11977,
             "name": "Gingerbread Cookie"
+          },
+          {
+            "id": 4355,
+            "name": "Longjaw Mud Snapper"
+          },
+          {
+            "id": 3964,
+            "name": "Boiled Clams"
           },
           {
             "id": 4786,
@@ -27513,22 +27554,22 @@
       "reputations": {
         "Darkspear Trolls": {
           "name": "Friendly",
-          "raw": 6370,
+          "raw": 6420,
           "tier": 4
         },
         "Orgrimmar": {
           "name": "Friendly",
-          "raw": 7995,
+          "raw": 8045,
           "tier": 4
         },
         "Thunder Bluff": {
           "name": "Friendly",
-          "raw": 3200,
+          "raw": 3400,
           "tier": 4
         },
         "Undercity": {
           "name": "Neutral",
-          "raw": 600,
+          "raw": 650,
           "tier": 3
         }
       },
@@ -27540,9 +27581,9 @@
         "hearths": 3,
         "killing_blows": 361,
         "mobs": 394,
-        "quests": 64
+        "quests": 65
       },
-      "xp": 2256
+      "xp": 2906
     },
     "eu:gnom-brecher": {
       "achievements": {
@@ -72591,6 +72632,20 @@
           "level": 37
         }
       },
+      "eu:fred-haudrauf": {
+        "c": {
+          "name": "Fred",
+          "region": "eu",
+          "surname": "Haudrauf"
+        },
+        "lines": [
+          "🗝️ **[Obere Schwarzfelsspitze](https://www.wowhead.com/forever/de/search?q=Obere%20Schwarzfelsspitze)** zum ersten Mal abgeschlossen"
+        ],
+        "snap": {
+          "class": "Warrior",
+          "level": 60
+        }
+      },
       "eu:freya-graufuss": {
         "c": {
           "name": "Freya",
@@ -72604,6 +72659,20 @@
         "snap": {
           "class": "Shaman",
           "level": 34
+        }
+      },
+      "eu:gno-rah": {
+        "c": {
+          "name": "Gno",
+          "region": "eu",
+          "surname": "Rah"
+        },
+        "lines": [
+          "🛠️ **Verzauberkunst** auf 75"
+        ],
+        "snap": {
+          "class": "Warlock",
+          "level": 13
         }
       },
       "eu:lockendotter-bonechrusher": {
@@ -73042,6 +73111,7 @@
     "Baron's Scepter": "Szepter des Barons",
     "Barrage": "Sperrfeuer",
     "Basilisk Hide Pants": "Basilisken-Balg-Hose",
+    "Bastion of Tyranny": "Bastion der Tyrannei",
     "Battered Cloak": "Ramponierter Umhang",
     "Battered Leather Pants": "Ramponierte Lederhose",
     "Battered Viking Shield": "Ramponierter Wikingerschild",
@@ -74877,6 +74947,7 @@
     "Marbled Buckler": "Marmorierter Rundschild",
     "Mark of Hakkar": "Mal von Hakkar",
     "Mark of Resolution": "Mal der Resolution",
+    "Mark of Tyranny": "Mal der Tyrannei",
     "Mark of the Chosen": "Mal der Auserwählten",
     "Mark of the Pack Leader": "Mal des Rudelführers",
     "Marksman's Girdle": "Schützengurt",
@@ -76447,6 +76518,7 @@
     "Wrangling Spaulders": "Zänkerschiftung",
     "Wrex's Pinky Ring": "Wrex' Ring für den kleinen Finger",
     "Wrist": "Handgelenke",
+    "Wristguards of Heroism": "Handgelenksschützer des Heldentums",
     "Wristguards of Renown": "Handgelenksschützer des Ruhms",
     "Wyrmthalak's Shackles": "Wyrmthalaks Fesseln",
     "Wyrmtongue Shoulders": "Schulterstücke der Wyrmzunge",
@@ -78701,7 +78773,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1798475254,
+  "saved_at": 1798476021,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
