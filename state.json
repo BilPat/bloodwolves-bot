@@ -23383,6 +23383,7 @@
         "62018": "Journeyman Enchanter",
         "62021": "Journeyman Engineer",
         "728": "Explore Durotar",
+        "846": "Explore Thousand Needles",
         "847": "Explore Stonetalon Mountains",
         "855": "Explore Moonglade"
       },
@@ -23415,9 +23416,9 @@
         }
       },
       "ilvl": 19,
-      "last_explored": "Moonglade",
-      "last_login": 1798396778000,
-      "level": 33,
+      "last_explored": "Thousand Needles",
+      "last_login": 1798419228000,
+      "level": 34,
       "level_at": {
         "26": 1794866470,
         "27": 1795457890,
@@ -23426,13 +23427,14 @@
         "30": 1796003748,
         "31": 1798331705,
         "32": 1798338810,
-        "33": 1798396893
+        "33": 1798396893,
+        "34": 1798420587
       },
       "professions": {
         "Cooking": 1,
         "First Aid": 106,
-        "Leatherworking": 132,
-        "Skinning": 218
+        "Leatherworking": 140,
+        "Skinning": 222
       },
       "race": "Troll",
       "raids": {},
@@ -23631,6 +23633,10 @@
             "name": "Toughened Leather Gloves"
           },
           {
+            "id": 2183,
+            "name": "Green Leather Belt"
+          },
+          {
             "id": 2195,
             "name": "Cured Light Hide"
           },
@@ -23663,8 +23669,20 @@
             "name": "Dark Leather Pants"
           },
           {
+            "id": 4160,
+            "name": "Guardian Pants"
+          },
+          {
             "id": 52647,
             "name": "Camp Tent"
+          },
+          {
+            "id": 55156,
+            "name": "Forceful Heavy Armor Kit"
+          },
+          {
+            "id": 55157,
+            "name": "Mystic Heavy Armor Kit"
           },
           {
             "id": 55184,
@@ -23710,7 +23728,7 @@
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 13261,
+          "raw": 13592,
           "tier": 5
         },
         "Durotar Supply and Logistics": {
@@ -23730,7 +23748,7 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 15993,
+          "raw": 16531,
           "tier": 5
         },
         "Powderfuse": {
@@ -23745,12 +23763,12 @@
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 11331,
+          "raw": 11962,
           "tier": 5
         },
         "Undercity": {
           "name": "Honored",
-          "raw": 9862,
+          "raw": 10156,
           "tier": 5
         }
       },
@@ -23759,16 +23777,16 @@
         "critters": 8,
         "deaths": 17,
         "drinks": 171,
-        "flights": 83,
+        "flights": 87,
         "food": 14,
         "health_potions": 61,
-        "hearths": 23,
-        "killing_blows": 1985,
+        "hearths": 24,
+        "killing_blows": 2017,
         "mana_potions": 14,
-        "mobs": 3239,
-        "quests": 317
+        "mobs": 3310,
+        "quests": 332
       },
-      "xp": 17029
+      "xp": 235
     },
     "eu:gamweis-samdschie": {
       "achievements": {
@@ -37777,7 +37795,7 @@
       },
       "ilvl": 14,
       "last_explored": "Arathi Highlands",
-      "last_login": 1798417685000,
+      "last_login": 1798419998000,
       "level": 42,
       "level_at": {
         "23": 1794866470,
@@ -38146,7 +38164,7 @@
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 14010,
+          "raw": 14110,
           "tier": 5
         },
         "Durotar Supply and Logistics": {
@@ -38171,7 +38189,7 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 15978,
+          "raw": 16003,
           "tier": 5
         },
         "Powderfuse": {
@@ -38191,12 +38209,12 @@
         },
         "Thunder Bluff": {
           "name": "Friendly",
-          "raw": 8722,
+          "raw": 8747,
           "tier": 4
         },
         "Undercity": {
           "name": "Friendly",
-          "raw": 8227,
+          "raw": 8252,
           "tier": 4
         }
       },
@@ -38205,15 +38223,15 @@
         "critters": 164,
         "deaths": 25,
         "drinks": 1,
-        "flights": 163,
+        "flights": 164,
         "food": 23,
         "health_potions": 38,
         "hearths": 51,
         "killing_blows": 3982,
         "mobs": 7368,
-        "quests": 340
+        "quests": 341
       },
-      "xp": 4517
+      "xp": 7817
     },
     "eu:kulia-kohmen": {
       "achievements": {
@@ -55646,11 +55664,13 @@
     "eu:sainex-stampfhuf": {
       "achievements": {
         "61502": "Novice Druid",
+        "61503": "Experienced Druid",
         "62006": "Novice Shaman",
         "62012": "Journeyman Alchemist",
         "62013": "Expert Alchemist",
         "62024": "Journeyman Leatherworker",
         "62031": "Novice Spelunker",
+        "62032": "Experienced Spelunker",
         "728": "Explore Durotar",
         "736": "Explore Mulgore",
         "750": "Explore The Barrens",
@@ -55798,6 +55818,14 @@
           "name": "Knucklebone Ring",
           "quality": "RARE"
         },
+        "275044": {
+          "name": "Bloodsport Band",
+          "quality": "RARE"
+        },
+        "279480": {
+          "name": "Bigger Rock on Bigger Stick",
+          "quality": "RARE"
+        },
         "279885": {
           "name": "Ceremonial Mallet",
           "quality": "RARE"
@@ -55821,8 +55849,8 @@
       },
       "ilvl": null,
       "last_explored": "Arathi Highlands",
-      "last_login": 1798388253000,
-      "level": 44,
+      "last_login": 1798420374000,
+      "level": 45,
       "level_at": {
         "28": 1797442789,
         "31": 1797469082,
@@ -55837,14 +55865,15 @@
         "41": 1797977708,
         "42": 1798025153,
         "43": 1798298030,
-        "44": 1798373917
+        "44": 1798373917,
+        "45": 1798420587
       },
       "professions": {
         "Cooking": 213,
-        "First Aid": 225,
-        "Fishing": 212,
+        "First Aid": 240,
+        "Fishing": 213,
         "Leatherworking": 196,
-        "Skinning": 274
+        "Skinning": 277
       },
       "race": "Tauren",
       "raids": {},
@@ -56148,13 +56177,13 @@
           "tier": 0
         },
         "Bolder'ok Clan": {
-          "name": "Neutral",
-          "raw": 1751,
-          "tier": 3
+          "name": "Friendly",
+          "raw": 3861,
+          "tier": 4
         },
         "Booty Bay": {
           "name": "Friendly",
-          "raw": 3194,
+          "raw": 3474,
           "tier": 4
         },
         "Cenarion Circle": {
@@ -56179,12 +56208,12 @@
         },
         "Everlook": {
           "name": "Friendly",
-          "raw": 3107,
+          "raw": 3387,
           "tier": 4
         },
         "Gadgetzan": {
           "name": "Friendly",
-          "raw": 3119,
+          "raw": 3399,
           "tier": 4
         },
         "Orgrimmar": {
@@ -56194,12 +56223,12 @@
         },
         "Powderfuse": {
           "name": "Friendly",
-          "raw": 3219,
+          "raw": 3779,
           "tier": 4
         },
         "Ratchet": {
           "name": "Friendly",
-          "raw": 5601,
+          "raw": 5881,
           "tier": 4
         },
         "Thunder Bluff": {
@@ -56216,18 +56245,18 @@
       "spec": "Feral Combat",
       "stats": {
         "critters": 105,
-        "deaths": 14,
-        "drinks": 31,
-        "flights": 108,
-        "food": 35,
+        "deaths": 15,
+        "drinks": 33,
+        "flights": 110,
+        "food": 42,
         "health_potions": 20,
-        "hearths": 53,
-        "killing_blows": 4340,
+        "hearths": 54,
+        "killing_blows": 4406,
         "mana_potions": 3,
-        "mobs": 7159,
-        "quests": 551
+        "mobs": 7426,
+        "quests": 572
       },
-      "xp": 91695
+      "xp": 99262
     },
     "eu:salas-lusati": {
       "achievements": {
@@ -72324,6 +72353,21 @@
           "level": 37
         }
       },
+      "eu:freya-graufuss": {
+        "c": {
+          "name": "Freya",
+          "rank_name": "Gildenmitglied",
+          "region": "eu",
+          "surname": "Graufuss"
+        },
+        "lines": [
+          "🎖️ [Erkundet Tausend Nadeln](https://www.wowhead.com/forever/de/achievement=846)"
+        ],
+        "snap": {
+          "class": "Shaman",
+          "level": 34
+        }
+      },
       "eu:lockendotter-bonechrusher": {
         "c": {
           "name": "Lockendotter",
@@ -72385,6 +72429,21 @@
           "level": 26
         }
       },
+      "eu:sainex-stampfhuf": {
+        "c": {
+          "name": "Sainex",
+          "region": "eu",
+          "surname": "Stampfhuf"
+        },
+        "lines": [
+          "🎖️ [Experienced Druid](https://www.wowhead.com/forever/de/achievement=61503)",
+          "🎖️ [Experienced Spelunker](https://www.wowhead.com/forever/de/achievement=62032)"
+        ],
+        "snap": {
+          "class": "Druid",
+          "level": 45
+        }
+      },
       "eu:stinki-deule": {
         "c": {
           "name": "Stinki",
@@ -72426,6 +72485,20 @@
         "snap": {
           "class": "Druid",
           "level": 54
+        }
+      },
+      "us:whizz-aard": {
+        "c": {
+          "name": "whizz",
+          "region": "us",
+          "surname": "aard"
+        },
+        "lines": [
+          "Neues Reittier: **[Schecke](https://www.wowhead.com/forever/de/search?q=Schecke)**"
+        ],
+        "snap": {
+          "class": "Mage",
+          "level": 51
         }
       }
     },
@@ -75388,6 +75461,7 @@
     "Smokey's Lighter": "Smokeys Feuerzeug",
     "Smolderweb's Eye": "Glimmernetz' Auge",
     "Smotts' Compass": "Smotts' Kompass",
+    "Smouldering Leggings": "Glimmende Gamaschen",
     "Snake Eye Kaleidoscope": "Schlangenaugenkaleidoskop",
     "Snake Hoop": "Natternreifen",
     "Sniper Scope": "Heckenschützen-Zielfernrohr",
@@ -76992,6 +77066,21 @@
         "11": "Pinto Horse"
       }
     },
+    "us:aeri-moonglow": {
+      "mounts": {
+        "2958": "Stormy Galestrider",
+        "3111": "Cerulean Prideclaw",
+        "3130": "Veteran Adventurer's Loyal Companion"
+      }
+    },
+    "us:devil-latterday": {
+      "mounts": {
+        "24": "White Ram",
+        "3111": "Cerulean Prideclaw",
+        "3130": "Veteran Adventurer's Loyal Companion",
+        "6": "Brown Horse"
+      }
+    },
     "us:pwanage-ownage": {
       "mounts": {
         "3111": "Cerulean Prideclaw",
@@ -77007,7 +77096,9 @@
       }
     },
     "us:whizz-aard": {
-      "mounts": {}
+      "mounts": {
+        "11": "Pinto Horse"
+      }
     }
   },
   "pending": [],
@@ -78278,7 +78369,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1798419280,
+  "saved_at": 1798420588,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
