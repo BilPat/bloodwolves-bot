@@ -37746,7 +37746,7 @@
       },
       "ilvl": 14,
       "last_explored": "Arathi Highlands",
-      "last_login": 1798384256000,
+      "last_login": 1798417685000,
       "level": 42,
       "level_at": {
         "23": 1794866470,
@@ -38008,6 +38008,14 @@
           {
             "id": 11758,
             "name": "Thick Leather"
+          },
+          {
+            "id": 4027,
+            "name": "Murloc Scale Bracers"
+          },
+          {
+            "id": 4029,
+            "name": "Thick Murloc Armor"
           },
           {
             "id": 5666,
@@ -59532,9 +59540,11 @@
         "61499": "Novice Warrior",
         "61502": "Novice Druid",
         "61503": "Experienced Druid",
+        "62000": "Novice Priest",
         "62018": "Journeyman Enchanter",
         "62024": "Journeyman Leatherworker",
         "62025": "Expert Leatherworker",
+        "62028": "Journeyman Tailor",
         "62031": "Novice Spelunker",
         "62032": "Experienced Spelunker",
         "728": "Explore Durotar",
@@ -59695,7 +59705,7 @@
       },
       "ilvl": null,
       "last_explored": "Durotar",
-      "last_login": 1798059711000,
+      "last_login": 1798416417000,
       "level": 56,
       "level_at": {
         "56": 1797218738
@@ -62151,7 +62161,7 @@
       },
       "ilvl": null,
       "last_explored": "Moonglade",
-      "last_login": 1798398211000,
+      "last_login": 1798416472000,
       "level": 60,
       "level_at": {
         "50": 1796663720,
@@ -62856,7 +62866,7 @@
         },
         "Darkspear Raiders": {
           "name": "Neutral",
-          "raw": 240,
+          "raw": 280,
           "tier": 3
         },
         "Darkspear Trolls": {
@@ -62948,16 +62958,16 @@
       "spec": "Beast Mastery",
       "stats": {
         "critters": 39,
-        "deaths": 326,
-        "drinks": 529,
-        "flights": 439,
-        "food": 433,
+        "deaths": 330,
+        "drinks": 530,
+        "flights": 441,
+        "food": 434,
         "health_potions": 78,
         "hearths": 52,
-        "honorable_kills": 3038,
-        "killing_blows": 10409,
-        "mana_potions": 21,
-        "mobs": 13570,
+        "honorable_kills": 3071,
+        "killing_blows": 10413,
+        "mana_potions": 24,
+        "mobs": 13573,
         "quests": 799
       },
       "xp": 0
@@ -67866,7 +67876,7 @@
       },
       "ilvl": 31,
       "last_explored": "Dustwallow Marsh",
-      "last_login": 1798413325000,
+      "last_login": 1798416796000,
       "level": 49,
       "level_at": {
         "29": 1795218860,
@@ -72328,6 +72338,21 @@
         "snap": {
           "class": "Shaman",
           "level": 26
+        }
+      },
+      "eu:stinki-deule": {
+        "c": {
+          "name": "Stinki",
+          "region": "eu",
+          "surname": "Deule"
+        },
+        "lines": [
+          "🎖️ [Novice Priest](https://www.wowhead.com/forever/de/achievement=62000)",
+          "🎖️ [Journeyman Tailor](https://www.wowhead.com/forever/de/achievement=62028)"
+        ],
+        "snap": {
+          "class": "Druid",
+          "level": 56
         }
       },
       "eu:vlad-impalar": {
@@ -78207,7 +78232,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1798415753,
+  "saved_at": 1798418140,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
