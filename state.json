@@ -8028,6 +8028,11 @@
           "count": 1,
           "instance": "Maraudon"
         },
+        "6144": {
+          "boss": "Shade of Eranikus",
+          "count": 1,
+          "instance": "Sunken Temple"
+        },
         "63570": {
           "boss": "Edwin VanCleef",
           "count": 1,
@@ -8042,6 +8047,11 @@
           "boss": "Shade of the Archmage",
           "count": 2,
           "instance": "City of Dalaran"
+        },
+        "63575": {
+          "boss": "Blazeroar",
+          "count": 1,
+          "instance": "Alcaz Prison"
         },
         "63589": {
           "boss": "Lyn the Ignored",
@@ -8165,8 +8175,8 @@
       },
       "ilvl": 27,
       "last_explored": "Un'Goro Crater",
-      "last_login": 1798380752000,
-      "level": 54,
+      "last_login": 1798425337000,
+      "level": 55,
       "level_at": {
         "25": 1794884198,
         "26": 1794959691,
@@ -8190,14 +8200,15 @@
         "49": 1798033289,
         "50": 1798158832,
         "51": 1798206116,
-        "54": 1798338810
+        "54": 1798338810,
+        "55": 1798425759
       },
       "professions": {
         "Cooking": 213,
         "Enchanting": 115,
-        "First Aid": 58,
-        "Fishing": 100,
-        "Tailoring": 205
+        "First Aid": 60,
+        "Fishing": 101,
+        "Tailoring": 206
       },
       "race": "Undead",
       "raids": {},
@@ -8880,7 +8891,7 @@
       "reputations": {
         "Argent Dawn": {
           "name": "Neutral",
-          "raw": 1275,
+          "raw": 1535,
           "tier": 3
         },
         "Bloodsail Buccaneers": {
@@ -8900,17 +8911,17 @@
         },
         "Cenarion Circle": {
           "name": "Neutral",
-          "raw": 150,
+          "raw": 300,
           "tier": 3
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 12198,
+          "raw": 12545,
           "tier": 5
         },
         "Durotar Supply and Logistics": {
           "name": "Friendly",
-          "raw": 5175,
+          "raw": 5400,
           "tier": 4
         },
         "Earthen Ring": {
@@ -8935,7 +8946,7 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 12451,
+          "raw": 13641,
           "tier": 5
         },
         "Powderfuse": {
@@ -8948,38 +8959,38 @@
           "raw": 7443,
           "tier": 4
         },
-        "Shen'dralar": {
-          "name": "Neutral",
-          "raw": 0,
-          "tier": 3
-        },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 10565,
+          "raw": 10911,
           "tier": 5
+        },
+        "Timbermaw Hold": {
+          "name": "Hostile",
+          "raw": -3525,
+          "tier": 1
         },
         "Undercity": {
           "name": "Revered",
-          "raw": 23337,
+          "raw": 23878,
           "tier": 6
         }
       },
-      "spec": "Shadow Magic",
+      "spec": "Holy",
       "stats": {
-        "critters": 154,
-        "deaths": 149,
-        "drinks": 237,
-        "flights": 138,
-        "food": 180,
+        "critters": 163,
+        "deaths": 154,
+        "drinks": 244,
+        "flights": 146,
+        "food": 188,
         "health_potions": 40,
-        "hearths": 91,
+        "hearths": 92,
         "honorable_kills": 7,
-        "killing_blows": 4325,
-        "mana_potions": 53,
-        "mobs": 12561,
-        "quests": 687
+        "killing_blows": 4398,
+        "mana_potions": 56,
+        "mobs": 13077,
+        "quests": 720
       },
-      "xp": 49218
+      "xp": 90763
     },
     "eu:bloodkaiser-nachtj%C3%A4ger": {
       "achievements": {
@@ -72368,6 +72379,21 @@
           "level": 60
         }
       },
+      "eu:blck-jck": {
+        "c": {
+          "name": "Blck",
+          "region": "eu",
+          "surname": "Jck"
+        },
+        "lines": [
+          "⚔️ Erster Kill: **[Blazeroar](https://www.wowhead.com/forever/de/search?q=Blazeroar)** (Alcaz Prison)",
+          "🗝️ **[Versunkener Tempel](https://www.wowhead.com/forever/de/search?q=Versunkener%20Tempel)** zum ersten Mal abgeschlossen"
+        ],
+        "snap": {
+          "class": "Priest",
+          "level": 55
+        }
+      },
       "eu:f%C3%A9aral-seelentod": {
         "c": {
           "name": "Féaral",
@@ -78419,7 +78445,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1798425214,
+  "saved_at": 1798425761,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
