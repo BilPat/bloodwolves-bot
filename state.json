@@ -37826,7 +37826,7 @@
       },
       "ilvl": 14,
       "last_explored": "Arathi Highlands",
-      "last_login": 1798419998000,
+      "last_login": 1798461881000,
       "level": 42,
       "level_at": {
         "23": 1794866470,
@@ -38260,9 +38260,9 @@
         "hearths": 51,
         "killing_blows": 3982,
         "mobs": 7368,
-        "quests": 341
+        "quests": 342
       },
-      "xp": 7817
+      "xp": 8257
     },
     "eu:kulia-kohmen": {
       "achievements": {
@@ -42012,7 +42012,7 @@
       },
       "ilvl": null,
       "last_explored": "Moonglade",
-      "last_login": 1798457976000,
+      "last_login": 1798462016000,
       "level": 16,
       "level_at": {
         "11": 1798388774,
@@ -42224,14 +42224,14 @@
         "deaths": 2,
         "drinks": 7,
         "flights": 3,
-        "food": 18,
+        "food": 19,
         "health_potions": 3,
         "hearths": 2,
         "killing_blows": 414,
         "mobs": 527,
         "quests": 93
       },
-      "xp": 6485
+      "xp": 6575
     },
     "eu:lotiph-banane": {
       "achievements": {
@@ -51558,6 +51558,7 @@
         "728": "Explore Durotar",
         "750": "Explore The Barrens",
         "765": "Explore Badlands",
+        "846": "Explore Thousand Needles",
         "847": "Explore Stonetalon Mountains",
         "855": "Explore Moonglade"
       },
@@ -51603,9 +51604,9 @@
         }
       },
       "ilvl": null,
-      "last_explored": "Badlands",
-      "last_login": 1798381285000,
-      "level": 31,
+      "last_explored": "Thousand Needles",
+      "last_login": 1798461759000,
+      "level": 32,
       "level_at": {
         "11": 1795721971,
         "15": 1795802109,
@@ -51618,13 +51619,14 @@
         "26": 1798218790,
         "29": 1798288231,
         "30": 1798366424,
-        "31": 1798381556
+        "31": 1798381556,
+        "32": 1798462538
       },
       "professions": {
         "Cooking": 3,
-        "First Aid": 110,
-        "Leatherworking": 153,
-        "Skinning": 227
+        "First Aid": 135,
+        "Leatherworking": 164,
+        "Skinning": 245
       },
       "race": "Troll",
       "raids": {},
@@ -51665,6 +51667,10 @@
             "name": "Wool Bandage"
           },
           {
+            "id": 1841,
+            "name": "Heavy Wool Bandage"
+          },
+          {
             "id": 52641,
             "name": "First Aid Kit"
           },
@@ -51675,6 +51681,14 @@
           {
             "id": 54192,
             "name": "Lesser Healing Potion"
+          },
+          {
+            "id": 54193,
+            "name": "Healing Potion"
+          },
+          {
+            "id": 55743,
+            "name": "Woolen Tourniquet"
           },
           {
             "id": 55747,
@@ -51807,6 +51821,14 @@
             "name": "Heavy Leather Ammo Pouch"
           },
           {
+            "id": 5052,
+            "name": "Frost Leather Cloak"
+          },
+          {
+            "id": 5053,
+            "name": "Dusky Bracers"
+          },
+          {
             "id": 2172,
             "name": "Fine Leather Belt"
           },
@@ -51835,6 +51857,10 @@
             "name": "Green Leather Belt"
           },
           {
+            "id": 2185,
+            "name": "Green Leather Bracers"
+          },
+          {
             "id": 2195,
             "name": "Cured Light Hide"
           },
@@ -51857,6 +51883,10 @@
           {
             "id": 11757,
             "name": "Heavy Leather"
+          },
+          {
+            "id": 4029,
+            "name": "Thick Murloc Armor"
           },
           {
             "id": 5050,
@@ -51969,12 +51999,12 @@
       "reputations": {
         "Booty Bay": {
           "name": "Neutral",
-          "raw": 2326,
+          "raw": 2376,
           "tier": 3
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 11668,
+          "raw": 11750,
           "tier": 5
         },
         "Durotar Supply and Logistics": {
@@ -51989,37 +52019,37 @@
         },
         "Everlook": {
           "name": "Neutral",
-          "raw": 2326,
+          "raw": 2376,
           "tier": 3
         },
         "Gadgetzan": {
           "name": "Neutral",
-          "raw": 2326,
+          "raw": 2376,
           "tier": 3
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 13156,
+          "raw": 13237,
           "tier": 5
         },
         "Powderfuse": {
           "name": "Neutral",
-          "raw": 2326,
+          "raw": 2376,
           "tier": 3
         },
         "Ratchet": {
           "name": "Friendly",
-          "raw": 4552,
+          "raw": 4652,
           "tier": 4
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 9365,
+          "raw": 9577,
           "tier": 5
         },
         "Undercity": {
           "name": "Friendly",
-          "raw": 5680,
+          "raw": 5873,
           "tier": 4
         }
       },
@@ -52028,16 +52058,16 @@
         "critters": 34,
         "deaths": 6,
         "drinks": 10,
-        "flights": 52,
-        "food": 24,
+        "flights": 58,
+        "food": 27,
         "health_potions": 12,
-        "hearths": 32,
-        "killing_blows": 1853,
+        "hearths": 34,
+        "killing_blows": 1983,
         "mana_potions": 1,
-        "mobs": 2639,
-        "quests": 232
+        "mobs": 2760,
+        "quests": 243
       },
-      "xp": 21976
+      "xp": 16937
     },
     "eu:pippilotta-viktualiah": {
       "achievements": {
@@ -58576,7 +58606,7 @@
       },
       "ilvl": null,
       "last_explored": "Mulgore",
-      "last_login": 1798392108000,
+      "last_login": 1798462126000,
       "level": 60,
       "level_at": {
         "57": 1795968947,
@@ -60530,6 +60560,10 @@
           "name": "Scarlet Belt",
           "quality": "RARE"
         },
+        "16886": {
+          "name": "Outlaw Sabre",
+          "quality": "RARE"
+        },
         "16978": {
           "name": "Warsong Gauntlets",
           "quality": "RARE"
@@ -60589,12 +60623,16 @@
         "6414": {
           "name": "Seal of Sylvanas",
           "quality": "RARE"
+        },
+        "6725": {
+          "name": "Marbled Buckler",
+          "quality": "RARE"
         }
       },
       "ilvl": 24,
       "last_explored": "Thousand Needles",
-      "last_login": 1798454194000,
-      "level": 35,
+      "last_login": 1798462088000,
+      "level": 36,
       "level_at": {
         "23": 1794866470,
         "24": 1794928566,
@@ -60606,7 +60644,8 @@
         "32": 1795963208,
         "33": 1797452889,
         "34": 1798389677,
-        "35": 1798400398
+        "35": 1798400398,
+        "36": 1798462538
       },
       "professions": {
         "Blacksmithing": 151,
@@ -60865,7 +60904,7 @@
         },
         "Booty Bay": {
           "name": "Neutral",
-          "raw": 1285,
+          "raw": 1360,
           "tier": 3
         },
         "Darkspear Trolls": {
@@ -60885,22 +60924,22 @@
         },
         "Everlook": {
           "name": "Neutral",
-          "raw": 1285,
+          "raw": 1360,
           "tier": 3
         },
         "Gadgetzan": {
           "name": "Neutral",
-          "raw": 1285,
+          "raw": 1360,
           "tier": 3
         },
         "Gelkis Clan Centaur": {
           "name": "Friendly",
-          "raw": 3120,
+          "raw": 3370,
           "tier": 4
         },
         "Magram Clan Centaur": {
           "name": "Hostile",
-          "raw": -3600,
+          "raw": -4850,
           "tier": 1
         },
         "Orgrimmar": {
@@ -60910,12 +60949,12 @@
         },
         "Powderfuse": {
           "name": "Neutral",
-          "raw": 1285,
+          "raw": 1360,
           "tier": 3
         },
         "Ratchet": {
           "name": "Neutral",
-          "raw": 2071,
+          "raw": 2221,
           "tier": 3
         },
         "Thunder Bluff": {
@@ -60934,16 +60973,16 @@
         "critters": 41,
         "deaths": 11,
         "drinks": 15,
-        "flights": 57,
+        "flights": 59,
         "food": 7,
         "health_potions": 12,
-        "hearths": 31,
-        "killing_blows": 1946,
+        "hearths": 32,
+        "killing_blows": 1948,
         "mana_potions": 8,
-        "mobs": 4112,
-        "quests": 239
+        "mobs": 4114,
+        "quests": 242
       },
-      "xp": 61046
+      "xp": 84
     },
     "eu:thalia-mondrabe": {
       "achievements": {
@@ -62295,7 +62334,7 @@
       },
       "ilvl": null,
       "last_explored": "Moonglade",
-      "last_login": 1798455912000,
+      "last_login": 1798461584000,
       "level": 60,
       "level_at": {
         "50": 1796663720,
@@ -63000,7 +63039,7 @@
         },
         "Darkspear Raiders": {
           "name": "Neutral",
-          "raw": 280,
+          "raw": 380,
           "tier": 3
         },
         "Darkspear Trolls": {
@@ -63092,16 +63131,16 @@
       "spec": "Beast Mastery",
       "stats": {
         "critters": 39,
-        "deaths": 330,
+        "deaths": 334,
         "drinks": 530,
         "flights": 442,
-        "food": 434,
+        "food": 436,
         "health_potions": 78,
-        "hearths": 52,
-        "honorable_kills": 3071,
-        "killing_blows": 10421,
-        "mana_potions": 24,
-        "mobs": 13574,
+        "hearths": 53,
+        "honorable_kills": 3132,
+        "killing_blows": 10433,
+        "mana_potions": 25,
+        "mobs": 13581,
         "quests": 799
       },
       "xp": 0
@@ -72562,6 +72601,21 @@
           "level": 48
         }
       },
+      "eu:pfeil-gail": {
+        "c": {
+          "name": "Pfeil",
+          "rank_name": "Gildenmitglied",
+          "region": "eu",
+          "surname": "Gail"
+        },
+        "lines": [
+          "🎖️ [Erkundet Tausend Nadeln](https://www.wowhead.com/forever/de/achievement=846)"
+        ],
+        "snap": {
+          "class": "Hunter",
+          "level": 32
+        }
+      },
       "eu:pippilotta-viktualiah": {
         "c": {
           "name": "Pippilotta",
@@ -75704,6 +75758,7 @@
     "Spikes": "Stacheln",
     "Spine of the Devourer": "Stachel des Verschlingers",
     "Spirit": "Willenskraft",
+    "Spirit Bond": "Geistbande",
     "Spirit Hunter Headdress": "Geistjägerkopfputz",
     "Spirit Tap": "Willensentzug",
     "Spirit Weapons": "Waffen der Geister",
@@ -78527,7 +78582,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1798461332,
+  "saved_at": 1798462540,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
