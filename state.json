@@ -48953,6 +48953,7 @@
       "achievements": {
         "61989": "Novice Hunter",
         "62006": "Novice Shaman",
+        "62031": "Novice Spelunker",
         "728": "Explore Durotar",
         "736": "Explore Mulgore",
         "846": "Explore Thousand Needles",
@@ -48992,6 +48993,11 @@
           "boss": "Mekgineer Thermaplugg",
           "count": 1,
           "instance": "Gnomeregan"
+        },
+        "63570": {
+          "boss": "Edwin VanCleef",
+          "count": 1,
+          "instance": "Deadmines"
         },
         "63571": {
           "boss": "Rath'mael",
@@ -49061,6 +49067,10 @@
           "name": "Dreadfrost Saber",
           "quality": "RARE"
         },
+        "279887": {
+          "name": "I'lalai Flayer",
+          "quality": "RARE"
+        },
         "5254": {
           "name": "Rugged Spaulders",
           "quality": "RARE"
@@ -49088,7 +49098,7 @@
       },
       "ilvl": null,
       "last_explored": "Thousand Needles",
-      "last_login": 1798449040000,
+      "last_login": 1798478523000,
       "level": 38,
       "level_at": {
         "31": 1797537386,
@@ -49104,7 +49114,7 @@
         "Cooking": 53,
         "Engineering": 125,
         "First Aid": 142,
-        "Mining": 114
+        "Mining": 115
       },
       "race": "Tauren",
       "raids": {},
@@ -49348,7 +49358,7 @@
         },
         "Darkspear Trolls": {
           "name": "Friendly",
-          "raw": 8618,
+          "raw": 8781,
           "tier": 4
         },
         "Durotar Supply and Logistics": {
@@ -49373,7 +49383,7 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 10782,
+          "raw": 10870,
           "tier": 5
         },
         "Powderfuse": {
@@ -49388,30 +49398,30 @@
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 16125,
+          "raw": 16175,
           "tier": 5
         },
         "Undercity": {
           "name": "Friendly",
-          "raw": 6925,
+          "raw": 6975,
           "tier": 4
         }
       },
       "spec": "Beast Mastery",
       "stats": {
-        "critters": 48,
-        "deaths": 16,
+        "critters": 52,
+        "deaths": 17,
         "drinks": 48,
-        "flights": 122,
+        "flights": 124,
         "food": 33,
-        "health_potions": 15,
-        "hearths": 33,
-        "killing_blows": 2671,
+        "health_potions": 16,
+        "hearths": 34,
+        "killing_blows": 2772,
         "mana_potions": 4,
-        "mobs": 4085,
-        "quests": 328
+        "mobs": 4285,
+        "quests": 329
       },
-      "xp": 56445
+      "xp": 69697
     },
     "eu:ny-vo": {
       "achievements": {
@@ -63835,8 +63845,24 @@
           "name": "Deathbone Legguards",
           "quality": "RARE"
         },
+        "16723": {
+          "name": "Lightforge Belt",
+          "quality": "RARE"
+        },
+        "16724": {
+          "name": "Lightforge Gauntlets",
+          "quality": "RARE"
+        },
+        "16725": {
+          "name": "Lightforge Boots",
+          "quality": "RARE"
+        },
         "16727": {
           "name": "Lightforge Helm",
+          "quality": "RARE"
+        },
+        "16729": {
+          "name": "Lightforge Spaulders",
           "quality": "RARE"
         },
         "16886": {
@@ -64010,7 +64036,7 @@
       },
       "ilvl": 37,
       "last_explored": "Searing Gorge",
-      "last_login": 1798407406000,
+      "last_login": 1798478410000,
       "level": 60,
       "level_at": {
         "35": 1794866470,
@@ -64581,7 +64607,7 @@
       "reputations": {
         "Argent Dawn": {
           "name": "Honored",
-          "raw": 11465,
+          "raw": 11975,
           "tier": 5
         },
         "Barkskin Burrow": {
@@ -64616,7 +64642,7 @@
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 11571,
+          "raw": 11683,
           "tier": 5
         },
         "Durotar Supply and Logistics": {
@@ -64661,7 +64687,7 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 13086,
+          "raw": 13348,
           "tier": 5
         },
         "Powderfuse": {
@@ -64686,7 +64712,7 @@
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 10848,
+          "raw": 10961,
           "tier": 5
         },
         "Timbermaw Hold": {
@@ -64696,7 +64722,7 @@
         },
         "Undercity": {
           "name": "Revered",
-          "raw": 25775,
+          "raw": 26075,
           "tier": 6
         }
       },
@@ -64705,14 +64731,14 @@
         "critters": 250,
         "deaths": 112,
         "drinks": 93,
-        "flights": 241,
+        "flights": 244,
         "food": 143,
         "health_potions": 88,
         "hearths": 80,
-        "killing_blows": 7025,
+        "killing_blows": 7098,
         "mana_potions": 12,
-        "mobs": 16284,
-        "quests": 915
+        "mobs": 16621,
+        "quests": 920
       },
       "xp": 0
     },
@@ -67776,7 +67802,7 @@
       },
       "ilvl": 27,
       "last_explored": "Thousand Needles",
-      "last_login": 1798445568000,
+      "last_login": 1798479258000,
       "level": 41,
       "level_at": {
         "21": 1794866470,
@@ -67891,7 +67917,7 @@
         },
         "Darkspear Trolls": {
           "name": "Friendly",
-          "raw": 6373,
+          "raw": 6498,
           "tier": 4
         },
         "Durotar Supply and Logistics": {
@@ -67926,7 +67952,7 @@
         },
         "Orgrimmar": {
           "name": "Friendly",
-          "raw": 7023,
+          "raw": 7148,
           "tier": 4
         },
         "Powderfuse": {
@@ -67941,30 +67967,30 @@
         },
         "Thunder Bluff": {
           "name": "Friendly",
-          "raw": 5748,
+          "raw": 5798,
           "tier": 4
         },
         "Undercity": {
           "name": "Honored",
-          "raw": 15773,
+          "raw": 15823,
           "tier": 5
         }
       },
       "spec": "Frost",
       "stats": {
-        "critters": 98,
-        "deaths": 25,
-        "drinks": 2201,
+        "critters": 99,
+        "deaths": 26,
+        "drinks": 2203,
         "flights": 43,
         "food": 779,
         "health_potions": 23,
         "hearths": 53,
-        "killing_blows": 3216,
+        "killing_blows": 3224,
         "mana_potions": 26,
-        "mobs": 5654,
-        "quests": 304
+        "mobs": 5661,
+        "quests": 307
       },
-      "xp": 29051
+      "xp": 40066
     },
     "us:aeri-moonglow": {
       "achievements": {
@@ -72733,6 +72759,21 @@
           "level": 60
         }
       },
+      "eu:nero-dirt": {
+        "c": {
+          "name": "Nero",
+          "region": "eu",
+          "surname": "Dirt"
+        },
+        "lines": [
+          "🗝️ **[The Deadmines](https://www.wowhead.com/forever/de/search?q=The%20Deadmines)** zum ersten Mal abgeschlossen",
+          "🎖️ [Novice Spelunker](https://www.wowhead.com/forever/de/achievement=62031)"
+        ],
+        "snap": {
+          "class": "Hunter",
+          "level": 38
+        }
+      },
       "eu:ny-vo": {
         "c": {
           "name": "Ny",
@@ -74592,6 +74633,7 @@
     "Hydralick Armor": "Hydralickrüstung",
     "Hyjal Postal Clasp": "Postklammer des Hyjal",
     "Hypnotic Blade": "Hypnoseklinge",
+    "I'lalai Flayer": "Schinder von I'lalai",
     "Ice Barrier": "Eisbarriere",
     "Ice Block": "Eisblock",
     "Ice Lance": "Eislanze",
@@ -78787,7 +78829,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1798478006,
+  "saved_at": 1798479608,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
