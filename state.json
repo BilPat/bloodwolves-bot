@@ -4327,6 +4327,7 @@
       "achievements": {
         "62006": "Novice Shaman",
         "62007": "Experienced Shaman",
+        "62008": "Master Shaman",
         "62024": "Journeyman Leatherworker",
         "62025": "Expert Leatherworker",
         "62031": "Novice Spelunker",
@@ -4428,6 +4429,11 @@
           "boss": "Shade of the Archmage",
           "count": 1,
           "instance": "City of Dalaran"
+        },
+        "63574": {
+          "boss": "Nanaya",
+          "count": 1,
+          "instance": "Shaper's Terrace"
         },
         "63575": {
           "boss": "Blazeroar",
@@ -4564,8 +4570,8 @@
       },
       "ilvl": null,
       "last_explored": "Burning Steppes",
-      "last_login": 1798405903000,
-      "level": 59,
+      "last_login": 1798469584000,
+      "level": 60,
       "level_at": {
         "44": 1796577188,
         "46": 1796586002,
@@ -4581,7 +4587,8 @@
         "56": 1797779664,
         "57": 1797880345,
         "58": 1798032485,
-        "59": 1798059313
+        "59": 1798059313,
+        "60": 1798469718
       },
       "professions": {
         "Cooking": 244,
@@ -5235,7 +5242,7 @@
       "reputations": {
         "Argent Dawn": {
           "name": "Neutral",
-          "raw": 1606,
+          "raw": 1786,
           "tier": 3
         },
         "Bloodsail Buccaneers": {
@@ -5255,7 +5262,7 @@
         },
         "Cenarion Circle": {
           "name": "Neutral",
-          "raw": 460,
+          "raw": 560,
           "tier": 3
         },
         "Darkmoon Faire": {
@@ -5347,19 +5354,19 @@
       "spec": "Enhancement",
       "stats": {
         "critters": 176,
-        "deaths": 50,
-        "drinks": 340,
-        "flights": 189,
-        "food": 288,
+        "deaths": 52,
+        "drinks": 345,
+        "flights": 194,
+        "food": 292,
         "health_potions": 37,
         "hearths": 18,
         "honorable_kills": 53,
-        "killing_blows": 5962,
+        "killing_blows": 6021,
         "mana_potions": 8,
-        "mobs": 11904,
-        "quests": 846
+        "mobs": 12015,
+        "quests": 853
       },
-      "xp": 151669
+      "xp": 0
     },
     "eu:barbariana-hunter": {
       "achievements": {
@@ -46149,11 +46156,11 @@
       },
       "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6941/152/12123288-avatar.jpg",
       "best_item": {
-        "id": 647,
+        "id": 226861,
         "ilvl": null,
-        "name": "Destiny",
+        "name": "Gauntlets of Heroism",
         "quality": "EPIC",
-        "slot": "Main Hand"
+        "slot": "Hands"
       },
       "boss_kills": {
         "1092": {
@@ -46336,8 +46343,20 @@
           "name": "Helm of the Executioner",
           "quality": "RARE"
         },
+        "226861": {
+          "name": "Gauntlets of Heroism",
+          "quality": "EPIC"
+        },
         "226863": {
           "name": "Bracers of Heroism",
+          "quality": "RARE"
+        },
+        "226864": {
+          "name": "Belt of Heroism",
+          "quality": "RARE"
+        },
+        "272408": {
+          "name": "Cutthroat's Signet",
           "quality": "RARE"
         },
         "6414": {
@@ -46359,7 +46378,7 @@
       },
       "ilvl": null,
       "last_explored": "Mount Hyjal",
-      "last_login": 1798409768000,
+      "last_login": 1798468978000,
       "level": 60,
       "level_at": {
         "50": 1796768074,
@@ -46963,16 +46982,16 @@
       "spec": "Arms",
       "stats": {
         "critters": 268,
-        "deaths": 101,
+        "deaths": 102,
         "drinks": 1,
-        "flights": 321,
-        "food": 651,
+        "flights": 329,
+        "food": 653,
         "health_potions": 56,
-        "hearths": 73,
+        "hearths": 74,
         "honorable_kills": 1,
-        "killing_blows": 8652,
-        "mobs": 17498,
-        "quests": 797
+        "killing_blows": 8668,
+        "mobs": 17514,
+        "quests": 803
       },
       "xp": 0
     },
@@ -53986,7 +54005,7 @@
       },
       "ilvl": null,
       "last_explored": "Alterac Mountains",
-      "last_login": 1798456959000,
+      "last_login": 1798468085000,
       "level": 42,
       "level_at": {
         "34": 1796649522,
@@ -54004,7 +54023,7 @@
         "Cooking": 114,
         "First Aid": 195,
         "Fishing": 28,
-        "Mining": 228
+        "Mining": 230
       },
       "race": "Tauren",
       "raids": {},
@@ -54535,6 +54554,10 @@
             "name": "Smelt Copper"
           },
           {
+            "id": 5386,
+            "name": "Smelt Truesilver"
+          },
+          {
             "id": 5387,
             "name": "Smelt Mithril"
           },
@@ -54557,13 +54580,13 @@
         },
         "Booty Bay": {
           "name": "Friendly",
-          "raw": 3868,
+          "raw": 4086,
           "tier": 4
         },
         "Darkspear Trolls": {
-          "name": "Friendly",
-          "raw": 8910,
-          "tier": 4
+          "name": "Honored",
+          "raw": 9122,
+          "tier": 5
         },
         "Durotar Supply and Logistics": {
           "name": "Neutral",
@@ -54577,37 +54600,37 @@
         },
         "Everlook": {
           "name": "Friendly",
-          "raw": 3348,
+          "raw": 3566,
           "tier": 4
         },
         "Gadgetzan": {
           "name": "Friendly",
-          "raw": 3361,
+          "raw": 3596,
           "tier": 4
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 11645,
+          "raw": 11857,
           "tier": 5
         },
         "Powderfuse": {
           "name": "Friendly",
-          "raw": 3323,
+          "raw": 3541,
           "tier": 4
         },
         "Ratchet": {
           "name": "Friendly",
-          "raw": 5364,
+          "raw": 5582,
           "tier": 4
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 17022,
+          "raw": 17253,
           "tier": 5
         },
         "Undercity": {
           "name": "Friendly",
-          "raw": 7243,
+          "raw": 7475,
           "tier": 4
         }
       },
@@ -54616,15 +54639,15 @@
         "critters": 66,
         "deaths": 41,
         "drinks": 1,
-        "flights": 113,
+        "flights": 115,
         "food": 114,
         "health_potions": 70,
-        "hearths": 58,
-        "killing_blows": 4908,
-        "mobs": 7475,
-        "quests": 416
+        "hearths": 59,
+        "killing_blows": 4934,
+        "mobs": 7497,
+        "quests": 420
       },
-      "xp": 63540
+      "xp": 74571
     },
     "eu:rausmit-deviechers": {
       "achievements": {
@@ -72497,6 +72520,21 @@
           "level": 36
         }
       },
+      "eu:ayahuas-ca": {
+        "c": {
+          "name": "Ayahuas",
+          "region": "eu",
+          "surname": "Ca"
+        },
+        "lines": [
+          "⚔️ Erster Kill: **[Nanaya](https://www.wowhead.com/forever/de/search?q=Nanaya)** (Shaper's Terrace)",
+          "🎖️ [Master Shaman](https://www.wowhead.com/forever/de/achievement=62008)"
+        ],
+        "snap": {
+          "class": "Shaman",
+          "level": 60
+        }
+      },
       "eu:blck-jck": {
         "c": {
           "name": "Blck",
@@ -72587,6 +72625,20 @@
           "level": 15
         }
       },
+      "eu:mosho-mosho": {
+        "c": {
+          "name": "Mosho",
+          "region": "eu",
+          "surname": "Mosho"
+        },
+        "lines": [
+          "🟣 Neu angelegt: **[Stulpen des Heldentums](https://www.wowhead.com/forever/de/item=226861)** (Hands)"
+        ],
+        "snap": {
+          "class": "Warrior",
+          "level": 60
+        }
+      },
       "eu:ny-vo": {
         "c": {
           "name": "Ny",
@@ -72645,6 +72697,21 @@
         "snap": {
           "class": "Shaman",
           "level": 26
+        }
+      },
+      "eu:rammsie-durchdiewand": {
+        "c": {
+          "name": "Rammsie",
+          "region": "eu",
+          "surname": "Durchdiewand"
+        },
+        "lines": [
+          "🤝 **Wohlwollend** bei Darkspear",
+          "Neues Reittier: **[Weißer Kodo](https://www.wowhead.com/forever/de/search?q=Wei%C3%9Fer%20Kodo)**"
+        ],
+        "snap": {
+          "class": "Warrior",
+          "level": 42
         }
       },
       "eu:sainex-stampfhuf": {
@@ -73010,6 +73077,7 @@
     "Bejeweled Legguards": "Geschmückte Beinschützer",
     "Belgrom's Revenge": "Belgroms Rache",
     "Belt of Arugal": "Gürtel von Arugal",
+    "Belt of Heroism": "Gürtel des Heldentums",
     "Belt of Valor": "Gürtel der Ehre",
     "Belt of Vindication": "Gürtel der Rechtfertigung",
     "Belt of the Den Watcher": "Gürtel des Höhlenbehüters",
@@ -73461,6 +73529,7 @@
     "Curved Dagger of the Wolf": "Geschwungener Dolch des Wolfs",
     "Cutthroat Chestguard": "Brustschutz des Halsabschneiders",
     "Cutthroat's Hat of the Bear": "Halsabschneider-Hut des Bären",
+    "Cutthroat's Signet": "Siegel des Halsabschneiders",
     "Daewyn's Girdle": "Daewyns Gurt",
     "Dagger": "Dolch",
     "Dagmire Gauntlets": "Moorlandstulpen",
@@ -74069,6 +74138,7 @@
     "Garrison Cuffs": "Garnisons-Manschetten",
     "Gauntlets of Divinity": "Stulpen der Offenbarung",
     "Gauntlets of Elements": "Stulpen der Elemente",
+    "Gauntlets of Heroism": "Stulpen des Heldentums",
     "Gauntlets of Valor": "Stulpen der Ehre",
     "Gaze Dreamer Pants": "Gazeträumer-Hose",
     "Gear": "Ausrüstung",
@@ -76569,7 +76639,8 @@
         "eu:windl%C3%A4ufer-%C3%ADuno",
         "eu:beast-eye",
         "eu:gertruda-heckmeck",
-        "eu:fred-haudrauf"
+        "eu:fred-haudrauf",
+        "eu:ayahuas-ca"
       ]
     }
   },
@@ -77131,7 +77202,9 @@
       }
     },
     "eu:rammsie-durchdiewand": {
-      "mounts": {}
+      "mounts": {
+        "3037": "White Kodo"
+      }
     },
     "eu:rausmit-deviechers": {
       "mounts": {
@@ -77581,7 +77654,7 @@
       {
         "class": null,
         "guild": true,
-        "level": 15,
+        "level": 16,
         "name": "Lorenzo",
         "rank": 5,
         "region": "eu",
@@ -77779,7 +77852,7 @@
       {
         "class": null,
         "guild": true,
-        "level": 35,
+        "level": 36,
         "name": "Thalgrim",
         "rank": 5,
         "region": "eu",
@@ -77824,7 +77897,7 @@
       {
         "class": null,
         "guild": true,
-        "level": 59,
+        "level": 60,
         "name": "Ayahuas",
         "rank": 5,
         "region": "eu",
@@ -78400,7 +78473,7 @@
       {
         "class": null,
         "guild": true,
-        "level": 20,
+        "level": 21,
         "name": "Af",
         "rank": 6,
         "region": "eu",
@@ -78589,7 +78662,7 @@
       {
         "class": null,
         "guild": true,
-        "level": 24,
+        "level": 25,
         "name": "Erna",
         "rank": 6,
         "region": "eu",
@@ -78600,7 +78673,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1798468032,
+  "saved_at": 1798469720,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
