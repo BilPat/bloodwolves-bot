@@ -3958,7 +3958,7 @@
       },
       "ilvl": null,
       "last_explored": "The Barrens",
-      "last_login": 1798542143000,
+      "last_login": 1798550085000,
       "level": 39,
       "level_at": {
         "10": 1796318366,
@@ -4296,7 +4296,7 @@
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 14135,
+          "raw": 14278,
           "tier": 5
         },
         "Durotar Supply and Logistics": {
@@ -4331,7 +4331,7 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 16816,
+          "raw": 17016,
           "tier": 5
         },
         "Powderfuse": {
@@ -4346,12 +4346,12 @@
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 11246,
+          "raw": 11315,
           "tier": 5
         },
         "Undercity": {
           "name": "Friendly",
-          "raw": 8092,
+          "raw": 8161,
           "tier": 4
         }
       },
@@ -4364,12 +4364,12 @@
         "food": 72,
         "health_potions": 31,
         "hearths": 66,
-        "killing_blows": 3741,
+        "killing_blows": 3763,
         "mana_potions": 60,
-        "mobs": 6036,
-        "quests": 404
+        "mobs": 6058,
+        "quests": 407
       },
-      "xp": 17724
+      "xp": 33641
     },
     "eu:ayahuas-ca": {
       "achievements": {
@@ -27375,7 +27375,7 @@
       "gear": {},
       "ilvl": null,
       "last_explored": "Thousand Needles",
-      "last_login": 1798537728000,
+      "last_login": 1798549326000,
       "level": 14,
       "level_at": {
         "12": 1798323933,
@@ -27454,6 +27454,10 @@
           {
             "id": 4352,
             "name": "Enchant Chest - Lesser Stamina"
+          },
+          {
+            "id": 4360,
+            "name": "Enchant Bracer - Minor Spirit"
           },
           {
             "id": 4362,
@@ -27734,7 +27738,7 @@
       "reputations": {
         "Booty Bay": {
           "name": "Neutral",
-          "raw": 525,
+          "raw": 550,
           "tier": 3
         },
         "Darkspear Trolls": {
@@ -27744,12 +27748,12 @@
         },
         "Everlook": {
           "name": "Neutral",
-          "raw": 525,
+          "raw": 550,
           "tier": 3
         },
         "Gadgetzan": {
           "name": "Neutral",
-          "raw": 525,
+          "raw": 550,
           "tier": 3
         },
         "Orgrimmar": {
@@ -27759,12 +27763,12 @@
         },
         "Powderfuse": {
           "name": "Neutral",
-          "raw": 525,
+          "raw": 550,
           "tier": 3
         },
         "Ratchet": {
           "name": "Neutral",
-          "raw": 525,
+          "raw": 575,
           "tier": 3
         },
         "Thunder Bluff": {
@@ -27780,16 +27784,16 @@
       },
       "spec": "Destruction",
       "stats": {
-        "drinks": 6,
+        "drinks": 7,
         "flights": 2,
         "food": 14,
         "health_potions": 1,
-        "hearths": 4,
-        "killing_blows": 396,
-        "mobs": 429,
-        "quests": 71
+        "hearths": 5,
+        "killing_blows": 397,
+        "mobs": 430,
+        "quests": 72
       },
-      "xp": 132
+      "xp": 869
     },
     "eu:gnom-brecher": {
       "achievements": {
@@ -48354,7 +48358,8 @@
         "62032": "Experienced Spelunker",
         "63684": "Explore Shen'dralas",
         "769": "Explore Silverpine Forest",
-        "846": "Explore Thousand Needles"
+        "846": "Explore Thousand Needles",
+        "855": "Explore Moonglade"
       },
       "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6949/19/105467667-avatar.jpg",
       "best_item": {
@@ -48455,6 +48460,10 @@
           "name": "Vanquisher's Sword",
           "quality": "RARE"
         },
+        "17943": {
+          "name": "Fist of Stone",
+          "quality": "RARE"
+        },
         "19121": {
           "name": "Deep Woodlands Cloak",
           "quality": "RARE"
@@ -48505,16 +48514,17 @@
         }
       },
       "ilvl": null,
-      "last_explored": "Shen'dralas",
-      "last_login": 1798544310000,
-      "level": 48,
+      "last_explored": "Moonglade",
+      "last_login": 1798548976000,
+      "level": 49,
       "level_at": {
         "43": 1797979215,
         "44": 1798028380,
         "45": 1798202036,
         "46": 1798232126,
         "47": 1798277194,
-        "48": 1798398789
+        "48": 1798398789,
+        "49": 1798550109
       },
       "professions": {
         "Blacksmithing": 238,
@@ -49021,7 +49031,7 @@
         },
         "Cenarion Circle": {
           "name": "Neutral",
-          "raw": 150,
+          "raw": 300,
           "tier": 3
         },
         "Darkmoon Faire": {
@@ -49079,11 +49089,6 @@
           "raw": 4407,
           "tier": 4
         },
-        "Shen'dralar": {
-          "name": "Neutral",
-          "raw": 0,
-          "tier": 3
-        },
         "Thunder Bluff": {
           "name": "Friendly",
           "raw": 6593,
@@ -49098,18 +49103,18 @@
       "spec": "Protection",
       "stats": {
         "critters": 70,
-        "deaths": 25,
+        "deaths": 26,
         "drinks": 72,
-        "flights": 118,
+        "flights": 120,
         "food": 88,
-        "health_potions": 43,
-        "hearths": 65,
+        "health_potions": 44,
+        "hearths": 66,
         "killing_blows": 3546,
         "mana_potions": 23,
         "mobs": 7584,
-        "quests": 483
+        "quests": 484
       },
-      "xp": 127672
+      "xp": 8082
     },
     "eu:nekrion-grabw%C3%A4chter": {
       "achievements": {},
@@ -72976,11 +72981,12 @@
         },
         "lines": [
           "🎖️ [Expert Tailor](https://www.wowhead.com/forever/de/achievement=62029)",
-          "🗝️ **[Maraudon](https://www.wowhead.com/forever/de/search?q=Maraudon)** zum ersten Mal abgeschlossen"
+          "🗝️ **[Maraudon](https://www.wowhead.com/forever/de/search?q=Maraudon)** zum ersten Mal abgeschlossen",
+          "🎖️ [Erkundet Mondlichtung](https://www.wowhead.com/forever/de/achievement=855)"
         ],
         "snap": {
           "class": "Paladin",
-          "level": 48
+          "level": 49
         }
       },
       "eu:nero-dirt": {
@@ -74270,6 +74276,7 @@
     "Fishing Skill": "Angelfertigkeit",
     "Fishing skill": "Angelfertigkeit",
     "Fist Weapon": "Faustwaffe",
+    "Fist of Stone": "Steinfaust",
     "Fists of Impending Doom": "Fäuste der drohenden Verdammnis",
     "Fists of The Five Thunders": "Fäuste der fünf Donner",
     "Flame Charged": "Flammengeladen",
@@ -75881,6 +75888,8 @@
     "Shadowcraft Pants": "Hose der Schattenkunst",
     "Shadowcraft Spaulders": "Schiftung der Schattenkunst",
     "Shadowcraft Tunic": "Tunika der Schattenkunst",
+    "Shadoweave Pants": "Schattenzwirnhose",
+    "Shadoweave Robe": "Schattenzwirnrobe",
     "Shadowfang Keep": "Burg Schattenfang",
     "Shadowform": "Schattengestalt",
     "Shadowlight Athame": "Schattenlichtathame",
@@ -78918,7 +78927,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1798548956,
+  "saved_at": 1798550111,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
