@@ -4392,6 +4392,7 @@
         "846": "Explore Thousand Needles",
         "848": "Explore Desolace",
         "851": "Explore Tanaris",
+        "852": "Explore Azshara",
         "854": "Explore Un'Goro Crater",
         "855": "Explore Moonglade"
       },
@@ -4424,10 +4425,25 @@
           "count": 2,
           "instance": "Blackrock Depths"
         },
+        "1096": {
+          "boss": "General Drakkisath",
+          "count": 1,
+          "instance": "Upper Blackrock Spire"
+        },
         "15028": {
           "boss": "Mutanus the Devourer",
           "count": 2,
           "instance": "Wailing Caverns"
+        },
+        "15030": {
+          "boss": "Darkmaster Gandling",
+          "count": 1,
+          "instance": "Scholomance"
+        },
+        "15031": {
+          "boss": "Baron Rivendare",
+          "count": 1,
+          "instance": "Stratholme"
         },
         "6137": {
           "boss": "Aku'mai",
@@ -4463,6 +4479,11 @@
           "boss": "Shade of Eranikus",
           "count": 1,
           "instance": "Sunken Temple"
+        },
+        "6145": {
+          "boss": "Overlord Wyrmthalak",
+          "count": 1,
+          "instance": "Lower Blackrock Spire"
         },
         "63570": {
           "boss": "Edwin VanCleef",
@@ -4528,8 +4549,16 @@
           "name": "Conqueror's Medallion",
           "quality": "RARE"
         },
+        "12963": {
+          "name": "Blademaster Leggings",
+          "quality": "RARE"
+        },
         "13257": {
           "name": "Demonic Runed Spaulders",
+          "quality": "RARE"
+        },
+        "13965": {
+          "name": "Blackhand's Breadth",
           "quality": "RARE"
         },
         "17713": {
@@ -4576,6 +4605,10 @@
           "name": "Overgrown Cuffs",
           "quality": "RARE"
         },
+        "272432": {
+          "name": "Totem of the Maelstrom",
+          "quality": "RARE"
+        },
         "273643": {
           "name": "Worgenbane Talisman",
           "quality": "RARE"
@@ -4612,6 +4645,14 @@
           "name": "Crystalline Pauldrons",
           "quality": "RARE"
         },
+        "280018": {
+          "name": "Hammer of Thundering Hooves",
+          "quality": "RARE"
+        },
+        "280062": {
+          "name": "Cloak of the Fleshborer",
+          "quality": "RARE"
+        },
         "280078": {
           "name": "Apprentice's Protective Treads",
           "quality": "RARE"
@@ -4630,8 +4671,8 @@
         }
       },
       "ilvl": null,
-      "last_explored": "Burning Steppes",
-      "last_login": 1798493703000,
+      "last_explored": "Azshara",
+      "last_login": 1798576791000,
       "level": 60,
       "level_at": {
         "44": 1796577188,
@@ -4652,9 +4693,9 @@
         "60": 1798469718
       },
       "professions": {
-        "Cooking": 244,
+        "Cooking": 262,
         "First Aid": 300,
-        "Fishing": 132,
+        "Fishing": 136,
         "Leatherworking": 250,
         "Skinning": 300
       },
@@ -5306,13 +5347,13 @@
       },
       "reputations": {
         "Argent Dawn": {
-          "name": "Neutral",
-          "raw": 1951,
-          "tier": 3
+          "name": "Friendly",
+          "raw": 4749,
+          "tier": 4
         },
         "Bloodsail Buccaneers": {
           "name": "Hated",
-          "raw": -12125,
+          "raw": -12375,
           "tier": 0
         },
         "Bolder'ok Clan": {
@@ -5322,7 +5363,7 @@
         },
         "Booty Bay": {
           "name": "Friendly",
-          "raw": 6317,
+          "raw": 6392,
           "tier": 4
         },
         "Cenarion Circle": {
@@ -5337,7 +5378,7 @@
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 16998,
+          "raw": 17267,
           "tier": 5
         },
         "Durotar Supply and Logistics": {
@@ -5346,13 +5387,13 @@
           "tier": 3
         },
         "Earthen Ring": {
-          "name": "Friendly",
-          "raw": 5950,
-          "tier": 4
+          "name": "Honored",
+          "raw": 9100,
+          "tier": 5
         },
         "Everlook": {
           "name": "Friendly",
-          "raw": 5754,
+          "raw": 5829,
           "tier": 4
         },
         "Frostwolf Clan": {
@@ -5362,7 +5403,7 @@
         },
         "Gadgetzan": {
           "name": "Friendly",
-          "raw": 7177,
+          "raw": 7227,
           "tier": 4
         },
         "Gelkis Clan Centaur": {
@@ -5377,17 +5418,17 @@
         },
         "Orgrimmar": {
           "name": "Revered",
-          "raw": 23917,
+          "raw": 24373,
           "tier": 6
         },
         "Powderfuse": {
           "name": "Friendly",
-          "raw": 6747,
+          "raw": 6797,
           "tier": 4
         },
         "Ratchet": {
           "name": "Friendly",
-          "raw": 7356,
+          "raw": 7406,
           "tier": 4
         },
         "Thorium Brotherhood": {
@@ -5397,17 +5438,17 @@
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 15406,
+          "raw": 15675,
           "tier": 5
         },
         "Timbermaw Hold": {
-          "name": "Unfriendly",
-          "raw": -1147,
-          "tier": 2
+          "name": "Neutral",
+          "raw": 1718,
+          "tier": 3
         },
         "Undercity": {
           "name": "Honored",
-          "raw": 12441,
+          "raw": 12728,
           "tier": 5
         },
         "Warsong Outriders": {
@@ -5418,18 +5459,18 @@
       },
       "spec": "Enhancement",
       "stats": {
-        "critters": 196,
-        "deaths": 58,
-        "drinks": 390,
-        "flights": 202,
-        "food": 298,
-        "health_potions": 39,
+        "critters": 247,
+        "deaths": 71,
+        "drinks": 469,
+        "flights": 216,
+        "food": 323,
+        "health_potions": 42,
         "hearths": 18,
         "honorable_kills": 53,
-        "killing_blows": 6286,
-        "mana_potions": 11,
-        "mobs": 12780,
-        "quests": 871
+        "killing_blows": 6761,
+        "mana_potions": 15,
+        "mobs": 14345,
+        "quests": 918
       },
       "xp": 0
     },
@@ -50174,7 +50215,7 @@
         },
         "6146": {
           "boss": "King Gordok",
-          "count": 1,
+          "count": 2,
           "instance": "Dire Maul"
         },
         "63572": {
@@ -50321,7 +50362,7 @@
       },
       "ilvl": null,
       "last_explored": "The Hinterlands",
-      "last_login": 1798493623000,
+      "last_login": 1798577552000,
       "level": 60,
       "level_at": {
         "60": 1796768074
@@ -51107,18 +51148,18 @@
       },
       "spec": "Beast Mastery",
       "stats": {
-        "critters": 491,
-        "deaths": 104,
-        "drinks": 972,
-        "flights": 294,
-        "food": 47,
-        "health_potions": 71,
-        "hearths": 73,
+        "critters": 497,
+        "deaths": 109,
+        "drinks": 997,
+        "flights": 296,
+        "food": 49,
+        "health_potions": 72,
+        "hearths": 74,
         "honorable_kills": 1,
-        "killing_blows": 11663,
+        "killing_blows": 11745,
         "mana_potions": 17,
-        "mobs": 26594,
-        "quests": 928
+        "mobs": 26909,
+        "quests": 929
       },
       "xp": 0
     },
@@ -73353,6 +73394,25 @@
   },
   "daily_digest": {
     "items": {
+      "eu:ayahuas-ca": {
+        "c": {
+          "name": "Ayahuas",
+          "region": "eu",
+          "surname": "Ca"
+        },
+        "lines": [
+          "🗝️ **[Untere Schwarzfelsspitze](https://www.wowhead.com/forever/de/search?q=Untere%20Schwarzfelsspitze)** zum ersten Mal abgeschlossen",
+          "🗝️ **[Scholomance](https://www.wowhead.com/forever/de/search?q=Scholomance)** zum ersten Mal abgeschlossen",
+          "🗝️ **[Stratholme: Service Gate](https://www.wowhead.com/forever/de/search?q=Stratholme%3A%20Service%20Gate)** zum ersten Mal abgeschlossen",
+          "🗝️ **[Obere Schwarzfelsspitze](https://www.wowhead.com/forever/de/search?q=Obere%20Schwarzfelsspitze)** zum ersten Mal abgeschlossen",
+          "🤝 **Wohlwollend** bei Der Irdene Ring",
+          "🎖️ [Erkundet Azshara](https://www.wowhead.com/forever/de/achievement=852)"
+        ],
+        "snap": {
+          "class": "Shaman",
+          "level": 60
+        }
+      },
       "eu:spiritre-huntre": {
         "c": {
           "name": "Spiritre",
@@ -74900,6 +74960,7 @@
     "Half-Eaten Boots": "Halbgefressene Stiefel",
     "Hall of Thanes": "Halle der Thanen",
     "Hamhock's Cleaver": "Hamhocks Spaltbeil",
+    "Hammer of Thundering Hooves": "Hammer der donnernden Hufe",
     "Hammer of the Fallen Thane": "Hammer des gefallenen Thans",
     "Hammerbone": "Hammerknochen",
     "Hand of Justice": "Hand der Gerechtigkeit",
@@ -79306,7 +79367,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1798576920,
+  "saved_at": 1798577802,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
