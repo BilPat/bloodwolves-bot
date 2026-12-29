@@ -38857,6 +38857,7 @@
         "61994": "Novice Mage",
         "62012": "Journeyman Alchemist",
         "62013": "Expert Alchemist",
+        "62014": "Artisan Alchemist",
         "62024": "Journeyman Leatherworker",
         "62025": "Expert Leatherworker",
         "62026": "Artisan Leatherworker",
@@ -39028,7 +39029,7 @@
       },
       "ilvl": null,
       "last_explored": "Thousand Needles",
-      "last_login": 1798541332000,
+      "last_login": 1798568934000,
       "level": 60,
       "level_at": {
         "60": 1797204455
@@ -40132,7 +40133,7 @@
         "killing_blows": 8949,
         "mana_potions": 37,
         "mobs": 20948,
-        "quests": 930
+        "quests": 934
       },
       "xp": 0
     },
@@ -43101,6 +43102,7 @@
         "61994": "Novice Mage",
         "62012": "Journeyman Alchemist",
         "62013": "Expert Alchemist",
+        "62014": "Artisan Alchemist",
         "62024": "Journeyman Leatherworker",
         "62025": "Expert Leatherworker",
         "62026": "Artisan Leatherworker",
@@ -43201,8 +43203,8 @@
       },
       "ilvl": null,
       "last_explored": "Thousand Needles",
-      "last_login": 1798558126000,
-      "level": 36,
+      "last_login": 1798568697000,
+      "level": 37,
       "level_at": {
         "11": 1797358979,
         "12": 1797452207,
@@ -43224,14 +43226,15 @@
         "33": 1798136267,
         "34": 1798202530,
         "35": 1798222659,
-        "36": 1798491413
+        "36": 1798491413,
+        "37": 1798569120
       },
       "professions": {
-        "Alchemy": 289,
+        "Alchemy": 300,
         "Cooking": 140,
-        "First Aid": 129,
+        "First Aid": 217,
         "Fishing": 60,
-        "Herbalism": 145
+        "Herbalism": 150
       },
       "race": "Undead",
       "raids": {},
@@ -43338,6 +43341,10 @@
             "name": "Stonescale Oil"
           },
           {
+            "id": 9957,
+            "name": "Greater Nature Protection Potion"
+          },
+          {
             "id": 6848,
             "name": "Catseye Draught"
           },
@@ -43356,6 +43363,14 @@
           {
             "id": 4396,
             "name": "Elixir of Fire Power"
+          },
+          {
+            "id": 9939,
+            "name": "Elixir of Greater Defense"
+          },
+          {
+            "id": 4004,
+            "name": "Free Action Potion"
           },
           {
             "id": 4176,
@@ -43396,6 +43411,10 @@
           {
             "id": 54547,
             "name": "Lesser Mageblood Elixir"
+          },
+          {
+            "id": 54549,
+            "name": "Lesser Arcane Elixir"
           },
           {
             "id": 54552,
@@ -43502,6 +43521,14 @@
         ],
         "First Aid": [
           {
+            "id": 4414,
+            "name": "Silk Bandage"
+          },
+          {
+            "id": 4415,
+            "name": "Heavy Silk Bandage"
+          },
+          {
             "id": 4417,
             "name": "Anti-Venom"
           },
@@ -43522,6 +43549,10 @@
             "name": "Heavy Wool Bandage"
           },
           {
+            "id": 5767,
+            "name": "Mageweave Bandage"
+          },
+          {
             "id": 52641,
             "name": "First Aid Kit"
           },
@@ -43536,6 +43567,10 @@
           {
             "id": 54193,
             "name": "Healing Potion"
+          },
+          {
+            "id": 54194,
+            "name": "Greater Healing Potion"
           },
           {
             "id": 55743,
@@ -43562,7 +43597,11 @@
             "name": "Herbalism"
           },
           {
-            "id": 54115,
+            "id": 2041,
+            "name": "Herbalism"
+          },
+          {
+            "id": 54116,
             "name": "Herbalism"
           },
           {
@@ -43642,17 +43681,17 @@
       "stats": {
         "critters": 39,
         "deaths": 22,
-        "drinks": 917,
-        "flights": 88,
-        "food": 607,
+        "drinks": 936,
+        "flights": 91,
+        "food": 619,
         "health_potions": 30,
         "hearths": 27,
-        "killing_blows": 2658,
+        "killing_blows": 2710,
         "mana_potions": 26,
-        "mobs": 3690,
-        "quests": 281
+        "mobs": 3741,
+        "quests": 290
       },
-      "xp": 66767
+      "xp": 13924
     },
     "eu:makalemi-blackmud": {
       "achievements": {
@@ -73434,6 +73473,37 @@
           "level": 60
         }
       },
+      "eu:kulia-kohmen": {
+        "c": {
+          "name": "Kulia",
+          "region": "eu",
+          "surname": "Kohmen"
+        },
+        "lines": [
+          "🎖️ [Artisan Alchemist](https://www.wowhead.com/forever/de/achievement=62014)"
+        ],
+        "snap": {
+          "class": "Druid",
+          "level": 60
+        }
+      },
+      "eu:magy-spell": {
+        "c": {
+          "name": "Magy",
+          "region": "eu",
+          "surname": "Spell"
+        },
+        "lines": [
+          "🛠️ **Alchemie** auf 300",
+          "🛠️ **Erste Hilfe** auf 150",
+          "🛠️ **Kräuterkunde** auf 150",
+          "🎖️ [Artisan Alchemist](https://www.wowhead.com/forever/de/achievement=62014)"
+        ],
+        "snap": {
+          "class": "Mage",
+          "level": 37
+        }
+      },
       "eu:mosho-mosho": {
         "c": {
           "name": "Mosho",
@@ -79492,7 +79562,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1798568229,
+  "saved_at": 1798569122,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
