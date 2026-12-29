@@ -15610,6 +15610,11 @@
           "count": 2,
           "instance": "Scarlet Monastery"
         },
+        "1094": {
+          "boss": "Chief Ukorz Sandscalp",
+          "count": 1,
+          "instance": "Zul'Farrak"
+        },
         "15028": {
           "boss": "Mutanus the Devourer",
           "count": 2,
@@ -15736,8 +15741,8 @@
       },
       "ilvl": 25,
       "last_explored": "Felwood",
-      "last_login": 1798422691000,
-      "level": 47,
+      "last_login": 1798514397000,
+      "level": 48,
       "level_at": {
         "22": 1794866470,
         "23": 1794945303,
@@ -15761,7 +15766,8 @@
         "44": 1797801282,
         "45": 1797940590,
         "46": 1798247786,
-        "47": 1798334765
+        "47": 1798334765,
+        "48": 1798516346
       },
       "professions": {
         "Cooking": 300,
@@ -16723,6 +16729,10 @@
             "name": "Gilded Cord"
           },
           {
+            "id": 55502,
+            "name": "Black Cord"
+          },
+          {
             "id": 55520,
             "name": "Runecloth Reagent Bag"
           },
@@ -16768,7 +16778,7 @@
         },
         "Bloodsail Buccaneers": {
           "name": "Hated",
-          "raw": -21500,
+          "raw": -22000,
           "tier": 0
         },
         "Bolder'ok Clan": {
@@ -16778,12 +16788,12 @@
         },
         "Booty Bay": {
           "name": "Friendly",
-          "raw": 6942,
+          "raw": 7192,
           "tier": 4
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 9697,
+          "raw": 10222,
           "tier": 5
         },
         "Durotar Supply and Logistics": {
@@ -16793,37 +16803,37 @@
         },
         "Earthen Ring": {
           "name": "Neutral",
-          "raw": 550,
+          "raw": 850,
           "tier": 3
         },
         "Everlook": {
           "name": "Friendly",
-          "raw": 5355,
+          "raw": 5555,
           "tier": 4
         },
         "Gadgetzan": {
           "name": "Friendly",
-          "raw": 6312,
+          "raw": 6662,
           "tier": 4
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 12236,
+          "raw": 12405,
           "tier": 5
         },
         "Powderfuse": {
           "name": "Friendly",
-          "raw": 6367,
+          "raw": 6567,
           "tier": 4
         },
         "Ratchet": {
           "name": "Friendly",
-          "raw": 6902,
+          "raw": 7102,
           "tier": 4
         },
         "Thunder Bluff": {
           "name": "Friendly",
-          "raw": 5503,
+          "raw": 5672,
           "tier": 4
         },
         "Timbermaw Hold": {
@@ -16833,26 +16843,31 @@
         },
         "Undercity": {
           "name": "Honored",
-          "raw": 14748,
+          "raw": 15067,
           "tier": 5
+        },
+        "Windshapers": {
+          "name": "Neutral",
+          "raw": 0,
+          "tier": 3
         }
       },
-      "spec": "Shadow Magic",
+      "spec": "Holy",
       "stats": {
         "critters": 57,
-        "deaths": 276,
-        "drinks": 514,
-        "flights": 308,
-        "food": 528,
+        "deaths": 279,
+        "drinks": 519,
+        "flights": 318,
+        "food": 539,
         "health_potions": 16,
-        "hearths": 184,
+        "hearths": 186,
         "honorable_kills": 1,
-        "killing_blows": 3353,
+        "killing_blows": 3403,
         "mana_potions": 102,
-        "mobs": 7590,
-        "quests": 499
+        "mobs": 7933,
+        "quests": 510
       },
-      "xp": 98862
+      "xp": 84196
     },
     "eu:efrye-frostmage": {
       "achievements": {
@@ -72812,6 +72827,21 @@
           "level": 58
         }
       },
+      "eu:efrye-frostheal": {
+        "c": {
+          "name": "Efrye",
+          "rank_name": "Gildenmitglied",
+          "region": "eu",
+          "surname": "Frostheal"
+        },
+        "lines": [
+          "🗝️ **[Zul'Farrak](https://www.wowhead.com/forever/de/search?q=Zul%27Farrak)** zum ersten Mal abgeschlossen"
+        ],
+        "snap": {
+          "class": "Priest",
+          "level": 48
+        }
+      },
       "eu:erna-destruktiv": {
         "c": {
           "name": "Erna",
@@ -78789,7 +78819,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1798512841,
+  "saved_at": 1798516347,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
