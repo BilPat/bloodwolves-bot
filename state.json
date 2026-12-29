@@ -27371,11 +27371,12 @@
       "gear": {},
       "ilvl": null,
       "last_explored": "Thousand Needles",
-      "last_login": 1798475794000,
-      "level": 13,
+      "last_login": 1798537728000,
+      "level": 14,
       "level_at": {
         "12": 1798323933,
-        "13": 1798366424
+        "13": 1798366424,
+        "14": 1798538183
       },
       "professions": {
         "Cooking": 76,
@@ -27439,12 +27440,24 @@
             "name": "Lesser Magic Wand"
           },
           {
+            "id": 8000,
+            "name": "Greater Magic Wand"
+          },
+          {
             "id": 13137,
             "name": "Minor Wizard Oil"
           },
           {
             "id": 4352,
             "name": "Enchant Chest - Lesser Stamina"
+          },
+          {
+            "id": 4362,
+            "name": "Enchant Cloak - Minor Protection"
+          },
+          {
+            "id": 4364,
+            "name": "Enchant Bracer - Minor Agility"
           },
           {
             "id": 7316,
@@ -27715,38 +27728,64 @@
         ]
       },
       "reputations": {
+        "Booty Bay": {
+          "name": "Neutral",
+          "raw": 525,
+          "tier": 3
+        },
         "Darkspear Trolls": {
           "name": "Friendly",
-          "raw": 6420,
+          "raw": 6670,
           "tier": 4
+        },
+        "Everlook": {
+          "name": "Neutral",
+          "raw": 525,
+          "tier": 3
+        },
+        "Gadgetzan": {
+          "name": "Neutral",
+          "raw": 525,
+          "tier": 3
         },
         "Orgrimmar": {
           "name": "Friendly",
-          "raw": 8045,
+          "raw": 8295,
           "tier": 4
+        },
+        "Powderfuse": {
+          "name": "Neutral",
+          "raw": 525,
+          "tier": 3
+        },
+        "Ratchet": {
+          "name": "Neutral",
+          "raw": 525,
+          "tier": 3
         },
         "Thunder Bluff": {
           "name": "Friendly",
-          "raw": 3400,
+          "raw": 3500,
           "tier": 4
         },
         "Undercity": {
           "name": "Neutral",
-          "raw": 650,
+          "raw": 675,
           "tier": 3
         }
       },
       "spec": "Destruction",
       "stats": {
         "drinks": 6,
-        "food": 12,
+        "flights": 2,
+        "food": 14,
         "health_potions": 1,
-        "hearths": 3,
-        "killing_blows": 361,
-        "mobs": 394,
-        "quests": 65
+        "hearths": 4,
+        "killing_blows": 396,
+        "mobs": 429,
+        "quests": 71
       },
-      "xp": 2906
+      "xp": 132
     },
     "eu:gnom-brecher": {
       "achievements": {
@@ -78823,7 +78862,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1798537292,
+  "saved_at": 1798538185,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
