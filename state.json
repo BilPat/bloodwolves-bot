@@ -3965,8 +3965,8 @@
       },
       "ilvl": null,
       "last_explored": "The Barrens",
-      "last_login": 1798557163000,
-      "level": 39,
+      "last_login": 1798587794000,
+      "level": 40,
       "level_at": {
         "10": 1796318366,
         "13": 1796345759,
@@ -3994,10 +3994,11 @@
         "36": 1798113305,
         "37": 1798294474,
         "38": 1798379699,
-        "39": 1798410328
+        "39": 1798410328,
+        "40": 1798588508
       },
       "professions": {
-        "Alchemy": 260,
+        "Alchemy": 266,
         "Cooking": 150,
         "First Aid": 89,
         "Fishing": 1,
@@ -4096,8 +4097,16 @@
             "name": "Elixir of Greater Agility"
           },
           {
+            "id": 6019,
+            "name": "Draught of Detect Demon"
+          },
+          {
             "id": 8596,
             "name": "Dreamless Sleep Potion"
+          },
+          {
+            "id": 9936,
+            "name": "Stonescale Oil"
           },
           {
             "id": 6848,
@@ -4166,6 +4175,10 @@
           {
             "id": 54211,
             "name": "Elixir of Minor Force"
+          },
+          {
+            "id": 57006,
+            "name": "Fermenter"
           }
         ],
         "Cooking": [
@@ -4288,12 +4301,12 @@
       "reputations": {
         "Bloodsail Buccaneers": {
           "name": "Hated",
-          "raw": -12250,
+          "raw": -13075,
           "tier": 0
         },
         "Booty Bay": {
           "name": "Friendly",
-          "raw": 3997,
+          "raw": 4452,
           "tier": 4
         },
         "Darkmoon Faire": {
@@ -4303,7 +4316,7 @@
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 14378,
+          "raw": 14443,
           "tier": 5
         },
         "Durotar Supply and Logistics": {
@@ -4318,12 +4331,12 @@
         },
         "Everlook": {
           "name": "Friendly",
-          "raw": 3259,
+          "raw": 3529,
           "tier": 4
         },
         "Gadgetzan": {
           "name": "Friendly",
-          "raw": 3259,
+          "raw": 3529,
           "tier": 4
         },
         "Gelkis Clan Centaur": {
@@ -4338,45 +4351,45 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 17135,
+          "raw": 17395,
           "tier": 5
         },
         "Powderfuse": {
           "name": "Friendly",
-          "raw": 3259,
+          "raw": 3614,
           "tier": 4
         },
         "Ratchet": {
           "name": "Friendly",
-          "raw": 5680,
+          "raw": 5950,
           "tier": 4
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 11358,
+          "raw": 11423,
           "tier": 5
         },
         "Undercity": {
           "name": "Friendly",
-          "raw": 8205,
+          "raw": 8270,
           "tier": 4
         }
       },
       "spec": "Affliction",
       "stats": {
         "critters": 43,
-        "deaths": 111,
-        "drinks": 42,
-        "flights": 125,
-        "food": 72,
-        "health_potions": 31,
-        "hearths": 66,
-        "killing_blows": 3789,
+        "deaths": 114,
+        "drinks": 46,
+        "flights": 134,
+        "food": 73,
+        "health_potions": 32,
+        "hearths": 68,
+        "killing_blows": 3890,
         "mana_potions": 60,
-        "mobs": 6152,
-        "quests": 412
+        "mobs": 6304,
+        "quests": 435
       },
-      "xp": 61063
+      "xp": 50817
     },
     "eu:ayahuas-ca": {
       "achievements": {
@@ -8129,6 +8142,7 @@
         "62031": "Novice Spelunker",
         "62032": "Experienced Spelunker",
         "62354": "Explore Riverglades",
+        "62356": "Explore Mount Hyjal",
         "736": "Explore Mulgore",
         "760": "Explore Alterac Mountains",
         "761": "Explore Arathi Highlands",
@@ -8370,9 +8384,9 @@
         }
       },
       "ilvl": 27,
-      "last_explored": "Moonglade",
-      "last_login": 1798572486000,
-      "level": 58,
+      "last_explored": "Mount Hyjal",
+      "last_login": 1798587877000,
+      "level": 59,
       "level_at": {
         "25": 1794884198,
         "26": 1794959691,
@@ -8398,14 +8412,15 @@
         "51": 1798206116,
         "54": 1798338810,
         "55": 1798425759,
-        "58": 1798512840
+        "58": 1798512840,
+        "59": 1798588508
       },
       "professions": {
         "Cooking": 213,
         "Enchanting": 126,
         "First Aid": 60,
         "Fishing": 101,
-        "Tailoring": 210
+        "Tailoring": 215
       },
       "race": "Undead",
       "raids": {},
@@ -8732,6 +8747,10 @@
             "name": "Cindercloth Boots"
           },
           {
+            "id": 6623,
+            "name": "Dreamweave Circlet"
+          },
+          {
             "id": 2397,
             "name": "Long Silken Cloak"
           },
@@ -8948,6 +8967,14 @@
             "name": "Enchanted Mageweave Pouch"
           },
           {
+            "id": 10396,
+            "name": "Bolt of Runecloth"
+          },
+          {
+            "id": 10397,
+            "name": "Runecloth Belt"
+          },
+          {
             "id": 10398,
             "name": "Frostweave Tunic"
           },
@@ -9096,7 +9123,7 @@
       "reputations": {
         "Argent Dawn": {
           "name": "Neutral",
-          "raw": 1660,
+          "raw": 2055,
           "tier": 3
         },
         "Barkskin Burrow": {
@@ -9121,12 +9148,12 @@
         },
         "Cenarion Circle": {
           "name": "Neutral",
-          "raw": 300,
+          "raw": 325,
           "tier": 3
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 12735,
+          "raw": 12775,
           "tier": 5
         },
         "Durotar Supply and Logistics": {
@@ -9154,9 +9181,14 @@
           "raw": 8428,
           "tier": 4
         },
+        "Guardians of Hyjal": {
+          "name": "Neutral",
+          "raw": 0,
+          "tier": 3
+        },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 14026,
+          "raw": 14066,
           "tier": 5
         },
         "Powderfuse": {
@@ -9171,7 +9203,7 @@
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 11026,
+          "raw": 11073,
           "tier": 5
         },
         "Timbermaw Hold": {
@@ -9181,26 +9213,26 @@
         },
         "Undercity": {
           "name": "Revered",
-          "raw": 23993,
+          "raw": 24146,
           "tier": 6
         }
       },
-      "spec": "Shadow Magic",
+      "spec": "Holy",
       "stats": {
-        "critters": 204,
-        "deaths": 171,
-        "drinks": 292,
-        "flights": 160,
-        "food": 205,
+        "critters": 210,
+        "deaths": 183,
+        "drinks": 296,
+        "flights": 170,
+        "food": 206,
         "health_potions": 41,
-        "hearths": 97,
+        "hearths": 99,
         "honorable_kills": 7,
-        "killing_blows": 4888,
+        "killing_blows": 4897,
         "mana_potions": 67,
-        "mobs": 15106,
-        "quests": 822
+        "mobs": 15186,
+        "quests": 837
       },
-      "xp": 175761
+      "xp": 26444
     },
     "eu:bloodkaiser-nachtj%C3%A4ger": {
       "achievements": {
@@ -51548,7 +51580,7 @@
         },
         "63571": {
           "boss": "Rath'mael",
-          "count": 14,
+          "count": 19,
           "instance": "Ruins of Lordaeron"
         }
       },
@@ -51579,8 +51611,8 @@
       },
       "ilvl": 15,
       "last_explored": "The Barrens",
-      "last_login": 1798571179000,
-      "level": 48,
+      "last_login": 1798587712000,
+      "level": 49,
       "level_at": {
         "15": 1794866470,
         "16": 1795034370,
@@ -51613,13 +51645,14 @@
         "45": 1797183681,
         "46": 1797633631,
         "47": 1798331705,
-        "48": 1798388774
+        "48": 1798388774,
+        "49": 1798588508
       },
       "professions": {
         "Cooking": 300,
         "First Aid": 46,
         "Fishing": 169,
-        "Mining": 168,
+        "Mining": 186,
         "Skinning": 300
       },
       "race": "Orc",
@@ -51641,6 +51674,10 @@
           {
             "id": 11873,
             "name": "Mithril Headed Trout"
+          },
+          {
+            "id": 13344,
+            "name": "Smoked Sagefish"
           },
           {
             "id": 1535,
@@ -51669,6 +51706,10 @@
           {
             "id": 11997,
             "name": "Spider Sausage"
+          },
+          {
+            "id": 13375,
+            "name": "Sagefish Delight"
           },
           {
             "id": 3931,
@@ -51769,6 +51810,10 @@
         ],
         "Mining": [
           {
+            "id": 1846,
+            "name": "Smelt Gold"
+          },
+          {
             "id": 1847,
             "name": "Smelt Iron"
           },
@@ -51793,8 +51838,16 @@
             "name": "Mining"
           },
           {
+            "id": 2037,
+            "name": "Smelt Steel"
+          },
+          {
             "id": 3324,
             "name": "Smelt Copper"
+          },
+          {
+            "id": 5387,
+            "name": "Smelt Mithril"
           },
           {
             "id": 52643,
@@ -51820,7 +51873,7 @@
         },
         "Bloodsail Buccaneers": {
           "name": "Hated",
-          "raw": -16325,
+          "raw": -16675,
           "tier": 0
         },
         "Bolder'ok Clan": {
@@ -51830,7 +51883,7 @@
         },
         "Booty Bay": {
           "name": "Friendly",
-          "raw": 7460,
+          "raw": 7680,
           "tier": 4
         },
         "Darkmoon Faire": {
@@ -51838,9 +51891,14 @@
           "raw": 50,
           "tier": 3
         },
+        "Darkspear Raiders": {
+          "name": "Neutral",
+          "raw": 0,
+          "tier": 3
+        },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 14445,
+          "raw": 14495,
           "tier": 5
         },
         "Durotar Supply and Logistics": {
@@ -51855,12 +51913,12 @@
         },
         "Everlook": {
           "name": "Friendly",
-          "raw": 6285,
+          "raw": 6395,
           "tier": 4
         },
         "Gadgetzan": {
           "name": "Friendly",
-          "raw": 7303,
+          "raw": 7413,
           "tier": 4
         },
         "Gelkis Clan Centaur": {
@@ -51875,45 +51933,50 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 20261,
+          "raw": 20311,
           "tier": 5
         },
         "Powderfuse": {
           "name": "Friendly",
-          "raw": 7473,
+          "raw": 7583,
           "tier": 4
         },
         "Ratchet": {
-          "name": "Friendly",
-          "raw": 8916,
-          "tier": 4
+          "name": "Honored",
+          "raw": 9026,
+          "tier": 5
+        },
+        "Thorium Brotherhood": {
+          "name": "Neutral",
+          "raw": 0,
+          "tier": 3
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 13091,
+          "raw": 13141,
           "tier": 5
         },
         "Undercity": {
           "name": "Friendly",
-          "raw": 8637,
+          "raw": 8837,
           "tier": 4
         }
       },
       "spec": "Enhancement",
       "stats": {
         "critters": 66,
-        "deaths": 69,
-        "drinks": 324,
-        "flights": 142,
+        "deaths": 70,
+        "drinks": 326,
+        "flights": 148,
         "food": 91,
-        "health_potions": 68,
-        "hearths": 22,
-        "killing_blows": 7008,
+        "health_potions": 72,
+        "hearths": 23,
+        "killing_blows": 7121,
         "mana_potions": 13,
-        "mobs": 8160,
-        "quests": 568
+        "mobs": 8289,
+        "quests": 573
       },
-      "xp": 128430
+      "xp": 25663
     },
     "eu:palacetamol-sechshundert": {
       "achievements": {
@@ -73779,6 +73842,20 @@
           "level": 60
         }
       },
+      "eu:aya-nazume": {
+        "c": {
+          "name": "Aya",
+          "region": "eu",
+          "surname": "Nazume"
+        },
+        "lines": [
+          "Neues Reittier: **[Teufelsross beschwören](https://www.wowhead.com/forever/de/search?q=Teufelsross%20beschw%C3%B6ren)**"
+        ],
+        "snap": {
+          "class": "Warlock",
+          "level": 40
+        }
+      },
       "eu:ayahuas-ca": {
         "c": {
           "name": "Ayahuas",
@@ -73810,6 +73887,20 @@
         "snap": {
           "class": "Hunter",
           "level": 60
+        }
+      },
+      "eu:blck-jck": {
+        "c": {
+          "name": "Blck",
+          "region": "eu",
+          "surname": "Jck"
+        },
+        "lines": [
+          "🎖️ [Erkundet Mount Hyjal](https://www.wowhead.com/forever/de/achievement=62356)"
+        ],
+        "snap": {
+          "class": "Priest",
+          "level": 59
         }
       },
       "eu:f%C3%A9aral-seelentod": {
@@ -73854,6 +73945,20 @@
         "snap": {
           "class": "Hunter",
           "level": 40
+        }
+      },
+      "eu:ogmar-donnerhammer": {
+        "c": {
+          "name": "Ogmar",
+          "region": "eu",
+          "surname": "Donnerhammer"
+        },
+        "lines": [
+          "🤝 **Wohlwollend** bei Ratchet"
+        ],
+        "snap": {
+          "class": "Shaman",
+          "level": 49
         }
       },
       "eu:sainex-stampfhuf": {
@@ -74050,6 +74155,7 @@
     "Archmagister's Faceted Pendant": "Facettierter Anhänger des Erzmagisters",
     "Archmagister's Wisdom": "Weisheit des Erzmagisters",
     "Arctic Buckler": "Arktischer Rundschild",
+    "Arctic Pendant of the Gorilla": "Arktischer Anhänger des Gorillas",
     "Arctic Reach": "Arktische Reichweite",
     "Arena Master": "Meister der Arena",
     "Argent Crusader": "Argentumkreuzfahrer",
@@ -77775,7 +77881,8 @@
         "eu:vrana-lusati",
         "eu:salas-lusati",
         "eu:f%C3%A9aral-seelentod",
-        "eu:nero-dirt"
+        "eu:nero-dirt",
+        "eu:aya-nazume"
       ],
       "50": [
         "eu:krakmor-ci%C3%B3rdan",
@@ -77870,7 +77977,9 @@
       "mounts": {}
     },
     "eu:aya-nazume": {
-      "mounts": {}
+      "mounts": {
+        "17": "Summon Felsteed"
+      }
     },
     "eu:ayahuas-ca": {
       "mounts": {
@@ -79877,7 +79986,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1798587735,
+  "saved_at": 1798588509,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
