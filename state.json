@@ -19953,11 +19953,11 @@
       },
       "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6855/20/196242708-avatar.jpg",
       "best_item": {
-        "id": 10711,
+        "id": 7719,
         "ilvl": null,
-        "name": "Dragon's Blood Necklace",
+        "name": "Raging Berserker's Helm",
         "quality": "RARE",
-        "slot": "Neck"
+        "slot": "Head"
       },
       "boss_kills": {
         "1092": {
@@ -19967,7 +19967,7 @@
         },
         "1093": {
           "boss": "Scarlet Commander Mograine",
-          "count": 1,
+          "count": 4,
           "instance": "Scarlet Monastery"
         },
         "15027": {
@@ -20012,7 +20012,7 @@
         },
         "6786": {
           "boss": "High Inquisitor Whitemane",
-          "count": 1,
+          "count": 4,
           "instance": "Scarlet Monastery"
         }
       },
@@ -20020,6 +20020,10 @@
       "dungeons": {},
       "first_seen": 1797218738,
       "gear": {
+        "10329": {
+          "name": "Scarlet Belt",
+          "quality": "RARE"
+        },
         "10331": {
           "name": "Scarlet Gauntlets",
           "quality": "RARE"
@@ -20127,12 +20131,16 @@
         "7718": {
           "name": "Herod's Shoulder",
           "quality": "RARE"
+        },
+        "7719": {
+          "name": "Raging Berserker's Helm",
+          "quality": "RARE"
         }
       },
       "ilvl": null,
       "last_explored": "Moonglade",
-      "last_login": 1798479652000,
-      "level": 37,
+      "last_login": 1798507683000,
+      "level": 38,
       "level_at": {
         "12": 1797218738,
         "15": 1797290220,
@@ -20150,7 +20158,8 @@
         "33": 1798161335,
         "34": 1798247786,
         "36": 1798331705,
-        "37": 1798419279
+        "37": 1798419279,
+        "38": 1798508265
       },
       "professions": {
         "Blacksmithing": 150,
@@ -20685,18 +20694,18 @@
       },
       "spec": "Arms",
       "stats": {
-        "critters": 61,
+        "critters": 64,
         "deaths": 8,
-        "flights": 57,
-        "food": 124,
-        "health_potions": 29,
-        "hearths": 25,
+        "flights": 60,
+        "food": 135,
+        "health_potions": 30,
+        "hearths": 27,
         "honorable_kills": 2,
-        "killing_blows": 2325,
-        "mobs": 6270,
+        "killing_blows": 2561,
+        "mobs": 7080,
         "quests": 211
       },
-      "xp": 2512
+      "xp": 8510
     },
     "eu:finn-graufuss": {
       "achievements": {
@@ -62597,7 +62606,7 @@
       },
       "ilvl": null,
       "last_explored": "Moonglade",
-      "last_login": 1798485061000,
+      "last_login": 1798506542000,
       "level": 60,
       "level_at": {
         "50": 1796663720,
@@ -63394,16 +63403,16 @@
       "spec": "Beast Mastery",
       "stats": {
         "critters": 39,
-        "deaths": 356,
+        "deaths": 366,
         "drinks": 530,
         "flights": 445,
         "food": 438,
         "health_potions": 79,
         "hearths": 54,
-        "honorable_kills": 3195,
-        "killing_blows": 10443,
-        "mana_potions": 27,
-        "mobs": 13584,
+        "honorable_kills": 3225,
+        "killing_blows": 10447,
+        "mana_potions": 29,
+        "mobs": 13591,
         "quests": 801
       },
       "xp": 0
@@ -63866,12 +63875,12 @@
         },
         "15030": {
           "boss": "Darkmaster Gandling",
-          "count": 3,
+          "count": 4,
           "instance": "Scholomance"
         },
         "15031": {
           "boss": "Baron Rivendare",
-          "count": 1,
+          "count": 2,
           "instance": "Stratholme"
         },
         "6137": {
@@ -63969,6 +63978,14 @@
           "name": "Wraith Scythe",
           "quality": "RARE"
         },
+        "13243": {
+          "name": "Argent Defender",
+          "quality": "RARE"
+        },
+        "13361": {
+          "name": "Skullforge Reaver",
+          "quality": "RARE"
+        },
         "13951": {
           "name": "Vigorsteel Vambraces",
           "quality": "RARE"
@@ -64031,6 +64048,10 @@
         },
         "19509": {
           "name": "Dusty Mail Boots",
+          "quality": "RARE"
+        },
+        "19812": {
+          "name": "Rune of the Dawn",
           "quality": "RARE"
         },
         "23201": {
@@ -64184,7 +64205,7 @@
       },
       "ilvl": 37,
       "last_explored": "Searing Gorge",
-      "last_login": 1798478410000,
+      "last_login": 1798506634000,
       "level": 60,
       "level_at": {
         "35": 1794866470,
@@ -64755,7 +64776,7 @@
       "reputations": {
         "Argent Dawn": {
           "name": "Honored",
-          "raw": 11975,
+          "raw": 14953,
           "tier": 5
         },
         "Barkskin Burrow": {
@@ -64790,7 +64811,7 @@
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 11683,
+          "raw": 11696,
           "tier": 5
         },
         "Durotar Supply and Logistics": {
@@ -64835,7 +64856,7 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 13348,
+          "raw": 13361,
           "tier": 5
         },
         "Powderfuse": {
@@ -64860,7 +64881,7 @@
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 10961,
+          "raw": 10973,
           "tier": 5
         },
         "Timbermaw Hold": {
@@ -64870,23 +64891,23 @@
         },
         "Undercity": {
           "name": "Revered",
-          "raw": 26075,
+          "raw": 26125,
           "tier": 6
         }
       },
       "spec": "Protection",
       "stats": {
-        "critters": 250,
-        "deaths": 112,
-        "drinks": 93,
-        "flights": 244,
+        "critters": 266,
+        "deaths": 116,
+        "drinks": 98,
+        "flights": 245,
         "food": 143,
-        "health_potions": 88,
-        "hearths": 80,
-        "killing_blows": 7098,
-        "mana_potions": 12,
-        "mobs": 16621,
-        "quests": 920
+        "health_potions": 89,
+        "hearths": 81,
+        "killing_blows": 7325,
+        "mana_potions": 13,
+        "mobs": 17166,
+        "quests": 945
       },
       "xp": 0
     },
@@ -75377,6 +75398,7 @@
     "Resourcefulness": "Einfallsreichtum",
     "Restoration": "Wiederherstellung",
     "Restorative Totems": "Regenerationstotems",
+    "Restore Essence": "Essenz wiederherstellen",
     "Resurgence Rod": "Rute der Wiederauferstehung",
     "Resurrected by priests": "Wiederbelebungen durch Priester",
     "Resurrected by soulstones": "Wiederbelebungen durch Seelensteine",
@@ -75486,6 +75508,7 @@
     "Rugged Trapper's Shirt": "Unverwüstliches Fallenstellerhemd",
     "Rugwood Mantle": "Rugwood-Mantel",
     "Ruins of Lordaeron": "Ruinen von Lordaeron",
+    "Rune of the Dawn": "Rune der Dämmerung",
     "Rune of the Guard Captain": "Rune des Wachbefehlshabers",
     "Rune-Etched Epaulets": "Runengeätzte Schulterklappen",
     "Rune-Etched Ring": "Runenverzierter Ring",
@@ -75752,6 +75775,8 @@
     "Skullbreaker": "Schädelbrecher",
     "Skullduggery Belt": "Gürtel der Betrügereien",
     "Skullflame Shield": "Schädelflammenschild",
+    "Skullforge Brand": "Brandzeichen der Schädelesse",
+    "Skullforge Reaver": "Häscher der Schädelesse",
     "Skullthumper": "Schädelbrecher",
     "Skum's Bucket": "Skums Eimer",
     "Skycaller's Leather Belt": "Ledergürtel des Himmelsrufers",
@@ -75839,6 +75864,7 @@
     "Sparkleshell Mantle": "Spiegelpanzermantel",
     "Spaulders of Valor": "Schiftung der Ehre",
     "Spearing Strike": "Aufspießender Stoß",
+    "Spectral Essence": "Spektrale Essenz",
     "Spectral Necklace of Stamina": "Spektralhalskette der Ausdauer",
     "Spectral Necklace of the Bear": "Spektralhalskette des Bären",
     "Spectral Necklace of the Eagle": "Spektralhalskette des Adlers",
@@ -78699,7 +78725,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1798506461,
+  "saved_at": 1798508266,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
