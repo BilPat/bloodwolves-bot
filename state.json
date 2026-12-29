@@ -7203,7 +7203,7 @@
         },
         "15031": {
           "boss": "Baron Rivendare",
-          "count": 1,
+          "count": 2,
           "instance": "Stratholme"
         },
         "6137": {
@@ -7329,6 +7329,10 @@
         },
         "16674": {
           "name": "Beaststalker's Tunic",
+          "quality": "RARE"
+        },
+        "16675": {
+          "name": "Beaststalker's Boots",
           "quality": "RARE"
         },
         "16676": {
@@ -7482,7 +7486,7 @@
       },
       "ilvl": null,
       "last_explored": "Mount Hyjal",
-      "last_login": 1798571285000,
+      "last_login": 1798584387000,
       "level": 60,
       "level_at": {
         "21": 1795806742,
@@ -7984,9 +7988,9 @@
       },
       "reputations": {
         "Argent Dawn": {
-          "name": "Friendly",
-          "raw": 8658,
-          "tier": 4
+          "name": "Honored",
+          "raw": 10347,
+          "tier": 5
         },
         "Barkskin Burrow": {
           "name": "Unfriendly",
@@ -8098,16 +8102,16 @@
       "stats": {
         "critters": 276,
         "deaths": 143,
-        "drinks": 1294,
-        "flights": 164,
-        "food": 640,
+        "drinks": 1312,
+        "flights": 165,
+        "food": 642,
         "health_potions": 51,
         "hearths": 66,
         "honorable_kills": 1403,
-        "killing_blows": 8264,
+        "killing_blows": 8325,
         "mana_potions": 49,
-        "mobs": 17197,
-        "quests": 726
+        "mobs": 17438,
+        "quests": 732
       },
       "xp": 0
     },
@@ -49647,11 +49651,11 @@
       },
       "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6937/121/77085049-avatar.jpg",
       "best_item": {
-        "id": 5254,
+        "id": 274385,
         "ilvl": null,
-        "name": "Rugged Spaulders",
+        "name": "Abomination Chain",
         "quality": "RARE",
-        "slot": "Shoulders"
+        "slot": "Neck"
       },
       "boss_kills": {
         "1092": {
@@ -49684,6 +49688,11 @@
           "count": 1,
           "instance": "Gnomeregan"
         },
+        "6141": {
+          "boss": "Amnennar the Coldbringer",
+          "count": 1,
+          "instance": "Razorfen Downs"
+        },
         "63570": {
           "boss": "Edwin VanCleef",
           "count": 1,
@@ -49714,6 +49723,10 @@
       "dungeons": {},
       "first_seen": 1797537386,
       "gear": {
+        "10760": {
+          "name": "Swine Fists",
+          "quality": "RARE"
+        },
         "19508": {
           "name": "Branded Leather Bracers",
           "quality": "RARE"
@@ -49762,6 +49775,10 @@
           "name": "Thorncursed Grips",
           "quality": "RARE"
         },
+        "274385": {
+          "name": "Abomination Chain",
+          "quality": "RARE"
+        },
         "274603": {
           "name": "Dreadfrost Saber",
           "quality": "RARE"
@@ -49801,8 +49818,8 @@
       },
       "ilvl": null,
       "last_explored": "Thousand Needles",
-      "last_login": 1798550450000,
-      "level": 39,
+      "last_login": 1798584464000,
+      "level": 40,
       "level_at": {
         "31": 1797537386,
         "32": 1797615598,
@@ -49812,7 +49829,8 @@
         "36": 1798290847,
         "37": 1798358125,
         "38": 1798388774,
-        "39": 1798498507
+        "39": 1798498507,
+        "40": 1798584896
       },
       "professions": {
         "Cooking": 53,
@@ -50066,7 +50084,7 @@
         },
         "Darkspear Trolls": {
           "name": "Friendly",
-          "raw": 8852,
+          "raw": 8890,
           "tier": 4
         },
         "Durotar Supply and Logistics": {
@@ -50076,7 +50094,7 @@
         },
         "Earthen Ring": {
           "name": "Neutral",
-          "raw": 1150,
+          "raw": 1450,
           "tier": 3
         },
         "Everlook": {
@@ -50091,7 +50109,7 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 11005,
+          "raw": 11042,
           "tier": 5
         },
         "Powderfuse": {
@@ -50106,30 +50124,30 @@
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 16246,
+          "raw": 16396,
           "tier": 5
         },
         "Undercity": {
           "name": "Friendly",
-          "raw": 7196,
+          "raw": 7233,
           "tier": 4
         }
       },
       "spec": "Beast Mastery",
       "stats": {
-        "critters": 55,
+        "critters": 81,
         "deaths": 17,
-        "drinks": 50,
-        "flights": 127,
+        "drinks": 52,
+        "flights": 129,
         "food": 33,
         "health_potions": 17,
-        "hearths": 35,
-        "killing_blows": 2916,
-        "mana_potions": 4,
-        "mobs": 4649,
-        "quests": 343
+        "hearths": 37,
+        "killing_blows": 3010,
+        "mana_potions": 6,
+        "mobs": 5001,
+        "quests": 347
       },
-      "xp": 76017
+      "xp": 40554
     },
     "eu:ny-vo": {
       "achievements": {
@@ -73442,6 +73460,20 @@
           "level": 60
         }
       },
+      "eu:beast-eye": {
+        "c": {
+          "name": "Beast",
+          "region": "eu",
+          "surname": "Eye"
+        },
+        "lines": [
+          "🤝 **Wohlwollend** bei Argentumdämmerung"
+        ],
+        "snap": {
+          "class": "Hunter",
+          "level": 60
+        }
+      },
       "eu:f%C3%A9aral-seelentod": {
         "c": {
           "name": "Féaral",
@@ -73454,6 +73486,20 @@
         ],
         "snap": {
           "class": "Warrior",
+          "level": 40
+        }
+      },
+      "eu:nero-dirt": {
+        "c": {
+          "name": "Nero",
+          "region": "eu",
+          "surname": "Dirt"
+        },
+        "lines": [
+          "🗝️ **[Hügel von Razorfen](https://www.wowhead.com/forever/de/search?q=H%C3%BCgel%20von%20Razorfen)** zum ersten Mal abgeschlossen"
+        ],
+        "snap": {
+          "class": "Hunter",
           "level": 40
         }
       },
@@ -77356,7 +77402,8 @@
         "eu:doc-samedi",
         "eu:vrana-lusati",
         "eu:salas-lusati",
-        "eu:f%C3%A9aral-seelentod"
+        "eu:f%C3%A9aral-seelentod",
+        "eu:nero-dirt"
       ],
       "50": [
         "eu:krakmor-ci%C3%B3rdan",
@@ -79442,7 +79489,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1798584046,
+  "saved_at": 1798584897,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
