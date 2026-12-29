@@ -20066,6 +20066,7 @@
       "achievements": {
         "61499": "Novice Warrior",
         "62015": "Journeyman Blacksmith",
+        "761": "Explore Arathi Highlands",
         "855": "Explore Moonglade"
       },
       "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6855/20/196242708-avatar.jpg",
@@ -20084,7 +20085,7 @@
         },
         "1093": {
           "boss": "Scarlet Commander Mograine",
-          "count": 4,
+          "count": 9,
           "instance": "Scarlet Monastery"
         },
         "15027": {
@@ -20134,7 +20135,7 @@
         },
         "6786": {
           "boss": "High Inquisitor Whitemane",
-          "count": 4,
+          "count": 9,
           "instance": "Scarlet Monastery"
         }
       },
@@ -20144,6 +20145,10 @@
       "gear": {
         "10329": {
           "name": "Scarlet Belt",
+          "quality": "RARE"
+        },
+        "10330": {
+          "name": "Scarlet Leggings",
           "quality": "RARE"
         },
         "10331": {
@@ -20260,9 +20265,9 @@
         }
       },
       "ilvl": null,
-      "last_explored": "Moonglade",
-      "last_login": 1798550946000,
-      "level": 38,
+      "last_explored": "Arathi Highlands",
+      "last_login": 1798580031000,
+      "level": 40,
       "level_at": {
         "12": 1797218738,
         "15": 1797290220,
@@ -20281,14 +20286,15 @@
         "34": 1798247786,
         "36": 1798331705,
         "37": 1798419279,
-        "38": 1798508265
+        "38": 1798508265,
+        "40": 1798580427
       },
       "professions": {
         "Blacksmithing": 150,
         "Cooking": 225,
         "First Aid": 225,
         "Fishing": 4,
-        "Mining": 182
+        "Mining": 190
       },
       "race": "Undead",
       "raids": {},
@@ -20758,19 +20764,19 @@
           "raw": 1250,
           "tier": 3
         },
+        "Bloodsail Buccaneers": {
+          "name": "Hated",
+          "raw": -9125,
+          "tier": 0
+        },
         "Booty Bay": {
           "name": "Neutral",
-          "raw": 725,
-          "tier": 3
-        },
-        "Darkspear Raiders": {
-          "name": "Neutral",
-          "raw": 0,
+          "raw": 1250,
           "tier": 3
         },
         "Darkspear Trolls": {
           "name": "Friendly",
-          "raw": 4917,
+          "raw": 5298,
           "tier": 4
         },
         "Durotar Supply and Logistics": {
@@ -20785,59 +20791,55 @@
         },
         "Everlook": {
           "name": "Neutral",
-          "raw": 725,
+          "raw": 987,
           "tier": 3
         },
         "Gadgetzan": {
           "name": "Neutral",
-          "raw": 725,
+          "raw": 987,
           "tier": 3
         },
         "Orgrimmar": {
           "name": "Friendly",
-          "raw": 5005,
+          "raw": 5536,
           "tier": 4
         },
         "Powderfuse": {
           "name": "Neutral",
-          "raw": 725,
+          "raw": 987,
           "tier": 3
         },
         "Ratchet": {
           "name": "Neutral",
-          "raw": 925,
+          "raw": 1187,
           "tier": 3
         },
         "Thunder Bluff": {
           "name": "Friendly",
-          "raw": 5023,
+          "raw": 5236,
           "tier": 4
         },
         "Undercity": {
           "name": "Honored",
-          "raw": 15336,
+          "raw": 15698,
           "tier": 5
-        },
-        "Windshapers": {
-          "name": "Neutral",
-          "raw": 0,
-          "tier": 3
         }
       },
       "spec": "Arms",
       "stats": {
-        "critters": 89,
-        "deaths": 9,
-        "flights": 63,
-        "food": 136,
-        "health_potions": 30,
-        "hearths": 28,
+        "critters": 93,
+        "deaths": 10,
+        "drinks": 1,
+        "flights": 67,
+        "food": 154,
+        "health_potions": 32,
+        "hearths": 32,
         "honorable_kills": 2,
-        "killing_blows": 2672,
-        "mobs": 7400,
-        "quests": 220
+        "killing_blows": 2905,
+        "mobs": 8007,
+        "quests": 239
       },
-      "xp": 32099
+      "xp": 2142
     },
     "eu:finn-graufuss": {
       "achievements": {
@@ -43243,7 +43245,7 @@
       },
       "ilvl": null,
       "last_explored": "Thousand Needles",
-      "last_login": 1798573313000,
+      "last_login": 1798580070000,
       "level": 37,
       "level_at": {
         "11": 1797358979,
@@ -43272,9 +43274,9 @@
       "professions": {
         "Alchemy": 300,
         "Cooking": 291,
-        "First Aid": 217,
+        "First Aid": 218,
         "Fishing": 60,
-        "Herbalism": 153
+        "Herbalism": 154
       },
       "race": "Undead",
       "raids": {},
@@ -43645,6 +43647,10 @@
             "name": "Woolen Tourniquet"
           },
           {
+            "id": 55745,
+            "name": "Superior Poultice"
+          },
+          {
             "id": 55747,
             "name": "Simple Poultice"
           }
@@ -43691,12 +43697,12 @@
         },
         "Booty Bay": {
           "name": "Neutral",
-          "raw": 867,
+          "raw": 905,
           "tier": 3
         },
         "Darkspear Trolls": {
           "name": "Friendly",
-          "raw": 6047,
+          "raw": 6085,
           "tier": 4
         },
         "Durotar Supply and Logistics": {
@@ -43711,37 +43717,47 @@
         },
         "Everlook": {
           "name": "Neutral",
-          "raw": 855,
+          "raw": 892,
           "tier": 3
         },
         "Gadgetzan": {
           "name": "Neutral",
-          "raw": 855,
+          "raw": 892,
+          "tier": 3
+        },
+        "Gelkis Clan Centaur": {
+          "name": "Neutral",
+          "raw": 2040,
+          "tier": 3
+        },
+        "Magram Clan Centaur": {
+          "name": "Neutral",
+          "raw": 1800,
           "tier": 3
         },
         "Orgrimmar": {
           "name": "Friendly",
-          "raw": 6228,
+          "raw": 6378,
           "tier": 4
         },
         "Powderfuse": {
           "name": "Neutral",
-          "raw": 860,
+          "raw": 897,
           "tier": 3
         },
         "Ratchet": {
           "name": "Neutral",
-          "raw": 1017,
+          "raw": 1092,
           "tier": 3
         },
         "Thunder Bluff": {
           "name": "Friendly",
-          "raw": 5778,
+          "raw": 5816,
           "tier": 4
         },
         "Undercity": {
           "name": "Honored",
-          "raw": 16525,
+          "raw": 16562,
           "tier": 5
         }
       },
@@ -43749,17 +43765,17 @@
       "stats": {
         "critters": 39,
         "deaths": 22,
-        "drinks": 937,
-        "flights": 93,
-        "food": 621,
+        "drinks": 950,
+        "flights": 94,
+        "food": 625,
         "health_potions": 30,
-        "hearths": 27,
-        "killing_blows": 2718,
+        "hearths": 28,
+        "killing_blows": 2766,
         "mana_potions": 26,
-        "mobs": 3747,
-        "quests": 297
+        "mobs": 3795,
+        "quests": 299
       },
-      "xp": 28918
+      "xp": 40168
     },
     "eu:makalemi-blackmud": {
       "achievements": {
@@ -64847,7 +64863,7 @@
       },
       "ilvl": 37,
       "last_explored": "Searing Gorge",
-      "last_login": 1798506634000,
+      "last_login": 1798579527000,
       "level": 60,
       "level_at": {
         "35": 1794866470,
@@ -65535,6 +65551,11 @@
           "name": "Revered",
           "raw": 26125,
           "tier": 6
+        },
+        "Windshapers": {
+          "name": "Neutral",
+          "raw": 0,
+          "tier": 3
         }
       },
       "spec": "Protection",
@@ -65542,14 +65563,14 @@
         "critters": 266,
         "deaths": 116,
         "drinks": 98,
-        "flights": 245,
+        "flights": 246,
         "food": 143,
         "health_potions": 89,
         "hearths": 81,
         "killing_blows": 7325,
         "mana_potions": 13,
         "mobs": 17166,
-        "quests": 945
+        "quests": 946
       },
       "xp": 0
     },
@@ -73414,6 +73435,21 @@
           "level": 60
         }
       },
+      "eu:f%C3%A9aral-seelentod": {
+        "c": {
+          "name": "Féaral",
+          "region": "eu",
+          "surname": "Seelentod"
+        },
+        "lines": [
+          "🎖️ [Erkundet Arathihochland](https://www.wowhead.com/forever/de/achievement=761)",
+          "Neues Reittier: **[Rotes Skelettpferd](https://www.wowhead.com/forever/de/search?q=Rotes%20Skelettpferd)**"
+        ],
+        "snap": {
+          "class": "Warrior",
+          "level": 40
+        }
+      },
       "eu:spiritre-huntre": {
         "c": {
           "name": "Spiritre",
@@ -77297,7 +77333,8 @@
         "eu:zulka-seelenfluch",
         "eu:doc-samedi",
         "eu:vrana-lusati",
-        "eu:salas-lusati"
+        "eu:salas-lusati",
+        "eu:f%C3%A9aral-seelentod"
       ],
       "50": [
         "eu:krakmor-ci%C3%B3rdan",
@@ -77530,7 +77567,8 @@
     "eu:f%c3%a9aral-seelentod": {
       "mounts": {
         "3111": "Cerulean Prideclaw",
-        "3130": "Veteran Adventurer's Loyal Companion"
+        "3130": "Veteran Adventurer's Loyal Companion",
+        "65": "Red Skeletal Horse"
       }
     },
     "eu:finn-graufuss": {
@@ -79382,7 +79420,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1798579625,
+  "saved_at": 1798580429,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
