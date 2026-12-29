@@ -33414,6 +33414,7 @@
         "62019": "Expert Enchanter",
         "62028": "Journeyman Tailor",
         "62029": "Expert Tailor",
+        "62031": "Novice Spelunker",
         "62354": "Explore Riverglades",
         "62356": "Explore Mount Hyjal",
         "728": "Explore Durotar",
@@ -33474,6 +33475,11 @@
           "count": 2,
           "instance": "Uldaman"
         },
+        "63570": {
+          "boss": "Edwin VanCleef",
+          "count": 1,
+          "instance": "Deadmines"
+        },
         "63572": {
           "boss": "Shade of the Archmage",
           "count": 1,
@@ -33504,6 +33510,10 @@
         },
         "18727": {
           "name": "Crimson Felt Hat",
+          "quality": "RARE"
+        },
+        "18762": {
+          "name": "Shard of the Green Flame",
           "quality": "RARE"
         },
         "270099": {
@@ -33549,7 +33559,7 @@
       },
       "ilvl": null,
       "last_explored": "Winterspring",
-      "last_login": 1798282131000,
+      "last_login": 1798566594000,
       "level": 60,
       "level_at": {
         "50": 1796649522,
@@ -34498,6 +34508,14 @@
             "name": "Novice Ardent's Sash"
           },
           {
+            "id": 55435,
+            "name": "Filigreed Pearly Gown"
+          },
+          {
+            "id": 55436,
+            "name": "Filigreed Shining Gown"
+          },
+          {
             "id": 55452,
             "name": "Filigreed Shadow Leggings"
           },
@@ -34660,17 +34678,17 @@
       },
       "spec": "Affliction",
       "stats": {
-        "critters": 35,
+        "critters": 37,
         "deaths": 101,
-        "drinks": 607,
-        "flights": 247,
-        "food": 450,
+        "drinks": 615,
+        "flights": 248,
+        "food": 451,
         "health_potions": 122,
-        "hearths": 90,
+        "hearths": 91,
         "honorable_kills": 1,
-        "killing_blows": 8708,
+        "killing_blows": 8913,
         "mana_potions": 65,
-        "mobs": 12039,
+        "mobs": 12242,
         "quests": 938
       },
       "xp": 0
@@ -73370,6 +73388,21 @@
           "level": 60
         }
       },
+      "eu:kellki-h%C3%B6llenhorst": {
+        "c": {
+          "name": "Kellki",
+          "region": "eu",
+          "surname": "Höllenhorst"
+        },
+        "lines": [
+          "🗝️ **[The Deadmines](https://www.wowhead.com/forever/de/search?q=The%20Deadmines)** zum ersten Mal abgeschlossen",
+          "🎖️ [Novice Spelunker](https://www.wowhead.com/forever/de/achievement=62031)"
+        ],
+        "snap": {
+          "class": "Warlock",
+          "level": 60
+        }
+      },
       "eu:mosho-mosho": {
         "c": {
           "name": "Mosho",
@@ -76378,6 +76411,7 @@
     "Shamanistic Focus": "Schamanistischer Fokus",
     "Shaper's Terrace": "Terrasse des Formers",
     "Shapeshifter's Helm": "Helm des Gestaltwandlers",
+    "Shard of the Green Flame": "Splitter der grünen Flamme",
     "Sharp Arrow": "Scharfer Pfeil",
     "Sharp Throwing Axe": "Scharfe Wurfaxt",
     "Sharpened Claws": "Geschärfte Klauen",
@@ -79427,7 +79461,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1798566088,
+  "saved_at": 1798566995,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
