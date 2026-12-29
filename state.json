@@ -28922,6 +28922,7 @@
         "62028": "Journeyman Tailor",
         "62041": "Rank 3",
         "62046": "Master of Alterac Valley",
+        "684": "Conqueror of the Lair",
         "760": "Explore Alterac Mountains",
         "768": "Explore Tirisfal Glades",
         "782": "Explore Swamp of Sorrows",
@@ -28960,6 +28961,11 @@
           "boss": "General Drakkisath",
           "count": 5,
           "instance": "Upper Blackrock Spire"
+        },
+        "1098": {
+          "boss": "Onyxia",
+          "count": 1,
+          "instance": "Onyxia's Lair"
         },
         "15028": {
           "boss": "Mutanus the Devourer",
@@ -29192,6 +29198,10 @@
           "name": "Libram of Law",
           "quality": "RARE"
         },
+        "272440": {
+          "name": "Defender's Grip Stabilizer",
+          "quality": "RARE"
+        },
         "273025": {
           "name": "Raptorclaw Greaves",
           "quality": "RARE"
@@ -29235,7 +29245,7 @@
       },
       "ilvl": null,
       "last_explored": "Tirisfal Glades",
-      "last_login": 1798542408000,
+      "last_login": 1798555634000,
       "level": 60,
       "level_at": {
         "52": 1796577188,
@@ -29711,7 +29721,7 @@
         },
         "Booty Bay": {
           "name": "Friendly",
-          "raw": 7426,
+          "raw": 7576,
           "tier": 4
         },
         "Cenarion Circle": {
@@ -29731,7 +29741,7 @@
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 12826,
+          "raw": 12888,
           "tier": 5
         },
         "Durotar Supply and Logistics": {
@@ -29746,7 +29756,7 @@
         },
         "Everlook": {
           "name": "Friendly",
-          "raw": 6273,
+          "raw": 6423,
           "tier": 4
         },
         "Frostwolf Clan": {
@@ -29756,22 +29766,22 @@
         },
         "Gadgetzan": {
           "name": "Friendly",
-          "raw": 6875,
+          "raw": 7025,
           "tier": 4
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 18793,
+          "raw": 18856,
           "tier": 5
         },
         "Powderfuse": {
           "name": "Friendly",
-          "raw": 6920,
+          "raw": 7070,
           "tier": 4
         },
         "Ratchet": {
           "name": "Friendly",
-          "raw": 6642,
+          "raw": 6792,
           "tier": 4
         },
         "Shen'dralar": {
@@ -29791,7 +29801,7 @@
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 12395,
+          "raw": 12457,
           "tier": 5
         },
         "Timbermaw Hold": {
@@ -29801,7 +29811,7 @@
         },
         "Undercity": {
           "name": "Revered",
-          "raw": 27301,
+          "raw": 27551,
           "tier": 6
         },
         "Warsong Outriders": {
@@ -29810,20 +29820,20 @@
           "tier": 4
         }
       },
-      "spec": "Retribution",
+      "spec": "Protection",
       "stats": {
         "critters": 374,
         "deaths": 286,
-        "drinks": 512,
-        "flights": 303,
-        "food": 182,
+        "drinks": 521,
+        "flights": 307,
+        "food": 185,
         "health_potions": 102,
-        "hearths": 80,
+        "hearths": 81,
         "honorable_kills": 1929,
-        "killing_blows": 8946,
-        "mana_potions": 50,
-        "mobs": 20027,
-        "quests": 893
+        "killing_blows": 9073,
+        "mana_potions": 51,
+        "mobs": 20158,
+        "quests": 897
       },
       "xp": 0
     },
@@ -48530,7 +48540,7 @@
       },
       "ilvl": null,
       "last_explored": "Moonglade",
-      "last_login": 1798548976000,
+      "last_login": 1798555627000,
       "level": 49,
       "level_at": {
         "43": 1797979215,
@@ -49056,7 +49066,7 @@
         },
         "Darkspear Trolls": {
           "name": "Friendly",
-          "raw": 8748,
+          "raw": 8798,
           "tier": 4
         },
         "Durotar Supply and Logistics": {
@@ -49091,7 +49101,7 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 9120,
+          "raw": 9320,
           "tier": 5
         },
         "Powderfuse": {
@@ -49106,30 +49116,30 @@
         },
         "Thunder Bluff": {
           "name": "Friendly",
-          "raw": 6593,
+          "raw": 6643,
           "tier": 4
         },
         "Undercity": {
           "name": "Honored",
-          "raw": 20682,
+          "raw": 20732,
           "tier": 5
         }
       },
       "spec": "Protection",
       "stats": {
         "critters": 70,
-        "deaths": 26,
+        "deaths": 27,
         "drinks": 72,
-        "flights": 120,
+        "flights": 123,
         "food": 88,
-        "health_potions": 44,
+        "health_potions": 45,
         "hearths": 66,
         "killing_blows": 3546,
         "mana_potions": 23,
         "mobs": 7584,
-        "quests": 484
+        "quests": 487
       },
-      "xp": 8082
+      "xp": 12858
     },
     "eu:nekrion-grabw%C3%A4chter": {
       "achievements": {},
@@ -73059,7 +73069,9 @@
           "surname": "Andersguat"
         },
         "lines": [
-          "🎖️ [Journeyman Tailor](https://www.wowhead.com/forever/de/achievement=62028)"
+          "🎖️ [Journeyman Tailor](https://www.wowhead.com/forever/de/achievement=62028)",
+          "⚔️ Erster Kill: **[Onyxia](https://www.wowhead.com/forever/de/search?q=Onyxia)** (Onyxia's Lair)",
+          "🎖️ [Conqueror of the Lair](https://www.wowhead.com/forever/de/achievement=684)"
         ],
         "snap": {
           "class": "Paladin",
@@ -74003,6 +74015,7 @@
     "Defender Spaulders": "Verteidigerschiftung",
     "Defender Tunic of the Monkey": "Verteidigertunika des Affen",
     "Defender's Bracers": "Armschienen des Verteidigers",
+    "Defender's Grip Stabilizer": "Griffstabilisierer des Verteidigers",
     "Defender's Leather Belt": "Ledergürtel des Verteidigers",
     "Defender's Leather Hood": "Lederkapuze des Verteidigers",
     "Defender's Leather Tunic": "Ledertunika des Verteidigers",
@@ -76264,6 +76277,7 @@
     "Sporid Cape": "Sporen-Cape",
     "Sprightring Helm": "Rüstringhelm",
     "Spritekin Cloak": "Grimmlingumhang",
+    "Stabilized": "Stabilisiert",
     "Staff": "Stab",
     "Staff of Dar'Orahil": "Stab von Dar'Orahil",
     "Staff of Lore": "Stab der Lehre",
@@ -79084,7 +79098,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1798555205,
+  "saved_at": 1798556211,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
