@@ -8065,7 +8065,8 @@
         "769": "Explore Silverpine Forest",
         "772": "Explore Hillsbrad Foothills",
         "846": "Explore Thousand Needles",
-        "854": "Explore Un'Goro Crater"
+        "854": "Explore Un'Goro Crater",
+        "855": "Explore Moonglade"
       },
       "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6937/251/6748923-avatar.jpg",
       "best_item": {
@@ -8090,6 +8091,11 @@
           "boss": "Chief Ukorz Sandscalp",
           "count": 1,
           "instance": "Zul'Farrak"
+        },
+        "1095": {
+          "boss": "Emperor Dagran Thaurissan",
+          "count": 1,
+          "instance": "Blackrock Depths"
         },
         "15028": {
           "boss": "Mutanus the Devourer",
@@ -8128,7 +8134,7 @@
         },
         "6144": {
           "boss": "Shade of Eranikus",
-          "count": 1,
+          "count": 3,
           "instance": "Sunken Temple"
         },
         "63570": {
@@ -8170,6 +8176,22 @@
           "name": "Glowing Eye of Mordresh",
           "quality": "RARE"
         },
+        "10807": {
+          "name": "Kilt of the Atal'ai Prophet",
+          "quality": "RARE"
+        },
+        "11624": {
+          "name": "Kentic Amice",
+          "quality": "RARE"
+        },
+        "11832": {
+          "name": "Burst of Knowledge",
+          "quality": "RARE"
+        },
+        "11934": {
+          "name": "Emperor's Seal of the Owl",
+          "quality": "RARE"
+        },
         "17710": {
           "name": "Charstone Dirk",
           "quality": "RARE"
@@ -8184,6 +8206,10 @@
         },
         "19507": {
           "name": "Inquisitor's Shawl",
+          "quality": "RARE"
+        },
+        "19990": {
+          "name": "Blessed Prayer Beads",
           "quality": "RARE"
         },
         "270081": {
@@ -8272,9 +8298,9 @@
         }
       },
       "ilvl": 27,
-      "last_explored": "Un'Goro Crater",
-      "last_login": 1798425337000,
-      "level": 55,
+      "last_explored": "Moonglade",
+      "last_login": 1798512125000,
+      "level": 58,
       "level_at": {
         "25": 1794884198,
         "26": 1794959691,
@@ -8299,14 +8325,15 @@
         "50": 1798158832,
         "51": 1798206116,
         "54": 1798338810,
-        "55": 1798425759
+        "55": 1798425759,
+        "58": 1798512840
       },
       "professions": {
         "Cooking": 213,
-        "Enchanting": 115,
+        "Enchanting": 126,
         "First Aid": 60,
         "Fishing": 101,
-        "Tailoring": 206
+        "Tailoring": 210
       },
       "race": "Undead",
       "raids": {},
@@ -8841,6 +8868,10 @@
             "name": "Azure Silk Vest"
           },
           {
+            "id": 2396,
+            "name": "Boots of the Enchanter"
+          },
+          {
             "id": 13811,
             "name": "Enchanted Mageweave Pouch"
           },
@@ -8989,8 +9020,13 @@
       "reputations": {
         "Argent Dawn": {
           "name": "Neutral",
-          "raw": 1535,
+          "raw": 1630,
           "tier": 3
+        },
+        "Barkskin Burrow": {
+          "name": "Unfriendly",
+          "raw": -965,
+          "tier": 2
         },
         "Bloodsail Buccaneers": {
           "name": "Hated",
@@ -9014,7 +9050,7 @@
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 12545,
+          "raw": 12735,
           "tier": 5
         },
         "Durotar Supply and Logistics": {
@@ -9044,7 +9080,7 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 13641,
+          "raw": 14026,
           "tier": 5
         },
         "Powderfuse": {
@@ -9057,9 +9093,14 @@
           "raw": 7443,
           "tier": 4
         },
+        "Thorium Brotherhood": {
+          "name": "Neutral",
+          "raw": 0,
+          "tier": 3
+        },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 10911,
+          "raw": 11026,
           "tier": 5
         },
         "Timbermaw Hold": {
@@ -9069,26 +9110,26 @@
         },
         "Undercity": {
           "name": "Revered",
-          "raw": 23878,
+          "raw": 23993,
           "tier": 6
         }
       },
-      "spec": "Holy",
+      "spec": "Shadow Magic",
       "stats": {
-        "critters": 163,
-        "deaths": 154,
-        "drinks": 244,
-        "flights": 146,
-        "food": 188,
-        "health_potions": 40,
-        "hearths": 92,
+        "critters": 203,
+        "deaths": 166,
+        "drinks": 288,
+        "flights": 160,
+        "food": 205,
+        "health_potions": 41,
+        "hearths": 96,
         "honorable_kills": 7,
-        "killing_blows": 4398,
-        "mana_potions": 56,
-        "mobs": 13077,
-        "quests": 720
+        "killing_blows": 4703,
+        "mana_potions": 66,
+        "mobs": 14882,
+        "quests": 792
       },
-      "xp": 90763
+      "xp": 153
     },
     "eu:bloodkaiser-nachtj%C3%A4ger": {
       "achievements": {
@@ -72756,6 +72797,21 @@
           "level": 60
         }
       },
+      "eu:blck-jck": {
+        "c": {
+          "name": "Blck",
+          "region": "eu",
+          "surname": "Jck"
+        },
+        "lines": [
+          "🗝️ **[Schwarzfelstiefen](https://www.wowhead.com/forever/de/search?q=Schwarzfelstiefen)** zum ersten Mal abgeschlossen",
+          "🎖️ [Erkundet Mondlichtung](https://www.wowhead.com/forever/de/achievement=855)"
+        ],
+        "snap": {
+          "class": "Priest",
+          "level": 58
+        }
+      },
       "eu:erna-destruktiv": {
         "c": {
           "name": "Erna",
@@ -73186,6 +73242,7 @@
     "Bleak Howler Armguards": "Armschützer des kahlen Heulers",
     "Blemished Wooden Staff": "Verunstalteter Holzstab",
     "Blessed Band of Light": "Gesegnetes Band des Lichts",
+    "Blessed Prayer Beads": "Gesegnete Gebetsperlen",
     "Blessing of Kalimdor": "Segen von Kalimdor",
     "Blight Gloves": "Seuchenhandschuhe",
     "Blightleaf Rope": "Seuchenblattseil",
@@ -73875,6 +73932,7 @@
     "Emerald Raptor": "Smaragdfarbener Raptor",
     "Emperor Dagran Thaurissan": "Imperator Dagran Thaurissan",
     "Emperor Dagran Thaurissan kills (Blackrock Depths)": "Siege über Imperator Dagran Thaurissan (Schwarzfelstiefen)",
+    "Emperor's Seal of the Owl": "Imperatorsiegel der Eule",
     "Empyrean Galestrider": "Himmelswindschreiter",
     "Empyrean Greatsword": "Großschwert des Lichthimmels",
     "Empyrean Treads": "Treter des Lichthimmels",
@@ -74704,6 +74762,7 @@
     "Jutebraid Gloves": "Jutezopf-Handschuhe",
     "Kaleidoscope Chain": "Kaleidoskopkette",
     "Keeper's Sting": "Stich des Bewahrers",
+    "Kentic Amice": "Kentische Amicia",
     "Khan's Belt": "Khans Gürtel",
     "Killing Blows": "Todesstöße",
     "Kills": "Siege",
@@ -75193,6 +75252,7 @@
     "Ponderous Orb": "Schwerfällige Kugel",
     "Poor": "Schlecht",
     "Potent Treads": "Potente Treter",
+    "Prayer Beads Blessing": "Segen der Gebetsperlen",
     "Prayer of Mending": "Gebet der Besserung",
     "Precision": "Präzision",
     "Precision Arrow": "Präzisionspfeil",
@@ -77710,7 +77770,7 @@
       {
         "class": null,
         "guild": true,
-        "level": 16,
+        "level": 17,
         "name": "Lorenzo",
         "rank": 5,
         "region": "eu",
@@ -77818,7 +77878,7 @@
       {
         "class": null,
         "guild": true,
-        "level": 57,
+        "level": 58,
         "name": "Blck",
         "rank": 5,
         "region": "eu",
@@ -78079,7 +78139,7 @@
       {
         "class": null,
         "guild": true,
-        "level": 47,
+        "level": 48,
         "name": "Efrye",
         "rank": 2,
         "region": "eu",
@@ -78709,7 +78769,7 @@
       {
         "class": null,
         "guild": true,
-        "level": 37,
+        "level": 38,
         "name": "Féaral",
         "rank": 5,
         "region": "eu",
@@ -78729,7 +78789,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1798511477,
+  "saved_at": 1798512841,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
