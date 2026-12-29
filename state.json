@@ -60295,6 +60295,7 @@
         "61994": "Novice Mage",
         "62012": "Journeyman Alchemist",
         "62013": "Expert Alchemist",
+        "62014": "Artisan Alchemist",
         "62024": "Journeyman Leatherworker",
         "62025": "Expert Leatherworker",
         "62026": "Artisan Leatherworker",
@@ -60329,7 +60330,7 @@
       },
       "ilvl": null,
       "last_explored": "Thousand Needles",
-      "last_login": 1798544782000,
+      "last_login": 1798576521000,
       "level": 24,
       "level_at": {
         "22": 1798323933,
@@ -60545,17 +60546,17 @@
       "stats": {
         "critters": 1,
         "deaths": 12,
-        "drinks": 50,
-        "flights": 41,
-        "food": 102,
+        "drinks": 53,
+        "flights": 42,
+        "food": 107,
         "health_potions": 3,
-        "hearths": 20,
-        "killing_blows": 1727,
-        "mana_potions": 10,
-        "mobs": 1732,
+        "hearths": 21,
+        "killing_blows": 1804,
+        "mana_potions": 11,
+        "mobs": 1809,
         "quests": 93
       },
-      "xp": 5196
+      "xp": 21065
     },
     "eu:stinki-deule": {
       "achievements": {
@@ -73351,7 +73352,22 @@
     ]
   },
   "daily_digest": {
-    "items": {},
+    "items": {
+      "eu:spiritre-huntre": {
+        "c": {
+          "name": "Spiritre",
+          "region": "eu",
+          "surname": "Huntre"
+        },
+        "lines": [
+          "🎖️ [Artisan Alchemist](https://www.wowhead.com/forever/de/achievement=62014)"
+        ],
+        "snap": {
+          "class": "Hunter",
+          "level": 24
+        }
+      }
+    },
     "last": "2026-12-29"
   },
   "de_names": {
@@ -79290,7 +79306,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1798575997,
+  "saved_at": 1798576920,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
