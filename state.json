@@ -492,7 +492,7 @@
         },
         "6141": {
           "boss": "Amnennar the Coldbringer",
-          "count": 2,
+          "count": 3,
           "instance": "Razorfen Downs"
         },
         "6142": {
@@ -823,7 +823,7 @@
       },
       "ilvl": 29,
       "last_explored": "Moonglade",
-      "last_login": 1798544688000,
+      "last_login": 1798550856000,
       "level": 60,
       "level_at": {
         "26": 1794866470,
@@ -1377,18 +1377,18 @@
       },
       "spec": "Protection",
       "stats": {
-        "critters": 285,
+        "critters": 309,
         "deaths": 95,
-        "drinks": 367,
+        "drinks": 368,
         "flights": 200,
         "food": 31,
         "health_potions": 39,
-        "hearths": 78,
+        "hearths": 79,
         "honorable_kills": 21,
-        "killing_blows": 7307,
-        "mana_potions": 33,
-        "mobs": 17063,
-        "quests": 846
+        "killing_blows": 7444,
+        "mana_potions": 34,
+        "mobs": 17386,
+        "quests": 845
       },
       "xp": 0
     },
@@ -20050,6 +20050,11 @@
           "count": 2,
           "instance": "Razorfen Kraul"
         },
+        "6141": {
+          "boss": "Amnennar the Coldbringer",
+          "count": 1,
+          "instance": "Razorfen Downs"
+        },
         "63570": {
           "boss": "Edwin VanCleef",
           "count": 2,
@@ -20199,7 +20204,7 @@
       },
       "ilvl": null,
       "last_explored": "Moonglade",
-      "last_login": 1798507683000,
+      "last_login": 1798550946000,
       "level": 38,
       "level_at": {
         "12": 1797218738,
@@ -20226,7 +20231,7 @@
         "Cooking": 225,
         "First Aid": 225,
         "Fishing": 4,
-        "Mining": 180
+        "Mining": 182
       },
       "race": "Undead",
       "raids": {},
@@ -20701,6 +20706,11 @@
           "raw": 725,
           "tier": 3
         },
+        "Darkspear Raiders": {
+          "name": "Neutral",
+          "raw": 0,
+          "tier": 3
+        },
         "Darkspear Trolls": {
           "name": "Friendly",
           "raw": 4917,
@@ -20743,29 +20753,34 @@
         },
         "Thunder Bluff": {
           "name": "Friendly",
-          "raw": 4873,
+          "raw": 5023,
           "tier": 4
         },
         "Undercity": {
           "name": "Honored",
           "raw": 15336,
           "tier": 5
+        },
+        "Windshapers": {
+          "name": "Neutral",
+          "raw": 0,
+          "tier": 3
         }
       },
       "spec": "Arms",
       "stats": {
-        "critters": 64,
-        "deaths": 8,
-        "flights": 60,
-        "food": 135,
+        "critters": 89,
+        "deaths": 9,
+        "flights": 63,
+        "food": 136,
         "health_potions": 30,
-        "hearths": 27,
+        "hearths": 28,
         "honorable_kills": 2,
-        "killing_blows": 2561,
-        "mobs": 7080,
-        "quests": 211
+        "killing_blows": 2672,
+        "mobs": 7400,
+        "quests": 220
       },
-      "xp": 8510
+      "xp": 32099
     },
     "eu:finn-graufuss": {
       "achievements": {
@@ -49366,7 +49381,7 @@
       },
       "ilvl": null,
       "last_explored": "Thousand Needles",
-      "last_login": 1798533988000,
+      "last_login": 1798550450000,
       "level": 39,
       "level_at": {
         "31": 1797537386,
@@ -49684,17 +49699,17 @@
       "stats": {
         "critters": 55,
         "deaths": 17,
-        "drinks": 49,
+        "drinks": 50,
         "flights": 127,
         "food": 33,
-        "health_potions": 16,
+        "health_potions": 17,
         "hearths": 35,
-        "killing_blows": 2888,
+        "killing_blows": 2916,
         "mana_potions": 4,
-        "mobs": 4620,
-        "quests": 342
+        "mobs": 4649,
+        "quests": 343
       },
-      "xp": 64064
+      "xp": 76017
     },
     "eu:ny-vo": {
       "achievements": {
@@ -50813,7 +50828,7 @@
       },
       "ilvl": 15,
       "last_explored": "The Barrens",
-      "last_login": 1798454521000,
+      "last_login": 1798551546000,
       "level": 48,
       "level_at": {
         "15": 1794866470,
@@ -50853,7 +50868,7 @@
         "Cooking": 300,
         "First Aid": 46,
         "Fishing": 169,
-        "Mining": 166,
+        "Mining": 167,
         "Skinning": 300
       },
       "race": "Orc",
@@ -51064,7 +51079,7 @@
         },
         "Booty Bay": {
           "name": "Friendly",
-          "raw": 7172,
+          "raw": 7175,
           "tier": 4
         },
         "Darkmoon Faire": {
@@ -51089,12 +51104,12 @@
         },
         "Everlook": {
           "name": "Friendly",
-          "raw": 6141,
+          "raw": 6143,
           "tier": 4
         },
         "Gadgetzan": {
           "name": "Friendly",
-          "raw": 7159,
+          "raw": 7160,
           "tier": 4
         },
         "Gelkis Clan Centaur": {
@@ -51114,12 +51129,12 @@
         },
         "Powderfuse": {
           "name": "Friendly",
-          "raw": 7329,
+          "raw": 7330,
           "tier": 4
         },
         "Ratchet": {
           "name": "Friendly",
-          "raw": 8772,
+          "raw": 8773,
           "tier": 4
         },
         "Thunder Bluff": {
@@ -51136,18 +51151,18 @@
       "spec": "Enhancement",
       "stats": {
         "critters": 66,
-        "deaths": 67,
+        "deaths": 68,
         "drinks": 319,
-        "flights": 141,
+        "flights": 142,
         "food": 91,
         "health_potions": 65,
         "hearths": 22,
-        "killing_blows": 6944,
+        "killing_blows": 6951,
         "mana_potions": 13,
-        "mobs": 8066,
+        "mobs": 8078,
         "quests": 564
       },
-      "xp": 108371
+      "xp": 108725
     },
     "eu:palacetamol-sechshundert": {
       "achievements": {
@@ -65807,6 +65822,7 @@
     },
     "eu:vrana-lusati": {
       "achievements": {
+        "61997": "Novice Paladin",
         "62006": "Novice Shaman",
         "62012": "Journeyman Alchemist",
         "62031": "Novice Spelunker",
@@ -65814,11 +65830,11 @@
       },
       "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6945/102/6022758-avatar.jpg",
       "best_item": {
-        "id": 6911,
+        "id": 10769,
         "ilvl": null,
-        "name": "Moss Cinch",
+        "name": "Glowing Eye of Mordresh",
         "quality": "RARE",
-        "slot": "Waist"
+        "slot": "Neck"
       },
       "boss_kills": {
         "1092": {
@@ -65846,6 +65862,11 @@
           "count": 1,
           "instance": "Razorfen Kraul"
         },
+        "6141": {
+          "boss": "Amnennar the Coldbringer",
+          "count": 1,
+          "instance": "Razorfen Downs"
+        },
         "63570": {
           "boss": "Edwin VanCleef",
           "count": 1,
@@ -65871,6 +65892,10 @@
       "dungeons": {},
       "first_seen": 1798295143,
       "gear": {
+        "10769": {
+          "name": "Glowing Eye of Mordresh",
+          "quality": "RARE"
+        },
         "271719": {
           "name": "Furs of the Earthen Ring",
           "quality": "RARE"
@@ -65894,7 +65919,7 @@
       },
       "ilvl": null,
       "last_explored": "Silverpine Forest",
-      "last_login": 1798400840000,
+      "last_login": 1798550863000,
       "level": 40,
       "level_at": {
         "39": 1798295143,
@@ -65902,10 +65927,10 @@
       },
       "professions": {
         "Alchemy": 218,
-        "Cooking": 178,
+        "Cooking": 179,
         "First Aid": 144,
         "Fishing": 105,
-        "Herbalism": 226
+        "Herbalism": 227
       },
       "race": "Windshaper Skyborne",
       "raids": {},
@@ -66273,26 +66298,26 @@
         },
         "Windshapers": {
           "name": "Friendly",
-          "raw": 6260,
+          "raw": 6285,
           "tier": 4
         }
       },
       "spec": "Elemental Combat",
       "stats": {
-        "critters": 92,
-        "deaths": 51,
-        "drinks": 503,
-        "flights": 68,
-        "food": 166,
-        "health_potions": 105,
-        "hearths": 32,
+        "critters": 116,
+        "deaths": 52,
+        "drinks": 520,
+        "flights": 73,
+        "food": 170,
+        "health_potions": 107,
+        "hearths": 34,
         "honorable_kills": 1,
-        "killing_blows": 2847,
+        "killing_blows": 2932,
         "mana_potions": 77,
-        "mobs": 6012,
-        "quests": 356
+        "mobs": 6312,
+        "quests": 358
       },
-      "xp": 443
+      "xp": 3863
     },
     "eu:windl%C3%A4ufer-%C3%ADuno": {
       "achievements": {
@@ -72945,6 +72970,20 @@
           "level": 25
         }
       },
+      "eu:f%C3%A9aral-seelentod": {
+        "c": {
+          "name": "Féaral",
+          "region": "eu",
+          "surname": "Seelentod"
+        },
+        "lines": [
+          "🗝️ **[Hügel von Razorfen](https://www.wowhead.com/forever/de/search?q=H%C3%BCgel%20von%20Razorfen)** zum ersten Mal abgeschlossen"
+        ],
+        "snap": {
+          "class": "Warrior",
+          "level": 38
+        }
+      },
       "eu:haxor-andersguat": {
         "c": {
           "name": "Haxor",
@@ -73017,6 +73056,22 @@
         "snap": {
           "class": "Warrior",
           "level": 43
+        }
+      },
+      "eu:vrana-lusati": {
+        "c": {
+          "name": "Vrana",
+          "region": "eu",
+          "surname": "Lusati"
+        },
+        "lines": [
+          "🗝️ **[Hügel von Razorfen](https://www.wowhead.com/forever/de/search?q=H%C3%BCgel%20von%20Razorfen)** zum ersten Mal abgeschlossen",
+          "🎖️ [Novice Paladin](https://www.wowhead.com/forever/de/achievement=61997)",
+          "Neues Reittier: **[Umbrabrauner Windschreiter](https://www.wowhead.com/forever/de/search?q=Umbrabrauner%20Windschreiter)**"
+        ],
+        "snap": {
+          "class": "Shaman",
+          "level": 40
         }
       }
     },
@@ -76358,6 +76413,7 @@
     "Tribal Gloves": "Stammeshandschuhe",
     "Tribal Vest": "Stammesweste",
     "Trickster's Bindings of the Owl": "Schwindlerbindungen der Eule",
+    "Trickster's Handwraps of the Prophet": "Schwindlerhandlappen des Propheten",
     "Trickster's Sash of the Tiger": "Schwindlerschärpe des Tigers",
     "Trinket": "Schmuck",
     "Trinket 1": "Schmuckstück 1",
@@ -76403,6 +76459,7 @@
     "Two-Handed Weapon Specialization": "Zweihandwaffen-Spezialisierung",
     "Tyrant's Greaves": "Schienbeinschützer des Tyrannen",
     "Tyrant's Helm": "Helm des Tyrannen",
+    "Umber Galestrider": "Umbrabrauner Windschreiter",
     "Umbral Scaled Belt": "Umbralschuppengürtel",
     "Umbral Wand of the Physician": "Umbralzauberstab des Heilers",
     "Unbridled Leggings": "Ungezügelte Beinlinge",
@@ -77572,6 +77629,7 @@
     },
     "eu:vrana-lusati": {
       "mounts": {
+        "2997": "Umber Galestrider",
         "3111": "Cerulean Prideclaw"
       }
     },
@@ -78927,7 +78985,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1798550111,
+  "saved_at": 1798551655,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
