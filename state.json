@@ -47469,7 +47469,7 @@
         },
         "6144": {
           "boss": "Shade of Eranikus",
-          "count": 2,
+          "count": 3,
           "instance": "Sunken Temple"
         },
         "6145": {
@@ -47491,6 +47491,11 @@
           "boss": "Shade of the Archmage",
           "count": 1,
           "instance": "City of Dalaran"
+        },
+        "63574": {
+          "boss": "Nanaya",
+          "count": 1,
+          "instance": "Shaper's Terrace"
         },
         "63589": {
           "boss": "Lyn the Ignored",
@@ -47650,7 +47655,7 @@
       },
       "ilvl": null,
       "last_explored": "Mount Hyjal",
-      "last_login": 1798636978000,
+      "last_login": 1798668166000,
       "level": 60,
       "level_at": {
         "50": 1796768074,
@@ -48177,17 +48182,17 @@
         },
         "Cenarion Circle": {
           "name": "Neutral",
-          "raw": 300,
+          "raw": 400,
           "tier": 3
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 15831,
+          "raw": 15918,
           "tier": 5
         },
         "Earthen Ring": {
           "name": "Neutral",
-          "raw": 1950,
+          "raw": 2350,
           "tier": 3
         },
         "Everlook": {
@@ -48217,7 +48222,7 @@
         },
         "Orgrimmar": {
           "name": "Revered",
-          "raw": 22825,
+          "raw": 22950,
           "tier": 6
         },
         "Powderfuse": {
@@ -48237,33 +48242,33 @@
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 14865,
+          "raw": 15177,
           "tier": 5
         },
         "Timbermaw Hold": {
           "name": "Unfriendly",
-          "raw": -2865,
+          "raw": -1553,
           "tier": 2
         },
         "Undercity": {
           "name": "Honored",
-          "raw": 11747,
+          "raw": 11835,
           "tier": 5
         }
       },
       "spec": "Arms",
       "stats": {
         "critters": 323,
-        "deaths": 111,
+        "deaths": 112,
         "drinks": 2,
-        "flights": 342,
-        "food": 684,
+        "flights": 353,
+        "food": 693,
         "health_potions": 56,
-        "hearths": 78,
-        "honorable_kills": 1,
-        "killing_blows": 9294,
-        "mobs": 19016,
-        "quests": 834
+        "hearths": 80,
+        "honorable_kills": 3,
+        "killing_blows": 9472,
+        "mobs": 19430,
+        "quests": 842
       },
       "xp": 0
     },
@@ -74100,6 +74105,20 @@
   },
   "daily_digest": {
     "items": {
+      "eu:mosho-mosho": {
+        "c": {
+          "name": "Mosho",
+          "region": "eu",
+          "surname": "Mosho"
+        },
+        "lines": [
+          "⚔️ Erster Kill: **[Nanaya](https://www.wowhead.com/forever/de/search?q=Nanaya)** (Shaper's Terrace)"
+        ],
+        "snap": {
+          "class": "Warrior",
+          "level": 60
+        }
+      },
       "eu:zar-crass": {
         "c": {
           "name": "Zar",
@@ -80097,7 +80116,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1798667725,
+  "saved_at": 1798668837,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
