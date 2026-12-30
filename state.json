@@ -13185,7 +13185,7 @@
       },
       "ilvl": null,
       "last_explored": null,
-      "last_login": 1798655726000,
+      "last_login": 1798657229000,
       "level": 25,
       "level_at": {
         "24": 1798586027,
@@ -13194,7 +13194,7 @@
       "professions": {
         "Cooking": 12,
         "First Aid": 30,
-        "Mining": 80,
+        "Mining": 81,
         "Tailoring": 57
       },
       "race": "Windshaper Skyborne",
@@ -13326,8 +13326,13 @@
         },
         "Darkspear Trolls": {
           "name": "Friendly",
-          "raw": 3786,
+          "raw": 3811,
           "tier": 4
+        },
+        "Earthen Ring": {
+          "name": "Neutral",
+          "raw": 600,
+          "tier": 3
         },
         "Everlook": {
           "name": "Neutral",
@@ -13346,7 +13351,7 @@
         },
         "Orgrimmar": {
           "name": "Friendly",
-          "raw": 4892,
+          "raw": 4898,
           "tier": 4
         },
         "Powderfuse": {
@@ -13361,12 +13366,12 @@
         },
         "Thunder Bluff": {
           "name": "Friendly",
-          "raw": 4840,
+          "raw": 4846,
           "tier": 4
         },
         "Undercity": {
           "name": "Friendly",
-          "raw": 4635,
+          "raw": 4641,
           "tier": 4
         },
         "Windshapers": {
@@ -13382,12 +13387,12 @@
         "flights": 39,
         "food": 11,
         "health_potions": 13,
-        "hearths": 13,
-        "killing_blows": 941,
-        "mobs": 1971,
-        "quests": 143
+        "hearths": 14,
+        "killing_blows": 944,
+        "mobs": 1974,
+        "quests": 144
       },
-      "xp": 4024
+      "xp": 6012
     },
     "eu:devastator-vane": {
       "achievements": {
@@ -65121,6 +65126,7 @@
         "62356": "Explore Mount Hyjal",
         "63684": "Explore Shen'dralas",
         "768": "Explore Tirisfal Glades",
+        "770": "Explore Western Plaguelands",
         "773": "Explore The Hinterlands",
         "774": "Explore Searing Gorge",
         "846": "Explore Thousand Needles",
@@ -65173,7 +65179,7 @@
         },
         "15031": {
           "boss": "Baron Rivendare",
-          "count": 2,
+          "count": 4,
           "instance": "Stratholme"
         },
         "6137": {
@@ -65347,6 +65353,10 @@
           "name": "Rune of the Dawn",
           "quality": "RARE"
         },
+        "227935": {
+          "name": "Hammer of the Fallen Thane",
+          "quality": "RARE"
+        },
         "23201": {
           "name": "Libram of Divinity",
           "quality": "RARE"
@@ -65497,8 +65507,8 @@
         }
       },
       "ilvl": 37,
-      "last_explored": "Searing Gorge",
-      "last_login": 1798642312000,
+      "last_explored": "Western Plaguelands",
+      "last_login": 1798657805000,
       "level": 60,
       "level_at": {
         "35": 1794866470,
@@ -66068,9 +66078,9 @@
       },
       "reputations": {
         "Argent Dawn": {
-          "name": "Honored",
-          "raw": 16858,
-          "tier": 5
+          "name": "Revered",
+          "raw": 21220,
+          "tier": 6
         },
         "Barkskin Burrow": {
           "name": "Unfriendly",
@@ -66104,7 +66114,7 @@
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 11833,
+          "raw": 11858,
           "tier": 5
         },
         "Durotar Supply and Logistics": {
@@ -66149,7 +66159,7 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 13498,
+          "raw": 13523,
           "tier": 5
         },
         "Powderfuse": {
@@ -66174,7 +66184,7 @@
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 11111,
+          "raw": 11136,
           "tier": 5
         },
         "Timbermaw Hold": {
@@ -66184,23 +66194,23 @@
         },
         "Undercity": {
           "name": "Revered",
-          "raw": 26675,
+          "raw": 26775,
           "tier": 6
         }
       },
       "spec": "Protection",
       "stats": {
         "critters": 298,
-        "deaths": 121,
-        "drinks": 104,
-        "flights": 254,
-        "food": 147,
-        "health_potions": 90,
-        "hearths": 81,
-        "killing_blows": 7491,
+        "deaths": 126,
+        "drinks": 110,
+        "flights": 255,
+        "food": 149,
+        "health_potions": 92,
+        "hearths": 82,
+        "killing_blows": 7650,
         "mana_potions": 15,
-        "mobs": 18031,
-        "quests": 955
+        "mobs": 18764,
+        "quests": 963
       },
       "xp": 0
     },
@@ -74379,7 +74389,9 @@
           "surname": "Impalar"
         },
         "lines": [
-          "Neues Reittier: **[Streitross der Verlassenen beschwören](https://www.wowhead.com/forever/de/search?q=Streitross%20der%20Verlassenen%20beschw%C3%B6ren)**"
+          "Neues Reittier: **[Streitross der Verlassenen beschwören](https://www.wowhead.com/forever/de/search?q=Streitross%20der%20Verlassenen%20beschw%C3%B6ren)**",
+          "🤝 **Respektvoll** bei Argentumdämmerung",
+          "🎖️ [Erkundet Westliche Pestländer](https://www.wowhead.com/forever/de/achievement=770)"
         ],
         "snap": {
           "class": "Paladin",
@@ -80378,7 +80390,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1798656935,
+  "saved_at": 1798657996,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
