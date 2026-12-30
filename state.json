@@ -20391,11 +20391,11 @@
       },
       "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6855/20/196242708-avatar.jpg",
       "best_item": {
-        "id": 7719,
+        "id": 1982,
         "ilvl": null,
-        "name": "Raging Berserker's Helm",
-        "quality": "RARE",
-        "slot": "Head"
+        "name": "Nightblade",
+        "quality": "EPIC",
+        "slot": "Main Hand"
       },
       "boss_kills": {
         "1092": {
@@ -20486,6 +20486,10 @@
         "19509": {
           "name": "Dusty Mail Boots",
           "quality": "RARE"
+        },
+        "1982": {
+          "name": "Nightblade",
+          "quality": "EPIC"
         },
         "250556": {
           "name": "Officer's Belt",
@@ -20586,7 +20590,7 @@
       },
       "ilvl": null,
       "last_explored": "Arathi Highlands",
-      "last_login": 1798580031000,
+      "last_login": 1798593384000,
       "level": 40,
       "level_at": {
         "12": 1797218738,
@@ -20614,7 +20618,7 @@
         "Cooking": 225,
         "First Aid": 225,
         "Fishing": 4,
-        "Mining": 190
+        "Mining": 205
       },
       "race": "Undead",
       "raids": {},
@@ -21045,6 +21049,10 @@
         ],
         "Mining": [
           {
+            "id": 1846,
+            "name": "Smelt Gold"
+          },
+          {
             "id": 1847,
             "name": "Smelt Iron"
           },
@@ -21069,8 +21077,16 @@
             "name": "Mining"
           },
           {
+            "id": 2037,
+            "name": "Smelt Steel"
+          },
+          {
             "id": 3324,
             "name": "Smelt Copper"
+          },
+          {
+            "id": 5387,
+            "name": "Smelt Mithril"
           },
           {
             "id": 52643,
@@ -21096,7 +21112,7 @@
         },
         "Darkspear Trolls": {
           "name": "Friendly",
-          "raw": 5298,
+          "raw": 5423,
           "tier": 4
         },
         "Durotar Supply and Logistics": {
@@ -21121,7 +21137,7 @@
         },
         "Orgrimmar": {
           "name": "Friendly",
-          "raw": 5536,
+          "raw": 5661,
           "tier": 4
         },
         "Powderfuse": {
@@ -21136,30 +21152,30 @@
         },
         "Thunder Bluff": {
           "name": "Friendly",
-          "raw": 5236,
+          "raw": 5286,
           "tier": 4
         },
         "Undercity": {
           "name": "Honored",
-          "raw": 15698,
+          "raw": 15748,
           "tier": 5
         }
       },
       "spec": "Arms",
       "stats": {
         "critters": 93,
-        "deaths": 10,
+        "deaths": 12,
         "drinks": 1,
-        "flights": 67,
-        "food": 154,
-        "health_potions": 32,
+        "flights": 69,
+        "food": 157,
+        "health_potions": 33,
         "hearths": 32,
         "honorable_kills": 2,
-        "killing_blows": 2905,
-        "mobs": 8007,
-        "quests": 239
+        "killing_blows": 3026,
+        "mobs": 8128,
+        "quests": 244
       },
-      "xp": 2142
+      "xp": 48242
     },
     "eu:finn-graufuss": {
       "achievements": {
@@ -73963,7 +73979,8 @@
         },
         "lines": [
           "🎖️ [Erkundet Arathihochland](https://www.wowhead.com/forever/de/achievement=761)",
-          "Neues Reittier: **[Rotes Skelettpferd](https://www.wowhead.com/forever/de/search?q=Rotes%20Skelettpferd)**"
+          "Neues Reittier: **[Rotes Skelettpferd](https://www.wowhead.com/forever/de/search?q=Rotes%20Skelettpferd)**",
+          "🟣 Neu angelegt: **[Nachtklinge](https://www.wowhead.com/forever/de/item=1982)** (Main Hand)"
         ],
         "snap": {
           "class": "Warrior",
@@ -76314,6 +76331,7 @@
     "Netted Gloves": "Vernetzte Handschuhe",
     "Nifty Stopwatch": "Schicke Stoppuhr",
     "Night Elf": "Nachtelf",
+    "Nightblade": "Nachtklinge",
     "Nightclaw Druids": "Druiden der Nachtklaue",
     "Nightclaw Gloves": "Handschuhe der Nachtklaue",
     "Nightfall": "Einbruch der Nacht",
@@ -76597,7 +76615,7 @@
     "Raincaster Drape": "Regenzauberertuch",
     "Rainstrider Leggings": "Regenschreitergamaschen",
     "Rambling Boots": "Stromer-Stiefel",
-    "Ranged": "Distanz",
+    "Ranged": "Distanzwaffe",
     "Ranged Weapon Specialization": "Distanzwaffen-Spezialisierung",
     "Ranger Cloak of the Beast": "Waldläuferumhang der Bestie",
     "Ranger Wristguards of the Sorcerer": "Waldläuferhandgelenksschutz des Zauberers",
@@ -80060,7 +80078,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1798593375,
+  "saved_at": 1798593996,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
