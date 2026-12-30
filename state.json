@@ -33923,6 +33923,7 @@
     },
     "eu:kellki-h%C3%B6llenhorst": {
       "achievements": {
+        "62006": "Novice Shaman",
         "62009": "Novice Warlock",
         "62010": "Experienced Warlock",
         "62011": "Master Warlock",
@@ -34075,7 +34076,7 @@
       },
       "ilvl": null,
       "last_explored": "Winterspring",
-      "last_login": 1798566594000,
+      "last_login": 1798641900000,
       "level": 60,
       "level_at": {
         "50": 1796649522,
@@ -35024,6 +35025,10 @@
             "name": "Novice Ardent's Sash"
           },
           {
+            "id": 55433,
+            "name": "Filigreed Flame Gown"
+          },
+          {
             "id": 55435,
             "name": "Filigreed Pearly Gown"
           },
@@ -35194,17 +35199,17 @@
       },
       "spec": "Affliction",
       "stats": {
-        "critters": 37,
+        "critters": 38,
         "deaths": 101,
-        "drinks": 615,
+        "drinks": 617,
         "flights": 248,
         "food": 451,
         "health_potions": 122,
-        "hearths": 91,
+        "hearths": 92,
         "honorable_kills": 1,
-        "killing_blows": 8913,
-        "mana_potions": 65,
-        "mobs": 12242,
+        "killing_blows": 8980,
+        "mana_potions": 66,
+        "mobs": 12309,
         "quests": 938
       },
       "xp": 0
@@ -50302,7 +50307,7 @@
       },
       "ilvl": null,
       "last_explored": "Thousand Needles",
-      "last_login": 1798630376000,
+      "last_login": 1798642168000,
       "level": 40,
       "level_at": {
         "31": 1797537386,
@@ -50558,12 +50563,12 @@
         },
         "Bloodsail Buccaneers": {
           "name": "Hated",
-          "raw": -10125,
+          "raw": -10625,
           "tier": 0
         },
         "Booty Bay": {
           "name": "Friendly",
-          "raw": 3432,
+          "raw": 3547,
           "tier": 4
         },
         "Darkspear Trolls": {
@@ -50582,14 +50587,14 @@
           "tier": 3
         },
         "Everlook": {
-          "name": "Neutral",
-          "raw": 2987,
-          "tier": 3
+          "name": "Friendly",
+          "raw": 3044,
+          "tier": 4
         },
         "Gadgetzan": {
-          "name": "Neutral",
-          "raw": 2987,
-          "tier": 3
+          "name": "Friendly",
+          "raw": 3044,
+          "tier": 4
         },
         "Orgrimmar": {
           "name": "Honored",
@@ -50598,12 +50603,12 @@
         },
         "Powderfuse": {
           "name": "Neutral",
-          "raw": 2937,
+          "raw": 2994,
           "tier": 3
         },
         "Ratchet": {
           "name": "Friendly",
-          "raw": 4779,
+          "raw": 4836,
           "tier": 4
         },
         "Thunder Bluff": {
@@ -50622,16 +50627,16 @@
         "critters": 81,
         "deaths": 17,
         "drinks": 52,
-        "flights": 133,
+        "flights": 136,
         "food": 33,
         "health_potions": 17,
         "hearths": 37,
-        "killing_blows": 3032,
+        "killing_blows": 3048,
         "mana_potions": 6,
-        "mobs": 5022,
-        "quests": 350
+        "mobs": 5038,
+        "quests": 352
       },
-      "xp": 67977
+      "xp": 78139
     },
     "eu:ny-vo": {
       "achievements": {
@@ -52931,6 +52936,11 @@
           "count": 2,
           "instance": "Wailing Caverns"
         },
+        "6139": {
+          "boss": "Charlga Razorflank",
+          "count": 1,
+          "instance": "Razorfen Kraul"
+        },
         "63572": {
           "boss": "Shade of the Archmage",
           "count": 1,
@@ -52970,6 +52980,10 @@
           "name": "Archmagister's Faceted Pendant",
           "quality": "RARE"
         },
+        "274293": {
+          "name": "Spellsever Crossbow",
+          "quality": "RARE"
+        },
         "4253": {
           "name": "Toughened Leather Gloves",
           "quality": "RARE"
@@ -52985,12 +52999,16 @@
         "6505": {
           "name": "Crescent Staff",
           "quality": "RARE"
+        },
+        "6690": {
+          "name": "Ferine Leggings",
+          "quality": "RARE"
         }
       },
       "ilvl": null,
-      "last_explored": "Thousand Needles",
-      "last_login": 1798551723000,
-      "level": 34,
+      "last_explored": "Stonetalon Mountains",
+      "last_login": 1798641205000,
+      "level": 35,
       "level_at": {
         "11": 1795721971,
         "15": 1795802109,
@@ -53005,13 +53023,14 @@
         "30": 1798366424,
         "31": 1798381556,
         "32": 1798462538,
-        "34": 1798552515
+        "34": 1798552515,
+        "35": 1798642549
       },
       "professions": {
         "Cooking": 3,
         "First Aid": 135,
         "Leatherworking": 165,
-        "Skinning": 246
+        "Skinning": 247
       },
       "race": "Troll",
       "raids": {},
@@ -53338,6 +53357,10 @@
             "name": "Prowler's Leather Belt"
           },
           {
+            "id": 55154,
+            "name": "Brawler's Leather Helm"
+          },
+          {
             "id": 55156,
             "name": "Forceful Heavy Armor Kit"
           },
@@ -53404,12 +53427,12 @@
       "reputations": {
         "Booty Bay": {
           "name": "Neutral",
-          "raw": 2388,
+          "raw": 2463,
           "tier": 3
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 12000,
+          "raw": 12343,
           "tier": 5
         },
         "Durotar Supply and Logistics": {
@@ -53419,60 +53442,65 @@
         },
         "Earthen Ring": {
           "name": "Neutral",
-          "raw": 100,
+          "raw": 550,
           "tier": 3
         },
         "Everlook": {
           "name": "Neutral",
-          "raw": 2388,
+          "raw": 2463,
           "tier": 3
         },
         "Gadgetzan": {
           "name": "Neutral",
-          "raw": 2388,
+          "raw": 2463,
           "tier": 3
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 13581,
+          "raw": 14018,
           "tier": 5
         },
         "Powderfuse": {
           "name": "Neutral",
-          "raw": 2388,
+          "raw": 2463,
           "tier": 3
         },
         "Ratchet": {
           "name": "Friendly",
-          "raw": 4677,
+          "raw": 4827,
           "tier": 4
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 9977,
+          "raw": 10527,
           "tier": 5
         },
         "Undercity": {
           "name": "Friendly",
-          "raw": 6630,
+          "raw": 7180,
           "tier": 4
+        },
+        "Windshapers": {
+          "name": "Neutral",
+          "raw": 0,
+          "tier": 3
         }
       },
       "spec": "Beast Mastery",
       "stats": {
-        "critters": 34,
+        "critters": 37,
         "deaths": 8,
-        "drinks": 15,
-        "flights": 64,
-        "food": 34,
+        "drinks": 16,
+        "flights": 66,
+        "food": 40,
         "health_potions": 12,
-        "hearths": 37,
-        "killing_blows": 2158,
-        "mana_potions": 2,
-        "mobs": 3124,
-        "quests": 263
+        "hearths": 39,
+        "killing_blows": 2317,
+        "mana_potions": 3,
+        "mobs": 3588,
+        "quests": 279
       },
-      "xp": 9402
+      "xp": 37465
     },
     "eu:pippilotta-viktualiah": {
       "achievements": {
@@ -65082,7 +65110,7 @@
         },
         "15030": {
           "boss": "Darkmaster Gandling",
-          "count": 4,
+          "count": 5,
           "instance": "Scholomance"
         },
         "15031": {
@@ -65122,7 +65150,7 @@
         },
         "6144": {
           "boss": "Shade of Eranikus",
-          "count": 1,
+          "count": 2,
           "instance": "Sunken Temple"
         },
         "63570": {
@@ -65142,7 +65170,7 @@
         },
         "63574": {
           "boss": "Nanaya",
-          "count": 1,
+          "count": 2,
           "instance": "Shaper's Terrace"
         },
         "63575": {
@@ -65412,7 +65440,7 @@
       },
       "ilvl": 37,
       "last_explored": "Searing Gorge",
-      "last_login": 1798625993000,
+      "last_login": 1798642312000,
       "level": 60,
       "level_at": {
         "35": 1794866470,
@@ -65983,7 +66011,7 @@
       "reputations": {
         "Argent Dawn": {
           "name": "Honored",
-          "raw": 14953,
+          "raw": 16858,
           "tier": 5
         },
         "Barkskin Burrow": {
@@ -66018,7 +66046,7 @@
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 11733,
+          "raw": 11833,
           "tier": 5
         },
         "Durotar Supply and Logistics": {
@@ -66063,7 +66091,7 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 13398,
+          "raw": 13498,
           "tier": 5
         },
         "Powderfuse": {
@@ -66088,33 +66116,33 @@
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 11011,
+          "raw": 11111,
           "tier": 5
         },
         "Timbermaw Hold": {
           "name": "Unfriendly",
-          "raw": -2805,
+          "raw": -2523,
           "tier": 2
         },
         "Undercity": {
           "name": "Revered",
-          "raw": 26275,
+          "raw": 26675,
           "tier": 6
         }
       },
       "spec": "Protection",
       "stats": {
-        "critters": 266,
-        "deaths": 120,
-        "drinks": 103,
-        "flights": 248,
-        "food": 146,
-        "health_potions": 89,
+        "critters": 298,
+        "deaths": 121,
+        "drinks": 104,
+        "flights": 254,
+        "food": 147,
+        "health_potions": 90,
         "hearths": 81,
-        "killing_blows": 7376,
+        "killing_blows": 7491,
         "mana_potions": 15,
-        "mobs": 17424,
-        "quests": 949
+        "mobs": 18031,
+        "quests": 955
       },
       "xp": 0
     },
@@ -74108,6 +74136,20 @@
           "level": 14
         }
       },
+      "eu:kellki-h%C3%B6llenhorst": {
+        "c": {
+          "name": "Kellki",
+          "region": "eu",
+          "surname": "Höllenhorst"
+        },
+        "lines": [
+          "🎖️ [Novice Shaman](https://www.wowhead.com/forever/de/achievement=62006)"
+        ],
+        "snap": {
+          "class": "Warlock",
+          "level": 60
+        }
+      },
       "eu:lockendotter-bonechrusher": {
         "c": {
           "name": "Lockendotter",
@@ -74163,6 +74205,21 @@
         "snap": {
           "class": "Shaman",
           "level": 49
+        }
+      },
+      "eu:pfeil-gail": {
+        "c": {
+          "name": "Pfeil",
+          "rank_name": "Gildenmitglied",
+          "region": "eu",
+          "surname": "Gail"
+        },
+        "lines": [
+          "🗝️ **[Kral von Razorfen](https://www.wowhead.com/forever/de/search?q=Kral%20von%20Razorfen)** zum ersten Mal abgeschlossen"
+        ],
+        "snap": {
+          "class": "Hunter",
+          "level": 35
         }
       },
       "eu:rammsie-durchdiewand": {
@@ -74237,6 +74294,20 @@
         ],
         "snap": {
           "class": "Hunter",
+          "level": 60
+        }
+      },
+      "eu:vlad-impalar": {
+        "c": {
+          "name": "Vlad",
+          "region": "eu",
+          "surname": "Impalar"
+        },
+        "lines": [
+          "Neues Reittier: **[Streitross der Verlassenen beschwören](https://www.wowhead.com/forever/de/search?q=Streitross%20der%20Verlassenen%20beschw%C3%B6ren)**"
+        ],
+        "snap": {
+          "class": "Paladin",
           "level": 60
         }
       },
@@ -78841,6 +78912,7 @@
     "eu:vlad-impalar": {
       "mounts": {
         "2923": "Summon Warhorse",
+        "3001": "Summon Forsaken Charger",
         "3111": "Cerulean Prideclaw",
         "3130": "Veteran Adventurer's Loyal Companion"
       }
@@ -78945,6 +79017,10 @@
   "pending": [],
   "roster": {
     "left_log": [
+      {
+        "name": "Haxor Andersguat",
+        "ts": 1798642400
+      },
       {
         "name": "Windläufer Íuno",
         "ts": 1798309478
@@ -79068,7 +79144,6 @@
       "gno-rah": "Gno Rah",
       "gnom-brecher": "Gnom Brecher",
       "h%C3%A4uptling-blutmacht": "Häuptling Blutmacht",
-      "haxor-andersguat": "Haxor Andersguat",
       "howard-wolowitzard": "Howard Wolowitzard",
       "huli-muli": "Huli Muli",
       "ignatius-glattsteyn": "Ignatius Glattsteyn",
@@ -79256,7 +79331,7 @@
       {
         "class": null,
         "guild": true,
-        "level": 24,
+        "level": 25,
         "name": "Demmin",
         "rank": 6,
         "region": "eu",
@@ -79373,7 +79448,7 @@
       {
         "class": null,
         "guild": true,
-        "level": 41,
+        "level": 42,
         "name": "Zulka",
         "rank": 5,
         "region": "eu",
@@ -79504,15 +79579,6 @@
         "rank": 5,
         "region": "eu",
         "surname": "Feuersturm"
-      },
-      {
-        "class": null,
-        "guild": true,
-        "level": 60,
-        "name": "Haxor",
-        "rank": 5,
-        "region": "eu",
-        "surname": "Andersguat"
       },
       {
         "class": null,
@@ -79769,7 +79835,7 @@
       {
         "class": null,
         "guild": true,
-        "level": 44,
+        "level": 45,
         "name": "Rammsie",
         "rank": 5,
         "region": "eu",
@@ -80048,7 +80114,7 @@
       {
         "class": null,
         "guild": true,
-        "level": 34,
+        "level": 35,
         "name": "Pfeil",
         "rank": 2,
         "region": "eu",
@@ -80156,7 +80222,7 @@
       {
         "class": null,
         "guild": true,
-        "level": 48,
+        "level": 49,
         "name": "Sainex",
         "rank": 5,
         "region": "eu",
@@ -80165,7 +80231,7 @@
       {
         "class": null,
         "guild": true,
-        "level": 37,
+        "level": 38,
         "name": "Magy",
         "rank": 5,
         "region": "eu",
@@ -80230,7 +80296,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1798640956,
+  "saved_at": 1798642551,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
