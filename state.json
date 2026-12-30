@@ -4461,7 +4461,7 @@
         },
         "15031": {
           "boss": "Baron Rivendare",
-          "count": 1,
+          "count": 2,
           "instance": "Stratholme"
         },
         "6137": {
@@ -4596,6 +4596,10 @@
           "name": "Woven Ivy Necklace",
           "quality": "RARE"
         },
+        "19812": {
+          "name": "Rune of the Dawn",
+          "quality": "RARE"
+        },
         "20369": {
           "name": "Azurite Fists",
           "quality": "RARE"
@@ -4691,7 +4695,7 @@
       },
       "ilvl": null,
       "last_explored": "Azshara",
-      "last_login": 1798576791000,
+      "last_login": 1798619411000,
       "level": 60,
       "level_at": {
         "44": 1796577188,
@@ -5367,7 +5371,7 @@
       "reputations": {
         "Argent Dawn": {
           "name": "Friendly",
-          "raw": 4749,
+          "raw": 5918,
           "tier": 4
         },
         "Bloodsail Buccaneers": {
@@ -5479,17 +5483,17 @@
       "spec": "Enhancement",
       "stats": {
         "critters": 247,
-        "deaths": 71,
-        "drinks": 469,
+        "deaths": 73,
+        "drinks": 485,
         "flights": 216,
-        "food": 323,
-        "health_potions": 42,
+        "food": 325,
+        "health_potions": 43,
         "hearths": 18,
         "honorable_kills": 53,
-        "killing_blows": 6761,
-        "mana_potions": 15,
-        "mobs": 14345,
-        "quests": 918
+        "killing_blows": 6844,
+        "mana_potions": 16,
+        "mobs": 14644,
+        "quests": 919
       },
       "xp": 0
     },
@@ -27798,6 +27802,7 @@
         "61994": "Novice Mage",
         "62012": "Journeyman Alchemist",
         "62013": "Expert Alchemist",
+        "62014": "Artisan Alchemist",
         "62024": "Journeyman Leatherworker",
         "62025": "Expert Leatherworker",
         "62026": "Artisan Leatherworker",
@@ -27827,7 +27832,7 @@
       "gear": {},
       "ilvl": null,
       "last_explored": "Thousand Needles",
-      "last_login": 1798549326000,
+      "last_login": 1798619819000,
       "level": 14,
       "level_at": {
         "12": 1798323933,
@@ -27838,8 +27843,8 @@
         "Cooking": 76,
         "Enchanting": 82,
         "First Aid": 35,
-        "Fishing": 22,
-        "Tailoring": 112
+        "Fishing": 23,
+        "Tailoring": 147
       },
       "race": "Orc",
       "raids": {},
@@ -28010,6 +28015,10 @@
             "name": "Stylish Red Shirt"
           },
           {
+            "id": 2405,
+            "name": "Formal White Shirt"
+          },
+          {
             "id": 2408,
             "name": "Brown Linen Pants"
           },
@@ -28020,6 +28029,34 @@
           {
             "id": 4848,
             "name": "Linen Belt"
+          },
+          {
+            "id": 4849,
+            "name": "Azure Silk Pants"
+          },
+          {
+            "id": 4850,
+            "name": "Azure Silk Hood"
+          },
+          {
+            "id": 4851,
+            "name": "Silk Headband"
+          },
+          {
+            "id": 4852,
+            "name": "Earthen Vest"
+          },
+          {
+            "id": 4853,
+            "name": "Azure Silk Belt"
+          },
+          {
+            "id": 4855,
+            "name": "Crimson Silk Belt"
+          },
+          {
+            "id": 4856,
+            "name": "Green Silken Shoulders"
           },
           {
             "id": 2359,
@@ -28086,6 +28123,10 @@
             "name": "Bolt of Silk Cloth"
           },
           {
+            "id": 2377,
+            "name": "Bolt of Mageweave"
+          },
+          {
             "id": 2378,
             "name": "Heavy Linen Gloves"
           },
@@ -28122,6 +28163,10 @@
             "name": "Spidersilk Boots"
           },
           {
+            "id": 2395,
+            "name": "Azure Silk Vest"
+          },
+          {
             "id": 3973,
             "name": "Pearl-clasped Cloak"
           },
@@ -28134,12 +28179,24 @@
             "name": "Woolen Bag"
           },
           {
+            "id": 4003,
+            "name": "Small Silk Pack"
+          },
+          {
             "id": 4020,
             "name": "Red Woolen Bag"
           },
           {
             "id": 4021,
             "name": "Lesser Wizard's Robe"
+          },
+          {
+            "id": 4714,
+            "name": "Red Swashbuckler's Shirt"
+          },
+          {
+            "id": 4715,
+            "name": "White Swashbuckler's Shirt"
           },
           {
             "id": 4708,
@@ -28238,9 +28295,9 @@
       "stats": {
         "drinks": 7,
         "flights": 2,
-        "food": 14,
+        "food": 15,
         "health_potions": 1,
-        "hearths": 5,
+        "hearths": 6,
         "killing_blows": 397,
         "mobs": 430,
         "quests": 72
@@ -50130,6 +50187,10 @@
           "name": "Swine Fists",
           "quality": "RARE"
         },
+        "10823": {
+          "name": "Vanquisher's Sword",
+          "quality": "RARE"
+        },
         "19508": {
           "name": "Branded Leather Bracers",
           "quality": "RARE"
@@ -50221,7 +50282,7 @@
       },
       "ilvl": null,
       "last_explored": "Thousand Needles",
-      "last_login": 1798584464000,
+      "last_login": 1798619610000,
       "level": 40,
       "level_at": {
         "31": 1797537386,
@@ -50487,7 +50548,7 @@
         },
         "Darkspear Trolls": {
           "name": "Friendly",
-          "raw": 8890,
+          "raw": 8927,
           "tier": 4
         },
         "Durotar Supply and Logistics": {
@@ -50512,7 +50573,7 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 11042,
+          "raw": 11080,
           "tier": 5
         },
         "Powderfuse": {
@@ -50527,12 +50588,12 @@
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 16396,
+          "raw": 16433,
           "tier": 5
         },
         "Undercity": {
           "name": "Friendly",
-          "raw": 7233,
+          "raw": 7383,
           "tier": 4
         }
       },
@@ -50541,16 +50602,16 @@
         "critters": 81,
         "deaths": 17,
         "drinks": 52,
-        "flights": 129,
+        "flights": 132,
         "food": 33,
         "health_potions": 17,
         "hearths": 37,
         "killing_blows": 3010,
         "mana_potions": 6,
         "mobs": 5001,
-        "quests": 347
+        "quests": 349
       },
-      "xp": 40554
+      "xp": 56954
     },
     "eu:ny-vo": {
       "achievements": {
@@ -55314,7 +55375,7 @@
       },
       "ilvl": null,
       "last_explored": "Alterac Mountains",
-      "last_login": 1798580881000,
+      "last_login": 1798619881000,
       "level": 44,
       "level_at": {
         "34": 1796649522,
@@ -73998,6 +74059,20 @@
           "level": 35
         }
       },
+      "eu:gno-rah": {
+        "c": {
+          "name": "Gno",
+          "region": "eu",
+          "surname": "Rah"
+        },
+        "lines": [
+          "🎖️ [Artisan Alchemist](https://www.wowhead.com/forever/de/achievement=62014)"
+        ],
+        "snap": {
+          "class": "Warlock",
+          "level": 14
+        }
+      },
       "eu:mosho-mosho": {
         "c": {
           "name": "Mosho",
@@ -76610,7 +76685,7 @@
     "Raincaster Drape": "Regenzauberertuch",
     "Rainstrider Leggings": "Regenschreitergamaschen",
     "Rambling Boots": "Stromer-Stiefel",
-    "Ranged": "Distanz",
+    "Ranged": "Distanzwaffe",
     "Ranged Weapon Specialization": "Distanzwaffen-Spezialisierung",
     "Ranger Cloak of the Beast": "Waldläuferumhang der Bestie",
     "Ranger Wristguards of the Sorcerer": "Waldläuferhandgelenksschutz des Zauberers",
@@ -80073,7 +80148,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1798619561,
+  "saved_at": 1798620114,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
