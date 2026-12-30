@@ -21562,6 +21562,7 @@
         "61499": "Novice Warrior",
         "61989": "Novice Hunter",
         "61997": "Novice Paladin",
+        "61998": "Experienced Paladin",
         "62006": "Novice Shaman",
         "62012": "Journeyman Alchemist",
         "62015": "Journeyman Blacksmith",
@@ -21664,7 +21665,7 @@
       },
       "ilvl": 11,
       "last_explored": "Thousand Needles",
-      "last_login": 1797176135000,
+      "last_login": 1798659559000,
       "level": 27,
       "level_at": {
         "19": 1795904001,
@@ -21831,13 +21832,13 @@
       "stats": {
         "critters": 41,
         "deaths": 6,
-        "flights": 13,
+        "flights": 14,
         "food": 14,
         "health_potions": 9,
         "hearths": 9,
         "killing_blows": 1145,
         "mobs": 2580,
-        "quests": 160
+        "quests": 164
       },
       "xp": 2830
     },
@@ -23550,7 +23551,7 @@
         },
         "1096": {
           "boss": "General Drakkisath",
-          "count": 5,
+          "count": 6,
           "instance": "Upper Blackrock Spire"
         },
         "15028": {
@@ -23761,7 +23762,7 @@
       },
       "ilvl": null,
       "last_explored": "Mount Hyjal",
-      "last_login": 1798630792000,
+      "last_login": 1798658927000,
       "level": 60,
       "level_at": {
         "50": 1797161288,
@@ -24068,15 +24069,15 @@
       },
       "spec": "Protection",
       "stats": {
-        "critters": 198,
-        "deaths": 70,
-        "flights": 173,
+        "critters": 203,
+        "deaths": 71,
+        "flights": 176,
         "food": 70,
         "health_potions": 59,
         "hearths": 74,
         "honorable_kills": 1,
-        "killing_blows": 6057,
-        "mobs": 12157,
+        "killing_blows": 6100,
+        "mobs": 12355,
         "quests": 820
       },
       "xp": 0
@@ -55457,7 +55458,7 @@
       },
       "ilvl": null,
       "last_explored": "Alterac Mountains",
-      "last_login": 1798633891000,
+      "last_login": 1798659041000,
       "level": 45,
       "level_at": {
         "34": 1796649522,
@@ -55478,7 +55479,7 @@
         "Cooking": 114,
         "First Aid": 195,
         "Fishing": 28,
-        "Mining": 236
+        "Mining": 237
       },
       "race": "Tauren",
       "raids": {},
@@ -55891,6 +55892,14 @@
             "name": "Dig Rat Stew"
           },
           {
+            "id": 4359,
+            "name": "Bristle Whisker Catfish"
+          },
+          {
+            "id": 4391,
+            "name": "Rainbow Fin Albacore"
+          },
+          {
             "id": 3964,
             "name": "Boiled Clams"
           },
@@ -56094,7 +56103,7 @@
         },
         "Undercity": {
           "name": "Friendly",
-          "raw": 7668,
+          "raw": 7818,
           "tier": 4
         }
       },
@@ -56103,15 +56112,15 @@
         "critters": 94,
         "deaths": 42,
         "drinks": 1,
-        "flights": 123,
-        "food": 121,
-        "health_potions": 75,
-        "hearths": 65,
-        "killing_blows": 5367,
-        "mobs": 8380,
-        "quests": 470
+        "flights": 125,
+        "food": 125,
+        "health_potions": 77,
+        "hearths": 66,
+        "killing_blows": 5426,
+        "mobs": 8462,
+        "quests": 473
       },
-      "xp": 11427
+      "xp": 26323
     },
     "eu:rausmit-deviechers": {
       "achievements": {
@@ -74175,6 +74184,22 @@
           "level": 40
         }
       },
+      "eu:finneck-bonewarden": {
+        "c": {
+          "name": "Finneck",
+          "region": "eu",
+          "surname": "Bonewarden"
+        },
+        "lines": [
+          "🎖️ [Experienced Paladin](https://www.wowhead.com/forever/de/achievement=61998)",
+          "Neues Reittier: **[Schwarzes Skelettpferd](https://www.wowhead.com/forever/de/search?q=Schwarzes%20Skelettpferd)**",
+          "Neues Reittier: **[Schlachtross beschwören](https://www.wowhead.com/forever/de/search?q=Schlachtross%20beschw%C3%B6ren)**"
+        ],
+        "snap": {
+          "class": "Warrior",
+          "level": 27
+        }
+      },
       "eu:freya-graufuss": {
         "c": {
           "name": "Freya",
@@ -78556,7 +78581,10 @@
       }
     },
     "eu:finneck-bonewarden": {
-      "mounts": {}
+      "mounts": {
+        "2923": "Summon Warhorse",
+        "3038": "Black Skeletal Horse"
+      }
     },
     "eu:fludrig-klinischtot": {
       "mounts": {
@@ -80405,7 +80433,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1798658775,
+  "saved_at": 1798659688,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
