@@ -504,7 +504,7 @@
         },
         "6144": {
           "boss": "Shade of Eranikus",
-          "count": 3,
+          "count": 4,
           "instance": "Sunken Temple"
         },
         "6145": {
@@ -526,6 +526,11 @@
           "boss": "Shade of the Archmage",
           "count": 2,
           "instance": "City of Dalaran"
+        },
+        "63574": {
+          "boss": "Nanaya",
+          "count": 1,
+          "instance": "Shaper's Terrace"
         },
         "63575": {
           "boss": "Blazeroar",
@@ -599,6 +604,10 @@
           "name": "Enormous Ogre Belt",
           "quality": "RARE"
         },
+        "13213": {
+          "name": "Smolderweb's Eye",
+          "quality": "RARE"
+        },
         "13243": {
           "name": "Argent Defender",
           "quality": "RARE"
@@ -653,6 +662,10 @@
         },
         "19509": {
           "name": "Dusty Mail Boots",
+          "quality": "RARE"
+        },
+        "226985": {
+          "name": "Soulforge Wristguards",
           "quality": "RARE"
         },
         "23201": {
@@ -763,6 +776,10 @@
           "name": "Battle Spaulders",
           "quality": "RARE"
         },
+        "280024": {
+          "name": "Legplates of Reinforced Crystal",
+          "quality": "RARE"
+        },
         "280061": {
           "name": "Spike Crested Bracers",
           "quality": "RARE"
@@ -830,7 +847,7 @@
       },
       "ilvl": 29,
       "last_explored": "Moonglade",
-      "last_login": 1798586721000,
+      "last_login": 1798669034000,
       "level": 60,
       "level_at": {
         "26": 1794866470,
@@ -1308,7 +1325,7 @@
         },
         "Booty Bay": {
           "name": "Friendly",
-          "raw": 8083,
+          "raw": 8133,
           "tier": 4
         },
         "Cenarion Circle": {
@@ -1318,7 +1335,7 @@
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 12822,
+          "raw": 12860,
           "tier": 5
         },
         "Durotar Supply and Logistics": {
@@ -1333,7 +1350,7 @@
         },
         "Everlook": {
           "name": "Friendly",
-          "raw": 6385,
+          "raw": 6435,
           "tier": 4
         },
         "Frostwolf Clan": {
@@ -1343,22 +1360,22 @@
         },
         "Gadgetzan": {
           "name": "Friendly",
-          "raw": 7830,
+          "raw": 7880,
           "tier": 4
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 14488,
+          "raw": 14638,
           "tier": 5
         },
         "Powderfuse": {
           "name": "Friendly",
-          "raw": 7453,
+          "raw": 7503,
           "tier": 4
         },
         "Ratchet": {
           "name": "Friendly",
-          "raw": 6535,
+          "raw": 6585,
           "tier": 4
         },
         "Shen'dralar": {
@@ -1368,7 +1385,7 @@
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 11365,
+          "raw": 11402,
           "tier": 5
         },
         "Timbermaw Hold": {
@@ -1378,24 +1395,24 @@
         },
         "Undercity": {
           "name": "Revered",
-          "raw": 26513,
+          "raw": 26551,
           "tier": 6
         }
       },
       "spec": "Protection",
       "stats": {
-        "critters": 331,
+        "critters": 337,
         "deaths": 98,
-        "drinks": 375,
-        "flights": 201,
+        "drinks": 379,
+        "flights": 210,
         "food": 31,
         "health_potions": 42,
-        "hearths": 80,
+        "hearths": 81,
         "honorable_kills": 21,
-        "killing_blows": 7534,
+        "killing_blows": 7614,
         "mana_potions": 34,
-        "mobs": 17839,
-        "quests": 847
+        "mobs": 18029,
+        "quests": 854
       },
       "xp": 0
     },
@@ -74105,6 +74122,21 @@
   },
   "daily_digest": {
     "items": {
+      "eu:alto-belli": {
+        "c": {
+          "name": "Alto",
+          "rank_name": "Gildenmitglied",
+          "region": "eu",
+          "surname": "Belli"
+        },
+        "lines": [
+          "⚔️ Erster Kill: **[Nanaya](https://www.wowhead.com/forever/de/search?q=Nanaya)** (Shaper's Terrace)"
+        ],
+        "snap": {
+          "class": "Paladin",
+          "level": 60
+        }
+      },
       "eu:mosho-mosho": {
         "c": {
           "name": "Mosho",
@@ -76089,6 +76121,7 @@
     "Leggings of the People's Militia": "Gamaschen der Volksmiliz",
     "Leggings of the Ursa": "Gamaschen des Ursa",
     "Legplates of Heroism": "Beinplatten des Heldentums",
+    "Legplates of Reinforced Crystal": "Beinplatten aus gestärktem Kristall",
     "Legplates of Valor": "Beinplatten der Ehre",
     "Legs": "Beine",
     "Legs of Heroism": "Beine des Heldentums",
@@ -77194,6 +77227,7 @@
     "Soulforge Pauldrons": "Schulterstücke der Seelenschmiede",
     "Soulforge Sabatons": "Sabatons der Seelenschmiede",
     "Soulforge Shoulders": "Schultern der Seelenschmiede",
+    "Soulforge Waist": "Hüfte der Seelenschmiede",
     "Soulforge Waistguard": "Hüftschutz der Seelenschmiede",
     "Soulforge Wristguards": "Handgelenksschützer der Seelenschmiede",
     "South Seas Shroud": "Schleier der südlichen Meere",
@@ -80116,7 +80150,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1798668837,
+  "saved_at": 1798669561,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
