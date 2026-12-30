@@ -19973,8 +19973,8 @@
       },
       "ilvl": null,
       "last_explored": "Silverpine Forest",
-      "last_login": 1798543040000,
-      "level": 25,
+      "last_login": 1798673940000,
+      "level": 26,
       "level_at": {
         "17": 1797811092,
         "18": 1797885674,
@@ -19984,13 +19984,14 @@
         "22": 1798055785,
         "23": 1798068434,
         "24": 1798186795,
-        "25": 1798458914
+        "25": 1798458914,
+        "26": 1798675016
       },
       "professions": {
         "Cooking": 154,
         "First Aid": 43,
-        "Mining": 125,
-        "Skinning": 150
+        "Mining": 126,
+        "Skinning": 162
       },
       "race": "Undead",
       "raids": {},
@@ -20157,8 +20158,13 @@
         },
         "Darkspear Trolls": {
           "name": "Friendly",
-          "raw": 3692,
+          "raw": 3856,
           "tier": 4
+        },
+        "Earthen Ring": {
+          "name": "Neutral",
+          "raw": 0,
+          "tier": 3
         },
         "Everlook": {
           "name": "Neutral",
@@ -20172,7 +20178,7 @@
         },
         "Orgrimmar": {
           "name": "Friendly",
-          "raw": 3805,
+          "raw": 3987,
           "tier": 4
         },
         "Powderfuse": {
@@ -20187,12 +20193,12 @@
         },
         "Thunder Bluff": {
           "name": "Neutral",
-          "raw": 2755,
+          "raw": 2941,
           "tier": 3
         },
         "Undercity": {
           "name": "Honored",
-          "raw": 15355,
+          "raw": 15443,
           "tier": 5
         }
       },
@@ -20201,15 +20207,15 @@
         "critters": 15,
         "deaths": 22,
         "drinks": 57,
-        "flights": 15,
+        "flights": 17,
         "food": 91,
         "health_potions": 41,
         "hearths": 13,
-        "killing_blows": 1315,
-        "mobs": 1923,
-        "quests": 171
+        "killing_blows": 1368,
+        "mobs": 1975,
+        "quests": 181
       },
-      "xp": 29595
+      "xp": 17546
     },
     "eu:erna-sturmtanz": {
       "achievements": {
@@ -24142,6 +24148,10 @@
           "name": "Skycaller's Leather Belt",
           "quality": "RARE"
         },
+        "287006": {
+          "name": "Resurged Axe",
+          "quality": "RARE"
+        },
         "6505": {
           "name": "Crescent Staff",
           "quality": "RARE"
@@ -24149,8 +24159,8 @@
       },
       "ilvl": 19,
       "last_explored": "Thousand Needles",
-      "last_login": 1798661369000,
-      "level": 35,
+      "last_login": 1798673876000,
+      "level": 36,
       "level_at": {
         "26": 1794866470,
         "27": 1795457890,
@@ -24161,7 +24171,8 @@
         "32": 1798338810,
         "33": 1798396893,
         "34": 1798420587,
-        "35": 1798591959
+        "35": 1798591959,
+        "36": 1798675016
       },
       "professions": {
         "Cooking": 3,
@@ -24497,7 +24508,7 @@
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 13998,
+          "raw": 14161,
           "tier": 5
         },
         "Durotar Supply and Logistics": {
@@ -24517,17 +24528,17 @@
         },
         "Gelkis Clan Centaur": {
           "name": "Friendly",
-          "raw": 6250,
+          "raw": 7760,
           "tier": 4
         },
         "Magram Clan Centaur": {
           "name": "Hated",
-          "raw": -19250,
+          "raw": -26800,
           "tier": 0
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 17200,
+          "raw": 17475,
           "tier": 5
         },
         "Powderfuse": {
@@ -24542,30 +24553,30 @@
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 12350,
+          "raw": 12587,
           "tier": 5
         },
         "Undercity": {
           "name": "Honored",
-          "raw": 10487,
+          "raw": 10950,
           "tier": 5
         }
       },
       "spec": "Enhancement",
       "stats": {
         "critters": 8,
-        "deaths": 22,
-        "drinks": 191,
-        "flights": 92,
+        "deaths": 23,
+        "drinks": 195,
+        "flights": 93,
         "food": 14,
-        "health_potions": 64,
+        "health_potions": 65,
         "hearths": 24,
-        "killing_blows": 2312,
+        "killing_blows": 2476,
         "mana_potions": 20,
-        "mobs": 3614,
-        "quests": 361
+        "mobs": 3780,
+        "quests": 370
       },
-      "xp": 60108
+      "xp": 43816
     },
     "eu:gamweis-samdschie": {
       "achievements": {
@@ -57318,11 +57329,11 @@
       },
       "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6949/139/193709451-avatar.jpg",
       "best_item": {
-        "id": 273049,
+        "id": 9479,
         "ilvl": null,
-        "name": "Archmagister's Faceted Pendant",
+        "name": "Embrace of the Lycan",
         "quality": "RARE",
-        "slot": "Neck"
+        "slot": "Head"
       },
       "boss_kills": {
         "1092": {
@@ -57334,6 +57345,11 @@
           "boss": "Scarlet Commander Mograine",
           "count": 1,
           "instance": "Scarlet Monastery"
+        },
+        "1094": {
+          "boss": "Chief Ukorz Sandscalp",
+          "count": 1,
+          "instance": "Zul'Farrak"
         },
         "15027": {
           "boss": "Bazzalan",
@@ -57463,6 +57479,10 @@
           "name": "Knucklebone Ring",
           "quality": "RARE"
         },
+        "274648": {
+          "name": "The Desert Rose",
+          "quality": "RARE"
+        },
         "275044": {
           "name": "Bloodsport Band",
           "quality": "RARE"
@@ -57499,6 +57519,14 @@
           "name": "Grimlok's Charge",
           "quality": "RARE"
         },
+        "9479": {
+          "name": "Embrace of the Lycan",
+          "quality": "RARE"
+        },
+        "9533": {
+          "name": "Masons Fraternity Ring",
+          "quality": "RARE"
+        },
         "9624": {
           "name": "Triprunner Dungarees",
           "quality": "RARE"
@@ -57506,8 +57534,8 @@
       },
       "ilvl": null,
       "last_explored": "Arathi Highlands",
-      "last_login": 1798664646000,
-      "level": 49,
+      "last_login": 1798673180000,
+      "level": 50,
       "level_at": {
         "28": 1797442789,
         "31": 1797469082,
@@ -57527,14 +57555,15 @@
         "46": 1798460490,
         "47": 1798565285,
         "48": 1798583214,
-        "49": 1798635345
+        "49": 1798635345,
+        "50": 1798675016
       },
       "professions": {
         "Cooking": 225,
         "First Aid": 260,
         "Fishing": 225,
         "Leatherworking": 198,
-        "Skinning": 289
+        "Skinning": 290
       },
       "race": "Tauren",
       "raids": {},
@@ -57856,7 +57885,7 @@
         },
         "Booty Bay": {
           "name": "Friendly",
-          "raw": 4414,
+          "raw": 4564,
           "tier": 4
         },
         "Cenarion Circle": {
@@ -57866,7 +57895,7 @@
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 18072,
+          "raw": 18460,
           "tier": 5
         },
         "Durotar Supply and Logistics": {
@@ -57876,42 +57905,42 @@
         },
         "Earthen Ring": {
           "name": "Neutral",
-          "raw": 1600,
+          "raw": 1900,
           "tier": 3
         },
         "Everlook": {
           "name": "Friendly",
-          "raw": 4189,
+          "raw": 4339,
           "tier": 4
         },
         "Gadgetzan": {
           "name": "Friendly",
-          "raw": 4202,
+          "raw": 4502,
           "tier": 4
         },
         "Orgrimmar": {
           "name": "Revered",
-          "raw": 22218,
+          "raw": 22362,
           "tier": 6
         },
         "Powderfuse": {
           "name": "Friendly",
-          "raw": 5197,
+          "raw": 5347,
           "tier": 4
         },
         "Ratchet": {
           "name": "Friendly",
-          "raw": 6734,
+          "raw": 6884,
           "tier": 4
         },
         "Thunder Bluff": {
           "name": "Revered",
-          "raw": 22330,
+          "raw": 22436,
           "tier": 6
         },
         "Undercity": {
           "name": "Honored",
-          "raw": 11816,
+          "raw": 11922,
           "tier": 5
         }
       },
@@ -57920,16 +57949,16 @@
         "critters": 105,
         "deaths": 15,
         "drinks": 39,
-        "flights": 142,
+        "flights": 146,
         "food": 61,
         "health_potions": 24,
-        "hearths": 63,
-        "killing_blows": 5213,
+        "hearths": 64,
+        "killing_blows": 5277,
         "mana_potions": 5,
-        "mobs": 8748,
-        "quests": 678
+        "mobs": 9045,
+        "quests": 689
       },
-      "xp": 89098
+      "xp": 66958
     },
     "eu:salas-lusati": {
       "achievements": {
@@ -60031,6 +60060,7 @@
       "achievements": {
         "61989": "Novice Hunter",
         "61992": "Experienced Hunter",
+        "61993": "Master Hunter",
         "61997": "Novice Paladin",
         "61998": "Experienced Paladin",
         "61999": "Master Paladin",
@@ -60180,7 +60210,7 @@
       },
       "ilvl": null,
       "last_explored": "Silithus",
-      "last_login": 1798632349000,
+      "last_login": 1798673111000,
       "level": 60,
       "level_at": {
         "57": 1795968947,
@@ -74140,6 +74170,20 @@
           "level": 60
         }
       },
+      "eu:erna-destruktiv": {
+        "c": {
+          "name": "Erna",
+          "region": "eu",
+          "surname": "Destruktiv"
+        },
+        "lines": [
+          "Neues Reittier: **[Umbrabrauner Windschreiter](https://www.wowhead.com/forever/de/search?q=Umbrabrauner%20Windschreiter)**"
+        ],
+        "snap": {
+          "class": "Paladin",
+          "level": 26
+        }
+      },
       "eu:mosho-mosho": {
         "c": {
           "name": "Mosho",
@@ -74151,6 +74195,34 @@
         ],
         "snap": {
           "class": "Warrior",
+          "level": 60
+        }
+      },
+      "eu:sainex-stampfhuf": {
+        "c": {
+          "name": "Sainex",
+          "region": "eu",
+          "surname": "Stampfhuf"
+        },
+        "lines": [
+          "🗝️ **[Zul'Farrak](https://www.wowhead.com/forever/de/search?q=Zul%27Farrak)** zum ersten Mal abgeschlossen"
+        ],
+        "snap": {
+          "class": "Druid",
+          "level": 50
+        }
+      },
+      "eu:sloth-pride": {
+        "c": {
+          "name": "Sloth",
+          "region": "eu",
+          "surname": "Pride"
+        },
+        "lines": [
+          "🎖️ [Master Hunter](https://www.wowhead.com/forever/de/achievement=61993)"
+        ],
+        "snap": {
+          "class": "Paladin",
           "level": 60
         }
       },
@@ -76787,6 +76859,7 @@
     "Restoration": "Wiederherstellung",
     "Restorative Totems": "Regenerationstotems",
     "Restore Essence": "Essenz wiederherstellen",
+    "Resurged Axe": "Wiedererstandene Axt",
     "Resurgence Rod": "Rute der Wiederauferstehung",
     "Resurrected by priests": "Wiederbelebungen durch Priester",
     "Resurrected by soulstones": "Wiederbelebungen durch Seelensteine",
@@ -78080,7 +78153,8 @@
         "us:pwanage-ownage",
         "us:whizz-aard",
         "eu:blck-jck",
-        "eu:makalemi-blackmud"
+        "eu:makalemi-blackmud",
+        "eu:sainex-stampfhuf"
       ],
       "60": [
         "eu:krakmor-ci%C3%B3rdan",
@@ -78293,6 +78367,7 @@
     },
     "eu:erna-destruktiv": {
       "mounts": {
+        "2997": "Umber Galestrider",
         "3111": "Cerulean Prideclaw"
       }
     },
@@ -80168,7 +80243,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1798673176,
+  "saved_at": 1798675019,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
