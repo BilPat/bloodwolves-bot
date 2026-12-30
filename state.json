@@ -19327,7 +19327,7 @@
       },
       "ilvl": null,
       "last_explored": "Silverpine Forest",
-      "last_login": 1798414173000,
+      "last_login": 1798591548000,
       "level": 30,
       "level_at": {
         "29": 1797373087,
@@ -19338,7 +19338,7 @@
         "Enchanting": 117,
         "First Aid": 44,
         "Fishing": 102,
-        "Tailoring": 100
+        "Tailoring": 101
       },
       "race": "Undead",
       "raids": {},
@@ -19814,20 +19814,20 @@
       },
       "spec": "Affliction",
       "stats": {
-        "critters": 130,
-        "deaths": 60,
+        "critters": 131,
+        "deaths": 64,
         "drinks": 7,
         "flights": 64,
-        "food": 18,
+        "food": 20,
         "health_potions": 45,
         "hearths": 16,
         "honorable_kills": 1,
-        "killing_blows": 2618,
+        "killing_blows": 2726,
         "mana_potions": 4,
-        "mobs": 4637,
+        "mobs": 4792,
         "quests": 230
       },
-      "xp": 31469
+      "xp": 46102
     },
     "eu:erna-destruktiv": {
       "achievements": {
@@ -24017,6 +24017,7 @@
         "62012": "Journeyman Alchemist",
         "62018": "Journeyman Enchanter",
         "62021": "Journeyman Engineer",
+        "62024": "Journeyman Leatherworker",
         "728": "Explore Durotar",
         "846": "Explore Thousand Needles",
         "847": "Explore Stonetalon Mountains",
@@ -24024,11 +24025,11 @@
       },
       "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6855/252/18213884-avatar.jpg",
       "best_item": {
-        "id": 2299,
+        "id": 252522,
         "ilvl": null,
-        "name": "Burning War Axe",
+        "name": "Skycaller's Leather Belt",
         "quality": "RARE",
-        "slot": "Main Hand"
+        "slot": "Waist"
       },
       "boss_kills": {
         "15028": {
@@ -24045,6 +24046,10 @@
           "name": "Burning War Axe",
           "quality": "RARE"
         },
+        "252522": {
+          "name": "Skycaller's Leather Belt",
+          "quality": "RARE"
+        },
         "6505": {
           "name": "Crescent Staff",
           "quality": "RARE"
@@ -24052,8 +24057,8 @@
       },
       "ilvl": 19,
       "last_explored": "Thousand Needles",
-      "last_login": 1798562217000,
-      "level": 34,
+      "last_login": 1798590796000,
+      "level": 35,
       "level_at": {
         "26": 1794866470,
         "27": 1795457890,
@@ -24063,12 +24068,13 @@
         "31": 1798331705,
         "32": 1798338810,
         "33": 1798396893,
-        "34": 1798420587
+        "34": 1798420587,
+        "35": 1798591959
       },
       "professions": {
-        "Cooking": 1,
+        "Cooking": 3,
         "First Aid": 106,
-        "Leatherworking": 140,
+        "Leatherworking": 151,
         "Skinning": 225
       },
       "race": "Troll",
@@ -24296,6 +24302,10 @@
             "name": "Heavy Leather"
           },
           {
+            "id": 5050,
+            "name": "Dusky Leather Armor"
+          },
+          {
             "id": 4156,
             "name": "Handstitched Leather Vest"
           },
@@ -24308,8 +24318,40 @@
             "name": "Guardian Pants"
           },
           {
+            "id": 4163,
+            "name": "Barbaric Shoulders"
+          },
+          {
             "id": 52647,
             "name": "Camp Tent"
+          },
+          {
+            "id": 55136,
+            "name": "Mender's Leather Belt"
+          },
+          {
+            "id": 55137,
+            "name": "Skycaller's Leather Belt"
+          },
+          {
+            "id": 55138,
+            "name": "Skirmisher's Leather Belt"
+          },
+          {
+            "id": 55139,
+            "name": "Warden's Leather Belt"
+          },
+          {
+            "id": 55140,
+            "name": "Stalker's Leather Belt"
+          },
+          {
+            "id": 55141,
+            "name": "Skulker's Leather Belt"
+          },
+          {
+            "id": 55142,
+            "name": "Prowler's Leather Belt"
           },
           {
             "id": 55156,
@@ -24363,7 +24405,7 @@
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 13680,
+          "raw": 13905,
           "tier": 5
         },
         "Durotar Supply and Logistics": {
@@ -24393,7 +24435,7 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 16750,
+          "raw": 16900,
           "tier": 5
         },
         "Powderfuse": {
@@ -24408,30 +24450,30 @@
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 12181,
+          "raw": 12256,
           "tier": 5
         },
         "Undercity": {
           "name": "Honored",
-          "raw": 10243,
+          "raw": 10318,
           "tier": 5
         }
       },
       "spec": "Enhancement",
       "stats": {
         "critters": 8,
-        "deaths": 19,
-        "drinks": 182,
-        "flights": 90,
+        "deaths": 21,
+        "drinks": 189,
+        "flights": 92,
         "food": 14,
         "health_potions": 64,
         "hearths": 24,
-        "killing_blows": 2116,
-        "mana_potions": 16,
-        "mobs": 3413,
-        "quests": 343
+        "killing_blows": 2236,
+        "mana_potions": 19,
+        "mobs": 3536,
+        "quests": 356
       },
-      "xp": 48999
+      "xp": 29914
     },
     "eu:gamweis-samdschie": {
       "achievements": {
@@ -53377,7 +53419,7 @@
       },
       "ilvl": null,
       "last_explored": "Stonetalon Mountains",
-      "last_login": 1798590514000,
+      "last_login": 1798591564000,
       "level": 27,
       "level_at": {
         "16": 1795763831,
@@ -53599,17 +53641,17 @@
       "spec": "Elemental Combat",
       "stats": {
         "critters": 68,
-        "deaths": 63,
+        "deaths": 65,
         "drinks": 101,
         "flights": 27,
         "food": 32,
         "hearths": 3,
-        "killing_blows": 2008,
+        "killing_blows": 2009,
         "mana_potions": 8,
-        "mobs": 3371,
+        "mobs": 3389,
         "quests": 197
       },
-      "xp": 7765
+      "xp": 8556
     },
     "eu:quantino-pralino": {
       "achievements": {
@@ -57267,7 +57309,7 @@
       },
       "ilvl": null,
       "last_explored": "Arathi Highlands",
-      "last_login": 1798581541000,
+      "last_login": 1798590877000,
       "level": 48,
       "level_at": {
         "28": 1797442789,
@@ -57618,7 +57660,7 @@
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 16951,
+          "raw": 17101,
           "tier": 5
         },
         "Durotar Supply and Logistics": {
@@ -57643,7 +57685,7 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 20110,
+          "raw": 20616,
           "tier": 5
         },
         "Powderfuse": {
@@ -57658,12 +57700,12 @@
         },
         "Thunder Bluff": {
           "name": "Revered",
-          "raw": 21013,
+          "raw": 21238,
           "tier": 6
         },
         "Undercity": {
           "name": "Honored",
-          "raw": 10507,
+          "raw": 10676,
           "tier": 5
         }
       },
@@ -57672,16 +57714,16 @@
         "critters": 105,
         "deaths": 15,
         "drinks": 39,
-        "flights": 121,
-        "food": 52,
+        "flights": 123,
+        "food": 57,
         "health_potions": 24,
-        "hearths": 58,
-        "killing_blows": 4954,
+        "hearths": 60,
+        "killing_blows": 5003,
         "mana_potions": 4,
-        "mobs": 8474,
-        "quests": 629
+        "mobs": 8523,
+        "quests": 640
       },
-      "xp": 8313
+      "xp": 38261
     },
     "eu:salas-lusati": {
       "achievements": {
@@ -73923,6 +73965,22 @@
           "level": 40
         }
       },
+      "eu:freya-graufuss": {
+        "c": {
+          "name": "Freya",
+          "rank_name": "Gildenmitglied",
+          "region": "eu",
+          "surname": "Graufuss"
+        },
+        "lines": [
+          "🛠️ **Lederverarbeitung** auf 150",
+          "🎖️ [Journeyman Leatherworker](https://www.wowhead.com/forever/de/achievement=62024)"
+        ],
+        "snap": {
+          "class": "Shaman",
+          "level": 35
+        }
+      },
       "eu:mosho-mosho": {
         "c": {
           "name": "Mosho",
@@ -73973,7 +74031,8 @@
           "surname": "Stampfhuf"
         },
         "lines": [
-          "🤝 **Respektvoll** bei Donnerfels"
+          "🤝 **Respektvoll** bei Donnerfels",
+          "Neues Reittier: **[Weißer Kodo](https://www.wowhead.com/forever/de/search?q=Wei%C3%9Fer%20Kodo)**"
         ],
         "snap": {
           "class": "Druid",
@@ -78513,7 +78572,9 @@
       "mounts": {}
     },
     "eu:sainex-stampfhuf": {
-      "mounts": {}
+      "mounts": {
+        "3037": "White Kodo"
+      }
     },
     "eu:salas-lusati": {
       "mounts": {
@@ -79992,7 +80053,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1798590840,
+  "saved_at": 1798591961,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
