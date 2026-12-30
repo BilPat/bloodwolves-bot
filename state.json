@@ -68612,17 +68612,19 @@
         "61500": "Experienced Warrior",
         "61994": "Novice Mage",
         "62012": "Journeyman Alchemist",
+        "62013": "Expert Alchemist",
         "62015": "Journeyman Blacksmith",
         "728": "Explore Durotar",
         "769": "Explore Silverpine Forest",
         "773": "Explore The Hinterlands",
-        "846": "Explore Thousand Needles"
+        "846": "Explore Thousand Needles",
+        "850": "Explore Dustwallow Marsh"
       },
       "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6947/198/102885830-avatar.jpg",
       "best_item": {
-        "id": 19159,
+        "id": 276740,
         "ilvl": null,
-        "name": "Woven Ivy Necklace",
+        "name": "Sentimental Locket",
         "quality": "RARE",
         "slot": "Neck"
       },
@@ -68662,6 +68664,11 @@
           "count": 1,
           "instance": "Ruins of Lordaeron"
         },
+        "63575": {
+          "boss": "Blazeroar",
+          "count": 4,
+          "instance": "Alcaz Prison"
+        },
         "6786": {
           "boss": "High Inquisitor Whitemane",
           "count": 1,
@@ -68696,6 +68703,18 @@
           "name": "Gutcutter Hatchet",
           "quality": "RARE"
         },
+        "276737": {
+          "name": "Cloak of the Tidemistress",
+          "quality": "RARE"
+        },
+        "276740": {
+          "name": "Sentimental Locket",
+          "quality": "RARE"
+        },
+        "276742": {
+          "name": "Girdle of Extracted Answers",
+          "quality": "RARE"
+        },
         "2870": {
           "name": "Shining Silver Breastplate",
           "quality": "RARE"
@@ -68726,8 +68745,8 @@
         }
       },
       "ilvl": null,
-      "last_explored": "The Hinterlands",
-      "last_login": 1798643424000,
+      "last_explored": "Dustwallow Marsh",
+      "last_login": 1798663532000,
       "level": 49,
       "level_at": {
         "41": 1797286633,
@@ -68743,7 +68762,7 @@
       "professions": {
         "Cooking": 130,
         "Mining": 237,
-        "Skinning": 293
+        "Skinning": 294
       },
       "race": "Orc",
       "raids": {},
@@ -68872,12 +68891,12 @@
         },
         "Booty Bay": {
           "name": "Friendly",
-          "raw": 6371,
+          "raw": 6494,
           "tier": 4
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 12415,
+          "raw": 12596,
           "tier": 5
         },
         "Durotar Supply and Logistics": {
@@ -68892,12 +68911,12 @@
         },
         "Everlook": {
           "name": "Friendly",
-          "raw": 5601,
+          "raw": 5724,
           "tier": 4
         },
         "Gadgetzan": {
           "name": "Friendly",
-          "raw": 6936,
+          "raw": 7181,
           "tier": 4
         },
         "Gelkis Clan Centaur": {
@@ -68912,54 +68931,54 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 16798,
+          "raw": 17467,
           "tier": 5
         },
         "Powderfuse": {
           "name": "Friendly",
-          "raw": 6724,
+          "raw": 6846,
           "tier": 4
         },
         "Ratchet": {
           "name": "Friendly",
-          "raw": 7575,
+          "raw": 7698,
           "tier": 4
         },
         "The Defilers": {
           "name": "Neutral",
-          "raw": 940,
+          "raw": 1010,
           "tier": 3
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 10601,
+          "raw": 10782,
           "tier": 5
         },
         "Undercity": {
           "name": "Friendly",
-          "raw": 7441,
+          "raw": 7678,
           "tier": 4
         },
         "Warsong Outriders": {
           "name": "Neutral",
-          "raw": 1505,
+          "raw": 1710,
           "tier": 3
         }
       },
       "spec": "Arms",
       "stats": {
         "critters": 92,
-        "deaths": 223,
-        "flights": 146,
-        "food": 442,
-        "health_potions": 53,
-        "hearths": 87,
-        "honorable_kills": 835,
-        "killing_blows": 6435,
-        "mobs": 9136,
-        "quests": 485
+        "deaths": 244,
+        "flights": 148,
+        "food": 461,
+        "health_potions": 59,
+        "hearths": 90,
+        "honorable_kills": 967,
+        "killing_blows": 6609,
+        "mobs": 9477,
+        "quests": 496
       },
-      "xp": 8978
+      "xp": 118982
     },
     "eu:zugzug-graufuss": {
       "achievements": {
@@ -74080,7 +74099,24 @@
     ]
   },
   "daily_digest": {
-    "items": {},
+    "items": {
+      "eu:zar-crass": {
+        "c": {
+          "name": "Zar",
+          "region": "eu",
+          "surname": "Crass"
+        },
+        "lines": [
+          "⚔️ Erster Kill: **[Blazeroar](https://www.wowhead.com/forever/de/search?q=Blazeroar)** (Alcaz Prison)",
+          "🎖️ [Erkundet Düstermarschen](https://www.wowhead.com/forever/de/achievement=850)",
+          "🎖️ [Expert Alchemist](https://www.wowhead.com/forever/de/achievement=62013)"
+        ],
+        "snap": {
+          "class": "Warrior",
+          "level": 49
+        }
+      }
+    },
     "last": "2026-12-30"
   },
   "de_names": {
@@ -80061,7 +80097,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1798663208,
+  "saved_at": 1798664136,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
