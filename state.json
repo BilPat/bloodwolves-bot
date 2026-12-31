@@ -20723,8 +20723,8 @@
       },
       "ilvl": null,
       "last_explored": "Arathi Highlands",
-      "last_login": 1798682968000,
-      "level": 40,
+      "last_login": 1798723203000,
+      "level": 41,
       "level_at": {
         "12": 1797218738,
         "15": 1797290220,
@@ -20744,14 +20744,15 @@
         "36": 1798331705,
         "37": 1798419279,
         "38": 1798508265,
-        "40": 1798580427
+        "40": 1798580427,
+        "41": 1798723705
       },
       "professions": {
         "Blacksmithing": 150,
         "Cooking": 225,
-        "First Aid": 225,
+        "First Aid": 300,
         "Fishing": 4,
-        "Mining": 225
+        "Mining": 228
       },
       "race": "Undead",
       "raids": {},
@@ -21142,8 +21143,20 @@
             "name": "Heavy Wool Bandage"
           },
           {
+            "id": 10488,
+            "name": "Runecloth Bandage"
+          },
+          {
+            "id": 10489,
+            "name": "Heavy Runecloth Bandage"
+          },
+          {
             "id": 5767,
             "name": "Mageweave Bandage"
+          },
+          {
+            "id": 5768,
+            "name": "Heavy Mageweave Bandage"
           },
           {
             "id": 52641,
@@ -21198,16 +21211,16 @@
             "name": "Mining"
           },
           {
+            "id": 5487,
+            "name": "Mining"
+          },
+          {
             "id": 1599,
             "name": "Smelt Silver"
           },
           {
             "id": 1600,
             "name": "Smelt Bronze"
-          },
-          {
-            "id": 2036,
-            "name": "Mining"
           },
           {
             "id": 2037,
@@ -21297,18 +21310,18 @@
       "spec": "Arms",
       "stats": {
         "critters": 93,
-        "deaths": 12,
+        "deaths": 13,
         "drinks": 1,
-        "flights": 71,
-        "food": 160,
+        "flights": 77,
+        "food": 163,
         "health_potions": 33,
-        "hearths": 33,
+        "hearths": 35,
         "honorable_kills": 2,
-        "killing_blows": 3114,
-        "mobs": 8216,
+        "killing_blows": 3231,
+        "mobs": 8334,
         "quests": 245
       },
-      "xp": 79468
+      "xp": 19287
     },
     "eu:finn-graufuss": {
       "achievements": {
@@ -74408,11 +74421,12 @@
           "surname": "Seelentod"
         },
         "lines": [
-          "🛠️ **Bergbau** auf 225"
+          "🛠️ **Bergbau** auf 225",
+          "🛠️ **Erste Hilfe** auf 300"
         ],
         "snap": {
           "class": "Warrior",
-          "level": 40
+          "level": 41
         }
       },
       "eu:gno-rah": {
@@ -80575,7 +80589,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1798722865,
+  "saved_at": 1798723706,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
