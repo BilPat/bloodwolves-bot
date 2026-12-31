@@ -53203,8 +53203,8 @@
       },
       "ilvl": null,
       "last_explored": "Stonetalon Mountains",
-      "last_login": 1798641205000,
-      "level": 35,
+      "last_login": 1798722267000,
+      "level": 36,
       "level_at": {
         "11": 1795721971,
         "15": 1795802109,
@@ -53220,13 +53220,14 @@
         "31": 1798381556,
         "32": 1798462538,
         "34": 1798552515,
-        "35": 1798642549
+        "35": 1798642549,
+        "36": 1798722863
       },
       "professions": {
         "Cooking": 3,
-        "First Aid": 135,
-        "Leatherworking": 165,
-        "Skinning": 247
+        "First Aid": 150,
+        "Leatherworking": 170,
+        "Skinning": 256
       },
       "race": "Troll",
       "raids": {},
@@ -53250,6 +53251,10 @@
           }
         ],
         "First Aid": [
+          {
+            "id": 4414,
+            "name": "Silk Bandage"
+          },
           {
             "id": 4417,
             "name": "Anti-Venom"
@@ -53429,6 +53434,10 @@
             "name": "Dusky Bracers"
           },
           {
+            "id": 5055,
+            "name": "Dusky Belt"
+          },
+          {
             "id": 2172,
             "name": "Fine Leather Belt"
           },
@@ -53487,6 +53496,10 @@
           {
             "id": 4010,
             "name": "Barbaric Harness"
+          },
+          {
+            "id": 4027,
+            "name": "Murloc Scale Bracers"
           },
           {
             "id": 4029,
@@ -53621,19 +53634,24 @@
         ]
       },
       "reputations": {
+        "Bloodsail Buccaneers": {
+          "name": "Hated",
+          "raw": -7875,
+          "tier": 0
+        },
         "Booty Bay": {
           "name": "Neutral",
-          "raw": 2463,
+          "raw": 2751,
           "tier": 3
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 12343,
+          "raw": 12700,
           "tier": 5
         },
         "Durotar Supply and Logistics": {
           "name": "Neutral",
-          "raw": 2175,
+          "raw": 2400,
           "tier": 3
         },
         "Earthen Ring": {
@@ -53643,43 +53661,38 @@
         },
         "Everlook": {
           "name": "Neutral",
-          "raw": 2463,
+          "raw": 2613,
           "tier": 3
         },
         "Gadgetzan": {
           "name": "Neutral",
-          "raw": 2463,
+          "raw": 2613,
           "tier": 3
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 14018,
+          "raw": 14431,
           "tier": 5
         },
         "Powderfuse": {
           "name": "Neutral",
-          "raw": 2463,
+          "raw": 2613,
           "tier": 3
         },
         "Ratchet": {
           "name": "Friendly",
-          "raw": 4827,
+          "raw": 4989,
           "tier": 4
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 10527,
+          "raw": 11258,
           "tier": 5
         },
         "Undercity": {
           "name": "Friendly",
-          "raw": 7180,
+          "raw": 7723,
           "tier": 4
-        },
-        "Windshapers": {
-          "name": "Neutral",
-          "raw": 0,
-          "tier": 3
         }
       },
       "spec": "Beast Mastery",
@@ -53687,16 +53700,16 @@
         "critters": 37,
         "deaths": 8,
         "drinks": 16,
-        "flights": 66,
-        "food": 40,
+        "flights": 75,
+        "food": 43,
         "health_potions": 12,
-        "hearths": 39,
-        "killing_blows": 2317,
+        "hearths": 43,
+        "killing_blows": 2411,
         "mana_potions": 3,
-        "mobs": 3588,
-        "quests": 279
+        "mobs": 3683,
+        "quests": 302
       },
-      "xp": 37465
+      "xp": 35207
     },
     "eu:pippilotta-viktualiah": {
       "achievements": {
@@ -74487,6 +74500,21 @@
           "level": 60
         }
       },
+      "eu:pfeil-gail": {
+        "c": {
+          "name": "Pfeil",
+          "rank_name": "Gildenmitglied",
+          "region": "eu",
+          "surname": "Gail"
+        },
+        "lines": [
+          "🛠️ **Erste Hilfe** auf 150"
+        ],
+        "snap": {
+          "class": "Hunter",
+          "level": 36
+        }
+      },
       "eu:sainex-stampfhuf": {
         "c": {
           "name": "Sainex",
@@ -80547,7 +80575,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1798721774,
+  "saved_at": 1798722865,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
