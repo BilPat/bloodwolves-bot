@@ -28047,19 +28047,20 @@
       "gear": {},
       "ilvl": null,
       "last_explored": "Thousand Needles",
-      "last_login": 1798738483000,
-      "level": 16,
+      "last_login": 1798749403000,
+      "level": 17,
       "level_at": {
         "12": 1798323933,
         "13": 1798366424,
         "14": 1798538183,
         "15": 1798716351,
-        "16": 1798738026
+        "16": 1798738026,
+        "17": 1798749631
       },
       "professions": {
-        "Cooking": 76,
-        "Enchanting": 82,
-        "First Aid": 53,
+        "Cooking": 149,
+        "Enchanting": 147,
+        "First Aid": 79,
         "Fishing": 24,
         "Tailoring": 147
       },
@@ -28067,6 +28068,10 @@
       "raids": {},
       "recipes": {
         "Cooking": [
+          {
+            "id": 13344,
+            "name": "Smoked Sagefish"
+          },
           {
             "id": 1535,
             "name": "Charred Wolf Meat"
@@ -28088,6 +28093,14 @@
             "name": "Crab Cake"
           },
           {
+            "id": 1545,
+            "name": "Dry Pork Ribs"
+          },
+          {
+            "id": 1674,
+            "name": "Beer Basted Boar Ribs"
+          },
+          {
             "id": 11976,
             "name": "Egg Nog"
           },
@@ -28098,6 +28111,14 @@
           {
             "id": 4355,
             "name": "Longjaw Mud Snapper"
+          },
+          {
+            "id": 4391,
+            "name": "Rainbow Fin Albacore"
+          },
+          {
+            "id": 3963,
+            "name": "Goblin Deviled Clams"
           },
           {
             "id": 3964,
@@ -28113,6 +28134,34 @@
           }
         ],
         "Enchanting": [
+          {
+            "id": 4402,
+            "name": "Enchant Boots - Minor Stamina"
+          },
+          {
+            "id": 7422,
+            "name": "Enchant Shield - Lesser Spirit"
+          },
+          {
+            "id": 7425,
+            "name": "Enchant Bracer - Lesser Stamina"
+          },
+          {
+            "id": 7437,
+            "name": "Enchant 2H Weapon - Lesser Impact"
+          },
+          {
+            "id": 7457,
+            "name": "Enchant Chest - Lesser Absorption"
+          },
+          {
+            "id": 7496,
+            "name": "Enchant Chest - Intellect"
+          },
+          {
+            "id": 7426,
+            "name": "Enchant Weapon - Lesser Striking"
+          },
           {
             "id": 7999,
             "name": "Lesser Magic Wand"
@@ -28142,8 +28191,40 @@
             "name": "Enchant Bracer - Minor Agility"
           },
           {
+            "id": 4367,
+            "name": "Enchant Weapon - Minor Striking"
+          },
+          {
+            "id": 4368,
+            "name": "Enchant 2H Weapon - Minor Impact"
+          },
+          {
+            "id": 4369,
+            "name": "Enchant 2H Weapon - Lesser Intellect"
+          },
+          {
+            "id": 4370,
+            "name": "Runed Silver Rod"
+          },
+          {
+            "id": 4399,
+            "name": "Enchant Chest - Stamina"
+          },
+          {
+            "id": 4401,
+            "name": "Enchant Cloak - Lesser Fire Resistance"
+          },
+          {
             "id": 7316,
             "name": "Disenchant"
+          },
+          {
+            "id": 7356,
+            "name": "Enchant Shield - Minor Stamina"
+          },
+          {
+            "id": 7377,
+            "name": "Enchant Cloak - Lesser Protection"
           },
           {
             "id": 4289,
@@ -28164,6 +28245,10 @@
           {
             "id": 4293,
             "name": "Enchant Bracer - Minor Deflect"
+          },
+          {
+            "id": 4297,
+            "name": "Enchant Chest - Minor Intellect"
           },
           {
             "id": 4300,
@@ -28192,12 +28277,20 @@
             "name": "Linen Bandage"
           },
           {
+            "id": 1839,
+            "name": "Heavy Linen Bandage"
+          },
+          {
             "id": 52641,
             "name": "First Aid Kit"
           },
           {
             "id": 54191,
             "name": "Minor Healing Potion"
+          },
+          {
+            "id": 54192,
+            "name": "Lesser Healing Potion"
           }
         ],
         "Fishing": [
@@ -28464,63 +28557,63 @@
       "reputations": {
         "Booty Bay": {
           "name": "Neutral",
-          "raw": 755,
+          "raw": 980,
           "tier": 3
         },
         "Darkspear Trolls": {
           "name": "Friendly",
-          "raw": 6895,
+          "raw": 7010,
           "tier": 4
         },
         "Everlook": {
           "name": "Neutral",
-          "raw": 755,
+          "raw": 980,
           "tier": 3
         },
         "Gadgetzan": {
           "name": "Neutral",
-          "raw": 755,
+          "raw": 980,
           "tier": 3
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 9063,
+          "raw": 9392,
           "tier": 5
         },
         "Powderfuse": {
           "name": "Neutral",
-          "raw": 755,
+          "raw": 980,
           "tier": 3
         },
         "Ratchet": {
           "name": "Neutral",
-          "raw": 985,
+          "raw": 1435,
           "tier": 3
         },
         "Thunder Bluff": {
           "name": "Friendly",
-          "raw": 3781,
+          "raw": 3896,
           "tier": 4
         },
         "Undercity": {
           "name": "Neutral",
-          "raw": 975,
+          "raw": 1146,
           "tier": 3
         }
       },
       "spec": "Affliction",
       "stats": {
-        "deaths": 2,
-        "drinks": 7,
-        "flights": 4,
-        "food": 24,
-        "health_potions": 2,
-        "hearths": 8,
-        "killing_blows": 625,
-        "mobs": 668,
-        "quests": 84
+        "deaths": 5,
+        "drinks": 10,
+        "flights": 7,
+        "food": 31,
+        "health_potions": 3,
+        "hearths": 9,
+        "killing_blows": 710,
+        "mobs": 778,
+        "quests": 94
       },
-      "xp": 9664
+      "xp": 14945
     },
     "eu:gnom-brecher": {
       "achievements": {
@@ -39765,7 +39858,7 @@
       },
       "ilvl": null,
       "last_explored": "Thousand Needles",
-      "last_login": 1798709885000,
+      "last_login": 1798749460000,
       "level": 60,
       "level_at": {
         "60": 1797204455
@@ -68745,7 +68838,7 @@
       },
       "ilvl": null,
       "last_explored": "Stonetalon Mountains",
-      "last_login": 1798727381000,
+      "last_login": 1798748806000,
       "level": 23,
       "level_at": {
         "15": 1796521367,
@@ -68886,7 +68979,7 @@
       "reputations": {
         "Booty Bay": {
           "name": "Neutral",
-          "raw": 1587,
+          "raw": 1598,
           "tier": 3
         },
         "Darkspear Trolls": {
@@ -68901,12 +68994,12 @@
         },
         "Everlook": {
           "name": "Neutral",
-          "raw": 1587,
+          "raw": 1598,
           "tier": 3
         },
         "Gadgetzan": {
           "name": "Neutral",
-          "raw": 1587,
+          "raw": 1598,
           "tier": 3
         },
         "Nightclaw Druids": {
@@ -68921,12 +69014,12 @@
         },
         "Powderfuse": {
           "name": "Neutral",
-          "raw": 1587,
+          "raw": 1598,
           "tier": 3
         },
         "Ratchet": {
           "name": "Friendly",
-          "raw": 3074,
+          "raw": 3096,
           "tier": 4
         },
         "Thunder Bluff": {
@@ -68954,12 +69047,12 @@
         "food": 34,
         "health_potions": 9,
         "hearths": 12,
-        "killing_blows": 1391,
+        "killing_blows": 1419,
         "mana_potions": 3,
-        "mobs": 1633,
+        "mobs": 1660,
         "quests": 175
       },
-      "xp": 5606
+      "xp": 6554
     },
     "eu:zar-crass": {
       "achievements": {
@@ -74454,7 +74547,36 @@
     ]
   },
   "daily_digest": {
-    "items": {},
+    "items": {
+      "eu:gno-rah": {
+        "c": {
+          "name": "Gno",
+          "region": "eu",
+          "surname": "Rah"
+        },
+        "lines": [
+          "🛠️ **Erste Hilfe** auf 75"
+        ],
+        "snap": {
+          "class": "Warlock",
+          "level": 17
+        }
+      },
+      "eu:kulia-kohmen": {
+        "c": {
+          "name": "Kulia",
+          "region": "eu",
+          "surname": "Kohmen"
+        },
+        "lines": [
+          "Neues Reittier: **[Schwarzes Skelettpferd](https://www.wowhead.com/forever/de/search?q=Schwarzes%20Skelettpferd)**"
+        ],
+        "snap": {
+          "class": "Druid",
+          "level": 60
+        }
+      }
+    },
     "last": "2026-12-31"
   },
   "de_names": {
@@ -78788,6 +78910,7 @@
       "mounts": {
         "2952": "Swift Empyrean Galestrider",
         "2955": "Empyrean Galestrider",
+        "3038": "Black Skeletal Horse",
         "3111": "Cerulean Prideclaw",
         "3130": "Veteran Adventurer's Loyal Companion"
       }
@@ -80447,7 +80570,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1798748793,
+  "saved_at": 1798749633,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
