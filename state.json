@@ -24215,7 +24215,7 @@
       },
       "ilvl": 19,
       "last_explored": "Thousand Needles",
-      "last_login": 1798673876000,
+      "last_login": 1798718441000,
       "level": 36,
       "level_at": {
         "26": 1794866470,
@@ -24557,6 +24557,11 @@
         ]
       },
       "reputations": {
+        "Argent Dawn": {
+          "name": "Neutral",
+          "raw": 200,
+          "tier": 3
+        },
         "Booty Bay": {
           "name": "Neutral",
           "raw": 2522,
@@ -24627,12 +24632,12 @@
         "food": 14,
         "health_potions": 65,
         "hearths": 24,
-        "killing_blows": 2476,
-        "mana_potions": 20,
-        "mobs": 3780,
-        "quests": 370
+        "killing_blows": 2507,
+        "mana_potions": 22,
+        "mobs": 3811,
+        "quests": 371
       },
-      "xp": 43816
+      "xp": 55164
     },
     "eu:gamweis-samdschie": {
       "achievements": {
@@ -38855,6 +38860,7 @@
         "62012": "Journeyman Alchemist",
         "62013": "Expert Alchemist",
         "62024": "Journeyman Leatherworker",
+        "62031": "Novice Spelunker",
         "728": "Explore Durotar",
         "736": "Explore Mulgore",
         "750": "Explore The Barrens",
@@ -38904,6 +38910,11 @@
           "boss": "Amnennar the Coldbringer",
           "count": 2,
           "instance": "Razorfen Downs"
+        },
+        "63570": {
+          "boss": "Edwin VanCleef",
+          "count": 1,
+          "instance": "Deadmines"
         },
         "63571": {
           "boss": "Rath'mael",
@@ -39037,7 +39048,7 @@
       },
       "ilvl": 14,
       "last_explored": "Arathi Highlands",
-      "last_login": 1798713973000,
+      "last_login": 1798719248000,
       "level": 43,
       "level_at": {
         "23": 1794866470,
@@ -39490,15 +39501,15 @@
         "critters": 164,
         "deaths": 26,
         "drinks": 1,
-        "flights": 175,
-        "food": 27,
-        "health_potions": 41,
-        "hearths": 57,
-        "killing_blows": 4413,
-        "mobs": 7786,
+        "flights": 176,
+        "food": 28,
+        "health_potions": 43,
+        "hearths": 58,
+        "killing_blows": 4561,
+        "mobs": 7967,
         "quests": 356
       },
-      "xp": 40779
+      "xp": 47510
     },
     "eu:kulia-kohmen": {
       "achievements": {
@@ -69537,7 +69548,7 @@
       },
       "ilvl": 27,
       "last_explored": "Thousand Needles",
-      "last_login": 1798717059000,
+      "last_login": 1798718246000,
       "level": 42,
       "level_at": {
         "21": 1794866470,
@@ -69721,12 +69732,12 @@
         "food": 798,
         "health_potions": 23,
         "hearths": 57,
-        "killing_blows": 3383,
+        "killing_blows": 3387,
         "mana_potions": 27,
-        "mobs": 5873,
+        "mobs": 5877,
         "quests": 326
       },
-      "xp": 41717
+      "xp": 43153
     },
     "us:aeri-moonglow": {
       "achievements": {
@@ -74403,6 +74414,21 @@
         "snap": {
           "class": "Warlock",
           "level": 14
+        }
+      },
+      "eu:kreuzaua-scoops": {
+        "c": {
+          "name": "Kreuzaua",
+          "region": "eu",
+          "surname": "Scoops"
+        },
+        "lines": [
+          "🗝️ **[The Deadmines](https://www.wowhead.com/forever/de/search?q=The%20Deadmines)** zum ersten Mal abgeschlossen",
+          "🎖️ [Novice Spelunker](https://www.wowhead.com/forever/de/achievement=62031)"
+        ],
+        "snap": {
+          "class": "Rogue",
+          "level": 43
         }
       },
       "eu:magy-spell": {
@@ -80521,7 +80547,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1798718113,
+  "saved_at": 1798719570,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
