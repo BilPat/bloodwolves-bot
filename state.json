@@ -5,14 +5,17 @@
         "61989": "Novice Hunter",
         "61992": "Experienced Hunter",
         "61993": "Master Hunter",
+        "62006": "Novice Shaman",
         "62024": "Journeyman Leatherworker",
         "62025": "Expert Leatherworker",
         "62026": "Artisan Leatherworker",
+        "62054": "Lord Valthalak Laid to Rest",
         "62356": "Explore Mount Hyjal",
         "684": "Conqueror of the Lair",
         "728": "Explore Durotar",
         "750": "Explore The Barrens",
         "765": "Explore Badlands",
+        "772": "Explore Hillsbrad Foothills",
         "773": "Explore The Hinterlands",
         "774": "Explore Searing Gorge",
         "846": "Explore Thousand Needles",
@@ -22,17 +25,27 @@
       },
       "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6939/231/131184615-avatar.jpg",
       "best_item": {
-        "id": 6461,
+        "id": 273457,
         "ilvl": null,
-        "name": "Slime-encrusted Pads",
+        "name": "Sorcerer Collar",
         "quality": "RARE",
-        "slot": "Shoulders"
+        "slot": "Neck"
       },
       "boss_kills": {
+        "1092": {
+          "boss": "Archmage Arugal",
+          "count": 1,
+          "instance": "Shadowfang Keep"
+        },
         "15028": {
           "boss": "Mutanus the Devourer",
-          "count": 1,
+          "count": 3,
           "instance": "Wailing Caverns"
+        },
+        "63570": {
+          "boss": "Edwin VanCleef",
+          "count": 1,
+          "instance": "Deadmines"
         },
         "63571": {
           "boss": "Rath'mael",
@@ -56,6 +69,14 @@
           "name": "Witherbite Bracers",
           "quality": "RARE"
         },
+        "273289": {
+          "name": "Ogre Loincloth",
+          "quality": "RARE"
+        },
+        "273457": {
+          "name": "Sorcerer Collar",
+          "quality": "RARE"
+        },
         "286978": {
           "name": "Rotmender's Garb",
           "quality": "RARE"
@@ -68,6 +89,10 @@
           "name": "Rotmender's Sash",
           "quality": "RARE"
         },
+        "6414": {
+          "name": "Seal of Sylvanas",
+          "quality": "RARE"
+        },
         "6461": {
           "name": "Slime-encrusted Pads",
           "quality": "RARE"
@@ -78,9 +103,9 @@
         }
       },
       "ilvl": null,
-      "last_explored": "The Hinterlands",
-      "last_login": 1798580708000,
-      "level": 23,
+      "last_explored": "Hillsbrad Foothills",
+      "last_login": 1798756925000,
+      "level": 25,
       "level_at": {
         "17": 1796768074,
         "18": 1796770509,
@@ -88,7 +113,8 @@
         "20": 1798025153,
         "21": 1798465191,
         "22": 1798499702,
-        "23": 1798565285
+        "23": 1798565285,
+        "25": 1798757763
       },
       "professions": {
         "Alchemy": 17,
@@ -199,7 +225,7 @@
         },
         "Darkspear Trolls": {
           "name": "Friendly",
-          "raw": 3842,
+          "raw": 3942,
           "tier": 4
         },
         "Everlook": {
@@ -214,7 +240,7 @@
         },
         "Orgrimmar": {
           "name": "Friendly",
-          "raw": 4142,
+          "raw": 4242,
           "tier": 4
         },
         "Powderfuse": {
@@ -228,30 +254,30 @@
           "tier": 3
         },
         "Thunder Bluff": {
-          "name": "Friendly",
-          "raw": 8945,
-          "tier": 4
+          "name": "Honored",
+          "raw": 9045,
+          "tier": 5
         },
         "Undercity": {
           "name": "Neutral",
-          "raw": 2517,
+          "raw": 2917,
           "tier": 3
         }
       },
       "spec": "Restoration",
       "stats": {
-        "critters": 10,
+        "critters": 38,
         "deaths": 1,
-        "drinks": 23,
-        "flights": 17,
+        "drinks": 29,
+        "flights": 19,
         "food": 3,
         "health_potions": 5,
-        "hearths": 5,
-        "killing_blows": 647,
-        "mobs": 1870,
-        "quests": 116
+        "hearths": 6,
+        "killing_blows": 673,
+        "mobs": 2689,
+        "quests": 120
       },
-      "xp": 10590
+      "xp": 5674
     },
     "eu:aldric-crowood": {
       "achievements": {},
@@ -28052,7 +28078,7 @@
       "gear": {},
       "ilvl": null,
       "last_explored": "Thousand Needles",
-      "last_login": 1798756558000,
+      "last_login": 1798757458000,
       "level": 18,
       "level_at": {
         "12": 1798323933,
@@ -28640,15 +28666,15 @@
       "stats": {
         "deaths": 9,
         "drinks": 13,
-        "flights": 9,
+        "flights": 10,
         "food": 35,
         "health_potions": 4,
-        "hearths": 10,
-        "killing_blows": 781,
-        "mobs": 855,
+        "hearths": 11,
+        "killing_blows": 784,
+        "mobs": 858,
         "quests": 105
       },
-      "xp": 17929
+      "xp": 18337
     },
     "eu:gnom-brecher": {
       "achievements": {
@@ -74583,6 +74609,23 @@
   },
   "daily_digest": {
     "items": {
+      "eu:af-fa": {
+        "c": {
+          "name": "Af",
+          "region": "eu",
+          "surname": "Fa"
+        },
+        "lines": [
+          "🤝 **Wohlwollend** bei Donnerfels",
+          "🎖️ [Erkundet Vorgebirge des Hügellands](https://www.wowhead.com/forever/de/achievement=772)",
+          "🎖️ [Novice Shaman](https://www.wowhead.com/forever/de/achievement=62006)",
+          "🎖️ [Lord Valthalak Laid to Rest](https://www.wowhead.com/forever/de/achievement=62054)"
+        ],
+        "snap": {
+          "class": "Shaman",
+          "level": 25
+        }
+      },
       "eu:gno-rah": {
         "c": {
           "name": "Gno",
@@ -76901,6 +76944,7 @@
     "Officer's Belt": "Gürtel des Offiziers",
     "Ogre Grips": "Ogerhandschutz",
     "Ogre Horn Ring": "Ogerhornring",
+    "Ogre Loincloth": "Ogerlendenschurz",
     "Oilrag Handwraps": "Ölige Handlappen",
     "Oilskin Leggings": "Öltuchgamaschen",
     "Old Guard Retaliator": "Vergelter der alten Wache",
@@ -80606,7 +80650,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1798756807,
+  "saved_at": 1798757764,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
