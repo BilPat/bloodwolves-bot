@@ -50906,6 +50906,7 @@
         "62024": "Journeyman Leatherworker",
         "62025": "Expert Leatherworker",
         "62026": "Artisan Leatherworker",
+        "62054": "Lord Valthalak Laid to Rest",
         "62356": "Explore Mount Hyjal",
         "684": "Conqueror of the Lair",
         "728": "Explore Durotar",
@@ -50921,11 +50922,11 @@
       },
       "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6939/173/2805933-avatar.jpg",
       "best_item": {
-        "id": 226881,
+        "id": 226887,
         "ilvl": null,
-        "name": "Beastmaster's Treads",
+        "name": "Beastmaster's Cap",
         "quality": "EPIC",
-        "slot": "Feet"
+        "slot": "Head"
       },
       "boss_kills": {
         "1092": {
@@ -50950,7 +50951,7 @@
         },
         "1096": {
           "boss": "General Drakkisath",
-          "count": 16,
+          "count": 18,
           "instance": "Upper Blackrock Spire"
         },
         "1098": {
@@ -51120,6 +51121,14 @@
           "name": "Beastmaster's Bindings",
           "quality": "RARE"
         },
+        "226886": {
+          "name": "Beastmaster's Tunic",
+          "quality": "EPIC"
+        },
+        "226887": {
+          "name": "Beastmaster's Cap",
+          "quality": "EPIC"
+        },
         "226888": {
           "name": "Beastmaster's Belt",
           "quality": "RARE"
@@ -51151,7 +51160,7 @@
       },
       "ilvl": null,
       "last_explored": "Hillsbrad Foothills",
-      "last_login": 1798725853000,
+      "last_login": 1798741230000,
       "level": 60,
       "level_at": {
         "60": 1796768074
@@ -51861,12 +51870,12 @@
         },
         "Cenarion Circle": {
           "name": "Neutral",
-          "raw": 575,
+          "raw": 725,
           "tier": 3
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 18117,
+          "raw": 18142,
           "tier": 5
         },
         "Durotar Supply and Logistics": {
@@ -51875,9 +51884,9 @@
           "tier": 4
         },
         "Earthen Ring": {
-          "name": "Friendly",
-          "raw": 7350,
-          "tier": 4
+          "name": "Honored",
+          "raw": 9000,
+          "tier": 5
         },
         "Everlook": {
           "name": "Friendly",
@@ -51896,7 +51905,7 @@
         },
         "Orgrimmar": {
           "name": "Revered",
-          "raw": 22950,
+          "raw": 22975,
           "tier": 6
         },
         "Powderfuse": {
@@ -51921,7 +51930,7 @@
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 14955,
+          "raw": 15055,
           "tier": 5
         },
         "Timbermaw Hold": {
@@ -51931,24 +51940,29 @@
         },
         "Undercity": {
           "name": "Honored",
-          "raw": 13231,
+          "raw": 13256,
           "tier": 5
+        },
+        "Windshapers": {
+          "name": "Neutral",
+          "raw": 0,
+          "tier": 3
         }
       },
       "spec": "Beast Mastery",
       "stats": {
-        "critters": 553,
-        "deaths": 119,
-        "drinks": 1082,
-        "flights": 317,
+        "critters": 575,
+        "deaths": 120,
+        "drinks": 1101,
+        "flights": 322,
         "food": 50,
         "health_potions": 73,
-        "hearths": 78,
+        "hearths": 80,
         "honorable_kills": 3,
-        "killing_blows": 12144,
+        "killing_blows": 12251,
         "mana_potions": 18,
-        "mobs": 28532,
-        "quests": 939
+        "mobs": 29062,
+        "quests": 947
       },
       "xp": 0
     },
@@ -74653,7 +74667,11 @@
           "surname": "Vo"
         },
         "lines": [
-          "🎖️ [Erkundet Vorgebirge des Hügellands](https://www.wowhead.com/forever/de/achievement=772)"
+          "🎖️ [Erkundet Vorgebirge des Hügellands](https://www.wowhead.com/forever/de/achievement=772)",
+          "🤝 **Wohlwollend** bei Der Irdene Ring",
+          "🎖️ [Lord Valthalak Laid to Rest](https://www.wowhead.com/forever/de/achievement=62054)",
+          "🟣 Neu angelegt: **[Kappe der Tierherrschaft](https://www.wowhead.com/forever/de/item=226887)** (Head)",
+          "🟣 Neu angelegt: **[Tunika der Tierherrschaft](https://www.wowhead.com/forever/de/item=226886)** (Chest)"
         ],
         "snap": {
           "class": "Hunter",
@@ -75030,6 +75048,7 @@
     "Beastmaster's Belt": "Gürtel der Tierherrschaft",
     "Beastmaster's Bindings": "Bindungen der Tierherrschaft",
     "Beastmaster's Boots": "Stiefel der Tierherrschaft",
+    "Beastmaster's Cap": "Kappe der Tierherrschaft",
     "Beastmaster's Chest": "Brust der Tierherrschaft",
     "Beastmaster's Gauntlets": "Stulpen der Tierherrschaft",
     "Beastmaster's Girdle": "Bestienmeistergurt",
@@ -75040,6 +75059,7 @@
     "Beastmaster's Pants": "Hose der Tierherrschaft",
     "Beastmaster's Shoulders": "Schultern der Tierherrschaft",
     "Beastmaster's Treads": "Treter der Tierherrschaft",
+    "Beastmaster's Tunic": "Tunika der Tierherrschaft",
     "Beastmaster's Waist": "Hüfte der Tierherrschaft",
     "Beastslayer's Trident": "Dreizack des Bestientöters",
     "Beaststalker Armor": "Rüstung des Bestienjägers",
@@ -76584,8 +76604,10 @@
     "Increased Critical 1 - Melee and Ranged": "Kritisch 1 erhöht - Nahkampf und Distanz",
     "Increased Dodge 1": "Erhöhtes Ausweichen 1",
     "Increased Feral Combat": "Verbesserter 'Wilder Kampf'",
+    "Increased Pet Armor +10%": "Rüstung des Begleiters +10% erhöht",
     "Increased Pet Crit +2%": "Kritische Trefferchance des Begleiters +2% erhöht",
     "Increased Pet Damage +3%": "Schaden des Begleiters +3% erhöht",
+    "Increased Pet Health +3%": "Gesundheit des Begleiters +3% erhöht",
     "Increased Regrowth Healing": "Heilungserhöhung für 'Nachwachsen'",
     "Indoctrinated Choker": "Halsreif des Indoktrinierten",
     "Infantry Bracers": "Infanteriearmschienen",
@@ -80750,7 +80772,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1798741013,
+  "saved_at": 1798741721,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
