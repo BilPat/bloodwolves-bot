@@ -7250,11 +7250,11 @@
       },
       "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6947/165/133032357-avatar.jpg",
       "best_item": {
-        "id": 16677,
+        "id": 226883,
         "ilvl": null,
-        "name": "Beaststalker's Cap",
-        "quality": "RARE",
-        "slot": "Head"
+        "name": "Beastmaster's Gauntlets",
+        "quality": "EPIC",
+        "slot": "Hands"
       },
       "boss_kills": {
         "1092": {
@@ -7469,8 +7469,16 @@
           "name": "Devilsaur Tooth",
           "quality": "RARE"
         },
+        "226883": {
+          "name": "Beastmaster's Gauntlets",
+          "quality": "EPIC"
+        },
         "226885": {
           "name": "Beastmaster's Bindings",
+          "quality": "RARE"
+        },
+        "226888": {
+          "name": "Beastmaster's Belt",
           "quality": "RARE"
         },
         "270032": {
@@ -7580,7 +7588,7 @@
       },
       "ilvl": null,
       "last_explored": "Mount Hyjal",
-      "last_login": 1798665542000,
+      "last_login": 1798712668000,
       "level": 60,
       "level_at": {
         "21": 1795806742,
@@ -8200,16 +8208,16 @@
       "stats": {
         "critters": 288,
         "deaths": 144,
-        "drinks": 1363,
-        "flights": 182,
+        "drinks": 1366,
+        "flights": 187,
         "food": 655,
         "health_potions": 52,
-        "hearths": 74,
+        "hearths": 76,
         "honorable_kills": 1438,
-        "killing_blows": 8757,
-        "mana_potions": 51,
-        "mobs": 18343,
-        "quests": 738
+        "killing_blows": 8767,
+        "mana_potions": 52,
+        "mobs": 18372,
+        "quests": 745
       },
       "xp": 0
     },
@@ -69527,7 +69535,7 @@
       },
       "ilvl": 27,
       "last_explored": "Thousand Needles",
-      "last_login": 1798636843000,
+      "last_login": 1798712132000,
       "level": 42,
       "level_at": {
         "21": 1794866470,
@@ -69704,19 +69712,19 @@
       },
       "spec": "Frost",
       "stats": {
-        "critters": 105,
+        "critters": 106,
         "deaths": 27,
-        "drinks": 2268,
+        "drinks": 2275,
         "flights": 43,
-        "food": 795,
+        "food": 797,
         "health_potions": 23,
         "hearths": 57,
-        "killing_blows": 3351,
+        "killing_blows": 3375,
         "mana_potions": 27,
-        "mobs": 5842,
+        "mobs": 5865,
         "quests": 326
       },
-      "xp": 31025
+      "xp": 38753
     },
     "us:aeri-moonglow": {
       "achievements": {
@@ -74323,6 +74331,20 @@
           "level": 60
         }
       },
+      "eu:beast-eye": {
+        "c": {
+          "name": "Beast",
+          "region": "eu",
+          "surname": "Eye"
+        },
+        "lines": [
+          "🟣 Neu angelegt: **[Stulpen der Tierherrschaft](https://www.wowhead.com/forever/de/item=226883)** (Hands)"
+        ],
+        "snap": {
+          "class": "Hunter",
+          "level": 60
+        }
+      },
       "eu:efrye-frostheal": {
         "c": {
           "name": "Efrye",
@@ -74365,6 +74387,20 @@
         "snap": {
           "class": "Warrior",
           "level": 40
+        }
+      },
+      "eu:gno-rah": {
+        "c": {
+          "name": "Gno",
+          "region": "eu",
+          "surname": "Rah"
+        },
+        "lines": [
+          "Neues Reittier: **[Schwarzes Skelettpferd](https://www.wowhead.com/forever/de/search?q=Schwarzes%20Skelettpferd)**"
+        ],
+        "snap": {
+          "class": "Warlock",
+          "level": 14
         }
       },
       "eu:magy-spell": {
@@ -78688,6 +78724,7 @@
       "mounts": {
         "2952": "Swift Empyrean Galestrider",
         "2955": "Empyrean Galestrider",
+        "3038": "Black Skeletal Horse",
         "3111": "Cerulean Prideclaw",
         "3130": "Veteran Adventurer's Loyal Companion"
       }
@@ -80468,7 +80505,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1798712076,
+  "saved_at": 1798712823,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
