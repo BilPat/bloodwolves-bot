@@ -4064,7 +4064,7 @@
       },
       "ilvl": null,
       "last_explored": "The Barrens",
-      "last_login": 1798715223000,
+      "last_login": 1798808986000,
       "level": 40,
       "level_at": {
         "10": 1796318366,
@@ -4491,7 +4491,7 @@
         "critters": 43,
         "deaths": 130,
         "drinks": 53,
-        "flights": 137,
+        "flights": 138,
         "food": 78,
         "health_potions": 36,
         "hearths": 70,
@@ -53406,6 +53406,11 @@
           "count": 1,
           "instance": "Shadowfang Keep"
         },
+        "1093": {
+          "boss": "Scarlet Commander Mograine",
+          "count": 1,
+          "instance": "Scarlet Monastery"
+        },
         "15028": {
           "boss": "Mutanus the Devourer",
           "count": 2,
@@ -53425,6 +53430,11 @@
           "boss": "Lyn the Ignored",
           "count": 1,
           "instance": "City of Dalaran"
+        },
+        "6786": {
+          "boss": "High Inquisitor Whitemane",
+          "count": 1,
+          "instance": "Scarlet Monastery"
         }
       },
       "class": "Hunter",
@@ -53482,8 +53492,8 @@
       },
       "ilvl": null,
       "last_explored": "Stonetalon Mountains",
-      "last_login": 1798722267000,
-      "level": 36,
+      "last_login": 1798808515000,
+      "level": 37,
       "level_at": {
         "11": 1795721971,
         "15": 1795802109,
@@ -53500,13 +53510,14 @@
         "32": 1798462538,
         "34": 1798552515,
         "35": 1798642549,
-        "36": 1798722863
+        "36": 1798722863,
+        "37": 1798809303
       },
       "professions": {
         "Cooking": 3,
         "First Aid": 150,
-        "Leatherworking": 170,
-        "Skinning": 256
+        "Leatherworking": 185,
+        "Skinning": 262
       },
       "race": "Troll",
       "raids": {},
@@ -53773,6 +53784,10 @@
             "name": "Heavy Leather"
           },
           {
+            "id": 11758,
+            "name": "Thick Leather"
+          },
+          {
             "id": 4010,
             "name": "Barbaric Harness"
           },
@@ -53783,6 +53798,22 @@
           {
             "id": 4029,
             "name": "Thick Murloc Armor"
+          },
+          {
+            "id": 5666,
+            "name": "Cured Thick Hide"
+          },
+          {
+            "id": 5667,
+            "name": "Thick Armor Kit"
+          },
+          {
+            "id": 5669,
+            "name": "Nightscape Tunic"
+          },
+          {
+            "id": 5670,
+            "name": "Nightscape Headband"
           },
           {
             "id": 5050,
@@ -53915,17 +53946,17 @@
       "reputations": {
         "Bloodsail Buccaneers": {
           "name": "Hated",
-          "raw": -7875,
+          "raw": -10750,
           "tier": 0
         },
         "Booty Bay": {
-          "name": "Neutral",
-          "raw": 2751,
-          "tier": 3
+          "name": "Friendly",
+          "raw": 3411,
+          "tier": 4
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 12700,
+          "raw": 12975,
           "tier": 5
         },
         "Durotar Supply and Logistics": {
@@ -53940,37 +53971,37 @@
         },
         "Everlook": {
           "name": "Neutral",
-          "raw": 2613,
+          "raw": 2943,
           "tier": 3
         },
         "Gadgetzan": {
           "name": "Neutral",
-          "raw": 2613,
+          "raw": 2943,
           "tier": 3
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 14431,
+          "raw": 14631,
           "tier": 5
         },
         "Powderfuse": {
           "name": "Neutral",
-          "raw": 2613,
+          "raw": 2943,
           "tier": 3
         },
         "Ratchet": {
           "name": "Friendly",
-          "raw": 4989,
+          "raw": 5319,
           "tier": 4
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 11258,
+          "raw": 11383,
           "tier": 5
         },
         "Undercity": {
           "name": "Friendly",
-          "raw": 7723,
+          "raw": 8148,
           "tier": 4
         }
       },
@@ -53978,17 +54009,17 @@
       "stats": {
         "critters": 37,
         "deaths": 8,
-        "drinks": 16,
-        "flights": 75,
-        "food": 43,
+        "drinks": 18,
+        "flights": 78,
+        "food": 44,
         "health_potions": 12,
-        "hearths": 43,
-        "killing_blows": 2411,
+        "hearths": 44,
+        "killing_blows": 2576,
         "mana_potions": 3,
-        "mobs": 3683,
-        "quests": 302
+        "mobs": 3903,
+        "quests": 321
       },
-      "xp": 35207
+      "xp": 59365
     },
     "eu:pippilotta-viktualiah": {
       "achievements": {
@@ -74774,6 +74805,21 @@
           "level": 40
         }
       },
+      "eu:pfeil-gail": {
+        "c": {
+          "name": "Pfeil",
+          "rank_name": "Gildenmitglied",
+          "region": "eu",
+          "surname": "Gail"
+        },
+        "lines": [
+          "🗝️ **[Scarlet Monastery: Cathedral](https://www.wowhead.com/forever/de/search?q=Scarlet%20Monastery%3A%20Cathedral)** zum ersten Mal abgeschlossen"
+        ],
+        "snap": {
+          "class": "Hunter",
+          "level": 37
+        }
+      },
       "eu:sainex-stampfhuf": {
         "c": {
           "name": "Sainex",
@@ -80804,7 +80850,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1798808107,
+  "saved_at": 1798809304,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
