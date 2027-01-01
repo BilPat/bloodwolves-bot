@@ -57782,6 +57782,11 @@
           "count": 2,
           "instance": "Uldaman"
         },
+        "6143": {
+          "boss": "Princess Theradras",
+          "count": 1,
+          "instance": "Maraudon"
+        },
         "63571": {
           "boss": "Rath'mael",
           "count": 1,
@@ -57849,6 +57854,10 @@
         },
         "271766": {
           "name": "Heavehammer",
+          "quality": "RARE"
+        },
+        "272186": {
+          "name": "Overgrown Cuffs",
           "quality": "RARE"
         },
         "273032": {
@@ -57930,8 +57939,8 @@
       },
       "ilvl": null,
       "last_explored": "Arathi Highlands",
-      "last_login": 1798727835000,
-      "level": 50,
+      "last_login": 1798804959000,
+      "level": 51,
       "level_at": {
         "28": 1797442789,
         "31": 1797469082,
@@ -57952,14 +57961,15 @@
         "47": 1798565285,
         "48": 1798583214,
         "49": 1798635345,
-        "50": 1798675016
+        "50": 1798675016,
+        "51": 1798806046
       },
       "professions": {
         "Cooking": 225,
         "First Aid": 260,
         "Fishing": 225,
         "Leatherworking": 212,
-        "Skinning": 290
+        "Skinning": 291
       },
       "race": "Tauren",
       "raids": {},
@@ -58317,13 +58327,13 @@
           "tier": 4
         },
         "Cenarion Circle": {
-          "name": "Neutral",
-          "raw": 2960,
-          "tier": 3
+          "name": "Friendly",
+          "raw": 3110,
+          "tier": 4
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 18460,
+          "raw": 18660,
           "tier": 5
         },
         "Durotar Supply and Logistics": {
@@ -58333,7 +58343,7 @@
         },
         "Earthen Ring": {
           "name": "Neutral",
-          "raw": 1900,
+          "raw": 2200,
           "tier": 3
         },
         "Everlook": {
@@ -58348,7 +58358,7 @@
         },
         "Orgrimmar": {
           "name": "Revered",
-          "raw": 22362,
+          "raw": 22450,
           "tier": 6
         },
         "Powderfuse": {
@@ -58368,30 +58378,35 @@
         },
         "Thunder Bluff": {
           "name": "Revered",
-          "raw": 22436,
+          "raw": 22673,
           "tier": 6
         },
         "Undercity": {
           "name": "Honored",
-          "raw": 11922,
+          "raw": 12010,
           "tier": 5
+        },
+        "Windshapers": {
+          "name": "Neutral",
+          "raw": 0,
+          "tier": 3
         }
       },
       "spec": "Feral Combat",
       "stats": {
-        "critters": 105,
+        "critters": 108,
         "deaths": 16,
         "drinks": 39,
-        "flights": 148,
-        "food": 61,
+        "flights": 152,
+        "food": 63,
         "health_potions": 24,
-        "hearths": 66,
-        "killing_blows": 5281,
+        "hearths": 67,
+        "killing_blows": 5357,
         "mana_potions": 5,
-        "mobs": 9048,
-        "quests": 696
+        "mobs": 9463,
+        "quests": 706
       },
-      "xp": 77635
+      "xp": 69449
     },
     "eu:salas-lusati": {
       "achievements": {
@@ -74719,6 +74734,20 @@
           "class": "Mage",
           "level": 40
         }
+      },
+      "eu:sainex-stampfhuf": {
+        "c": {
+          "name": "Sainex",
+          "region": "eu",
+          "surname": "Stampfhuf"
+        },
+        "lines": [
+          "🗝️ **[Maraudon](https://www.wowhead.com/forever/de/search?q=Maraudon)** zum ersten Mal abgeschlossen"
+        ],
+        "snap": {
+          "class": "Druid",
+          "level": 51
+        }
       }
     },
     "last": "2026-12-31"
@@ -78448,6 +78477,7 @@
     "Zarmok's Plated Signet": "Zarmoks Plattensignet",
     "Zealot Blade": "Zelotenklinge",
     "Zealot's Robe": "Zelotenrobe",
+    "Zealous Shadowshard Pendant": "Schattensplitteranhänger des Eifers",
     "Zephrali Blade": "Klinge der Zephrali",
     "Zhovur Axe": "Zhovur-Axt",
     "Zircon Band of Spirit": "Zirkonband der Willenskraft",
@@ -80721,7 +80751,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1798804490,
+  "saved_at": 1798806048,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
