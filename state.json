@@ -62758,8 +62758,8 @@
       },
       "ilvl": 24,
       "last_explored": "Thousand Needles",
-      "last_login": 1798807535000,
-      "level": 39,
+      "last_login": 1798817820000,
+      "level": 40,
       "level_at": {
         "23": 1794866470,
         "24": 1794928566,
@@ -62775,7 +62775,8 @@
         "36": 1798462538,
         "37": 1798489711,
         "38": 1798710984,
-        "39": 1798732506
+        "39": 1798732506,
+        "40": 1798818932
       },
       "professions": {
         "Blacksmithing": 151,
@@ -63032,14 +63033,19 @@
           "raw": 550,
           "tier": 3
         },
+        "Bloodsail Buccaneers": {
+          "name": "Hated",
+          "raw": -7000,
+          "tier": 0
+        },
         "Booty Bay": {
           "name": "Neutral",
-          "raw": 1540,
+          "raw": 1960,
           "tier": 3
         },
         "Darkspear Trolls": {
           "name": "Friendly",
-          "raw": 8328,
+          "raw": 8378,
           "tier": 4
         },
         "Durotar Supply and Logistics": {
@@ -63054,12 +63060,12 @@
         },
         "Everlook": {
           "name": "Neutral",
-          "raw": 1513,
+          "raw": 1785,
           "tier": 3
         },
         "Gadgetzan": {
           "name": "Neutral",
-          "raw": 1513,
+          "raw": 1785,
           "tier": 3
         },
         "Gelkis Clan Centaur": {
@@ -63074,45 +63080,45 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 10128,
+          "raw": 10178,
           "tier": 5
         },
         "Powderfuse": {
           "name": "Neutral",
-          "raw": 1488,
+          "raw": 1735,
           "tier": 3
         },
         "Ratchet": {
           "name": "Neutral",
-          "raw": 2373,
+          "raw": 2646,
           "tier": 3
         },
         "Thunder Bluff": {
           "name": "Friendly",
-          "raw": 7525,
+          "raw": 7575,
           "tier": 4
         },
         "Undercity": {
           "name": "Honored",
-          "raw": 14897,
+          "raw": 15097,
           "tier": 5
         }
       },
       "spec": "Retribution",
       "stats": {
-        "critters": 64,
+        "critters": 85,
         "deaths": 13,
         "drinks": 21,
-        "flights": 71,
+        "flights": 73,
         "food": 12,
-        "health_potions": 14,
+        "health_potions": 16,
         "hearths": 36,
-        "killing_blows": 2337,
+        "killing_blows": 2418,
         "mana_potions": 9,
-        "mobs": 5106,
-        "quests": 292
+        "mobs": 5342,
+        "quests": 301
       },
-      "xp": 51258
+      "xp": 13129
     },
     "eu:thalia-mondrabe": {
       "achievements": {
@@ -74866,11 +74872,12 @@
           "surname": "Tirisfal"
         },
         "lines": [
-          "🗝️ **[Scarlet Monastery: Cathedral](https://www.wowhead.com/forever/de/search?q=Scarlet%20Monastery%3A%20Cathedral)** zum ersten Mal abgeschlossen"
+          "🗝️ **[Scarlet Monastery: Cathedral](https://www.wowhead.com/forever/de/search?q=Scarlet%20Monastery%3A%20Cathedral)** zum ersten Mal abgeschlossen",
+          "Neues Reittier: **[Schlachtross beschwören](https://www.wowhead.com/forever/de/search?q=Schlachtross%20beschw%C3%B6ren)**"
         ],
         "snap": {
           "class": "Paladin",
-          "level": 39
+          "level": 40
         }
       }
     },
@@ -78785,7 +78792,8 @@
         "eu:f%C3%A9aral-seelentod",
         "eu:nero-dirt",
         "eu:aya-nazume",
-        "eu:magy-spell"
+        "eu:magy-spell",
+        "eu:thalgrim-tirisfal"
       ],
       "50": [
         "eu:krakmor-ci%C3%B3rdan",
@@ -79482,7 +79490,9 @@
       }
     },
     "eu:thalgrim-tirisfal": {
-      "mounts": {}
+      "mounts": {
+        "2923": "Summon Warhorse"
+      }
     },
     "eu:thalia-mondrabe": {
       "mounts": {
@@ -80876,7 +80886,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1798817161,
+  "saved_at": 1798818933,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
