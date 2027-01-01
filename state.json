@@ -62590,6 +62590,11 @@
           "count": 1,
           "instance": "Shadowfang Keep"
         },
+        "1093": {
+          "boss": "Scarlet Commander Mograine",
+          "count": 1,
+          "instance": "Scarlet Monastery"
+        },
         "15028": {
           "boss": "Mutanus the Devourer",
           "count": 1,
@@ -62624,6 +62629,11 @@
           "boss": "Shade of the Archmage",
           "count": 1,
           "instance": "City of Dalaran"
+        },
+        "6786": {
+          "boss": "High Inquisitor Whitemane",
+          "count": 1,
+          "instance": "Scarlet Monastery"
         }
       },
       "class": "Paladin",
@@ -62713,11 +62723,15 @@
         "6725": {
           "name": "Marbled Buckler",
           "quality": "RARE"
+        },
+        "7723": {
+          "name": "Mograine's Might",
+          "quality": "RARE"
         }
       },
       "ilvl": 24,
       "last_explored": "Thousand Needles",
-      "last_login": 1798731985000,
+      "last_login": 1798807535000,
       "level": 39,
       "level_at": {
         "23": 1794866470,
@@ -62998,7 +63012,7 @@
         },
         "Darkspear Trolls": {
           "name": "Friendly",
-          "raw": 8260,
+          "raw": 8328,
           "tier": 4
         },
         "Durotar Supply and Logistics": {
@@ -63033,7 +63047,7 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 10060,
+          "raw": 10128,
           "tier": 5
         },
         "Powderfuse": {
@@ -63048,30 +63062,30 @@
         },
         "Thunder Bluff": {
           "name": "Friendly",
-          "raw": 7456,
+          "raw": 7525,
           "tier": 4
         },
         "Undercity": {
           "name": "Honored",
-          "raw": 14622,
+          "raw": 14897,
           "tier": 5
         }
       },
       "spec": "Retribution",
       "stats": {
-        "critters": 63,
+        "critters": 64,
         "deaths": 13,
         "drinks": 21,
         "flights": 71,
         "food": 12,
         "health_potions": 14,
         "hearths": 36,
-        "killing_blows": 2285,
+        "killing_blows": 2337,
         "mana_potions": 9,
-        "mobs": 4951,
-        "quests": 289
+        "mobs": 5106,
+        "quests": 292
       },
-      "xp": 15240
+      "xp": 51258
     },
     "eu:thalia-mondrabe": {
       "achievements": {
@@ -74773,6 +74787,20 @@
           "class": "Druid",
           "level": 51
         }
+      },
+      "eu:thalgrim-tirisfal": {
+        "c": {
+          "name": "Thalgrim",
+          "region": "eu",
+          "surname": "Tirisfal"
+        },
+        "lines": [
+          "🗝️ **[Scarlet Monastery: Cathedral](https://www.wowhead.com/forever/de/search?q=Scarlet%20Monastery%3A%20Cathedral)** zum ersten Mal abgeschlossen"
+        ],
+        "snap": {
+          "class": "Paladin",
+          "level": 39
+        }
       }
     },
     "last": "2026-12-31"
@@ -80776,7 +80804,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1798807388,
+  "saved_at": 1798808107,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
