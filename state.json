@@ -65830,6 +65830,7 @@
         "62016": "Expert Blacksmith",
         "62031": "Novice Spelunker",
         "62032": "Experienced Spelunker",
+        "62033": "Master Spelunker",
         "62356": "Explore Mount Hyjal",
         "63684": "Explore Shen'dralas",
         "768": "Explore Tirisfal Glades",
@@ -65866,12 +65867,12 @@
         },
         "1095": {
           "boss": "Emperor Dagran Thaurissan",
-          "count": 1,
+          "count": 2,
           "instance": "Blackrock Depths"
         },
         "1096": {
           "boss": "General Drakkisath",
-          "count": 1,
+          "count": 4,
           "instance": "Upper Blackrock Spire"
         },
         "15028": {
@@ -65923,6 +65924,16 @@
           "boss": "Shade of Eranikus",
           "count": 2,
           "instance": "Sunken Temple"
+        },
+        "6145": {
+          "boss": "Overlord Wyrmthalak",
+          "count": 1,
+          "instance": "Lower Blackrock Spire"
+        },
+        "6146": {
+          "boss": "King Gordok",
+          "count": 1,
+          "instance": "Dire Maul"
         },
         "63570": {
           "boss": "Edwin VanCleef",
@@ -65980,6 +65991,10 @@
           "name": "Earthslag Shoulders",
           "quality": "RARE"
         },
+        "11669": {
+          "name": "Naglering",
+          "quality": "RARE"
+        },
         "11920": {
           "name": "Wraith Scythe",
           "quality": "RARE"
@@ -66002,6 +66017,10 @@
         },
         "13955": {
           "name": "Stoneform Shoulders",
+          "quality": "RARE"
+        },
+        "13966": {
+          "name": "Mark of Tyranny",
           "quality": "RARE"
         },
         "14525": {
@@ -66106,6 +66125,10 @@
         },
         "272409": {
           "name": "Ring of Awareness",
+          "quality": "RARE"
+        },
+        "272437": {
+          "name": "Adaptive Combat Assistant",
           "quality": "RARE"
         },
         "273035": {
@@ -66227,7 +66250,7 @@
       },
       "ilvl": 37,
       "last_explored": "Western Plaguelands",
-      "last_login": 1798735032000,
+      "last_login": 1798846793000,
       "level": 60,
       "level_at": {
         "35": 1794866470,
@@ -66774,6 +66797,10 @@
             "name": "Smelt Bronze"
           },
           {
+            "id": 8016,
+            "name": "Smelt Dark Iron"
+          },
+          {
             "id": 2037,
             "name": "Smelt Steel"
           },
@@ -66816,7 +66843,7 @@
         },
         "Bloodsail Buccaneers": {
           "name": "Hated",
-          "raw": -13000,
+          "raw": -13500,
           "tier": 0
         },
         "Bolder'ok Clan": {
@@ -66826,7 +66853,7 @@
         },
         "Booty Bay": {
           "name": "Friendly",
-          "raw": 4642,
+          "raw": 4742,
           "tier": 4
         },
         "Cenarion Circle": {
@@ -66841,7 +66868,7 @@
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 11933,
+          "raw": 12446,
           "tier": 5
         },
         "Durotar Supply and Logistics": {
@@ -66856,7 +66883,7 @@
         },
         "Everlook": {
           "name": "Friendly",
-          "raw": 3987,
+          "raw": 4037,
           "tier": 4
         },
         "Frostwolf Clan": {
@@ -66866,7 +66893,7 @@
         },
         "Gadgetzan": {
           "name": "Friendly",
-          "raw": 4207,
+          "raw": 4257,
           "tier": 4
         },
         "Gelkis Clan Centaur": {
@@ -66886,17 +66913,17 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 13598,
+          "raw": 14373,
           "tier": 5
         },
         "Powderfuse": {
           "name": "Friendly",
-          "raw": 4975,
+          "raw": 5025,
           "tier": 4
         },
         "Ratchet": {
           "name": "Friendly",
-          "raw": 4387,
+          "raw": 4437,
           "tier": 4
         },
         "Shen'dralar": {
@@ -66911,7 +66938,7 @@
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 11286,
+          "raw": 11798,
           "tier": 5
         },
         "Timbermaw Hold": {
@@ -66921,23 +66948,23 @@
         },
         "Undercity": {
           "name": "Revered",
-          "raw": 27000,
+          "raw": 27587,
           "tier": 6
         }
       },
       "spec": "Protection",
       "stats": {
-        "critters": 316,
-        "deaths": 127,
-        "drinks": 113,
-        "flights": 261,
-        "food": 149,
-        "health_potions": 93,
-        "hearths": 83,
-        "killing_blows": 7805,
-        "mana_potions": 15,
-        "mobs": 19507,
-        "quests": 969
+        "critters": 337,
+        "deaths": 134,
+        "drinks": 117,
+        "flights": 269,
+        "food": 153,
+        "health_potions": 94,
+        "hearths": 84,
+        "killing_blows": 8077,
+        "mana_potions": 19,
+        "mobs": 20949,
+        "quests": 981
       },
       "xp": 0
     },
@@ -74897,6 +74924,22 @@
           "class": "Rogue",
           "level": 45
         }
+      },
+      "eu:vlad-impalar": {
+        "c": {
+          "name": "Vlad",
+          "region": "eu",
+          "surname": "Impalar"
+        },
+        "lines": [
+          "🗝️ **[Dire Maul: North](https://www.wowhead.com/forever/de/search?q=Dire%20Maul%3A%20North)** zum ersten Mal abgeschlossen",
+          "🗝️ **[Untere Schwarzfelsspitze](https://www.wowhead.com/forever/de/search?q=Untere%20Schwarzfelsspitze)** zum ersten Mal abgeschlossen",
+          "🎖️ [Master Spelunker](https://www.wowhead.com/forever/de/achievement=62033)"
+        ],
+        "snap": {
+          "class": "Paladin",
+          "level": 60
+        }
       }
     },
     "last": "2027-01-01"
@@ -74919,6 +74962,7 @@
     "Acolyte's Robe": "Akolythenrobe",
     "Acolyte's Shoes": "Akolythenschuhe",
     "Acumen Robes": "Scharfsinn-Roben",
+    "Adaptive Combat Assistant": "Adaptiver Kampfassistent",
     "Add Lightning Dam - Weap 03": "Blitzschlagschaden hinzufügen - Waffe 03",
     "Adept's Cloak": "Adepten-Umhang",
     "Adept's Gloves": "Adepten-Handschuhe",
@@ -75671,6 +75715,7 @@
     "Dal'Rend's Arms": "Dal'Rends Waffen",
     "Dal'Rend's Sacred Charge": "Dal'Rends hochheilige Attacke",
     "Dal'Rend's Tribal Guardian": "Dal'Rends Stammeswächter",
+    "Damage Sigmoid": "Sigmoidschaden",
     "Dank Shoulderpads": "Feuchte Schulterpolster",
     "Dark Golem Breastplate": "Dunkelgolembrustplatte",
     "Dark Hearted Hammer": "Boshafter Hammer",
@@ -80911,7 +80956,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1798846808,
+  "saved_at": 1798847711,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
