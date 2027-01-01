@@ -57057,6 +57057,7 @@
         "728": "Explore Durotar",
         "750": "Explore The Barrens",
         "765": "Explore Badlands",
+        "846": "Explore Thousand Needles",
         "847": "Explore Stonetalon Mountains",
         "855": "Explore Moonglade"
       },
@@ -57194,8 +57195,8 @@
         }
       },
       "ilvl": 23,
-      "last_explored": "Badlands",
-      "last_login": 1798295657000,
+      "last_explored": "Thousand Needles",
+      "last_login": 1798810328000,
       "level": 48,
       "level_at": {
         "25": 1794866470,
@@ -57225,7 +57226,7 @@
       },
       "professions": {
         "Alchemy": 249,
-        "Cooking": 248,
+        "Cooking": 255,
         "Fishing": 75,
         "Herbalism": 271
       },
@@ -57328,6 +57329,10 @@
           {
             "id": 6009,
             "name": "Arcane Elixir"
+          },
+          {
+            "id": 6010,
+            "name": "Invisibility Potion"
           },
           {
             "id": 6011,
@@ -57733,7 +57738,7 @@
         "critters": 66,
         "deaths": 37,
         "drinks": 20,
-        "flights": 128,
+        "flights": 129,
         "food": 87,
         "health_potions": 27,
         "hearths": 66,
@@ -74820,6 +74825,21 @@
           "level": 37
         }
       },
+      "eu:redbully-badbully": {
+        "c": {
+          "name": "Redbully",
+          "rank_name": "Gildenmitglied",
+          "region": "eu",
+          "surname": "Badbully"
+        },
+        "lines": [
+          "🎖️ [Erkundet Tausend Nadeln](https://www.wowhead.com/forever/de/achievement=846)"
+        ],
+        "snap": {
+          "class": "Druid",
+          "level": 48
+        }
+      },
       "eu:sainex-stampfhuf": {
         "c": {
           "name": "Sainex",
@@ -80850,7 +80870,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1798810039,
+  "saved_at": 1798810904,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
