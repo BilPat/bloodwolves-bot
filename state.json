@@ -27321,6 +27321,11 @@
           "count": 1,
           "instance": "Zul'Farrak"
         },
+        "1096": {
+          "boss": "General Drakkisath",
+          "count": 1,
+          "instance": "Upper Blackrock Spire"
+        },
         "15028": {
           "boss": "Mutanus the Devourer",
           "count": 1,
@@ -27447,7 +27452,7 @@
       },
       "ilvl": null,
       "last_explored": "The Hinterlands",
-      "last_login": 1798389635000,
+      "last_login": 1798830809000,
       "level": 60,
       "level_at": {
         "50": 1797190045,
@@ -27974,7 +27979,7 @@
       "reputations": {
         "Argent Dawn": {
           "name": "Friendly",
-          "raw": 6438,
+          "raw": 6563,
           "tier": 4
         },
         "Barkskin Burrow": {
@@ -27994,7 +27999,7 @@
         },
         "Cenarion Circle": {
           "name": "Neutral",
-          "raw": 535,
+          "raw": 610,
           "tier": 3
         },
         "Darkmoon Faire": {
@@ -28029,7 +28034,7 @@
         },
         "Frostwolf Clan": {
           "name": "Revered",
-          "raw": 39457,
+          "raw": 40404,
           "tier": 6
         },
         "Gadgetzan": {
@@ -28090,18 +28095,18 @@
       },
       "spec": "Fire",
       "stats": {
-        "critters": 157,
+        "critters": 159,
         "deaths": 214,
-        "drinks": 2411,
-        "flights": 254,
+        "drinks": 2437,
+        "flights": 255,
         "food": 316,
         "health_potions": 98,
-        "hearths": 94,
-        "honorable_kills": 2713,
-        "killing_blows": 7194,
-        "mana_potions": 101,
-        "mobs": 17867,
-        "quests": 902
+        "hearths": 95,
+        "honorable_kills": 2731,
+        "killing_blows": 7262,
+        "mana_potions": 102,
+        "mobs": 18198,
+        "quests": 905
       },
       "xp": 0
     },
@@ -47868,7 +47873,7 @@
         },
         "1096": {
           "boss": "General Drakkisath",
-          "count": 8,
+          "count": 9,
           "instance": "Upper Blackrock Spire"
         },
         "15028": {
@@ -47878,7 +47883,7 @@
         },
         "15030": {
           "boss": "Darkmaster Gandling",
-          "count": 9,
+          "count": 10,
           "instance": "Scholomance"
         },
         "15031": {
@@ -48099,7 +48104,7 @@
       },
       "ilvl": null,
       "last_explored": "Mount Hyjal",
-      "last_login": 1798813792000,
+      "last_login": 1798831285000,
       "level": 60,
       "level_at": {
         "50": 1796768074,
@@ -48606,7 +48611,7 @@
       "reputations": {
         "Argent Dawn": {
           "name": "Revered",
-          "raw": 22374,
+          "raw": 22624,
           "tier": 6
         },
         "Barkskin Burrow": {
@@ -48702,17 +48707,17 @@
       },
       "spec": "Arms",
       "stats": {
-        "critters": 335,
-        "deaths": 114,
+        "critters": 365,
+        "deaths": 120,
         "drinks": 2,
-        "flights": 364,
-        "food": 707,
+        "flights": 366,
+        "food": 716,
         "health_potions": 56,
-        "hearths": 83,
+        "hearths": 84,
         "honorable_kills": 4,
-        "killing_blows": 9655,
-        "mobs": 20002,
-        "quests": 846
+        "killing_blows": 9764,
+        "mobs": 20507,
+        "quests": 850
       },
       "xp": 0
     },
@@ -51161,6 +51166,7 @@
         "61989": "Novice Hunter",
         "61992": "Experienced Hunter",
         "61993": "Master Hunter",
+        "62006": "Novice Shaman",
         "62024": "Journeyman Leatherworker",
         "62025": "Expert Leatherworker",
         "62026": "Artisan Leatherworker",
@@ -51224,7 +51230,7 @@
         },
         "15030": {
           "boss": "Darkmaster Gandling",
-          "count": 14,
+          "count": 15,
           "instance": "Scholomance"
         },
         "15031": {
@@ -51418,7 +51424,7 @@
       },
       "ilvl": null,
       "last_explored": "Hillsbrad Foothills",
-      "last_login": 1798741230000,
+      "last_login": 1798831191000,
       "level": 60,
       "level_at": {
         "60": 1796768074
@@ -52037,6 +52043,14 @@
             "name": "Mystic Heavy Armor Kit"
           },
           {
+            "id": 55172,
+            "name": "Stormrider's Leather Pants"
+          },
+          {
+            "id": 55175,
+            "name": "Trapper's Leather Pants"
+          },
+          {
             "id": 55184,
             "name": "Forceful Medium Armor Kit"
           },
@@ -52103,7 +52117,7 @@
       "reputations": {
         "Argent Dawn": {
           "name": "Revered",
-          "raw": 24799,
+          "raw": 25049,
           "tier": 6
         },
         "Barkskin Burrow": {
@@ -52200,27 +52214,22 @@
           "name": "Honored",
           "raw": 13256,
           "tier": 5
-        },
-        "Windshapers": {
-          "name": "Neutral",
-          "raw": 0,
-          "tier": 3
         }
       },
       "spec": "Beast Mastery",
       "stats": {
-        "critters": 575,
+        "critters": 588,
         "deaths": 120,
-        "drinks": 1101,
-        "flights": 322,
+        "drinks": 1112,
+        "flights": 323,
         "food": 50,
         "health_potions": 73,
-        "hearths": 80,
+        "hearths": 81,
         "honorable_kills": 3,
-        "killing_blows": 12251,
+        "killing_blows": 12277,
         "mana_potions": 18,
-        "mobs": 29062,
-        "quests": 947
+        "mobs": 29215,
+        "quests": 945
       },
       "xp": 0
     },
@@ -74841,6 +74850,20 @@
           "level": 39
         }
       },
+      "eu:gertruda-heckmeck": {
+        "c": {
+          "name": "Gertruda",
+          "region": "eu",
+          "surname": "Heckmeck"
+        },
+        "lines": [
+          "🗝️ **[Obere Schwarzfelsspitze](https://www.wowhead.com/forever/de/search?q=Obere%20Schwarzfelsspitze)** zum ersten Mal abgeschlossen"
+        ],
+        "snap": {
+          "class": "Mage",
+          "level": 60
+        }
+      },
       "eu:gno-rah": {
         "c": {
           "name": "Gno",
@@ -74897,6 +74920,20 @@
         "snap": {
           "class": "Mage",
           "level": 40
+        }
+      },
+      "eu:ny-vo": {
+        "c": {
+          "name": "Ny",
+          "region": "eu",
+          "surname": "Vo"
+        },
+        "lines": [
+          "🎖️ [Novice Shaman](https://www.wowhead.com/forever/de/achievement=62006)"
+        ],
+        "snap": {
+          "class": "Hunter",
+          "level": 60
         }
       },
       "eu:pfeil-gail": {
@@ -80982,7 +81019,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1798830744,
+  "saved_at": 1798831562,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
