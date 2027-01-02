@@ -7387,6 +7387,7 @@
         "62019": "Expert Enchanter",
         "62021": "Journeyman Engineer",
         "62024": "Journeyman Leatherworker",
+        "62028": "Journeyman Tailor",
         "62031": "Novice Spelunker",
         "62032": "Experienced Spelunker",
         "62356": "Explore Mount Hyjal",
@@ -7747,7 +7748,7 @@
       },
       "ilvl": null,
       "last_explored": "Mount Hyjal",
-      "last_login": 1798821137000,
+      "last_login": 1798880777000,
       "level": 60,
       "level_at": {
         "21": 1795806742,
@@ -8363,14 +8364,14 @@
           "tier": 3
         }
       },
-      "spec": "Marksmanship",
+      "spec": "Beast Mastery",
       "stats": {
         "critters": 292,
-        "deaths": 144,
+        "deaths": 145,
         "drinks": 1421,
-        "flights": 193,
-        "food": 673,
-        "health_potions": 53,
+        "flights": 194,
+        "food": 675,
+        "health_potions": 54,
         "hearths": 78,
         "honorable_kills": 1447,
         "killing_blows": 8910,
@@ -64827,7 +64828,7 @@
       },
       "ilvl": null,
       "last_explored": "Moonglade",
-      "last_login": 1798837101000,
+      "last_login": 1798880556000,
       "level": 60,
       "level_at": {
         "50": 1796663720,
@@ -65636,14 +65637,14 @@
       "spec": "Marksmanship",
       "stats": {
         "critters": 39,
-        "deaths": 460,
+        "deaths": 461,
         "drinks": 562,
         "flights": 457,
         "food": 448,
         "health_potions": 87,
         "hearths": 61,
         "honorable_kills": 6125,
-        "killing_blows": 10585,
+        "killing_blows": 10586,
         "mana_potions": 51,
         "mobs": 16899,
         "quests": 809
@@ -75137,6 +75138,20 @@
           "level": 60
         }
       },
+      "eu:beast-eye": {
+        "c": {
+          "name": "Beast",
+          "region": "eu",
+          "surname": "Eye"
+        },
+        "lines": [
+          "🎖️ [Journeyman Tailor](https://www.wowhead.com/forever/de/achievement=62028)"
+        ],
+        "snap": {
+          "class": "Hunter",
+          "level": 60
+        }
+      },
       "eu:blck-jck": {
         "c": {
           "name": "Blck",
@@ -81319,7 +81334,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1798880174,
+  "saved_at": 1798881252,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
