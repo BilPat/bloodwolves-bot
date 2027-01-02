@@ -24435,6 +24435,7 @@
         "62021": "Journeyman Engineer",
         "62024": "Journeyman Leatherworker",
         "728": "Explore Durotar",
+        "760": "Explore Alterac Mountains",
         "846": "Explore Thousand Needles",
         "847": "Explore Stonetalon Mountains",
         "855": "Explore Moonglade"
@@ -24470,15 +24471,19 @@
           "name": "Resurged Axe",
           "quality": "RARE"
         },
+        "3456": {
+          "name": "Dog Whistle",
+          "quality": "RARE"
+        },
         "6505": {
           "name": "Crescent Staff",
           "quality": "RARE"
         }
       },
       "ilvl": 19,
-      "last_explored": "Thousand Needles",
-      "last_login": 1798853295000,
-      "level": 38,
+      "last_explored": "Alterac Mountains",
+      "last_login": 1798891401000,
+      "level": 39,
       "level_at": {
         "26": 1794866470,
         "27": 1795457890,
@@ -24492,12 +24497,13 @@
         "35": 1798591959,
         "36": 1798675016,
         "37": 1798738026,
-        "38": 1798820180
+        "38": 1798820180,
+        "39": 1798892273
       },
       "professions": {
         "Cooking": 3,
         "First Aid": 106,
-        "Leatherworking": 151,
+        "Leatherworking": 160,
         "Skinning": 227
       },
       "race": "Troll",
@@ -24842,7 +24848,7 @@
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 14932,
+          "raw": 15126,
           "tier": 5
         },
         "Durotar Supply and Logistics": {
@@ -24872,7 +24878,7 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 18066,
+          "raw": 18372,
           "tier": 5
         },
         "Powderfuse": {
@@ -24885,19 +24891,14 @@
           "raw": 5089,
           "tier": 4
         },
-        "The Defilers": {
-          "name": "Neutral",
-          "raw": 0,
-          "tier": 3
-        },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 13227,
+          "raw": 13421,
           "tier": 5
         },
         "Undercity": {
           "name": "Honored",
-          "raw": 11990,
+          "raw": 12652,
           "tier": 5
         }
       },
@@ -24905,17 +24906,17 @@
       "stats": {
         "critters": 8,
         "deaths": 28,
-        "drinks": 216,
-        "flights": 103,
-        "food": 16,
+        "drinks": 228,
+        "flights": 104,
+        "food": 17,
         "health_potions": 66,
         "hearths": 24,
-        "killing_blows": 2775,
+        "killing_blows": 2868,
         "mana_potions": 25,
-        "mobs": 4115,
-        "quests": 418
+        "mobs": 4373,
+        "quests": 426
       },
-      "xp": 59347
+      "xp": 42556
     },
     "eu:gamweis-samdschie": {
       "achievements": {
@@ -58290,7 +58291,7 @@
       },
       "ilvl": null,
       "last_explored": "Arathi Highlands",
-      "last_login": 1798888090000,
+      "last_login": 1798891453000,
       "level": 53,
       "level_at": {
         "28": 1797442789,
@@ -58713,7 +58714,7 @@
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 18810,
+          "raw": 18837,
           "tier": 5
         },
         "Durotar Supply and Logistics": {
@@ -58738,7 +58739,7 @@
         },
         "Orgrimmar": {
           "name": "Revered",
-          "raw": 22600,
+          "raw": 22627,
           "tier": 6
         },
         "Powderfuse": {
@@ -58753,12 +58754,12 @@
         },
         "Thunder Bluff": {
           "name": "Revered",
-          "raw": 22823,
+          "raw": 22933,
           "tier": 6
         },
         "Undercity": {
           "name": "Honored",
-          "raw": 12085,
+          "raw": 12112,
           "tier": 5
         }
       },
@@ -58768,15 +58769,15 @@
         "deaths": 16,
         "drinks": 39,
         "flights": 155,
-        "food": 70,
+        "food": 71,
         "health_potions": 26,
-        "hearths": 69,
-        "killing_blows": 5805,
+        "hearths": 70,
+        "killing_blows": 5858,
         "mana_potions": 6,
-        "mobs": 10122,
-        "quests": 736
+        "mobs": 10175,
+        "quests": 738
       },
-      "xp": 13125
+      "xp": 30827
     },
     "eu:salas-lusati": {
       "achievements": {
@@ -75180,11 +75181,12 @@
           "surname": "Graufuss"
         },
         "lines": [
-          "🤝 **Wohlwollend** bei Gelkisklan"
+          "🤝 **Wohlwollend** bei Gelkisklan",
+          "🎖️ [Erkundet Alteracgebirge](https://www.wowhead.com/forever/de/achievement=760)"
         ],
         "snap": {
           "class": "Shaman",
-          "level": 38
+          "level": 39
         }
       },
       "eu:gno-rah": {
@@ -77618,6 +77620,7 @@
     "Ogre Grips": "Ogerhandschutz",
     "Ogre Horn Ring": "Ogerhornring",
     "Ogre Loincloth": "Ogerlendenschurz",
+    "Ogremind Ring": "Ogergeistring",
     "Oilrag Handwraps": "Ölige Handlappen",
     "Oilskin Leggings": "Öltuchgamaschen",
     "Old Guard Retaliator": "Vergelter der alten Wache",
@@ -81350,7 +81353,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1798891001,
+  "saved_at": 1798892275,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
