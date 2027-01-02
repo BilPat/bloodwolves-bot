@@ -40017,6 +40017,7 @@
         "62024": "Journeyman Leatherworker",
         "62025": "Expert Leatherworker",
         "62026": "Artisan Leatherworker",
+        "62028": "Journeyman Tailor",
         "62041": "Rank 3",
         "62046": "Master of Alterac Valley",
         "62356": "Explore Mount Hyjal",
@@ -40185,7 +40186,7 @@
       },
       "ilvl": null,
       "last_explored": "Thousand Needles",
-      "last_login": 1798865307000,
+      "last_login": 1798888021000,
       "level": 60,
       "level_at": {
         "60": 1797204455
@@ -44405,7 +44406,7 @@
       },
       "ilvl": null,
       "last_explored": "Thousand Needles",
-      "last_login": 1798877907000,
+      "last_login": 1798887979000,
       "level": 42,
       "level_at": {
         "11": 1797358979,
@@ -44439,8 +44440,8 @@
         "Alchemy": 300,
         "Cooking": 300,
         "First Aid": 244,
-        "Fishing": 62,
-        "Herbalism": 239
+        "Fishing": 65,
+        "Herbalism": 241
       },
       "race": "Undead",
       "raids": {},
@@ -44872,12 +44873,12 @@
         },
         "Bloodsail Buccaneers": {
           "name": "Hated",
-          "raw": -7500,
+          "raw": -12125,
           "tier": 0
         },
         "Booty Bay": {
           "name": "Neutral",
-          "raw": 1787,
+          "raw": 2707,
           "tier": 3
         },
         "Darkspear Trolls": {
@@ -44897,12 +44898,12 @@
         },
         "Everlook": {
           "name": "Neutral",
-          "raw": 1640,
+          "raw": 2100,
           "tier": 3
         },
         "Gadgetzan": {
           "name": "Neutral",
-          "raw": 1640,
+          "raw": 2100,
           "tier": 3
         },
         "Gelkis Clan Centaur": {
@@ -44922,12 +44923,12 @@
         },
         "Powderfuse": {
           "name": "Neutral",
-          "raw": 2257,
+          "raw": 2717,
           "tier": 3
         },
         "Ratchet": {
           "name": "Neutral",
-          "raw": 1840,
+          "raw": 2300,
           "tier": 3
         },
         "Thunder Bluff": {
@@ -44944,18 +44945,18 @@
       "spec": "Frost",
       "stats": {
         "critters": 39,
-        "deaths": 24,
-        "drinks": 1348,
-        "flights": 118,
-        "food": 890,
-        "health_potions": 39,
-        "hearths": 39,
-        "killing_blows": 3824,
+        "deaths": 26,
+        "drinks": 1384,
+        "flights": 120,
+        "food": 912,
+        "health_potions": 41,
+        "hearths": 41,
+        "killing_blows": 3905,
         "mana_potions": 35,
-        "mobs": 4884,
-        "quests": 391
+        "mobs": 4981,
+        "quests": 401
       },
-      "xp": 56250
+      "xp": 98906
     },
     "eu:makalemi-blackmud": {
       "achievements": {
@@ -58288,7 +58289,7 @@
       },
       "ilvl": null,
       "last_explored": "Arathi Highlands",
-      "last_login": 1798856030000,
+      "last_login": 1798888090000,
       "level": 53,
       "level_at": {
         "28": 1797442789,
@@ -58765,16 +58766,16 @@
         "critters": 108,
         "deaths": 16,
         "drinks": 39,
-        "flights": 154,
-        "food": 69,
+        "flights": 155,
+        "food": 70,
         "health_potions": 26,
         "hearths": 69,
-        "killing_blows": 5745,
+        "killing_blows": 5805,
         "mana_potions": 6,
-        "mobs": 10062,
+        "mobs": 10122,
         "quests": 736
       },
-      "xp": 437
+      "xp": 13125
     },
     "eu:salas-lusati": {
       "achievements": {
@@ -75233,6 +75234,20 @@
           "level": 46
         }
       },
+      "eu:kulia-kohmen": {
+        "c": {
+          "name": "Kulia",
+          "region": "eu",
+          "surname": "Kohmen"
+        },
+        "lines": [
+          "🎖️ [Journeyman Tailor](https://www.wowhead.com/forever/de/achievement=62028)"
+        ],
+        "snap": {
+          "class": "Druid",
+          "level": 60
+        }
+      },
       "eu:lorenzo-b%C3%BCffelmann": {
         "c": {
           "name": "Lorenzo",
@@ -81334,7 +81349,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1798887405,
+  "saved_at": 1798888400,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
