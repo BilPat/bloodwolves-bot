@@ -28222,6 +28222,7 @@
         "62024": "Journeyman Leatherworker",
         "62025": "Expert Leatherworker",
         "62026": "Artisan Leatherworker",
+        "62028": "Journeyman Tailor",
         "62041": "Rank 3",
         "62046": "Master of Alterac Valley",
         "62356": "Explore Mount Hyjal",
@@ -28248,7 +28249,7 @@
       "gear": {},
       "ilvl": null,
       "last_explored": "Thousand Needles",
-      "last_login": 1798790956000,
+      "last_login": 1798865880000,
       "level": 20,
       "level_at": {
         "12": 1798323933,
@@ -28263,9 +28264,9 @@
       "professions": {
         "Cooking": 149,
         "Enchanting": 147,
-        "First Aid": 139,
-        "Fishing": 24,
-        "Tailoring": 147
+        "First Aid": 150,
+        "Fishing": 25,
+        "Tailoring": 150
       },
       "race": "Orc",
       "raids": {},
@@ -28422,12 +28423,20 @@
             "name": "Enchant Cloak - Lesser Fire Resistance"
           },
           {
+            "id": 7456,
+            "name": "Enchant Bracer - Lesser Strength"
+          },
+          {
             "id": 7316,
             "name": "Disenchant"
           },
           {
             "id": 7356,
             "name": "Enchant Shield - Minor Stamina"
+          },
+          {
+            "id": 7376,
+            "name": "Enchant Cloak - Minor Agility"
           },
           {
             "id": 7377,
@@ -28692,6 +28701,10 @@
             "name": "Double-stitched Woolen Shoulders"
           },
           {
+            "id": 2386,
+            "name": "Reinforced Woolen Shoulders"
+          },
+          {
             "id": 2387,
             "name": "Heavy Woolen Pants"
           },
@@ -28768,6 +28781,10 @@
             "name": "Blue Overalls"
           },
           {
+            "id": 4311,
+            "name": "Greater Adept's Robe"
+          },
+          {
             "id": 52648,
             "name": "Faction Banner"
           },
@@ -28788,52 +28805,52 @@
       "reputations": {
         "Booty Bay": {
           "name": "Neutral",
-          "raw": 1883,
+          "raw": 1895,
           "tier": 3
         },
         "Darkspear Trolls": {
           "name": "Friendly",
-          "raw": 7382,
+          "raw": 7407,
           "tier": 4
         },
         "Durotar Supply and Logistics": {
-          "name": "Neutral",
-          "raw": 2000,
-          "tier": 3
+          "name": "Friendly",
+          "raw": 5000,
+          "tier": 4
         },
         "Everlook": {
           "name": "Neutral",
-          "raw": 1883,
+          "raw": 1895,
           "tier": 3
         },
         "Gadgetzan": {
           "name": "Neutral",
-          "raw": 1883,
+          "raw": 1895,
           "tier": 3
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 10477,
+          "raw": 10577,
           "tier": 5
         },
         "Powderfuse": {
           "name": "Neutral",
-          "raw": 1883,
+          "raw": 1895,
           "tier": 3
         },
         "Ratchet": {
           "name": "Friendly",
-          "raw": 3241,
+          "raw": 3266,
           "tier": 4
         },
         "Thunder Bluff": {
           "name": "Friendly",
-          "raw": 4343,
+          "raw": 4368,
           "tier": 4
         },
         "Undercity": {
           "name": "Neutral",
-          "raw": 1518,
+          "raw": 1543,
           "tier": 3
         }
       },
@@ -28841,16 +28858,16 @@
       "stats": {
         "deaths": 11,
         "drinks": 31,
-        "flights": 12,
+        "flights": 14,
         "food": 57,
         "health_potions": 7,
-        "hearths": 14,
-        "killing_blows": 1025,
+        "hearths": 15,
+        "killing_blows": 1033,
         "mana_potions": 3,
-        "mobs": 1104,
-        "quests": 122
+        "mobs": 1112,
+        "quests": 126
       },
-      "xp": 8726
+      "xp": 12085
     },
     "eu:gnom-brecher": {
       "achievements": {
@@ -40155,7 +40172,7 @@
       },
       "ilvl": null,
       "last_explored": "Thousand Needles",
-      "last_login": 1798860697000,
+      "last_login": 1798865307000,
       "level": 60,
       "level_at": {
         "60": 1797204455
@@ -75098,6 +75115,22 @@
           "level": 38
         }
       },
+      "eu:gno-rah": {
+        "c": {
+          "name": "Gno",
+          "region": "eu",
+          "surname": "Rah"
+        },
+        "lines": [
+          "🛠️ **Erste Hilfe** auf 150",
+          "🛠️ **Schneiderei** auf 150",
+          "🎖️ [Journeyman Tailor](https://www.wowhead.com/forever/de/achievement=62028)"
+        ],
+        "snap": {
+          "class": "Warlock",
+          "level": 20
+        }
+      },
       "eu:kamah-suhtrah": {
         "c": {
           "name": "Kamah",
@@ -81201,7 +81234,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1798864795,
+  "saved_at": 1798866930,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
