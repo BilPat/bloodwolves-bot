@@ -523,11 +523,11 @@
       },
       "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6937/164/3483300-avatar.jpg",
       "best_item": {
-        "id": 16731,
+        "id": 226990,
         "ilvl": null,
-        "name": "Helm of Valor",
-        "quality": "RARE",
-        "slot": "Head"
+        "name": "Soulforge Handguards",
+        "quality": "EPIC",
+        "slot": "Hands"
       },
       "boss_kills": {
         "1092": {
@@ -557,7 +557,7 @@
         },
         "15031": {
           "boss": "Baron Rivendare",
-          "count": 2,
+          "count": 3,
           "instance": "Stratholme"
         },
         "6137": {
@@ -746,6 +746,14 @@
           "name": "Soulforge Wristguards",
           "quality": "RARE"
         },
+        "226986": {
+          "name": "Soulforge Waistguard",
+          "quality": "RARE"
+        },
+        "226990": {
+          "name": "Soulforge Handguards",
+          "quality": "EPIC"
+        },
         "23201": {
           "name": "Libram of Divinity",
           "quality": "RARE"
@@ -925,7 +933,7 @@
       },
       "ilvl": 29,
       "last_explored": "Moonglade",
-      "last_login": 1798834278000,
+      "last_login": 1798853895000,
       "level": 60,
       "level_at": {
         "26": 1794866470,
@@ -1383,7 +1391,7 @@
       "reputations": {
         "Argent Dawn": {
           "name": "Honored",
-          "raw": 15267,
+          "raw": 16365,
           "tier": 5
         },
         "Barkskin Burrow": {
@@ -1413,7 +1421,7 @@
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 12860,
+          "raw": 12885,
           "tier": 5
         },
         "Durotar Supply and Logistics": {
@@ -1443,7 +1451,7 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 14638,
+          "raw": 14663,
           "tier": 5
         },
         "Powderfuse": {
@@ -1463,7 +1471,7 @@
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 11402,
+          "raw": 11427,
           "tier": 5
         },
         "Timbermaw Hold": {
@@ -1473,24 +1481,24 @@
         },
         "Undercity": {
           "name": "Revered",
-          "raw": 26551,
+          "raw": 26651,
           "tier": 6
         }
       },
       "spec": "Protection",
       "stats": {
         "critters": 337,
-        "deaths": 98,
-        "drinks": 379,
-        "flights": 211,
-        "food": 31,
-        "health_potions": 42,
-        "hearths": 81,
+        "deaths": 101,
+        "drinks": 388,
+        "flights": 220,
+        "food": 32,
+        "health_potions": 49,
+        "hearths": 83,
         "honorable_kills": 21,
-        "killing_blows": 7632,
-        "mana_potions": 34,
-        "mobs": 18047,
-        "quests": 854
+        "killing_blows": 7807,
+        "mana_potions": 37,
+        "mobs": 18783,
+        "quests": 861
       },
       "xp": 0
     },
@@ -24386,7 +24394,7 @@
       },
       "ilvl": 19,
       "last_explored": "Thousand Needles",
-      "last_login": 1798829659000,
+      "last_login": 1798853295000,
       "level": 38,
       "level_at": {
         "26": 1794866470,
@@ -24407,7 +24415,7 @@
         "Cooking": 3,
         "First Aid": 106,
         "Leatherworking": 151,
-        "Skinning": 225
+        "Skinning": 227
       },
       "race": "Troll",
       "raids": {},
@@ -24650,6 +24658,10 @@
             "name": "Guardian Pants"
           },
           {
+            "id": 4161,
+            "name": "Barbaric Leggings"
+          },
+          {
             "id": 4163,
             "name": "Barbaric Shoulders"
           },
@@ -24720,7 +24732,7 @@
         ],
         "Skinning": [
           {
-            "id": 4768,
+            "id": 5746,
             "name": "Skinning"
           },
           {
@@ -24747,7 +24759,7 @@
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 14745,
+          "raw": 14932,
           "tier": 5
         },
         "Durotar Supply and Logistics": {
@@ -24766,18 +24778,18 @@
           "tier": 3
         },
         "Gelkis Clan Centaur": {
-          "name": "Friendly",
-          "raw": 7820,
-          "tier": 4
+          "name": "Honored",
+          "raw": 11625,
+          "tier": 5
         },
         "Magram Clan Centaur": {
           "name": "Hated",
-          "raw": -27200,
+          "raw": -42000,
           "tier": 0
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 17972,
+          "raw": 18066,
           "tier": 5
         },
         "Powderfuse": {
@@ -24790,14 +24802,19 @@
           "raw": 5089,
           "tier": 4
         },
+        "The Defilers": {
+          "name": "Neutral",
+          "raw": 0,
+          "tier": 3
+        },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 13133,
+          "raw": 13227,
           "tier": 5
         },
         "Undercity": {
           "name": "Honored",
-          "raw": 11408,
+          "raw": 11990,
           "tier": 5
         }
       },
@@ -24806,16 +24823,16 @@
         "critters": 8,
         "deaths": 28,
         "drinks": 216,
-        "flights": 98,
+        "flights": 103,
         "food": 16,
         "health_potions": 66,
         "hearths": 24,
-        "killing_blows": 2668,
+        "killing_blows": 2775,
         "mana_potions": 25,
-        "mobs": 3987,
-        "quests": 398
+        "mobs": 4115,
+        "quests": 418
       },
-      "xp": 5222
+      "xp": 59347
     },
     "eu:gamweis-samdschie": {
       "achievements": {
@@ -74878,6 +74895,21 @@
   },
   "daily_digest": {
     "items": {
+      "eu:alto-belli": {
+        "c": {
+          "name": "Alto",
+          "rank_name": "Gildenmitglied",
+          "region": "eu",
+          "surname": "Belli"
+        },
+        "lines": [
+          "🟣 Neu angelegt: **[Handschützer der Seelenschmiede](https://www.wowhead.com/forever/de/item=226990)** (Hands)"
+        ],
+        "snap": {
+          "class": "Paladin",
+          "level": 60
+        }
+      },
       "eu:ayahuas-ca": {
         "c": {
           "name": "Ayahuas",
@@ -74893,6 +74925,21 @@
         "snap": {
           "class": "Shaman",
           "level": 60
+        }
+      },
+      "eu:freya-graufuss": {
+        "c": {
+          "name": "Freya",
+          "rank_name": "Gildenmitglied",
+          "region": "eu",
+          "surname": "Graufuss"
+        },
+        "lines": [
+          "🤝 **Wohlwollend** bei Gelkisklan"
+        ],
+        "snap": {
+          "class": "Shaman",
+          "level": 38
         }
       },
       "eu:kamah-suhtrah": {
@@ -76668,6 +76715,7 @@
     "Hunting Gloves": "Jagdhandschuhe",
     "Hunting Tunic": "Jagdtunika",
     "Huntsman's Armor of the Beast": "Jägersmann-Rüstung der Bestie",
+    "Huntsman's Armor of the Owl": "Jägersmann-Rüstung der Eule",
     "Huntsman's Bands of the Bandit": "Jägersmann-Bänder des Banditen",
     "Huntsman's Bands of the Falcon": "Jägersmann-Bänder des Falken",
     "Huntsman's Bands of the Tiger": "Jägersmann-Bänder des Tigers",
@@ -76699,6 +76747,7 @@
     "Impact": "Einschlag",
     "Impale": "Durchbohren",
     "Imperial Leather Gloves": "Imperiale Lederhandschuhe",
+    "Imperial Leather Helm": "Imperialer Lederhelm",
     "Imperial Plate": "Stolz des Imperiums",
     "Imperial Plate Belt": "Imperialer Plattengürtel",
     "Imperial Plate Boots": "Imperiale Plattenstiefel",
@@ -76809,6 +76858,7 @@
     "Invulnerable Mail": "Unverwundbarer Panzer",
     "Iridium Chain of the Bandit": "Iridiumkette des Banditen",
     "Iridium Circle of the Gorilla": "Iridiumreif des Gorillas",
+    "Iridium Circle of the Owl": "Iridiumreif der Eule",
     "Iron Creed": "Eiserner Glaube",
     "Iron Shield Spike": "Eisenschildstachel",
     "Iron Star": "Eiserner Stern",
@@ -77493,6 +77543,7 @@
     "Ranged": "Distanz",
     "Ranged Weapon Specialization": "Distanzwaffen-Spezialisierung",
     "Ranger Cloak of the Beast": "Waldläuferumhang der Bestie",
+    "Ranger Leggings of Intellect": "Waldläufergamaschen der Intelligenz",
     "Ranger Wristguards of the Sorcerer": "Waldläuferhandgelenksschutz des Zauberers",
     "Ranger's Belt": "Gürtel des Waldläufers",
     "Rapid Killing": "Schneller Tod",
@@ -78113,6 +78164,7 @@
     "Starlight Wrath": "Zorn des Sternenlichts",
     "Staunch Hammer of Power": "Zuverlässiger Hammer der Macht",
     "Staunch Hammer of the Wolf": "Zuverlässiger Hammer des Wolfs",
+    "Steadfast Buckler of the Elder": "Beständiger Rundschild des Ältesten",
     "Stealth 06": "Verstohlenheit 06",
     "Steel Plate Helm": "Stahlplattenhelm",
     "Steel Weapon Chain": "Stahlwaffenkette",
@@ -78628,6 +78680,8 @@
     "Wizard Oil": "Zauberöl",
     "Wizlo's Tuning Wrench": "Wizlos Stimmschlüssel",
     "Wolf Bracers": "Wolf-Armschienen",
+    "Wolf Rider's Gloves of the Elder": "Wolfreiterhandschuhe des Ältesten",
+    "Wolf Rider's Shoulder Pads of the Eagle": "Wolfreiterschulterpolster des Adlers",
     "Wolfmane Wristguards": "Handgelenksschutz der Wolfsmähne",
     "Wolfmaster Cape": "Wolfmeister Cape",
     "Wolfsbane": "Wolfsbann",
@@ -80957,7 +81011,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1798853219,
+  "saved_at": 1798854118,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
