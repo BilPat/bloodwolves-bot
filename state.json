@@ -39398,8 +39398,8 @@
       },
       "ilvl": 14,
       "last_explored": "Arathi Highlands",
-      "last_login": 1798838423000,
-      "level": 45,
+      "last_login": 1798856141000,
+      "level": 46,
       "level_at": {
         "23": 1794866470,
         "24": 1795006536,
@@ -39421,12 +39421,13 @@
         "42": 1798299670,
         "43": 1798678131,
         "44": 1798737227,
-        "45": 1798781398
+        "45": 1798781398,
+        "46": 1798856330
       },
       "professions": {
-        "Cooking": 225,
-        "First Aid": 230,
-        "Fishing": 65,
+        "Cooking": 252,
+        "First Aid": 242,
+        "Fishing": 155,
         "Leatherworking": 196,
         "Skinning": 290
       },
@@ -39475,8 +39476,32 @@
             "name": "Coyote Steak"
           },
           {
+            "id": 1543,
+            "name": "Crab Cake"
+          },
+          {
+            "id": 1545,
+            "name": "Dry Pork Ribs"
+          },
+          {
+            "id": 11997,
+            "name": "Spider Sausage"
+          },
+          {
             "id": 13375,
             "name": "Sagefish Delight"
+          },
+          {
+            "id": 10244,
+            "name": "Spotted Yellowtail"
+          },
+          {
+            "id": 10246,
+            "name": "Grilled Squid"
+          },
+          {
+            "id": 10249,
+            "name": "Poached Sunscale Salmon"
           },
           {
             "id": 11740,
@@ -39501,6 +39526,10 @@
           {
             "id": 4392,
             "name": "Rockscale Cod"
+          },
+          {
+            "id": 3963,
+            "name": "Goblin Deviled Clams"
           },
           {
             "id": 3964,
@@ -39583,7 +39612,7 @@
         ],
         "Fishing": [
           {
-            "id": 4345,
+            "id": 4346,
             "name": "Fishing"
           },
           {
@@ -39795,6 +39824,11 @@
           "raw": -19450,
           "tier": 0
         },
+        "Bolder'ok Clan": {
+          "name": "Neutral",
+          "raw": 1851,
+          "tier": 3
+        },
         "Booty Bay": {
           "name": "Friendly",
           "raw": 5500,
@@ -39861,15 +39895,15 @@
         "critters": 164,
         "deaths": 28,
         "drinks": 1,
-        "flights": 206,
-        "food": 42,
-        "health_potions": 48,
-        "hearths": 66,
-        "killing_blows": 5083,
-        "mobs": 8891,
-        "quests": 403
+        "flights": 208,
+        "food": 46,
+        "health_potions": 51,
+        "hearths": 67,
+        "killing_blows": 5248,
+        "mobs": 9071,
+        "quests": 433
       },
-      "xp": 95826
+      "xp": 68881
     },
     "eu:kulia-kohmen": {
       "achievements": {
@@ -57878,6 +57912,7 @@
         "62012": "Journeyman Alchemist",
         "62013": "Expert Alchemist",
         "62024": "Journeyman Leatherworker",
+        "62025": "Expert Leatherworker",
         "62028": "Journeyman Tailor",
         "62031": "Novice Spelunker",
         "62032": "Experienced Spelunker",
@@ -58003,6 +58038,10 @@
           "name": "Blush Ember Ring",
           "quality": "RARE"
         },
+        "19159": {
+          "name": "Woven Ivy Necklace",
+          "quality": "RARE"
+        },
         "252490": {
           "name": "Brawler's Leather Armor",
           "quality": "RARE"
@@ -58106,8 +58145,8 @@
       },
       "ilvl": null,
       "last_explored": "Arathi Highlands",
-      "last_login": 1798814282000,
-      "level": 51,
+      "last_login": 1798856030000,
+      "level": 53,
       "level_at": {
         "28": 1797442789,
         "31": 1797469082,
@@ -58129,14 +58168,15 @@
         "48": 1798583214,
         "49": 1798635345,
         "50": 1798675016,
-        "51": 1798806046
+        "51": 1798806046,
+        "53": 1798856330
       },
       "professions": {
-        "Cooking": 225,
+        "Cooking": 230,
         "First Aid": 260,
         "Fishing": 225,
-        "Leatherworking": 212,
-        "Skinning": 296
+        "Leatherworking": 225,
+        "Skinning": 300
       },
       "race": "Tauren",
       "raids": {},
@@ -58145,6 +58185,10 @@
           {
             "id": 2499,
             "name": "Barbecued Buzzard Wing"
+          },
+          {
+            "id": 12236,
+            "name": "Tender Wolf Steak"
           },
           {
             "id": 1875,
@@ -58169,6 +58213,10 @@
           {
             "id": 3931,
             "name": "Dig Rat Stew"
+          },
+          {
+            "id": 10244,
+            "name": "Spotted Yellowtail"
           },
           {
             "id": 4353,
@@ -58305,6 +58353,10 @@
             "name": "Light Leather"
           },
           {
+            "id": 5695,
+            "name": "Wild Leather Boots"
+          },
+          {
             "id": 2162,
             "name": "Handstitched Leather Belt"
           },
@@ -58317,12 +58369,24 @@
             "name": "Fine Leather Tunic"
           },
           {
+            "id": 5671,
+            "name": "Turtle Scale Gloves"
+          },
+          {
             "id": 5672,
             "name": "Turtle Scale Breastplate"
           },
           {
+            "id": 5677,
+            "name": "Wild Leather Shoulders"
+          },
+          {
             "id": 5678,
             "name": "Big Voodoo Mask"
+          },
+          {
+            "id": 5681,
+            "name": "Wild Leather Vest"
           },
           {
             "id": 5685,
@@ -58421,6 +58485,10 @@
             "name": "Big Voodoo Robe"
           },
           {
+            "id": 5682,
+            "name": "Wild Leather Helmet"
+          },
+          {
             "id": 4156,
             "name": "Handstitched Leather Vest"
           },
@@ -58500,7 +58568,7 @@
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 18685,
+          "raw": 18810,
           "tier": 5
         },
         "Durotar Supply and Logistics": {
@@ -58525,7 +58593,7 @@
         },
         "Orgrimmar": {
           "name": "Revered",
-          "raw": 22550,
+          "raw": 22600,
           "tier": 6
         },
         "Powderfuse": {
@@ -58540,12 +58608,12 @@
         },
         "Thunder Bluff": {
           "name": "Revered",
-          "raw": 22698,
+          "raw": 22823,
           "tier": 6
         },
         "Undercity": {
           "name": "Honored",
-          "raw": 12035,
+          "raw": 12085,
           "tier": 5
         }
       },
@@ -58554,16 +58622,16 @@
         "critters": 108,
         "deaths": 16,
         "drinks": 39,
-        "flights": 152,
-        "food": 66,
-        "health_potions": 24,
-        "hearths": 67,
-        "killing_blows": 5530,
-        "mana_potions": 5,
-        "mobs": 9711,
-        "quests": 714
+        "flights": 154,
+        "food": 69,
+        "health_potions": 26,
+        "hearths": 69,
+        "killing_blows": 5745,
+        "mana_potions": 6,
+        "mobs": 10062,
+        "quests": 736
       },
-      "xp": 142723
+      "xp": 437
     },
     "eu:salas-lusati": {
       "achievements": {
@@ -74966,11 +75034,28 @@
         },
         "lines": [
           "🛠️ **Kochkunst** auf 225",
-          "🤝 **Wohlwollend** bei Unterstadt"
+          "🤝 **Wohlwollend** bei Unterstadt",
+          "🛠️ **Angeln** auf 150"
         ],
         "snap": {
           "class": "Rogue",
-          "level": 45
+          "level": 46
+        }
+      },
+      "eu:sainex-stampfhuf": {
+        "c": {
+          "name": "Sainex",
+          "region": "eu",
+          "surname": "Stampfhuf"
+        },
+        "lines": [
+          "🛠️ **Lederverarbeitung** auf 225",
+          "🛠️ **Kürschnerei** auf 300",
+          "🎖️ [Expert Leatherworker](https://www.wowhead.com/forever/de/achievement=62025)"
+        ],
+        "snap": {
+          "class": "Druid",
+          "level": 53
         }
       },
       "eu:vlad-impalar": {
@@ -81012,7 +81097,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1798855000,
+  "saved_at": 1798856332,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
