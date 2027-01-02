@@ -43730,17 +43730,22 @@
       },
       "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6937/102/3483238-avatar.jpg",
       "best_item": {
-        "id": 15444,
+        "id": 286978,
         "ilvl": null,
-        "name": "Staff of Orgrimmar",
+        "name": "Rotmender's Garb",
         "quality": "RARE",
-        "slot": "Main Hand"
+        "slot": "Chest"
       },
       "boss_kills": {
         "15027": {
           "boss": "Bazzalan",
           "count": 1,
           "instance": "Ragefire Chasm"
+        },
+        "63571": {
+          "boss": "Rath'mael",
+          "count": 1,
+          "instance": "Ruins of Lordaeron"
         }
       },
       "class": "Druid",
@@ -43750,22 +43755,35 @@
         "15444": {
           "name": "Staff of Orgrimmar",
           "quality": "RARE"
+        },
+        "271214": {
+          "name": "Rotmender's Treads",
+          "quality": "RARE"
+        },
+        "286978": {
+          "name": "Rotmender's Garb",
+          "quality": "RARE"
+        },
+        "286979": {
+          "name": "Rotmender's Gloves",
+          "quality": "RARE"
         }
       },
       "ilvl": null,
       "last_explored": "Moonglade",
-      "last_login": 1798671693000,
-      "level": 18,
+      "last_login": 1798879793000,
+      "level": 19,
       "level_at": {
         "11": 1798388774,
         "15": 1798415751,
         "16": 1798458914,
         "17": 1798500360,
-        "18": 1798672477
+        "18": 1798672477,
+        "19": 1798880172
       },
       "professions": {
         "Cooking": 63,
-        "Leatherworking": 70,
+        "Leatherworking": 90,
         "Skinning": 101
       },
       "race": "Tauren",
@@ -43835,6 +43853,18 @@
             "name": "Embossed Leather Cloak"
           },
           {
+            "id": 1367,
+            "name": "Medium Armor Kit"
+          },
+          {
+            "id": 1369,
+            "name": "Gray Leather Boots"
+          },
+          {
+            "id": 1370,
+            "name": "Dark Leather Cloak"
+          },
+          {
             "id": 1708,
             "name": "Light Leather"
           },
@@ -43887,12 +43917,24 @@
             "name": "Cured Light Hide"
           },
           {
+            "id": 2196,
+            "name": "Cured Medium Hide"
+          },
+          {
             "id": 3343,
             "name": "Kodo Hide Bag"
           },
           {
+            "id": 11756,
+            "name": "Medium Leather"
+          },
+          {
             "id": 4156,
             "name": "Handstitched Leather Vest"
+          },
+          {
+            "id": 4159,
+            "name": "Dark Leather Pants"
           },
           {
             "id": 52647,
@@ -43943,7 +43985,7 @@
         },
         "Darkspear Trolls": {
           "name": "Friendly",
-          "raw": 4066,
+          "raw": 4147,
           "tier": 4
         },
         "Everlook": {
@@ -43958,7 +44000,7 @@
         },
         "Orgrimmar": {
           "name": "Friendly",
-          "raw": 4872,
+          "raw": 4953,
           "tier": 4
         },
         "Powderfuse": {
@@ -43973,12 +44015,12 @@
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 9700,
+          "raw": 9781,
           "tier": 5
         },
         "Undercity": {
           "name": "Friendly",
-          "raw": 3025,
+          "raw": 3350,
           "tier": 4
         }
       },
@@ -43986,16 +44028,17 @@
       "stats": {
         "critters": 1,
         "deaths": 2,
-        "drinks": 13,
+        "drinks": 16,
         "flights": 5,
-        "food": 29,
+        "food": 32,
         "health_potions": 4,
-        "hearths": 3,
-        "killing_blows": 612,
-        "mobs": 741,
-        "quests": 119
+        "hearths": 4,
+        "killing_blows": 614,
+        "mana_potions": 4,
+        "mobs": 938,
+        "quests": 123
       },
-      "xp": 8721
+      "xp": 6635
     },
     "eu:lotiph-banane": {
       "achievements": {
@@ -75175,6 +75218,20 @@
           "level": 46
         }
       },
+      "eu:lorenzo-b%C3%BCffelmann": {
+        "c": {
+          "name": "Lorenzo",
+          "region": "eu",
+          "surname": "Büffelmann"
+        },
+        "lines": [
+          "🛠️ **Lederverarbeitung** auf 75"
+        ],
+        "snap": {
+          "class": "Druid",
+          "level": 19
+        }
+      },
       "eu:magy-spell": {
         "c": {
           "name": "Magy",
@@ -81262,7 +81319,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1798879276,
+  "saved_at": 1798880174,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
