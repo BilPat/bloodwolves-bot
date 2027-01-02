@@ -28351,7 +28351,7 @@
       "gear": {},
       "ilvl": null,
       "last_explored": "Thousand Needles",
-      "last_login": 1798911956000,
+      "last_login": 1798913984000,
       "level": 20,
       "level_at": {
         "12": 1798323933,
@@ -39391,6 +39391,7 @@
         "62013": "Expert Alchemist",
         "62024": "Journeyman Leatherworker",
         "62031": "Novice Spelunker",
+        "62032": "Experienced Spelunker",
         "728": "Explore Durotar",
         "736": "Explore Mulgore",
         "750": "Explore The Barrens",
@@ -39399,11 +39400,11 @@
       },
       "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6937/94/19603806-avatar.jpg",
       "best_item": {
-        "id": 10824,
+        "id": 252520,
         "ilvl": null,
-        "name": "Amberglow Talisman",
+        "name": "Skulker's Leather Belt",
         "quality": "RARE",
-        "slot": "Neck"
+        "slot": "Waist"
       },
       "boss_kills": {
         "1092": {
@@ -39540,6 +39541,10 @@
           "name": "Ritual-Binder's Gloves",
           "quality": "RARE"
         },
+        "275044": {
+          "name": "Bloodsport Band",
+          "quality": "RARE"
+        },
         "277210": {
           "name": "Pyrewood Signet Ring",
           "quality": "RARE"
@@ -39587,8 +39592,8 @@
       },
       "ilvl": 14,
       "last_explored": "Arathi Highlands",
-      "last_login": 1798893387000,
-      "level": 46,
+      "last_login": 1798914149000,
+      "level": 47,
       "level_at": {
         "23": 1794866470,
         "24": 1795006536,
@@ -39611,7 +39616,8 @@
         "43": 1798678131,
         "44": 1798737227,
         "45": 1798781398,
-        "46": 1798856330
+        "46": 1798856330,
+        "47": 1798914510
       },
       "professions": {
         "Cooking": 252,
@@ -40018,13 +40024,13 @@
           "tier": 0
         },
         "Bolder'ok Clan": {
-          "name": "Neutral",
-          "raw": 1851,
-          "tier": 3
+          "name": "Friendly",
+          "raw": 3761,
+          "tier": 4
         },
         "Booty Bay": {
           "name": "Friendly",
-          "raw": 5500,
+          "raw": 5503,
           "tier": 4
         },
         "Darkspear Trolls": {
@@ -40044,12 +40050,12 @@
         },
         "Everlook": {
           "name": "Friendly",
-          "raw": 4000,
+          "raw": 4003,
           "tier": 4
         },
         "Gadgetzan": {
           "name": "Friendly",
-          "raw": 4533,
+          "raw": 4535,
           "tier": 4
         },
         "Orgrimmar": {
@@ -40059,12 +40065,12 @@
         },
         "Powderfuse": {
           "name": "Friendly",
-          "raw": 3975,
+          "raw": 3980,
           "tier": 4
         },
         "Ratchet": {
           "name": "Friendly",
-          "raw": 5743,
+          "raw": 5746,
           "tier": 4
         },
         "Ravenholdt": {
@@ -40086,17 +40092,17 @@
       "spec": "Assassination",
       "stats": {
         "critters": 164,
-        "deaths": 28,
+        "deaths": 29,
         "drinks": 1,
-        "flights": 208,
-        "food": 46,
-        "health_potions": 51,
-        "hearths": 67,
-        "killing_blows": 5248,
-        "mobs": 9071,
-        "quests": 433
+        "flights": 210,
+        "food": 52,
+        "health_potions": 52,
+        "hearths": 68,
+        "killing_blows": 5325,
+        "mobs": 9256,
+        "quests": 444
       },
-      "xp": 68881
+      "xp": 25297
     },
     "eu:kulia-kohmen": {
       "achievements": {
@@ -51022,6 +51028,11 @@
           "count": 1,
           "instance": "Razorfen Downs"
         },
+        "6142": {
+          "boss": "Archaedas",
+          "count": 1,
+          "instance": "Uldaman"
+        },
         "63570": {
           "boss": "Edwin VanCleef",
           "count": 1,
@@ -51140,6 +51151,18 @@
           "name": "Morbid Dawn",
           "quality": "RARE"
         },
+        "9398": {
+          "name": "Worn Running Boots",
+          "quality": "RARE"
+        },
+        "9411": {
+          "name": "Rockshard Pauldrons",
+          "quality": "RARE"
+        },
+        "9412": {
+          "name": "Galgann's Fireblaster",
+          "quality": "RARE"
+        },
         "9588": {
           "name": "Nogg's Gold Ring",
           "quality": "RARE"
@@ -51151,8 +51174,8 @@
       },
       "ilvl": null,
       "last_explored": "Thousand Needles",
-      "last_login": 1798881655000,
-      "level": 41,
+      "last_login": 1798914227000,
+      "level": 42,
       "level_at": {
         "31": 1797537386,
         "32": 1797615598,
@@ -51164,13 +51187,14 @@
         "38": 1798388774,
         "39": 1798498507,
         "40": 1798584896,
-        "41": 1798712074
+        "41": 1798712074,
+        "42": 1798914510
       },
       "professions": {
         "Cooking": 54,
         "Engineering": 139,
         "First Aid": 150,
-        "Mining": 139
+        "Mining": 141
       },
       "race": "Tauren",
       "raids": {},
@@ -51442,7 +51466,7 @@
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 9146,
+          "raw": 9290,
           "tier": 5
         },
         "Durotar Supply and Logistics": {
@@ -51467,7 +51491,7 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 11430,
+          "raw": 11555,
           "tier": 5
         },
         "Powderfuse": {
@@ -51482,30 +51506,30 @@
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 16727,
+          "raw": 16796,
           "tier": 5
         },
         "Undercity": {
           "name": "Friendly",
-          "raw": 7527,
+          "raw": 7671,
           "tier": 4
         }
       },
       "spec": "Beast Mastery",
       "stats": {
         "critters": 81,
-        "deaths": 19,
-        "drinks": 54,
-        "flights": 145,
-        "food": 33,
-        "health_potions": 17,
-        "hearths": 39,
-        "killing_blows": 3205,
-        "mana_potions": 7,
-        "mobs": 5193,
-        "quests": 366
+        "deaths": 23,
+        "drinks": 62,
+        "flights": 148,
+        "food": 34,
+        "health_potions": 21,
+        "hearths": 40,
+        "killing_blows": 3360,
+        "mana_potions": 10,
+        "mobs": 5686,
+        "quests": 372
       },
-      "xp": 68648
+      "xp": 48461
     },
     "eu:ny-vo": {
       "achievements": {
@@ -58431,7 +58455,7 @@
       },
       "ilvl": null,
       "last_explored": "Arathi Highlands",
-      "last_login": 1798901493000,
+      "last_login": 1798913894000,
       "level": 53,
       "level_at": {
         "28": 1797442789,
@@ -58854,7 +58878,7 @@
         },
         "Bloodsail Buccaneers": {
           "name": "Hated",
-          "raw": -8000,
+          "raw": -8500,
           "tier": 0
         },
         "Bolder'ok Clan": {
@@ -58864,7 +58888,7 @@
         },
         "Booty Bay": {
           "name": "Friendly",
-          "raw": 4564,
+          "raw": 4964,
           "tier": 4
         },
         "Cenarion Circle": {
@@ -58874,7 +58898,7 @@
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 18837,
+          "raw": 19368,
           "tier": 5
         },
         "Durotar Supply and Logistics": {
@@ -58889,55 +58913,55 @@
         },
         "Everlook": {
           "name": "Friendly",
-          "raw": 4339,
+          "raw": 4689,
           "tier": 4
         },
         "Gadgetzan": {
           "name": "Friendly",
-          "raw": 4502,
+          "raw": 4852,
           "tier": 4
         },
         "Orgrimmar": {
           "name": "Revered",
-          "raw": 22627,
+          "raw": 22933,
           "tier": 6
         },
         "Powderfuse": {
           "name": "Friendly",
-          "raw": 5347,
+          "raw": 5697,
           "tier": 4
         },
         "Ratchet": {
           "name": "Friendly",
-          "raw": 6884,
+          "raw": 7234,
           "tier": 4
         },
         "Thunder Bluff": {
           "name": "Revered",
-          "raw": 22933,
+          "raw": 23483,
           "tier": 6
         },
         "Undercity": {
           "name": "Honored",
-          "raw": 12112,
+          "raw": 12343,
           "tier": 5
         }
       },
       "spec": "Feral Combat",
       "stats": {
         "critters": 108,
-        "deaths": 16,
-        "drinks": 39,
-        "flights": 157,
-        "food": 72,
+        "deaths": 17,
+        "drinks": 41,
+        "flights": 158,
+        "food": 76,
         "health_potions": 26,
-        "hearths": 71,
-        "killing_blows": 5879,
+        "hearths": 72,
+        "killing_blows": 5988,
         "mana_potions": 6,
-        "mobs": 10196,
-        "quests": 740
+        "mobs": 10306,
+        "quests": 751
       },
-      "xp": 38253
+      "xp": 103622
     },
     "eu:salas-lusati": {
       "achievements": {
@@ -75412,11 +75436,12 @@
         "lines": [
           "🛠️ **Kochkunst** auf 225",
           "🤝 **Wohlwollend** bei Unterstadt",
-          "🛠️ **Angeln** auf 150"
+          "🛠️ **Angeln** auf 150",
+          "🎖️ [Experienced Spelunker](https://www.wowhead.com/forever/de/achievement=62032)"
         ],
         "snap": {
           "class": "Rogue",
-          "level": 46
+          "level": 47
         }
       },
       "eu:kulia-kohmen": {
@@ -75475,6 +75500,20 @@
         "snap": {
           "class": "Warrior",
           "level": 60
+        }
+      },
+      "eu:nero-dirt": {
+        "c": {
+          "name": "Nero",
+          "region": "eu",
+          "surname": "Dirt"
+        },
+        "lines": [
+          "🗝️ **[Uldaman](https://www.wowhead.com/forever/de/search?q=Uldaman)** zum ersten Mal abgeschlossen"
+        ],
+        "snap": {
+          "class": "Hunter",
+          "level": 42
         }
       },
       "eu:rammsie-durchdiewand": {
@@ -76094,6 +76133,7 @@
     "Captain's Bracers of the Bandit": "Hauptmanns-Armschienen des Banditen",
     "Captain's Circlet of the Bear": "Hauptmanns-Reif des Bären",
     "Captain's Cloak of the Owl": "Hauptmanns-Umhang der Eule",
+    "Captain's Leggings of the Falcon": "Hauptmanns-Gamaschen des Falken",
     "Carapace of Tuten'kash": "Knochenpanzer von Tuten'kash",
     "Careful Aim": "Sorgfältiges Zielen",
     "Carnelian Loop of Agility": "Karneolschleife der Beweglichkeit",
@@ -76802,6 +76842,7 @@
     "Fingers of Frost": "Eisige Finger",
     "Finscale Soles": "Flossenschuppensohlen",
     "Fire": "Feuer",
+    "Fire Blast": "Feuerschlag",
     "Fire Damage": "Feuerschaden",
     "Fire Hardened Hauberk": "Feuergehärtete Halsberge",
     "Fire Hardened Leggings": "Feuergehärtete Gamaschen",
@@ -76924,6 +76965,7 @@
     "Fury Visor": "Visier des Zorns",
     "Gaea's Handwraps of the Physician": "Gaeas Handlappen des Heilers",
     "Gahz'ridian Detector": "Gahz'ridian-Detektor",
+    "Galgann's Fireblaster": "Galganns Feuerblaster",
     "Gallan Cuffs": "Gallan-Manschetten",
     "Garb of Fallen Felbark": "Gewand der gefallenen Teufelsborke",
     "Garb of Florid Feathers": "Überreich verziertes Federgewand",
@@ -78259,6 +78301,7 @@
     "Rock on Stick": "Stein auf Stock",
     "Rock to the Face": "Stein ins Gesicht",
     "Rockgrip Gauntlets": "Felsengriffstulpen",
+    "Rockshard Pauldrons": "Felssplitter-Schulterstücke",
     "Rockslicer": "Steinschneider",
     "Rod of Molten Fire": "Rute des flüssigen Feuers",
     "Rod of the Sleepwalker": "Rute des Schlafwandlers",
@@ -81582,7 +81625,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1798913789,
+  "saved_at": 1798914512,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
