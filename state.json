@@ -8379,7 +8379,9 @@
         "61989": "Novice Hunter",
         "62000": "Novice Priest",
         "62001": "Experienced Priest",
+        "62002": "Master Priest",
         "62028": "Journeyman Tailor",
+        "62029": "Expert Tailor",
         "62031": "Novice Spelunker",
         "62032": "Experienced Spelunker",
         "62354": "Explore Riverglades",
@@ -8424,10 +8426,20 @@
           "count": 1,
           "instance": "Blackrock Depths"
         },
+        "15027": {
+          "boss": "Bazzalan",
+          "count": 1,
+          "instance": "Ragefire Chasm"
+        },
         "15028": {
           "boss": "Mutanus the Devourer",
           "count": 1,
           "instance": "Wailing Caverns"
+        },
+        "15031": {
+          "boss": "Baron Rivendare",
+          "count": 1,
+          "instance": "Stratholme"
         },
         "6137": {
           "boss": "Aku'mai",
@@ -8519,12 +8531,28 @@
           "name": "Emperor's Seal of the Owl",
           "quality": "RARE"
         },
+        "13360": {
+          "name": "Gift of the Elven Magi",
+          "quality": "RARE"
+        },
+        "13403": {
+          "name": "Grimgore Noose",
+          "quality": "RARE"
+        },
+        "13525": {
+          "name": "Darkbind Fingers",
+          "quality": "RARE"
+        },
         "17710": {
           "name": "Charstone Dirk",
           "quality": "RARE"
         },
         "17745": {
           "name": "Noxious Shooter",
+          "quality": "RARE"
+        },
+        "18745": {
+          "name": "Sacred Cloth Leggings",
           "quality": "RARE"
         },
         "19121": {
@@ -8537,6 +8565,14 @@
         },
         "19990": {
           "name": "Blessed Prayer Beads",
+          "quality": "RARE"
+        },
+        "22405": {
+          "name": "Mantle of the Scarlet Crusade",
+          "quality": "RARE"
+        },
+        "226949": {
+          "name": "Virtuous Bracers",
           "quality": "RARE"
         },
         "270081": {
@@ -8565,6 +8601,10 @@
         },
         "275043": {
           "name": "Bloodmaster's Ring",
+          "quality": "RARE"
+        },
+        "275738": {
+          "name": "Jereman's Bauble",
           "quality": "RARE"
         },
         "279853": {
@@ -8626,8 +8666,8 @@
       },
       "ilvl": 27,
       "last_explored": "Mount Hyjal",
-      "last_login": 1798653748000,
-      "level": 59,
+      "last_login": 1798862753000,
+      "level": 60,
       "level_at": {
         "25": 1794884198,
         "26": 1794959691,
@@ -8654,14 +8694,15 @@
         "54": 1798338810,
         "55": 1798425759,
         "58": 1798512840,
-        "59": 1798588508
+        "59": 1798588508,
+        "60": 1798863439
       },
       "professions": {
         "Cooking": 213,
         "Enchanting": 126,
-        "First Aid": 60,
+        "First Aid": 115,
         "Fishing": 101,
-        "Tailoring": 215
+        "Tailoring": 236
       },
       "race": "Undead",
       "raids": {},
@@ -8892,6 +8933,10 @@
         ],
         "First Aid": [
           {
+            "id": 4417,
+            "name": "Anti-Venom"
+          },
+          {
             "id": 1838,
             "name": "Linen Bandage"
           },
@@ -8900,12 +8945,24 @@
             "name": "Heavy Linen Bandage"
           },
           {
+            "id": 1840,
+            "name": "Wool Bandage"
+          },
+          {
             "id": 52641,
             "name": "First Aid Kit"
           },
           {
             "id": 54191,
             "name": "Minor Healing Potion"
+          },
+          {
+            "id": 54192,
+            "name": "Lesser Healing Potion"
+          },
+          {
+            "id": 55747,
+            "name": "Simple Poultice"
           }
         ],
         "Fishing": [
@@ -9352,6 +9409,14 @@
             "name": "Black Cord"
           },
           {
+            "id": 55529,
+            "name": "Frothing Gloves"
+          },
+          {
+            "id": 55532,
+            "name": "Golden Gloves"
+          },
+          {
             "id": 55366,
             "name": "Linen Reagent Bag"
           },
@@ -9363,9 +9428,9 @@
       },
       "reputations": {
         "Argent Dawn": {
-          "name": "Neutral",
-          "raw": 2350,
-          "tier": 3
+          "name": "Friendly",
+          "raw": 5016,
+          "tier": 4
         },
         "Barkskin Burrow": {
           "name": "Neutral",
@@ -9389,12 +9454,12 @@
         },
         "Cenarion Circle": {
           "name": "Neutral",
-          "raw": 325,
+          "raw": 660,
           "tier": 3
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 12837,
+          "raw": 13262,
           "tier": 5
         },
         "Durotar Supply and Logistics": {
@@ -9422,9 +9487,14 @@
           "raw": 8428,
           "tier": 4
         },
+        "Guardians of Hyjal": {
+          "name": "Neutral",
+          "raw": 650,
+          "tier": 3
+        },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 14128,
+          "raw": 14553,
           "tier": 5
         },
         "Powderfuse": {
@@ -9439,7 +9509,7 @@
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 11136,
+          "raw": 11561,
           "tier": 5
         },
         "Timbermaw Hold": {
@@ -9449,26 +9519,26 @@
         },
         "Undercity": {
           "name": "Revered",
-          "raw": 24396,
+          "raw": 25071,
           "tier": 6
         }
       },
       "spec": "Shadow Magic",
       "stats": {
-        "critters": 210,
-        "deaths": 189,
-        "drinks": 297,
-        "flights": 171,
-        "food": 206,
+        "critters": 211,
+        "deaths": 202,
+        "drinks": 311,
+        "flights": 183,
+        "food": 208,
         "health_potions": 42,
-        "hearths": 99,
+        "hearths": 100,
         "honorable_kills": 7,
-        "killing_blows": 4957,
-        "mana_potions": 67,
-        "mobs": 15244,
-        "quests": 842
+        "killing_blows": 5266,
+        "mana_potions": 73,
+        "mobs": 16260,
+        "quests": 880
       },
-      "xp": 61890
+      "xp": 0
     },
     "eu:bloodkaiser-nachtj%C3%A4ger": {
       "achievements": {
@@ -74995,6 +75065,24 @@
           "level": 60
         }
       },
+      "eu:blck-jck": {
+        "c": {
+          "name": "Blck",
+          "region": "eu",
+          "surname": "Jck"
+        },
+        "lines": [
+          "🛠️ **Erste Hilfe** auf 75",
+          "🛠️ **Schneiderei** auf 225",
+          "🗝️ **[Stratholme: Service Gate](https://www.wowhead.com/forever/de/search?q=Stratholme%3A%20Service%20Gate)** zum ersten Mal abgeschlossen",
+          "🎖️ [Master Priest](https://www.wowhead.com/forever/de/achievement=62002)",
+          "🎖️ [Expert Tailor](https://www.wowhead.com/forever/de/achievement=62029)"
+        ],
+        "snap": {
+          "class": "Priest",
+          "level": 60
+        }
+      },
       "eu:freya-graufuss": {
         "c": {
           "name": "Freya",
@@ -75861,6 +75949,7 @@
     "Dark Leather Shoulders": "Dunkle Lederschultern",
     "Dark Leather Tunic": "Dunkle Ledertunika",
     "Dark Ritual Leggings": "Dunkle Ritualgamaschen",
+    "Darkbind Fingers": "Dunkel-Bindungsfinger",
     "Darkmaster Gandling": "Dunkelmeister Gandling",
     "Darkmaster Gandling kills (Scholomance)": "Siege über Dunkelmeister Gandling (Scholomance)",
     "Darkmist Cape of the Beast": "Graunebelcape der Bestie",
@@ -76486,6 +76575,7 @@
     "Ghostwalker Rags of the Monkey": "Geistwandlerlumpen des Affen",
     "Giantstone Medallion": "Riesensteinmedallion",
     "Gift of Nature": "Geschenk der Natur",
+    "Gift of the Elven Magi": "Gabe der Elfenmagier",
     "Gill's Gills": "Gills Kiemen",
     "Girdle of Extracted Answers": "Gurt der entrissenen Antworten",
     "Girdle of The Five Thunders": "Gurt der fünf Donner",
@@ -76577,6 +76667,7 @@
     "Grim Fetish": "Grimmiger Fetisch",
     "Grim Pauldrons": "Düstere Schulterstücke",
     "Grim Reach": "Grimmige Reichweite",
+    "Grimgore Noose": "Grimmblutschlinge",
     "Grimlok's Charge": "Grimloks Attacke",
     "Grimlok's Tribal Vestments": "Grimloks Stammestracht",
     "Grimsteel Cape": "Grimmstahlcape",
@@ -76923,6 +77014,7 @@
     "Infiltrator Armor of the Monkey": "Spitzelrüstung des Affen",
     "Infiltrator Gloves of the Falcon": "Spitzelhandschuhe des Falken",
     "Infiltrator Shoulders of Magic": "Spitzelschultern der Magie",
+    "Inner Focus": "Innerer Fokus",
     "Inquisitor's Shawl": "Schal des Hochinquisitors",
     "Inscribed Leather Boots": "Gravierte Lederstiefel",
     "Insect Swarm": "Insektenschwarm",
@@ -77188,6 +77280,7 @@
     "Mantis Boots": "Mantis-Stiefel",
     "Mantle of Doan": "Mantel von Doan",
     "Mantle of Lost Hope": "Mantel der verlorenen Hoffnung",
+    "Mantle of the Scarlet Crusade": "Mantel des Scharlachroten Kreuzzugs",
     "Marauder's Bracers of the Beast": "Marodeursarmschienen der Bestie",
     "Marauder's Bracers of the Wolf": "Marodeursarmschienen des Wolfs",
     "Marble Circle of Agility": "Marmorreif der Beweglichkeit",
@@ -77845,6 +77938,7 @@
     "Sacred Arbiter": "Heiliger Richter",
     "Sacred Band": "Heiliges Band",
     "Sacred Burial Trousers": "Heilige Begräbnis-Beinkleider",
+    "Sacred Cloth Leggings": "Heilige Stoffhosen",
     "Sacred Duty": "Heilige Pflicht",
     "Sacrificial Kris of Healing": "Opferkris der Heilung",
     "Sacrificial Shackles": "Opferfesseln",
@@ -78574,6 +78668,7 @@
     "Vest of Elements": "Weste der Elemente",
     "Vest of the Den Watcher": "Weste des Höhlenbehüters",
     "Vestments of the Devout": "Gewänder des Gläubigen",
+    "Vestments of the Virtuous": "Gewänder des Tugendhaften",
     "Veteran Adventurer's Belt": "Gürtel des erfahrenen Abenteurers",
     "Veteran Adventurer's Boots": "Stiefel des erfahrenen Abenteurers",
     "Veteran Adventurer's Bracer": "Armschienen des erfahrenen Abenteurers",
@@ -78617,6 +78712,14 @@
     "Violet Sorcerer's Wraps": "Wickel des Violetten Zauberers",
     "Viridian Band of Eluding": "Viridiumband des Entgehens",
     "Viridian Band of the Monkey": "Viridiumband des Affen",
+    "Virtuous Boots": "Stiefel des Tugendhaften",
+    "Virtuous Bracers": "Armschienen des Tugendhaften",
+    "Virtuous Chest": "Brust des Tugendhaften",
+    "Virtuous Gloves": "Handschuhe des Tugendhaften",
+    "Virtuous Helm": "Helm des Tugendhaften",
+    "Virtuous Legs": "Beine des Tugendhaften",
+    "Virtuous Shoulders": "Schultern des Tugendhaften",
+    "Virtuous Waist": "Hüfte des Tugendhaften",
     "Viscera Spaulders": "Eingeweideschiftung",
     "Vital Bracelets of Spirit": "Vitale Armreifen der Willenskraft",
     "Vital Cape of the Champion": "Vitales Cape des Champions",
@@ -79041,7 +79144,8 @@
         "eu:beast-eye",
         "eu:gertruda-heckmeck",
         "eu:fred-haudrauf",
-        "eu:ayahuas-ca"
+        "eu:ayahuas-ca",
+        "eu:blck-jck"
       ]
     }
   },
@@ -81097,7 +81201,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1798862185,
+  "saved_at": 1798863442,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
