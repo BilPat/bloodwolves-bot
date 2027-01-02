@@ -21897,6 +21897,7 @@
         "62012": "Journeyman Alchemist",
         "62015": "Journeyman Blacksmith",
         "62024": "Journeyman Leatherworker",
+        "62031": "Novice Spelunker",
         "728": "Explore Durotar",
         "769": "Explore Silverpine Forest",
         "846": "Explore Thousand Needles",
@@ -21995,7 +21996,7 @@
       },
       "ilvl": 11,
       "last_explored": "Thousand Needles",
-      "last_login": 1798659559000,
+      "last_login": 1798911302000,
       "level": 27,
       "level_at": {
         "19": 1795904001,
@@ -22006,7 +22007,7 @@
       },
       "professions": {
         "Cooking": 41,
-        "Engineering": 30,
+        "Engineering": 90,
         "First Aid": 14,
         "Fishing": 1,
         "Mining": 75
@@ -22064,6 +22065,42 @@
           {
             "id": 2418,
             "name": "Rough Copper Bomb"
+          },
+          {
+            "id": 2419,
+            "name": "Copper Tube"
+          },
+          {
+            "id": 2420,
+            "name": "Rough Boomstick"
+          },
+          {
+            "id": 2421,
+            "name": "Crude Scope"
+          },
+          {
+            "id": 2423,
+            "name": "Copper Modulator"
+          },
+          {
+            "id": 2425,
+            "name": "Coarse Blasting Powder"
+          },
+          {
+            "id": 2426,
+            "name": "Crafted Heavy Shot"
+          },
+          {
+            "id": 2427,
+            "name": "Coarse Dynamite"
+          },
+          {
+            "id": 2428,
+            "name": "Target Dummy"
+          },
+          {
+            "id": 4294,
+            "name": "Arclight Spanner"
           },
           {
             "id": 52650,
@@ -44366,6 +44403,11 @@
           "count": 1,
           "instance": "Shadowfang Keep"
         },
+        "1093": {
+          "boss": "Scarlet Commander Mograine",
+          "count": 1,
+          "instance": "Scarlet Monastery"
+        },
         "15027": {
           "boss": "Bazzalan",
           "count": 1,
@@ -44376,6 +44418,11 @@
           "count": 1,
           "instance": "Blackfathom Deeps"
         },
+        "6142": {
+          "boss": "Archaedas",
+          "count": 1,
+          "instance": "Uldaman"
+        },
         "63571": {
           "boss": "Rath'mael",
           "count": 3,
@@ -44385,6 +44432,11 @@
           "boss": "Shade of the Archmage",
           "count": 1,
           "instance": "City of Dalaran"
+        },
+        "6786": {
+          "boss": "High Inquisitor Whitemane",
+          "count": 1,
+          "instance": "Scarlet Monastery"
         }
       },
       "class": "Mage",
@@ -44419,6 +44471,10 @@
           "name": "Cursed Murloc Eye",
           "quality": "RARE"
         },
+        "274295": {
+          "name": "Band of Crimson Light",
+          "quality": "RARE"
+        },
         "279843": {
           "name": "Enchanted Sandals",
           "quality": "RARE"
@@ -44434,12 +44490,16 @@
         "937": {
           "name": "Black Duskwood Staff",
           "quality": "RARE"
+        },
+        "9407": {
+          "name": "Stoneweaver Leggings",
+          "quality": "RARE"
         }
       },
       "ilvl": null,
-      "last_explored": "Thousand Needles",
-      "last_login": 1798887979000,
-      "level": 42,
+      "last_explored": "Moonglade",
+      "last_login": 1798911094000,
+      "level": 43,
       "level_at": {
         "11": 1797358979,
         "12": 1797452207,
@@ -44466,7 +44526,8 @@
         "38": 1798638058,
         "39": 1798695655,
         "40": 1798709291,
-        "42": 1798825259
+        "42": 1798825259,
+        "43": 1798911602
       },
       "professions": {
         "Alchemy": 300,
@@ -44905,12 +44966,17 @@
         },
         "Bloodsail Buccaneers": {
           "name": "Hated",
-          "raw": -12125,
+          "raw": -13500,
           "tier": 0
         },
         "Booty Bay": {
+          "name": "Friendly",
+          "raw": 3032,
+          "tier": 4
+        },
+        "Cenarion Circle": {
           "name": "Neutral",
-          "raw": 2707,
+          "raw": 0,
           "tier": 3
         },
         "Darkspear Trolls": {
@@ -44920,7 +44986,7 @@
         },
         "Durotar Supply and Logistics": {
           "name": "Honored",
-          "raw": 9875,
+          "raw": 10325,
           "tier": 5
         },
         "Earthen Ring": {
@@ -44930,12 +44996,12 @@
         },
         "Everlook": {
           "name": "Neutral",
-          "raw": 2100,
+          "raw": 2262,
           "tier": 3
         },
         "Gadgetzan": {
           "name": "Neutral",
-          "raw": 2100,
+          "raw": 2262,
           "tier": 3
         },
         "Gelkis Clan Centaur": {
@@ -44955,12 +45021,12 @@
         },
         "Powderfuse": {
           "name": "Neutral",
-          "raw": 2717,
+          "raw": 2880,
           "tier": 3
         },
         "Ratchet": {
           "name": "Neutral",
-          "raw": 2300,
+          "raw": 2462,
           "tier": 3
         },
         "Thunder Bluff": {
@@ -44977,18 +45043,18 @@
       "spec": "Frost",
       "stats": {
         "critters": 39,
-        "deaths": 26,
-        "drinks": 1384,
-        "flights": 120,
-        "food": 912,
+        "deaths": 33,
+        "drinks": 1503,
+        "flights": 124,
+        "food": 940,
         "health_potions": 41,
-        "hearths": 41,
-        "killing_blows": 3905,
-        "mana_potions": 35,
-        "mobs": 4981,
-        "quests": 401
+        "hearths": 43,
+        "killing_blows": 4051,
+        "mana_potions": 38,
+        "mobs": 5603,
+        "quests": 407
       },
-      "xp": 98906
+      "xp": 69144
     },
     "eu:makalemi-blackmud": {
       "achievements": {
@@ -75248,6 +75314,21 @@
           "level": 60
         }
       },
+      "eu:finneck-bonewarden": {
+        "c": {
+          "name": "Finneck",
+          "region": "eu",
+          "surname": "Bonewarden"
+        },
+        "lines": [
+          "🛠️ **Ingenieurskunst** auf 75",
+          "🎖️ [Novice Spelunker](https://www.wowhead.com/forever/de/achievement=62031)"
+        ],
+        "snap": {
+          "class": "Warrior",
+          "level": 27
+        }
+      },
       "eu:freya-graufuss": {
         "c": {
           "name": "Freya",
@@ -75348,11 +75429,13 @@
           "surname": "Spell"
         },
         "lines": [
-          "🎖️ [Journeyman Tailor](https://www.wowhead.com/forever/de/achievement=62028)"
+          "🎖️ [Journeyman Tailor](https://www.wowhead.com/forever/de/achievement=62028)",
+          "🗝️ **[Scarlet Monastery: Cathedral](https://www.wowhead.com/forever/de/search?q=Scarlet%20Monastery%3A%20Cathedral)** zum ersten Mal abgeschlossen",
+          "🗝️ **[Uldaman](https://www.wowhead.com/forever/de/search?q=Uldaman)** zum ersten Mal abgeschlossen"
         ],
         "snap": {
           "class": "Mage",
-          "level": 42
+          "level": 43
         }
       },
       "eu:mosho-mosho": {
@@ -81458,7 +81541,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1798910743,
+  "saved_at": 1798911604,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
