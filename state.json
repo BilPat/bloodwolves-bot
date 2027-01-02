@@ -44263,6 +44263,7 @@
         "62024": "Journeyman Leatherworker",
         "62025": "Expert Leatherworker",
         "62026": "Artisan Leatherworker",
+        "62028": "Journeyman Tailor",
         "62041": "Rank 3",
         "62046": "Master of Alterac Valley",
         "62356": "Explore Mount Hyjal",
@@ -44360,7 +44361,7 @@
       },
       "ilvl": null,
       "last_explored": "Thousand Needles",
-      "last_login": 1798825053000,
+      "last_login": 1798877907000,
       "level": 42,
       "level_at": {
         "11": 1797358979,
@@ -44395,7 +44396,7 @@
         "Cooking": 300,
         "First Aid": 244,
         "Fishing": 62,
-        "Herbalism": 233
+        "Herbalism": 239
       },
       "race": "Undead",
       "raids": {},
@@ -44718,6 +44719,10 @@
           {
             "id": 58468,
             "name": "Briny Seafood Stew"
+          },
+          {
+            "id": 58469,
+            "name": "Plain Ol' Paletusk"
           }
         ],
         "First Aid": [
@@ -44823,17 +44828,12 @@
         },
         "Bloodsail Buccaneers": {
           "name": "Hated",
-          "raw": -7125,
+          "raw": -7500,
           "tier": 0
-        },
-        "Bolder'ok Clan": {
-          "name": "Neutral",
-          "raw": 1,
-          "tier": 3
         },
         "Booty Bay": {
           "name": "Neutral",
-          "raw": 1445,
+          "raw": 1787,
           "tier": 3
         },
         "Darkspear Trolls": {
@@ -44853,12 +44853,12 @@
         },
         "Everlook": {
           "name": "Neutral",
-          "raw": 1370,
+          "raw": 1640,
           "tier": 3
         },
         "Gadgetzan": {
           "name": "Neutral",
-          "raw": 1370,
+          "raw": 1640,
           "tier": 3
         },
         "Gelkis Clan Centaur": {
@@ -44878,12 +44878,12 @@
         },
         "Powderfuse": {
           "name": "Neutral",
-          "raw": 1790,
+          "raw": 2257,
           "tier": 3
         },
         "Ratchet": {
           "name": "Neutral",
-          "raw": 1570,
+          "raw": 1840,
           "tier": 3
         },
         "Thunder Bluff": {
@@ -44901,17 +44901,17 @@
       "stats": {
         "critters": 39,
         "deaths": 24,
-        "drinks": 1295,
-        "flights": 116,
-        "food": 860,
+        "drinks": 1348,
+        "flights": 118,
+        "food": 890,
         "health_potions": 39,
-        "hearths": 38,
-        "killing_blows": 3649,
-        "mana_potions": 31,
-        "mobs": 4719,
-        "quests": 382
+        "hearths": 39,
+        "killing_blows": 3824,
+        "mana_potions": 35,
+        "mobs": 4884,
+        "quests": 391
       },
-      "xp": 1536
+      "xp": 56250
     },
     "eu:makalemi-blackmud": {
       "achievements": {
@@ -75175,6 +75175,20 @@
           "level": 46
         }
       },
+      "eu:magy-spell": {
+        "c": {
+          "name": "Magy",
+          "region": "eu",
+          "surname": "Spell"
+        },
+        "lines": [
+          "🎖️ [Journeyman Tailor](https://www.wowhead.com/forever/de/achievement=62028)"
+        ],
+        "snap": {
+          "class": "Mage",
+          "level": 42
+        }
+      },
       "eu:sainex-stampfhuf": {
         "c": {
           "name": "Sainex",
@@ -81248,7 +81262,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1798877857,
+  "saved_at": 1798878409,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
