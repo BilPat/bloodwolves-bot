@@ -3497,7 +3497,7 @@
       },
       "ilvl": 22,
       "last_explored": "Thousand Needles",
-      "last_login": 1798894112000,
+      "last_login": 1798900572000,
       "level": 40,
       "level_at": {
         "23": 1794866470,
@@ -3631,7 +3631,11 @@
             "name": "Herbalism"
           },
           {
-            "id": 54115,
+            "id": 2041,
+            "name": "Herbalism"
+          },
+          {
+            "id": 54116,
             "name": "Herbalism"
           },
           {
@@ -58304,7 +58308,7 @@
       },
       "ilvl": null,
       "last_explored": "Arathi Highlands",
-      "last_login": 1798891453000,
+      "last_login": 1798901493000,
       "level": 53,
       "level_at": {
         "28": 1797442789,
@@ -58334,7 +58338,7 @@
         "Cooking": 230,
         "First Aid": 260,
         "Fishing": 225,
-        "Leatherworking": 225,
+        "Leatherworking": 227,
         "Skinning": 300
       },
       "race": "Tauren",
@@ -58476,6 +58480,14 @@
             "name": "Deviate Scale Belt"
           },
           {
+            "id": 10756,
+            "name": "Cured Rugged Hide"
+          },
+          {
+            "id": 12196,
+            "name": "Rugged Leather"
+          },
+          {
             "id": 1353,
             "name": "Handstitched Leather Boots"
           },
@@ -58508,8 +58520,16 @@
             "name": "Dark Leather Cloak"
           },
           {
+            "id": 5698,
+            "name": "Wild Leather Leggings"
+          },
+          {
             "id": 1708,
             "name": "Light Leather"
+          },
+          {
+            "id": 10757,
+            "name": "Rugged Armor Kit"
           },
           {
             "id": 5695,
@@ -58648,6 +58668,10 @@
             "name": "Wild Leather Helmet"
           },
           {
+            "id": 5699,
+            "name": "Wild Leather Cloak"
+          },
+          {
             "id": 4156,
             "name": "Handstitched Leather Vest"
           },
@@ -58781,16 +58805,16 @@
         "critters": 108,
         "deaths": 16,
         "drinks": 39,
-        "flights": 155,
-        "food": 71,
+        "flights": 157,
+        "food": 72,
         "health_potions": 26,
-        "hearths": 70,
-        "killing_blows": 5858,
+        "hearths": 71,
+        "killing_blows": 5879,
         "mana_potions": 6,
-        "mobs": 10175,
-        "quests": 738
+        "mobs": 10196,
+        "quests": 740
       },
-      "xp": 30827
+      "xp": 38253
     },
     "eu:salas-lusati": {
       "achievements": {
@@ -66117,7 +66141,7 @@
         },
         "1096": {
           "boss": "General Drakkisath",
-          "count": 4,
+          "count": 5,
           "instance": "Upper Blackrock Spire"
         },
         "15028": {
@@ -66495,7 +66519,7 @@
       },
       "ilvl": 37,
       "last_explored": "Western Plaguelands",
-      "last_login": 1798846793000,
+      "last_login": 1798900660000,
       "level": 60,
       "level_at": {
         "35": 1794866470,
@@ -67078,7 +67102,7 @@
       "reputations": {
         "Argent Dawn": {
           "name": "Revered",
-          "raw": 22045,
+          "raw": 22245,
           "tier": 6
         },
         "Barkskin Burrow": {
@@ -67113,7 +67137,7 @@
         },
         "Darkspear Trolls": {
           "name": "Honored",
-          "raw": 12446,
+          "raw": 12646,
           "tier": 5
         },
         "Durotar Supply and Logistics": {
@@ -67158,7 +67182,7 @@
         },
         "Orgrimmar": {
           "name": "Honored",
-          "raw": 14373,
+          "raw": 14573,
           "tier": 5
         },
         "Powderfuse": {
@@ -67183,7 +67207,7 @@
         },
         "Thunder Bluff": {
           "name": "Honored",
-          "raw": 11798,
+          "raw": 11998,
           "tier": 5
         },
         "Timbermaw Hold": {
@@ -67193,23 +67217,23 @@
         },
         "Undercity": {
           "name": "Revered",
-          "raw": 27587,
+          "raw": 27787,
           "tier": 6
         }
       },
       "spec": "Protection",
       "stats": {
-        "critters": 337,
-        "deaths": 134,
-        "drinks": 117,
-        "flights": 269,
-        "food": 153,
+        "critters": 340,
+        "deaths": 137,
+        "drinks": 119,
+        "flights": 273,
+        "food": 155,
         "health_potions": 94,
-        "hearths": 84,
-        "killing_blows": 8077,
+        "hearths": 85,
+        "killing_blows": 8142,
         "mana_potions": 19,
-        "mobs": 20949,
-        "quests": 981
+        "mobs": 21193,
+        "quests": 984
       },
       "xp": 0
     },
@@ -69390,7 +69414,7 @@
       },
       "ilvl": null,
       "last_explored": "Stonetalon Mountains",
-      "last_login": 1798896661000,
+      "last_login": 1798900896000,
       "level": 23,
       "level_at": {
         "15": 1796521367,
@@ -69536,7 +69560,7 @@
         },
         "Darkspear Trolls": {
           "name": "Friendly",
-          "raw": 3892,
+          "raw": 3973,
           "tier": 4
         },
         "Earthen Ring": {
@@ -69561,7 +69585,7 @@
         },
         "Orgrimmar": {
           "name": "Friendly",
-          "raw": 5467,
+          "raw": 5680,
           "tier": 4
         },
         "Powderfuse": {
@@ -69576,12 +69600,12 @@
         },
         "Thunder Bluff": {
           "name": "Friendly",
-          "raw": 5338,
+          "raw": 5532,
           "tier": 4
         },
         "Undercity": {
           "name": "Neutral",
-          "raw": 1748,
+          "raw": 1830,
           "tier": 3
         },
         "Windshapers": {
@@ -69593,18 +69617,18 @@
       "spec": "Marksmanship",
       "stats": {
         "critters": 6,
-        "deaths": 27,
-        "drinks": 16,
+        "deaths": 28,
+        "drinks": 18,
         "flights": 11,
         "food": 34,
-        "health_potions": 9,
+        "health_potions": 10,
         "hearths": 12,
-        "killing_blows": 1454,
+        "killing_blows": 1522,
         "mana_potions": 3,
-        "mobs": 1695,
-        "quests": 180
+        "mobs": 1757,
+        "quests": 183
       },
-      "xp": 14644
+      "xp": 26074
     },
     "eu:zar-crass": {
       "achievements": {
@@ -80865,7 +80889,7 @@
       {
         "class": null,
         "guild": true,
-        "level": 46,
+        "level": 47,
         "name": "Christopher",
         "rank": 5,
         "region": "eu",
@@ -81198,7 +81222,7 @@
       {
         "class": null,
         "guild": true,
-        "level": 37,
+        "level": 38,
         "name": "Pfeil",
         "rank": 2,
         "region": "eu",
@@ -81315,7 +81339,7 @@
       {
         "class": null,
         "guild": true,
-        "level": 42,
+        "level": 43,
         "name": "Magy",
         "rank": 5,
         "region": "eu",
@@ -81380,7 +81404,7 @@
       "1572047649069207714"
     ]
   },
-  "saved_at": 1798899985,
+  "saved_at": 1798901771,
   "weekly": {
     "baseline": {
       "eu:af-fa": {
